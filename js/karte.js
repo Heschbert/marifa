@@ -17,7 +17,7 @@
   function prog() { return S().mapL || (S().mapL = {}); }
   function load() {
     if (MAP) return Promise.resolve(MAP);
-    return fetch("data/karte.json").then(function (r) { if (!r.ok) throw new Error("karte.json " + r.status); return r.json(); }).then(function (j) { MAP = j; return j; });
+    return fetch("data/karte.json").then(function (r) { if (!r.ok) throw new Error("karte.json " + r.status); return r.json(); }).then(function (j) { MAP = j; colorize(); return j; });
   }
   var EXTRA = { EH: "Westsahara", PS: "Palästinensische Gebiete", TW: "Taiwan", XK: "Kosovo", GL: "Grönland", PR: "Puerto Rico", FK: "Falklandinseln", NC: "Neukaledonien",
     TF: "Französische Süd- und Antarktisgebiete", AQ: "Antarktis", SJ: "Spitzbergen" };
@@ -34,7 +34,7 @@
         if (region !== "Welt" && r !== region) return;
         geo[r].caps.split(";").forEach(function (x) {
           var n = x.split("|")[0], c = iso[n], m = c && MAP.c[c]; if (!m) return;
-          var b = m.b; if ((b[2] - b[0]) * (b[3] - b[1]) < 2 || b[2] - b[0] > MAP.w / 2) return; /* winzig oder über die Datumsgrenze */
+          var b = m.b; if ((b[2] - b[0]) * (b[3] - b[1]) < 0.05 || b[2] - b[0] > MAP.w / 2) return; /* winzig oder über die Datumsgrenze */
           out.push({ k: k, id: c, n: n, r: r, b: b, a: c });
         });
       });
@@ -76,10 +76,10 @@
   }
 
   /* ---------- Ausschnitt ---------- */
-  function ratio() { var w = Math.min(560, window.innerWidth) - 32, h = Math.min(window.innerHeight * 0.5, w * 1.15); return Math.max(0.7, Math.min(1.6, w / h)); }
-  function fit(b, minW) {
+  function ratio() { var w = Math.min(560, window.innerWidth) - 32, h = Math.min(window.innerHeight * 0.58, w * 1.2); return Math.max(0.7, Math.min(1.6, w / h)); }
+  function fit(b, minW, pad) {
     var rt = ratio(), bw = b[2] - b[0], bh = b[3] - b[1];
-    var ww = Math.max(minW || 60, bw * 1.3, bh * 1.3 * rt), wh = ww / rt;
+    var ww = Math.max(minW || 60, bw * (pad || 1.3), bh * (pad || 1.3) * rt), wh = ww / rt;
     var x = (b[0] + b[2]) / 2 - ww / 2, y = (b[1] + b[3]) / 2 - wh / 2;
     return [Math.max(-20, Math.min(MAP.w - ww + 20, x)), Math.max(-20, Math.min(MAP.h - wh + 20, y)), ww, wh];
   }
@@ -91,6 +91,35 @@
     return [Math.max(0, Math.min(MAP.w - ww, x)), Math.max(0, Math.min(MAP.h - wh, y)), ww, wh];
   }
   function hits(b, vb) { return b[2] > vb[0] && b[0] < vb[0] + vb[2] && b[3] > vb[1] && b[1] < vb[1] + vb[3]; }
+  /* Feste Ausschnitte je Erdteil (Kartenkoordinaten), damit die Karte im Quiz nicht bei jeder Frage springt */
+  var REG = { "Europa": [434, 38, 618, 150], "Asien": [559, 81, 914, 295], "Afrika": [451, 137, 638, 376], "Nord- & Mittelamerika": [29, 28, 400, 241], "Südamerika": [271, 218, 423, 439], "Ozeanien": [771, 254, 1000, 414], "Welt": [0, 0, 1000, 520] };
+  /* Kartenpunkt → Länge/Breite (Umkehrung der Natural-Earth-Projektion aus tools/karte-bau.mjs), für Entfernungen in km */
+  var K = 182.78964407016804;
+  function lonlat(x, y) {
+    var X = (x - 500) / K, Y = (259.99825 - y) / K, f = Y, f2, f4;
+    for (var i = 0; i < 25; i++) {
+      f2 = f * f; f4 = f2 * f2;
+      var g = f * (1.007226 + f2 * (0.015085 + f4 * (-0.044475 + 0.028874 * f2 - 0.005916 * f4))) - Y;
+      var dg = 1.007226 + f2 * (3 * 0.015085 + f4 * (-7 * 0.044475 + 9 * 0.028874 * f2 - 11 * 0.005916 * f4));
+      var st = g / dg; f -= st; if (Math.abs(st) < 1e-9) break;
+    }
+    f2 = f * f; f4 = f2 * f2;
+    return [X / (0.8707 - 0.131979 * f2 + f4 * (-0.013791 + f4 * (0.003971 * f2 - 0.001529 * f4))), f];
+  }
+  function km(a, b) {
+    var p = lonlat(a.x, a.y), q = lonlat(b.x, b.y), s1 = Math.sin((q[1] - p[1]) / 2), s2 = Math.sin((q[0] - p[0]) / 2);
+    return 2 * 6371 * Math.asin(Math.min(1, Math.sqrt(s1 * s1 + Math.cos(p[1]) * Math.cos(q[1]) * s2 * s2)));
+  }
+  function kmText(d) { return d < 100 ? Math.max(10, Math.round(d / 10) * 10) + " km" : (Math.round(d / 50) * 50).toLocaleString("de-DE") + " km"; }
+  /* Nachbarn bekommen verschiedene Farben (gierige Färbung), damit Grenzen klar zu sehen sind */
+  function colorize() {
+    if (MAP.col) return; MAP.col = {};
+    Object.keys(MAP.c).sort(function (a, b) { return (MAP.c[b].nb || []).length - (MAP.c[a].nb || []).length || (a < b ? -1 : 1); }).forEach(function (c) {
+      var used = (MAP.c[c].nb || []).map(function (n) { return MAP.col[n]; });
+      for (var i = 0; i < 5; i++) if (used.indexOf(i) < 0) { MAP.col[c] = i; break; }
+      if (MAP.col[c] === undefined) MAP.col[c] = 0;
+    });
+  }
   function bboxOf(list) { var b = [1e9, 1e9, -1e9, -1e9]; list.forEach(function (i) { b = [Math.min(b[0], i.b[0]), Math.min(b[1], i.b[1]), Math.max(b[2], i.b[2]), Math.max(b[3], i.b[3])]; }); return b; }
 
   /* ---------- Zeichnen ---------- */
@@ -101,18 +130,18 @@
     var tint = {};
     if (o.hint >= 2 && o.target) (o.target.k === "land" ? (MAP.c[o.target.id].nb || []) : o.target.k === "cap" ? [o.target.a] : o.target.l || []).forEach(function (c) { tint[c] = 1; });
     Object.keys(MAP.c).forEach(function (c) {
-      var m = MAP.c[c]; if (!hits(m.b, vb)) return;
-      var cls = "kc" + (o.focus && o.focus[c] ? " foc" : "") + (tint[c] ? " tint" : "") + (o.show && o.show[c] ? " " + o.show[c] : "");
-      h += '<path class="' + cls + '" d="' + m.d + '"' + (o.tapLand ? ' data-act="ktap" data-c="' + c + '"' : "") + "/>";
+      var m = MAP.c[c]; if (!hits(m.b, o.lim || vb)) return;
+      var cls = "kc c" + (MAP.col ? MAP.col[c] : 0) + (o.focus && o.focus[c] ? " foc" : "") + (tint[c] ? " tint" : "") + (o.show && o.show[c] ? " " + o.show[c] : "");
+      h += '<path class="' + cls + '" d="' + m.d + '"' + (o.tapLand ? ' data-c="' + c + '"' : "") + "/>";
     });
     if (o.k === "mt") MAP.mt.forEach(function (m) {
-      if (!hits(m.b, vb)) return;
-      h += '<path class="kmt' + (o.show && o.show[m.n] ? " " + o.show[m.n] : "") + '" d="' + m.d + '"' + (o.tapFeat ? ' data-act="ktap" data-c="' + esc(m.n) + '"' : "") + "/>";
+      if (!hits(m.b, o.lim || vb)) return;
+      h += '<path class="kmt' + (o.show && o.show[m.n] ? " " + o.show[m.n] : "") + '" d="' + m.d + '"' + (o.tapFeat ? ' data-c="' + esc(m.n) + '"' : "") + "/>";
     });
     if (o.k === "river") MAP.rv.forEach(function (r) {
-      if (!hits(r.b, vb)) return;
+      if (!hits(r.b, o.lim || vb)) return;
       h += '<path class="krv' + (o.show && o.show[r.n] ? " " + o.show[r.n] : "") + '" d="' + r.d + '"/>';
-      if (o.tapFeat) h += '<path class="krvhit" d="' + r.d + '" data-act="ktap" data-c="' + esc(r.n) + '"/>';
+      if (o.tapFeat) h += '<path class="krvhit" d="' + r.d + '" data-c="' + esc(r.n) + '"/>';
     });
     if (o.k === "cap" && o.dots) o.dots.forEach(function (d) {
       h += '<circle class="kdot ' + (d.cls || "") + '" cx="' + d.x + '" cy="' + d.y + '" r="' + (vb[2] / 70).toFixed(2) + '"/>';
@@ -154,33 +183,91 @@
     return l.length ? (it.k === "river" ? "Fließt u. a. durch: " : "Liegt u. a. in: ") + l.join(", ") : "";
   }
 
+  /* ---------- Zoomen und Verschieben in der Karte (statt die ganze Seite zu zoomen) ----------
+     Ein Finger verschiebt, zwei Finger zoomen, Mausrad zoomt, Knöpfe + − ⤢. Ein kurzes Tippen ohne Bewegung zählt als Antwort. */
+  function mapBox(svg) {
+    return '<div class="kwrap" id="kwrap">' + svg + '<div class="kzoom"><button class="kzb" data-act="kzoom" data-z="in" aria-label="Hineinzoomen">+</button><button class="kzb" data-act="kzoom" data-z="out" aria-label="Herauszoomen">−</button><button class="kzb" data-act="kzoom" data-z="reset" aria-label="Ausschnitt zurücksetzen">⤢</button></div></div>';
+  }
+  function setBase(vb) { G.base = vb.slice(); G.vb = vb.slice(); G.lim = [vb[0] - vb[2] * 0.6, vb[1] - vb[3] * 0.6, vb[2] * 2.2, vb[3] * 2.2]; }
+  function setVb(vb) {
+    var b = G.base, w = Math.max(b[2] / 10, Math.min(b[2] * 1.6, vb[2])), h = w * b[3] / b[2];
+    var cx = vb[0] + vb[2] / 2, cy = vb[1] + vb[3] / 2, L = G.lim;
+    cx = Math.max(L[0] + w / 2, Math.min(L[0] + L[2] - w / 2, cx)); cy = Math.max(L[1] + h / 2, Math.min(L[1] + L[3] - h / 2, cy));
+    if (w >= L[2]) cx = L[0] + L[2] / 2; if (h >= L[3]) cy = L[1] + L[3] / 2;
+    G.vb = [cx - w / 2, cy - h / 2, w, h];
+    var el = document.getElementById("kmap"); if (el) el.setAttribute("viewBox", G.vb.map(function (v) { return v.toFixed(2); }).join(" "));
+  }
+  function zoomAt(f, px, py) {
+    var v = G.vb, nw = v[2] / f, nh = v[3] / f;
+    if (px === undefined) { px = v[0] + v[2] / 2; py = v[1] + v[3] / 2; }
+    setVb([px - (px - v[0]) * nw / v[2], py - (py - v[1]) * nh / v[3], nw, nh]);
+  }
+  H.kzoom = function (d) { if (!G || !G.vb) return; if (d.z === "reset") setVb(G.base); else zoomAt(d.z === "in" ? 1.6 : 1 / 1.6); };
+  function svgPt(el, x, y) { var pt = el.createSVGPoint(); pt.x = x; pt.y = y; return pt.matrixTransform(el.getScreenCTM().inverse()); }
+  function gestures(onTap) {
+    var el = document.getElementById("kmap"); if (!el) return;
+    var ps = {}, start = null, moved = false, pinch = null;
+    function list() { return Object.keys(ps).map(function (k) { return ps[k]; }); }
+    el.addEventListener("pointerdown", function (e) {
+      ps[e.pointerId] = { x: e.clientX, y: e.clientY };
+      if (list().length === 1) { start = { x: e.clientX, y: e.clientY, vb: G.vb.slice(), t: e.target, time: Date.now() }; moved = false; pinch = null; }
+      else { moved = true; var a = list(); pinch = { d: Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y), vb: G.vb.slice() }; }
+      try { el.setPointerCapture(e.pointerId); } catch (x) { /* ältere Browser */ }
+    });
+    el.addEventListener("pointermove", function (e) {
+      if (!ps[e.pointerId]) return;
+      ps[e.pointerId] = { x: e.clientX, y: e.clientY };
+      var a = list(), k = 1 / el.getScreenCTM().a;
+      if (a.length >= 2 && pinch) {
+        var d = Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y), m = svgPt(el, (a[0].x + a[1].x) / 2, (a[0].y + a[1].y) / 2);
+        var f = d / pinch.d, v = pinch.vb, nw = v[2] / f, nh = v[3] / f;
+        setVb([m.x - (m.x - G.vb[0]) * nw / G.vb[2], m.y - (m.y - G.vb[1]) * nh / G.vb[3], nw, nh]);
+        pinch = { d: d, vb: G.vb.slice() };
+      } else if (a.length === 1 && start) {
+        var dx = e.clientX - start.x, dy = e.clientY - start.y;
+        if (!moved && Math.hypot(dx, dy) > 8) moved = true;
+        if (moved) setVb([start.vb[0] - dx * k, start.vb[1] - dy * k, start.vb[2], start.vb[3]]);
+      }
+    });
+    function up(e) {
+      if (!ps[e.pointerId]) return;
+      delete ps[e.pointerId];
+      if (!list().length) {
+        if (start && !moved && Date.now() - start.time < 700 && e.type === "pointerup") onTap && onTap(start.t, svgPt(el, start.x, start.y), el.getScreenCTM().a);
+        start = null; pinch = null;
+      } else if (list().length === 1) { var r = list()[0]; start = { x: r.x, y: r.y, vb: G.vb.slice(), t: null, time: 0 }; pinch = null; }
+    }
+    el.addEventListener("pointerup", up); el.addEventListener("pointercancel", up);
+    el.addEventListener("wheel", function (e) { e.preventDefault(); var p = svgPt(el, e.clientX, e.clientY); zoomAt(e.deltaY < 0 ? 1.2 : 1 / 1.2, p.x, p.y); }, { passive: false });
+  }
+
   /* ---------- Auswahl (Startseite der Karte) ---------- */
+  var RLAB = { "Nord- & Mittelamerika": "Nordamerika" };
   function setup() {
     ui.setView(setup);
-    var c = cfg(), regs = regionNames().concat(["Welt"]);
-    var h = '<button class="ghost" data-act="home">‹ Zurück</button><h1>Karte</h1>';
-    h += '<div class="seg kmode" role="group" aria-label="Art">' + [["learn", "Lernen"], ["quiz", "Quiz"]].map(function (m) {
-      return '<button class="' + (c.mode === m[0] ? "on" : "") + '" aria-pressed="' + (c.mode === m[0]) + '" data-act="kset" data-f="mode" data-v="' + m[0] + '">' + m[1] + "</button>";
-    }).join("") + "</div>";
-    h += '<p class="small mute" style="margin:8px 0 0">' + (c.mode === "learn" ? "Schritt für Schritt: Jeder Teil wird erst gezeigt, dann geübt, bis alles sitzt." : "10 zufällige Fragen. Tipps kosten XP.") + "</p>";
-    h += '<div class="kpick">' + KINDS.map(function (k) { return '<button class="chipsel' + (c.k === k[0] ? " on" : "") + '" data-act="kset" data-f="k" data-v="' + k[0] + '">' + k[1] + "</button>"; }).join("") + "</div>";
-    h += '<div class="kpick">' + regs.map(function (r) { return '<button class="chipsel sm' + (c.r === r ? " on" : "") + '" data-act="kset" data-f="r" data-v="' + esc(r) + '">' + esc(r) + "</button>"; }).join("") + "</div>";
-    if (c.mode === "quiz") h += '<div style="margin-top:16px">' + btn("kquiz", "Quiz starten", { primary: true }) + "</div>";
-    else {
+    var c = cfg(), regs = regionNames().concat(["Welt"]), learn = c.mode === "learn";
+    var opts = ui.optSeg("Modus", "kset", c.mode, [["learn", "Lernen"], ["quiz", "Quiz"]], { data: { f: "mode" }, note: learn ? "In kleinen Teilen: erst ansehen, dann üben, bis alles sitzt." : "10 zufällige Fragen. Tipps kosten XP." }) +
+      ui.optSeg("Was", "kset", c.k, KINDS, { data: { f: "k" }, cols: 2 }) +
+      ui.optSeg("Gebiet", "kset", c.r, regs.map(function (r) { return [r, RLAB[r] || r]; }), { data: { f: "r" }, cols: 3 });
+    var body = "", start;
+    if (!learn) {
+      var best = S().best["map_" + c.k];
+      start = { act: "kquiz", label: "Quiz starten", sub: "10 Fragen · " + kindName(c.k) + " · " + (RLAB[c.r] || c.r) + (best ? " · Rekord " + best : "") };
+    } else {
       var P = packs(c.k, c.r), all = [].concat.apply([], P), ok = all.filter(sure).length, lr = all.filter(learned).length, pd = P.filter(packDone).length, next = nextPack(P, -1);
-      h += '<div class="card kprog">' + ui.ring(all.length ? lr / all.length * 100 : 0, "var(--accent)", pd + "/" + P.length) + '<div class="grow"><b>' + esc(kindName(c.k)) + " · " + esc(c.r) + '</b><div class="small mute">' + pd + " von " + P.length + " Teilen geschafft · " + lr + " von " + all.length + " gelernt · " + ok + " sicher</div></div></div>";
-      if (next >= 0) h += btn("kexp", (packDone(P[next]) ? "Festigen: Teil " : "Weiter mit Teil ") + (next + 1), { primary: true, data: { p: next } });
-      else if (all.length) h += '<p class="small mute">Alles sicher. Stark! Teste dich im Quiz.</p>';
-      h += '<div class="kparts">';
+      body += '<h2 class="khead">Dein Fortschritt</h2><div class="card kprog">' + ui.ring(all.length ? lr / all.length * 100 : 0, "var(--accent)", pd + "/" + P.length) + '<div class="grow"><b>' + pd + " von " + P.length + ' Teilen geschafft</b><div class="small mute">' + lr + " von " + all.length + " gelernt · " + ok + " sicher</div></div></div>";
+      body += '<div class="kparts">';
       P.forEach(function (p, i) {
         var s = p.filter(sure).length, l = p.filter(learned).length, done = l === p.length, all2 = s === p.length, names = p.map(function (x) { return x.n; });
-        h += '<button class="item kpart' + (all2 ? " sure" : done ? " done" : "") + (i === next ? " next" : "") + '" data-act="kexp" data-p="' + i + '">' + ui.ring(l / p.length * 100, all2 ? "#f5b100" : "var(--accent)", all2 ? "★" : done ? "✓" : String(i + 1)) +
+        body += '<button class="item kpart' + (all2 ? " sure" : done ? " done" : "") + (i === next ? " next" : "") + '" data-act="kexp" data-p="' + i + '">' + ui.ring(l / p.length * 100, all2 ? "#f5b100" : "var(--accent)", all2 ? "★" : done ? "✓" : String(i + 1)) +
           '<div class="grow"><div class="t">Teil ' + (i + 1) + (all2 ? ' <span class="kbadge gold">sicher</span>' : done ? ' <span class="kbadge">geschafft</span>' : l ? ' <span class="kbadge soft">' + l + "/" + p.length + "</span>" : "") + (i === next ? ' <span class="kbadge next">als Nächstes</span>' : "") +
           '</div><div class="small mute">' + esc(names.slice(0, 4).join(", ") + (names.length > 4 ? " …" : "")) + '</div></div><span class="chev">›</span></button>';
       });
-      h += "</div>";
+      body += "</div>";
+      if (next >= 0) start = { act: "kexp", label: (packDone(P[next]) ? "Festigen: Teil " : "Weiter mit Teil ") + (next + 1), sub: P[next].length + " Orte · " + kindName(c.k) + " · " + (RLAB[c.r] || c.r), data: { p: next } };
+      else if (all.length) { body += '<p class="small mute">Alles sicher. Stark! Teste dich im Quiz.</p>'; start = { act: "kset", label: "Zum Quiz", data: { f: "mode", v: "quiz" } }; }
     }
-    ui.show(h, null);
+    ui.show(ui.setupPage({ title: "Karte", desc: "Länder, Hauptstädte, Flüsse und Gebirge auf der Karte finden.", opts: opts, body: body, start: start }), null);
   }
   H.kset = function (d) { cfg()[d.f] = d.v; WF.store.save(); setup(); };
   H.kstart = function () { ui.loading(); load().then(setup).catch(fail); };
@@ -190,27 +277,29 @@
   H.kexp = function (d) {
     var c = cfg(), P = packs(c.k, c.r), p = P[+d.p]; if (!p) return;
     var vb = fit(bboxOf(p), c.k === "cap" ? 90 : 70);
-    G = { vb: vb };
+    G = {}; setBase(vb);
     var focus = {}, show = {};
     p.forEach(function (it) { if (it.k !== "cap") show[it.id] = "lbl"; else focus[it.a] = 1; });
-    var mapH = draw({ vb: vb, k: c.k, focus: focus, show: show, dots: c.k === "cap" ? p.map(function (it) { return { x: it.x, y: it.y, cls: "ok" }; }) : null,
-      labels: p.map(function (it) { return labelFor(it, "ok", 0.78); }) });
+    var mapH = draw({ vb: vb, lim: G.lim, k: c.k, focus: focus, show: show, dots: c.k === "cap" ? p.map(function (it) { return { x: it.x, y: it.y, cls: "ok" }; }) : null,
+      labels: p.map(function (it) { return labelFor(it, "ok", 0.62); }) });
     var list = p.map(function (it) { return '<li>' + flag(it.a) + "<b>" + esc(it.n) + "</b>" + (it.k === "cap" ? ' <span class="mute">' + esc(it.land) + "</span>" : "") + (sure(it) ? ' <span class="okc">✓</span>' : "") + "</li>"; }).join("");
     ui.show('<div class="topbar"><button class="ghost" data-act="kstart">‹ Teile</button><span class="chip">' + esc(kindName(c.k)) + " · Teil " + (+d.p + 1) + "</span></div>" +
-      '<p class="kq">Schau dir die Lage an. Danach übst du.</p><div class="kwrap">' + mapH + '</div><ul class="klist">' + list + "</ul>" +
+      '<p class="kq">Schau dir die Lage an. Danach übst du.</p>' + mapBox(mapH) + '<ul class="klist">' + list + "</ul>" +
       '<div class="nextbar">' + btn("kprac", "Jetzt üben", { primary: true, data: { p: d.p } }) + "</div>", null);
+    gestures(null);
   };
 
   /* ---------- Üben (Teil) und Quiz ---------- */
   H.kprac = function (d) {
     var c = cfg(), p = packs(c.k, c.r)[+d.p]; if (!p) return;
-    G = { mode: "learn", pack: +d.p, k: c.k, queue: U.shuffle(p.slice()), first: {}, done: 0, total: p.length, score: 0, xp: 0, vb: fit(bboxOf(p), c.k === "cap" ? 90 : 70), pool: p };
+    G = { mode: "learn", pack: +d.p, k: c.k, queue: U.shuffle(p.slice()), first: {}, done: 0, total: p.length, score: 0, xp: 0, pool: p, r: c.r };
+    setBase(fit(bboxOf(p), c.k === "cap" ? 90 : 70));
     ask();
   };
   H.kquiz = function () {
     var c = cfg(), list = U.shuffle(items(c.k, c.r)).slice(0, 10);
     if (list.length < 3) { ui.toast({ title: "Zu wenig für diese Auswahl" }); return; }
-    G = { mode: "quiz", k: c.k, queue: list, first: {}, done: 0, total: list.length, score: 0, xp: 0, log: [] };
+    G = { mode: "quiz", k: c.k, queue: list, first: {}, done: 0, total: list.length, score: 0, xp: 0, log: [], r: c.r };
     ask();
   };
   function head() {
@@ -220,7 +309,11 @@
   function ask() {
     var it = cur(); if (!it) return end();
     G.it = it; G.q = { hint: 0, done: false };
-    if (G.mode === "quiz") G.vb = around(it.b, it.k === "cap" ? (it.r === "Europa" ? 150 : 230) : it.k === "land" ? (it.r === "Europa" ? 170 : 250) : 140);
+    if (G.mode === "quiz") {
+      /* Länder, Flüsse, Gebirge: fester Ausschnitt des Erdteils, die Karte springt nicht. Hauptstädte: Umgebung der Stadt. */
+      var nb = it.k === "cap" ? around(it.b, it.r === "Europa" ? 80 : 150) : fit(REG[it.r] || REG.Welt, 60, 1.02);
+      if (it.k === "cap" || !G.base || nb.join() !== G.base.join()) setBase(nb);
+    }
     /* Kreis für Tipp 1: Mittelpunkt bis zu einem halben Radius versetzt */
     var c = it.k === "cap" ? [it.x, it.y] : center(it), rad = Math.max((it.b[2] - it.b[0]), (it.b[3] - it.b[1]), G.vb[2] * 0.08) * 0.9 + G.vb[2] * 0.06, ang = Math.random() * Math.PI * 2;
     G.q.ring = [c[0] + Math.cos(ang) * rad * 0.45, c[1] + Math.sin(ang) * rad * 0.45, rad];
@@ -234,28 +327,39 @@
       else { show[it.id] = "ok"; labels.push(labelFor(it, "ok")); if (q.wrong && q.wrong !== it.id) { show[q.wrong] = "bad"; var w = it.k === "land" ? { k: "land", id: q.wrong, b: MAP.c[q.wrong].b } : (it.k === "river" ? MAP.rv : MAP.mt).filter(function (x) { return x.n === q.wrong; }).map(function (x) { return { k: it.k, id: x.n, n: x.n, b: x.b }; })[0]; if (w) labels.push(labelFor(w, "bad")); } }
     }
     if (!q.done && q.hint >= 2 && it.k === "land") (MAP.c[it.id].nb || []).forEach(function (c) { var m = MAP.c[c]; if (m && hits(m.b, G.vb)) labels.push({ x: (m.b[0] + m.b[2]) / 2, y: (m.b[1] + m.b[3]) / 2, t: nameOf(c), cls: "nbl", s: 0.7 }); });
-    var mapH = draw({ vb: G.vb, k: it.k, target: it, hint: q.done ? 0 : q.hint, ring: q.ring, focus: focusOf(it), show: show, labels: labels, dots: dots,
+    var mapH = draw({ vb: G.vb, lim: G.lim, k: it.k, target: it, hint: q.done ? 0 : q.hint, ring: q.ring, focus: focusOf(it), show: show, labels: labels, dots: dots,
       tapLand: !q.done && it.k === "land", tapFeat: !q.done && (it.k === "river" || it.k === "mt"), tap: q.done && it.k === "cap" ? q.tap : null });
     var xp = G.mode === "quiz" ? [15, 10, 5][q.hint] : 10;
     var hintBox = !q.done && q.hint >= 2 ? '<p class="khinttxt">💡 ' + esc(hintText(it)) + "</p>" : !q.done && q.hint === 1 ? '<p class="khinttxt">💡 Es liegt im eingekreisten Bereich.</p>' : "";
     var foot = q.done ? (msg || "") + '<div class="nextbar">' + btn("knext", "Weiter", { primary: true }) + "</div>"
       : hintBox + '<div class="kfoot"><span class="small mute">' + howTo(it.k) + "</span>" + (q.hint < 2 ? '<button class="btn khbtn" data-act="khint">💡 Tipp' + (G.mode === "quiz" ? " (−5 XP)" : "") + "</button>" : "") + "</div>";
-    ui.show(head() + '<p class="kq">' + promptOf(it) + '</p><div class="kwrap">' + mapH + "</div>" + foot, null);
-    if (!q.done && it.k === "cap") {
-      var el = document.getElementById("kmap");
-      el.addEventListener("click", function (e) { var pt = el.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; var p = pt.matrixTransform(el.getScreenCTM().inverse()); answer(null, p); });
-    }
+    ui.show(head() + '<p class="kq">' + promptOf(it) + "</p>" + mapBox(mapH) + foot, null);
+    gestures(q.done ? null : function (t, pt, ppu) { var hit = t && t.closest ? t.closest("[data-c]") : null; answer(hit ? hit.getAttribute("data-c") : null, pt, ppu); });
   }
   H.khint = function () { if (G && G.q && !G.q.done && G.q.hint < 2) { G.q.hint++; render(); } };
-  H.ktap = function (d) { answer(d.c, null); };
-  function answer(id, pt) {
+  /* Abstand eines Punkts zur Box in Bildschirmpunkten */
+  function boxPx(b, pt, ppu) { var dx = Math.max(b[0] - pt.x, 0, pt.x - b[2]), dy = Math.max(b[1] - pt.y, 0, pt.y - b[3]); return Math.hypot(dx, dy) * ppu; }
+  /* Bewertung fingerfreundlich: Ein Finger trifft auf dem Handy nur auf etwa 1 cm genau.
+     Hauptstadt: richtig bis 24 Bildpunkte neben dem Punkt oder bis 75 km. Kleine Länder: richtig, wenn der Finger knapp daneben liegt. */
+  var FINGER = 24, KM_OK = 75;
+  function answer(id, pt, ppu) {
     var it = G.it, q = G.q; if (!it || q.done) return;
     var ok;
     if (it.k === "cap") {
-      var tol = G.vb[2] * 0.06;
-      if (G.mode === "learn") G.pool.forEach(function (o) { if (o !== it) tol = Math.min(tol, Math.hypot(o.x - it.x, o.y - it.y) * 0.45); });
-      ok = Math.hypot(pt.x - it.x, pt.y - it.y) <= Math.max(tol, G.vb[2] * 0.025); q.tap = pt;
-    } else { ok = id === it.id; if (!ok) q.wrong = id; }
+      if (!pt) return;
+      var dpx = Math.hypot(pt.x - it.x, pt.y - it.y) * ppu, dkm = km(pt, it);
+      ok = dpx <= FINGER || dkm <= KM_OK;
+      /* Beim Üben eines Teils: Liegt eine andere Stadt des Teils deutlich näher, war die andere gemeint */
+      if (ok && G.mode === "learn") G.pool.forEach(function (o) { if (o !== it && Math.hypot(pt.x - o.x, pt.y - o.y) < Math.hypot(pt.x - it.x, pt.y - it.y) * 0.6) ok = false; });
+      q.tap = pt; q.km = dkm;
+    } else {
+      if (id !== it.id && it.k === "land" && pt) {
+        var b = it.b, small = Math.max(b[2] - b[0], b[3] - b[1]) * ppu < 40;
+        if (small && boxPx(b, pt, ppu) <= FINGER * 0.6) id = it.id;
+      }
+      if (!id) return;       /* ins Meer getippt: nichts passiert */
+      ok = id === it.id; if (!ok) q.wrong = id;
+    }
     q.done = true;
     var firstTry = !G.first[key(it)];
     G.first[key(it)] = 1;
@@ -269,11 +373,12 @@
       else { G.queue.shift(); G.done++; }
     }
     if (G.mode === "quiz") G.log.push({ n: it.n, ok: ok });
+    if (gain && it.k === "cap" && q.km > KM_OK) gain = Math.max(3, gain - 5);   /* Treffer nur dank Fingertoleranz: etwas weniger XP */
     if (gain) { G.xp += gain; E.addXP(gain); }
     WF.store.save();
     var what = it.k === "land" ? (nameOf(q.wrong) || "ein anderes Land") : q.wrong;
-    var msg = ok ? '<div class="fb ok"><b class="h">Richtig' + (gain ? " · +" + gain + " XP" : "") + "</b></div>"
-      : '<div class="fb bad"><b class="h">Nicht ganz</b><p>' + (it.k === "cap" ? "Dein Tipp ist rot, " + esc(it.n) + " liegt beim grünen Punkt." : "Du hast <b>" + esc(what || "") + "</b> getippt. " + esc(it.n) + " ist grün.") +
+    var msg = ok ? '<div class="fb ok"><b class="h">Richtig' + (gain ? " · +" + gain + " XP" : "") + "</b>" + (it.k === "cap" ? "<p>" + (q.km < 20 ? "Genau getroffen." : "Etwa " + kmText(q.km) + " neben der Stadt, zählt als Treffer.") + "</p>" : "") + "</div>"
+      : '<div class="fb bad"><b class="h">Nicht ganz</b><p>' + (it.k === "cap" ? "Dein Tipp (rot) liegt etwa " + kmText(q.km) + " daneben. " + esc(it.n) + " ist der grüne Punkt." : "Du hast <b>" + esc(what || "") + "</b> getippt. " + esc(it.n) + " ist grün.") +
         (G.mode === "learn" ? " Kommt gleich noch einmal." : "") + "</p></div>";
     render(msg);
   }

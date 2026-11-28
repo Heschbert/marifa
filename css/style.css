@@ -1135,3 +1135,27 @@ button.shic svg { margin-left: 2px; }
 .kcheck.nudge { animation: kshake .5s; }
 @keyframes kshake { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
 @media (prefers-reduced-motion: reduce) { .lesson.stepped .lstep.shown, .lend.shown, .gldef, .kcheck.nudge { animation: none; } }
+/* 3.24: Einheitliche Spiel-Einstellungen (ui.optSeg / ui.setupPage) */
+.sdesc { margin: 4px 0 14px; }
+.scard { padding: 14px 14px 4px; margin: 0 0 14px; }
+.ocfg { margin: 0 0 14px; }
+.ocfg .seg { margin: 0; }
+.ocfg .seg button { min-width: 0; padding: 10px 4px; font-size: 14px; line-height: 1.2; }
+.ocfg .onote { margin: 6px 0 0; }
+.ocfg select { margin: 0; }
+.khead { margin: 18px 0 8px; }
+.kprog { margin: 0 0 10px; }
+/* 3.24: Karte mit klaren Grenzen, Zoom in der Karte */
+.kwrap { position: relative; }
+.kmap { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; cursor: grab; }
+.kc, .kc.in { stroke: #6f6858; stroke-width: .7; stroke-linejoin: round; }
+.kc.c0, .kc.in.c0 { fill: #e9e3d4; } .kc.c1 { fill: #e2e4d0; } .kc.c2 { fill: #ebdcd3; } .kc.c3 { fill: #dde2e6; } .kc.c4 { fill: #e7dee8; }
+.kc.foc.c0 { fill: #f6e6bf; } .kc.foc.c1 { fill: #d8eab9; } .kc.foc.c2 { fill: #f7cfbf; } .kc.foc.c3 { fill: #c9dff0; } .kc.foc.c4 { fill: #e4d2f0; }
+.kc.tint { fill: #ffd84d !important; }
+.kc.lbl { fill: #ffc94d !important; }
+.kc.ok { fill: #37b24d !important; }
+.kc.bad { fill: #f03e3e !important; }
+.kzoom { position: absolute; right: 8px; top: 8px; display: flex; flex-direction: column; gap: 6px; }
+.kzb { width: 38px; height: 38px; border-radius: 10px; border: 1px solid rgba(0,0,0,.18); background: rgba(255,255,255,.92); color: #222; font-size: 20px; font-weight: 700; line-height: 1; display: grid; place-items: center; box-shadow: 0 2px 6px rgba(0,0,0,.15); cursor: pointer; padding: 0; }
+.kzb:active { transform: scale(.94); }
+.kmap { max-height: 60vh; }

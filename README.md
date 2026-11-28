@@ -6,7 +6,7 @@ Läuft im Browser und lässt sich als App auf den Home-Bildschirm legen (PWA, au
 **Live:** https://heschbert.github.io/marifa/
 
 ## Was drin ist
-- **Spielen:** Tagesrätsel, Test, Blitz, Überleben, Wissensleiter, Zeitstrahl, Schätzen, Kartenquiz (Länder, Hauptstädte, Flüsse, Gebirge, je Kontinent), Duell per Link, Themenwoche, Fakt des Tages.
+- **Spielen:** Tagesrätsel, Test, Blitz, Überleben, Wissensleiter, Zeitstrahl, Schätzen, Kartenquiz (Länder, Hauptstädte, Flüsse, Gebirge, je Kontinent; Zoomen in der Karte, fingerfreundliche Bewertung mit km-Angabe), Duell per Link, Themenwoche, Fakt des Tages.
 - **Lernen:** Endlos-Lernmodus mit adaptive Wiederholung (Abstand je Frage nach Antwortqualität, Tempo und Fehlern, angelehnt an FSRS), Kernwissen zuerst, Eselsbrücken, Lernpfade mit Urkunde.
 - **Profil:** Level, Lernkalender, Wissensstand je Thema, einstellbares Tagesziel.
 - **Kurse:** Mehrteilige Kurse mit Lektionen, Übungen und Karteikarten (z. B. Batteriespeicher, KI).
@@ -37,7 +37,7 @@ Dann http://localhost:8000 öffnen.
 ## Fremde Bestandteile
 - Schrift [Inter](https://rsms.me/inter/), SIL Open Font License 1.1 – `fonts/OFL-Inter.txt`
 - Flaggen von [flag-icons](https://github.com/lipis/flag-icons), MIT-Lizenz – `img/flags/LICENSE-flag-icons.txt`
-- Weltkarte aus [Natural Earth](https://www.naturalearthdata.com/) (gemeinfrei) über [world-atlas](https://github.com/topojson/world-atlas) (ISC) – erzeugt mit `tools/karte-bau.mjs`
+- Weltkarte aus [Natural Earth](https://www.naturalearthdata.com/) (gemeinfrei) über [world-atlas](https://github.com/topojson/world-atlas) (ISC) – erzeugt mit `tools/karte-bau.mjs`, Länder in 1:50 Mio. danach mit `tools/karte-laender.mjs`
 
 ## Lizenz
 MIT, siehe [LICENSE](LICENSE). Schrift und Flaggen stehen unter ihren eigenen Lizenzen (siehe oben).

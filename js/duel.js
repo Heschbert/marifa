@@ -14,30 +14,22 @@
   function num(n) { return (n < 0 ? "−" : "") + Math.abs(n); }
   function pts(n) { return num(n) + (Math.abs(n) === 1 ? " Punkt" : " Punkte"); }
   function av(p, big) { return '<span class="av p' + p.c + (big ? " big" : "") + '" aria-hidden="true">' + esc((p.name.trim().charAt(0) || "?").toUpperCase()) + "</span>"; }
-  function seg(label, act, cur, opts) {
-    return '<div class="cfg"><label>' + label + '</label><div class="seg" role="group" aria-label="' + esc(label) + '" style="grid-template-columns:repeat(' + opts.length + ',1fr)">' +
-      opts.map(function (o) { var on = String(cur) === String(o[0]); return '<button aria-pressed="' + on + '" class="' + (on ? "on" : "") + '" data-act="' + act + '" data-v="' + o[0] + '">' + o[1] + "</button>"; }).join("") + "</div></div>";
-  }
-
-  /* ---------- Einstellungen ---------- */
+  function seg(label, act, cur, opts, note) { return ui.optSeg(label, act, cur, opts, { note: note }); }
   function readNames() {
     var c = cfg();
     for (var i = 0; i < 4; i++) { var el = document.getElementById("dn" + i); if (el) c.names[i] = el.value.trim() || "Spieler " + (i + 1); }
   }
   function setup() {
     ui.setView(function () { readNames(); setup(); });
-    var c = cfg(), h = '<button class="ghost" data-act="home">‹ Zurück</button><h1>Duell</h1><p class="mute">Ein Handy, mehrere Spieler. Jeder antwortet geheim, dann wird gemeinsam aufgelöst.</p>';
-    h += '<div class="card">' + seg("Spieler", "dnum", c.n, [[2, "2"], [3, "3"], [4, "4"]]);
-    for (var i = 0; i < c.n; i++) h += '<div class="namerow">' + av({ c: i, name: c.names[i] }) + '<input id="dn' + i + '" class="inp" maxlength="14" aria-label="Name Spieler ' + (i + 1) + '" value="' + esc(c.names[i]) + '"></div>';
-    h += "</div>";
-    h += '<div class="card cfg">' + ui.rubrikSel() + ui.diffSeg().replace('class="cfg"', 'class="cfg" style="margin:0"') + "</div>";
-    h += '<div class="card">' + seg("Fragen", "drounds", c.rounds, [[5, "5"], [10, "10"], [15, "15"]]) +
-      seg("Spielart", "dmode", c.mode, [["classic", "Klassisch"], ["bet", "Mit Einsatz"]]) +
-      '<p class="small mute" style="margin:-6px 0 12px">' + (c.mode === "bet" ? "Vor der Auflösung setzt jeder 1 bis 3 Punkte. Richtig: + Einsatz. Falsch: Einsatz 2 kostet 1 Punkt, Einsatz 3 kostet 2." : "Jede richtige Antwort bringt 1 Punkt.") + "</p>" +
+    var c = cfg(), names = "";
+    for (var i = 0; i < c.n; i++) names += '<div class="namerow">' + av({ c: i, name: c.names[i] }) + '<input id="dn' + i + '" class="inp" maxlength="14" aria-label="Name Spieler ' + (i + 1) + '" value="' + esc(c.names[i]) + '"></div>';
+    var opts = seg("Spieler", "dnum", c.n, [[2, "2"], [3, "3"], [4, "4"]]) + names +
+      '<div class="ocfg">' + ui.rubrikSel() + "</div>" + ui.diffSeg() +
+      seg("Fragen", "drounds", c.rounds, [[5, "5"], [10, "10"], [15, "15"]]) +
+      seg("Spielart", "dmode", c.mode, [["classic", "Klassisch"], ["bet", "Mit Einsatz"]], c.mode === "bet" ? "Vor der Auflösung setzt jeder 1 bis 3 Punkte. Richtig: + Einsatz. Falsch: Einsatz 2 kostet 1 Punkt, Einsatz 3 kostet 2." : "Jede richtige Antwort bringt 1 Punkt.") +
       seg("Schätzfragen", "dest", c.est ? 1 : 0, [[1, "Einstreuen"], [0, "Ohne"]]) +
-      seg("50:50-Joker", "djoker", c.joker ? 1 : 0, [[1, "Einer pro Spieler"], [0, "Ohne"]]) + "</div>";
-    h += '<div style="margin-top:16px">' + btn("dstart", "Los geht’s", { primary: true }) + "</div>";
-    ui.show(h, "home");
+      seg("50:50-Joker", "djoker", c.joker ? 1 : 0, [[1, "Einer pro Spieler"], [0, "Ohne"]]);
+    ui.show(ui.setupPage({ title: "Duell", desc: "Ein Handy, mehrere Spieler. Jeder antwortet geheim, dann wird gemeinsam aufgelöst.", opts: opts, start: { act: "dstart", label: "Los geht’s", sub: c.n + " Spieler · " + c.rounds + " Fragen" } }), "home");
   }
   H.duel = setup;
   H.dnum = function (d) { readNames(); cfg().n = +d.v; WF.store.save(); setup(); };

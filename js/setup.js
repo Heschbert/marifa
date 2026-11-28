@@ -26,14 +26,9 @@
   function view() {
     ui.setView(view);
     var m = WF.modes[SU.m], c = conf(SU.m), sel = c.sel, allOn = !sel.length;
-    var h = '<button class="ghost" data-act="home">‹ Zurück</button><h1>' + esc(m.title) + '</h1><p class="mute">' + esc(m.desc || "") + "</p>";
-    h += '<div class="card cfg" style="margin:12px 0">' + ui.diffSeg().replace('class="cfg"', 'class="cfg" style="margin:0"');
-    (OPTS[SU.m] || []).forEach(function (o) {
-      h += '<div class="cfg" style="margin:12px 0 0"><label>' + esc(o[1]) + '</label><div class="seg" role="group" style="grid-template-columns:repeat(' + o[2].length + ',1fr)">';
-      o[2].forEach(function (v) { var on = String(c.o[o[0]]) === v[0]; h += '<button class="' + (on ? "on" : "") + '" aria-pressed="' + on + '" data-act="suopt" data-k="' + o[0] + '" data-v="' + v[0] + '">' + esc(v[1]) + "</button>"; });
-      h += "</div></div>";
-    });
-    h += "</div>";
+    var opts = ui.diffSeg();
+    (OPTS[SU.m] || []).forEach(function (o) { opts += ui.optSeg(o[1], "suopt", c.o[o[0]], o[2], { data: { k: o[0] } }); });
+    var h = "";
     h += '<h2>Themen</h2><div class="schips">' + chip("", "Alle Themen", allOn, "suall");
     D.topics.forEach(function (t) { h += chip(t.c, t.c, sel.indexOf(t.c) >= 0); });
     h += "</div>";
@@ -46,8 +41,7 @@
     });
     h += "</details>";
     var n = count(c.sel);
-    h += '<div class="nextbar">' + btn("sugo", "Los geht's", { primary: true, sub: (allOn ? "Alle Themen" : n + " Fragen zur Auswahl"), off: !n }) + "</div>";
-    ui.show(h, "home", SU.m === "learn");
+    ui.show(ui.setupPage({ title: m.title, desc: m.desc || "", opts: opts, body: h, start: { act: "sugo", label: "Los geht’s", sub: (allOn ? "Alle Themen" : n + " Fragen zur Auswahl"), off: !n } }), "home", SU.m === "learn");
   }
   function count(sel) {
     if (!sel.length) return D.Q.length;

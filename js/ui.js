@@ -91,8 +91,22 @@
   var DIFFS = [["auto", "Auto"], ["1", "Leicht"], ["2", "Mittel"], ["3", "Schwer"]];
   ui.diffSeg = function () {
     var d = S().settings.difficulty;
-    return '<div class="cfg"><label>Schwierigkeit</label><div class="seg" role="group" aria-label="Schwierigkeit">' + DIFFS.map(function (o) { return '<button aria-pressed="' + (d === o[0]) + '" class="' + (d === o[0] ? "on" : "") + '" data-act="diff" data-v="' + o[0] + '">' + o[1] + "</button>"; }).join("") + "</div>" +
-      '<p class="small mute" style="margin:-4px 0 0">' + (d === "auto" ? "Passt sich je Bereich an dein Können an." : "Bevorzugt Fragen dieser Stufe.") + "</p></div>";
+    return ui.optSeg("Schwierigkeit", "diff", d, DIFFS, { note: d === "auto" ? "Passt sich je Bereich an dein Können an." : "Bevorzugt Fragen dieser Stufe." });
+  };
+  /* Einheitliche Spiel-Einstellungen: jede Zeile ist Überschrift + Knopfleiste, gleiche Optik in allen Spielen.
+     opts: [[Wert, Text], …]; cols: Spalten (Standard: Anzahl der Optionen, höchstens 4); note: kurzer Hinweis darunter. */
+  ui.optSeg = function (label, act, cur, opts, o) {
+    o = o || {};
+    var cols = o.cols || Math.min(opts.length, 4), extra = o.data ? Object.keys(o.data).map(function (k) { return " data-" + k + '="' + esc(o.data[k]) + '"'; }).join("") : "";
+    return '<div class="cfg ocfg"><label>' + esc(label) + '</label><div class="seg" role="group" aria-label="' + esc(label) + '" style="grid-template-columns:repeat(' + cols + ',minmax(0,1fr))">' +
+      opts.map(function (v) { var on = String(cur) === String(v[0]); return '<button aria-pressed="' + on + '" class="' + (on ? "on" : "") + '" data-act="' + act + '"' + extra + ' data-v="' + esc(v[0]) + '">' + esc(v[1]) + "</button>"; }).join("") + "</div>" +
+      (o.note ? '<p class="small mute onote">' + o.note + "</p>" : "") + "</div>";
+  };
+  /* Einheitliche Startseite eines Spiels: Zurück, Titel, ein Satz, Einstellungen in einer Karte, Startknopf unten fest. */
+  ui.setupPage = function (p) {
+    return '<button class="ghost" data-act="' + (p.back || "home") + '">‹ Zurück</button><h1>' + esc(p.title) + "</h1>" + (p.desc ? '<p class="mute sdesc">' + esc(p.desc) + "</p>" : "") +
+      (p.opts ? '<div class="card scard">' + p.opts + "</div>" : "") + (p.body || "") +
+      (p.start ? '<div class="nextbar">' + btn(p.start.act, p.start.label, { primary: true, sub: p.start.sub, data: p.start.data, off: p.start.off }) + "</div>" : "");
   };
   ui.rubrikSel = function () {
     var cur = S().settings.playC || "";
@@ -108,10 +122,7 @@
     if (d) openState[k] = d.open;
     return openState[k] ? " open" : "";
   };
-  function prefSeg(label, key, opts) {
-    var cur = S().settings[key];
-    return '<div class="cfg"><label>' + label + '</label><div class="seg" role="group" aria-label="' + esc(label) + '" style="grid-template-columns:repeat(3,1fr)">' + opts.map(function (o) { return '<button aria-pressed="' + (cur === o[0]) + '" class="' + (cur === o[0] ? "on" : "") + '" data-act="pref" data-k="' + key + '" data-v="' + o[0] + '">' + o[1] + "</button>"; }).join("") + "</div></div>";
-  }
+  function prefSeg(label, key, opts) { return ui.optSeg(label, "pref", S().settings[key], opts, { data: { k: key } }); }
   ui.applyPrefs = function () {
     var st = S().settings, r = document.documentElement;
     if (st.theme === "light" || st.theme === "dark") r.setAttribute("data-theme", st.theme); else r.removeAttribute("data-theme");
@@ -194,7 +205,7 @@
       '<div class="row sb small" style="margin-top:14px"><b>Heute ' + today + " von " + goal + " Fragen</b>" + (today >= goal ? '<span class="okc">Tagesziel geschafft ✓</span>' : '<span class="mute">Tagesziel</span>') + "</div>" + bar(today / goal * 100, "Tagesziel") +
       '<button class="btn primary big" data-act="quick"><span aria-hidden="true">▶</span> Jetzt spielen</button>' +
       '<p class="small mute mp-sub">10 Fragen · ' + esc(topic) + ' · <button class="link small" data-act="topicpick">' + (openState.topicpick ? "Zuklappen ⌃" : "Thema ändern") + "</button></p>" +
-      (openState.topicpick ? '<div class="cfgin">' + ui.rubrikSel() + ui.diffSeg().replace('class="cfg"', 'class="cfg" style="margin:0"') + '<div style="margin-top:12px">' + btn("topicpick", "Fertig") + "</div></div>" : "") + "</div>";
+      (openState.topicpick ? '<div class="cfgin">' + ui.rubrikSel() + ui.diffSeg() + '<div style="margin-top:12px">' + btn("topicpick", "Fertig") + "</div></div>" : "") + "</div>";
     var ctx = { st: st };
     var today2 = WF.slot("today", ctx);
     if (today2) h += '<h2>Heute</h2><div class="card tlist">' + today2 + "</div>";
@@ -246,7 +257,7 @@
     h += WF.slot("paths", { st: st });
     var more = WF.slot("areas", { st: st });
     h += '<details class="card more" data-keep="learnmore"' + ui.keepOpen("learnmore") + '><summary><b>Mehr</b><span class="small mute">Wiederholen, Merkliste, Suche, Schwierigkeit</span></summary><div class="morein">' + more +
-      '<div style="margin-top:10px">' + ui.diffSeg().replace('class="cfg"', 'class="cfg" style="margin:0"') + "</div></div></details>";
+      '<div style="margin-top:10px">' + ui.diffSeg() + "</div></div></details>";
     show(h, "areas", true);
   }
   function progressItem(c, s, title, sub) {
@@ -264,7 +275,7 @@
     else h += '<p class="mute">' + (s ? esc(c) + " · " : "") + "Zufällig erzeugte Aufgaben</p>";
     h += '<div class="hero" style="margin-top:16px"><h3>Lernen</h3><p>Erst, was noch nicht sitzt.</p>' + btn("start", "Lernrunde starten", { data: dm("learn") }) + "</div>";
     h += WF.slot("scope", { c: c, s: s, n: n });
-    h += '<div class="card cfg" style="margin:12px 0">' + ui.diffSeg().replace('class="cfg"', 'class="cfg" style="margin:0"') + "</div>";
+    h += '<div class="card cfg" style="margin:12px 0">' + ui.diffSeg() + "</div>";
     h += '<div class="playc"><h2>In diesem Bereich spielen</h2><div class="grid2">' + btn("start", "Test", { sub: "10 Fragen", data: dm("classic") }) + btn("start", "Blitz", { sub: "60 Sekunden", data: dm("blitz") }) + "</div>" + '<div style="margin-top:10px">' + btn("start", "Überleben", { sub: "3 Leben", data: dm("survive") }) + "</div></div>";
     if (!s) {
       h += "<h2>Bereiche</h2>";
