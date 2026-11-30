@@ -1,6 +1,7 @@
 /* Karte: Länder, Hauptstädte, Flüsse und Gebirge lernen und abfragen, je Kontinent.
    Zwei Wege:
-   - Lernen: Der Kontinent wird in kleine, räumlich zusammenhängende Teile zerlegt (je bis zu 7 Orte).
+   - Lernen: Länder und Hauptstädte in bekannten Regionen (z. B. Nordafrika, Sahel), große bzw. bekannte zuerst, je bis zu 7 Orte;
+     Flüsse und Gebirge in räumlich zusammenhängenden Teilen. Beim Üben kommen bis zu zwei früher gelernte Orte zur Wiederholung dazu.
      Jeder Teil: erst ansehen (alles beschriftet), dann üben, bis alles einmal richtig war. Fortschritt bleibt gespeichert,
      ein Ort gilt als „sicher“, wenn er in zwei Übungen beim ersten Versuch richtig war.
    - Quiz: 10 zufällige Fragen aus dem gewählten Gebiet.
@@ -55,10 +56,47 @@
     var parts = Math.ceil(list.length / PACK), cut = Math.round(s.length * Math.floor(parts / 2) / parts) || Math.ceil(s.length / 2);
     return split(s.slice(0, cut)).concat(split(s.slice(cut)));
   }
+  /* Lerngruppen für Länder und Hauptstädte: bekannte Regionen statt geometrischer Stücke, große bzw. bekannte Länder zuerst.
+     So lernt man Afrika z. B. als Nordafrika, Sahel, Westküste, Golf von Guinea, Zentralafrika, Horn von Afrika, Ostafrika, Südliches Afrika, Inseln. */
+  var GROUPS = [
+    ["Europa", "Westeuropa", "FR GB IE NL BE"], ["Europa", "Mitteleuropa", "DE PL AT CH CZ SK HU LI"], ["Europa", "Nordeuropa", "NO SE FI DK IS"],
+    ["Europa", "Baltikum und Osteuropa", "RU UA BY MD EE LV LT"], ["Europa", "Südeuropa", "ES IT PT GR CY MT AD"], ["Europa", "Balkan", "RO BG RS HR BA SI MK AL ME"],
+    ["Asien", "Ostasien", "CN JP KR KP MN"], ["Asien", "Südasien", "IN PK BD NP BT MV"], ["Asien", "Südostasien (Festland)", "TH VN MM LA KH"],
+    ["Asien", "Südostasien (Inseln)", "ID PH MY BN TL"], ["Asien", "Vorderasien", "TR IR IQ SY JO LB"], ["Asien", "Arabische Halbinsel", "SA YE OM AE QA KW BH"],
+    ["Asien", "Kaukasus und Zentralasien", "KZ UZ TM AF KG TJ GE AZ AM"],
+    ["Afrika", "Nordafrika", "EG LY DZ MA TN"], ["Afrika", "Niltal und Horn von Afrika", "SD SS ET ER SO"], ["Afrika", "Sahel", "ML NE TD MR BF"],
+    ["Afrika", "Westküste", "SN GN SL LR GW GM CV"], ["Afrika", "Golf von Guinea", "NG GH CM GA TG ST"], ["Afrika", "Zentralafrika", "CD CG CF AO"],
+    ["Afrika", "Ostafrika", "KE TZ UG RW MW"], ["Afrika", "Südliches Afrika", "ZA NA BW ZW ZM MZ LS"], ["Afrika", "Inseln im Indischen Ozean", "MG MU SC KM"],
+    ["Nord- & Mittelamerika", "Nordamerika", "CA US MX"], ["Nord- & Mittelamerika", "Mittelamerika", "GT BZ HN SV NI CR PA"],
+    ["Nord- & Mittelamerika", "Große Antillen", "CU HT DO JM BS"], ["Nord- & Mittelamerika", "Kleine Antillen", "TT BB GD VC LC DM AG KN"],
+    ["Südamerika", "Atlantikseite", "BR VE GY SR"], ["Südamerika", "Andenstaaten", "CO PE EC CL"], ["Südamerika", "Südkegel", "AR UY PY"],
+    ["Ozeanien", "Australien und Neuseeland", "AU NZ PG"], ["Ozeanien", "Melanesien und Polynesien", "FJ SB VU WS TO TV"], ["Ozeanien", "Mikronesien", "KI FM MH PW"]
+  ];
+  var MAXP = 7;
+  function named(list, name) {
+    /* Zu große Gruppen in gleich große Hälften (Reihenfolge bleibt: Bekanntes zuerst) */
+    var n = Math.ceil(list.length / MAXP), out = [];
+    for (var i = 0; i < n; i++) { var p = list.slice(Math.round(i * list.length / n), Math.round((i + 1) * list.length / n)); p.name = name + (n > 1 ? " " + (i + 1) : ""); out.push(p); }
+    return out;
+  }
   function packs(k, region) {
-    /* Nach Fläche, Länge bzw. Bekanntheit sortiert bleibt der Zuschnitt stabil; jeder Teil wird von Nordwest nach Südost sortiert */
-    return split(items(k, region).sort(function (a, b) { return a.id < b.id ? -1 : 1; })).map(function (p) {
-      return p.sort(function (a, b) { return center(a)[1] - center(b)[1] || center(a)[0] - center(b)[0]; });
+    var all = items(k, region);
+    if (k === "land" || k === "cap") {
+      var by = {}, out = [], used = {};
+      all.forEach(function (it) { by[it.a] = it; });
+      GROUPS.forEach(function (g) {
+        if (region !== "Welt" && g[0] !== region) return;
+        var list = g[2].split(" ").map(function (a) { return by[a]; }).filter(Boolean);
+        list.forEach(function (it) { used[it.a] = 1; });
+        if (list.length) out = out.concat(named(list, g[1]));
+      });
+      var rest = all.filter(function (it) { return !used[it.a]; });
+      if (rest.length) out = out.concat(named(rest, "Weitere"));
+      return out;
+    }
+    /* Flüsse und Gebirge: räumlich zusammenhängende Teile */
+    return split(all.sort(function (a, b) { return a.id < b.id ? -1 : 1; })).map(function (p, i) {
+      p.sort(function (a, b) { return center(a)[1] - center(b)[1] || center(a)[0] - center(b)[0]; }); p.name = "Teil " + (i + 1); return p;
     });
   }
   function key(it) { return it.k + "|" + it.id; }
@@ -264,26 +302,29 @@
     var opts = ui.optSeg("Modus", "kset", c.mode, [["learn", "Lernen"], ["quiz", "Quiz"]], { data: { f: "mode" }, note: learn ? "In kleinen Teilen: erst ansehen, dann üben, bis alles sitzt." : "10 zufällige Fragen. Tipps kosten XP." }) +
       ui.optSeg("Was", "kset", c.k, KINDS, { data: { f: "k" }, cols: 2 }) +
       ui.optSeg("Gebiet", "kset", c.r, regs.map(function (r) { return [r, RLAB[r] || r]; }), { data: { f: "r" }, cols: 3 });
-    var body = "", start;
+    var body = "", start, hero = "";
     if (!learn) {
       var best = S().best["map_" + c.k];
       start = { act: "kquiz", label: "Quiz starten", sub: "10 Fragen · " + kindName(c.k) + " · " + (RLAB[c.r] || c.r) + (best ? " · Rekord " + best : "") };
     } else {
       var P = packs(c.k, c.r), all = [].concat.apply([], P), ok = all.filter(sure).length, lr = all.filter(learned).length, pd = P.filter(packDone).length, next = nextPack(P, -1);
-      var go = next >= 0 ? (packDone(P[next]) ? "Festigen: Teil " : "Weiter mit Teil ") + (next + 1) + " ›" : "Alles sicher. Zum Quiz ›";
-      body += '<h2 class="khead">Dein Fortschritt</h2><button class="card kprog" data-act="' + (next >= 0 ? "kexp" : "kset") + '"' + (next >= 0 ? ' data-p="' + next + '"' : ' data-f="mode" data-v="quiz"') + ">" + ui.ring(all.length ? lr / all.length * 100 : 0, "var(--accent)", pd + "/" + P.length) + '<div class="grow"><b>' + pd + " von " + P.length + ' Teilen geschafft</b><div class="small mute">' + lr + " von " + all.length + " gelernt · " + ok + ' sicher</div><div class="kgo">' + go + "</div></div></button>";
-      body += '<div class="kparts">';
+      var go = next >= 0 ? (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name : "Alles sicher. Zum Quiz";
+      var pct = all.length ? Math.round(lr / all.length * 100) : 0;
+      hero = '<button class="khero" data-act="' + (next >= 0 ? "kexp" : "kset") + '"' + (next >= 0 ? ' data-p="' + next + '"' : ' data-f="mode" data-v="quiz"') + ">" +
+        '<div class="khtop"><div><div class="khk">Dein Fortschritt · ' + esc(kindName(c.k)) + " · " + esc(RLAB[c.r] || c.r) + '</div><div class="khbig">' + pct + ' %</div><div class="khsub">' + lr + " von " + all.length + " gelernt · " + ok + " sicher · " + pd + " von " + P.length + " Gruppen</div></div>" +
+        ui.ring(pct, "#ffffff", pd + "/" + P.length) + "</div>" + '<div class="khbar"><i style="width:' + pct + '%"></i></div><div class="khgo">' + esc(go) + " ›</div></button>";
+      body += '<h2 class="khead">Gruppen</h2><div class="kparts">';
       P.forEach(function (p, i) {
         var s = p.filter(sure).length, l = p.filter(learned).length, done = l === p.length, all2 = s === p.length, names = p.map(function (x) { return x.n; });
         body += '<button class="item kpart' + (all2 ? " sure" : done ? " done" : "") + (i === next ? " next" : "") + '" data-act="kexp" data-p="' + i + '">' + ui.ring(l / p.length * 100, all2 ? "#f5b100" : "var(--accent)", all2 ? "★" : done ? "✓" : String(i + 1)) +
-          '<div class="grow"><div class="t">Teil ' + (i + 1) + (all2 ? ' <span class="kbadge gold">sicher</span>' : done ? ' <span class="kbadge">geschafft</span>' : l ? ' <span class="kbadge soft">' + l + "/" + p.length + "</span>" : "") + (i === next ? ' <span class="kbadge next">als Nächstes</span>' : "") +
+          '<div class="grow"><div class="t">' + esc(p.name) + (all2 ? ' <span class="kbadge gold">sicher</span>' : done ? ' <span class="kbadge">geschafft</span>' : l ? ' <span class="kbadge soft">' + l + "/" + p.length + "</span>" : "") + (i === next ? ' <span class="kbadge next">als Nächstes</span>' : "") +
           '</div><div class="small mute">' + esc(names.slice(0, 4).join(", ") + (names.length > 4 ? " …" : "")) + '</div></div><span class="chev">›</span></button>';
       });
       body += "</div>";
-      if (next >= 0) start = { act: "kexp", label: (packDone(P[next]) ? "Festigen: Teil " : "Weiter mit Teil ") + (next + 1), sub: P[next].length + " Orte · " + kindName(c.k) + " · " + (RLAB[c.r] || c.r), data: { p: next } };
+      if (next >= 0) start = { act: "kexp", label: (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name, sub: P[next].length + " Orte · " + kindName(c.k) + " · " + (RLAB[c.r] || c.r), data: { p: next } };
       else if (all.length) { body += '<p class="small mute">Alles sicher. Stark! Teste dich im Quiz.</p>'; start = { act: "kset", label: "Zum Quiz", data: { f: "mode", v: "quiz" } }; }
     }
-    ui.show(ui.setupPage({ title: "Karte", desc: "Länder, Hauptstädte, Flüsse und Gebirge auf der Karte finden.", opts: opts, body: body, start: start }), null);
+    ui.show(ui.setupPage({ title: "Karte", desc: "Länder, Hauptstädte, Flüsse und Gebirge auf der Karte finden.", top: hero, opts: opts, body: body, start: start }), null);
   }
   H.kset = function (d) { cfg()[d.f] = d.v; WF.store.save(); setup(); };
   H.kstart = function (d) { if (d && d.m) cfg().mode = d.m; ui.loading(); load().then(setup).catch(fail); };
@@ -299,7 +340,7 @@
     var mapH = draw({ vb: vb, lim: G.lim, k: c.k, focus: focus, show: show, dots: c.k === "cap" ? p.map(function (it) { return { x: it.x, y: it.y, cls: "ok" }; }) : null,
       labels: p.map(function (it) { return labelFor(it, "ok", 0.95); }) });
     var list = p.map(function (it) { return '<li>' + flag(it.a) + "<b>" + esc(it.n) + "</b>" + (it.k === "cap" ? ' <span class="mute">' + esc(it.land) + "</span>" : "") + (sure(it) ? ' <span class="okc">✓</span>' : "") + "</li>"; }).join("");
-    ui.show('<div class="topbar"><button class="ghost" data-act="kstart">‹ Teile</button><span class="chip">' + esc(kindName(c.k)) + " · Teil " + (+d.p + 1) + "</span></div>" +
+    ui.show('<div class="topbar"><button class="ghost" data-act="kstart">‹ Übersicht</button><span class="chip">' + esc(p.name) + "</span></div>" +
       '<p class="kq">Schau dir die Lage an. Danach übst du.</p>' + mapBox(mapH) + '<ul class="klist">' + list + "</ul>" +
       '<div class="nextbar">' + btn("kprac", "Jetzt üben", { primary: true, data: { p: d.p } }) + "</div>", null);
     gestures(null);
@@ -308,8 +349,12 @@
   /* ---------- Üben (Teil) und Quiz ---------- */
   H.kprac = function (d) {
     var c = cfg(), p = packs(c.k, c.r)[+d.p]; if (!p) return;
-    G = { mode: "learn", pack: +d.p, k: c.k, queue: U.shuffle(p.slice()), first: {}, done: 0, total: p.length, score: 0, xp: 0, pool: p, r: c.r };
-    setBase(fit(bboxOf(p), c.k === "cap" ? 90 : 70));
+    /* Am Ende kommen bis zu zwei schon gelernte Orte aus früheren Gruppen dazu (verteilte Wiederholung) */
+    var rev = U.shuffle([].concat.apply([], packs(c.k, c.r).filter(function (q, i) { return i !== +d.p; })).filter(learned)).slice(0, 2);
+    rev.forEach(function (it) { it.rev = 1; });
+    var queue = U.shuffle(p.slice()).concat(rev);
+    G = { mode: "learn", pack: +d.p, k: c.k, queue: queue, first: {}, done: 0, total: queue.length, score: 0, xp: 0, pool: p, r: c.r };
+    setBase(fit(bboxOf(p.concat(rev)), c.k === "cap" ? 90 : 70));
     ask();
   };
   H.kquiz = function () {
@@ -319,7 +364,7 @@
     ask();
   };
   function head() {
-    return '<div class="topbar"><button class="ghost" data-act="kquit">✕ Beenden</button><span class="chip">' + esc(kindName(G.k)) + (G.mode === "learn" ? " · Teil " + (G.pack + 1) : "") + '</span><span class="chip">' + Math.min(G.done + 1, G.total) + " / " + G.total + "</span></div>" + ui.bar(G.done / G.total * 100, "Fortschritt");
+    return '<div class="topbar"><button class="ghost" data-act="kquit">✕ Beenden</button><span class="chip">' + esc(kindName(G.k)) + (G.mode === "learn" ? " · " + esc(G.pool.name) : "") + '</span><span class="chip">' + Math.min(G.done + 1, G.total) + " / " + G.total + "</span></div>" + ui.bar(G.done / G.total * 100, "Fortschritt");
   }
   function cur() { return G.queue[0]; }
   function ask() {
@@ -349,7 +394,7 @@
     var hintBox = !q.done && q.hint >= 2 ? '<p class="khinttxt">💡 ' + esc(hintText(it)) + "</p>" : !q.done && q.hint === 1 ? '<p class="khinttxt">💡 Es liegt im eingekreisten Bereich.</p>' : "";
     var foot = q.done ? (msg || "") + '<div class="nextbar">' + btn("knext", "Weiter", { primary: true }) + "</div>"
       : hintBox + '<div class="kfoot"><span class="small mute">' + howTo(it.k) + "</span>" + (q.hint < 2 ? '<button class="btn khbtn" data-act="khint">💡 Tipp' + (G.mode === "quiz" ? " (−5 XP)" : "") + "</button>" : "") + "</div>";
-    ui.show(head() + '<p class="kq">' + promptOf(it) + "</p>" + mapBox(mapH) + foot, null);
+    ui.show(head() + '<p class="kq">' + (it.rev && G.mode === "learn" ? '<span class="krev">Wiederholung</span>' : "") + promptOf(it) + "</p>" + mapBox(mapH) + foot, null);
     gestures(q.done ? null : function (t, pt, ppu) { var hit = t && t.closest ? t.closest("[data-c]") : null; answer(hit ? hit.getAttribute("data-c") : null, pt, ppu); });
   }
   H.khint = function () { if (G && G.q && !G.q.done && G.q.hint < 2) { G.q.hint++; render(); } };
@@ -413,11 +458,11 @@
       return;
     }
     var P = packs(c.k, c.r), p = P[G.pack], s = p.filter(sure).length, nextI = nextPack(P, G.pack);
-    if (s === p.length) WF.emit("celebrate", { icon: "🗺", kind: "course", title: "Teil " + (G.pack + 1) + " sitzt", sub: kindName(G.k) + " · " + c.r });
-    ui.show("<h1>Teil " + (G.pack + 1) + ' geschafft</h1><p class="mute">' + G.score + " von " + G.total + " beim ersten Versuch · +" + G.xp + " XP</p>" +
+    if (s === p.length) WF.emit("celebrate", { icon: "🗺", kind: "course", title: p.name + " sitzt", sub: kindName(G.k) + " · " + c.r });
+    ui.show("<h1>" + esc(p.name) + ' geschafft</h1><p class="mute">' + G.score + " von " + G.total + " beim ersten Versuch · +" + G.xp + " XP</p>" +
       '<div class="card"><p style="margin:0">' + s + " von " + p.length + " Orten sind jetzt sicher" + (s < p.length ? ". Wer zweimal beim ersten Versuch richtig liegt, gilt als sicher: am besten morgen noch einmal üben." : ".") + "</p></div>" +
       (s < p.length ? btn("kprac", "Gleich nochmal üben", { primary: !packDone(p), data: { p: G.pack } }) + '<div style="height:8px"></div>' : "") +
-      (nextI >= 0 ? btn("kexp", (packDone(P[nextI]) ? "Festigen: Teil " : "Weiter mit Teil ") + (nextI + 1), { primary: packDone(p), data: { p: nextI } }) + '<div style="height:8px"></div>' : "") + btn("kstart", "Zur Übersicht"), null);
+      (nextI >= 0 ? btn("kexp", (packDone(P[nextI]) ? "Festigen: " : "Weiter: ") + P[nextI].name, { primary: packDone(p), data: { p: nextI } }) + '<div style="height:8px"></div>' : "") + btn("kstart", "Zur Übersicht"), null);
   }
   H.kquit = function () { setup(); };
   WF.registerEntry({ where: "learnways", order: 10, render: function () { return ui.row("kstart", "🗺", "Karte", "Länder, Hauptstädte, Flüsse und Gebirge in kleinen Teilen", { m: "learn" }); } });

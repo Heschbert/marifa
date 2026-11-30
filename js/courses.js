@@ -570,13 +570,7 @@
   }
 
   /* ---------- Einträge in anderen Bereichen ---------- */
-  WF.registerEntry({ where: "today", order: 5, render: function () {
-    if (!C.loaded) return "";
-    var best = null, dueN = 0;
-    C.list.forEach(function (c) { var p = P(c.id), l = p.last && c.lById[p.last]; if (l && !best) best = { c: c, l: l }; var d = due(c); dueN += d.q.length + d.k.length; });
-    if (!best) return "";
-    return '<button class="trow" data-act="cles" data-c="' + best.c.id + '" data-l="' + best.l.id + '"><span class="tic">🎓</span><span class="grow"><b>Kurs: ' + esc(best.l.title) + '</b><span class="small mute">' + esc(best.c.title) + (dueN ? " · " + dueN + " zum Wiederholen" : "") + '</span></span><span class="tgo">Weiter</span></button>';
-  } });
+  /* 3.26: Kein Kurs-Eintrag mehr unter „Heute“ auf der Spielen-Seite (Kurse haben ihre eigene Rubrik) */
   WF.registerEntry({ where: "profiletop", order: 5, render: function () {
     if (!C.loaded) return "";
     var h = "";

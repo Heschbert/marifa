@@ -30,6 +30,6 @@
   WF.registerEntry({ where: "today", order: 3, render: function () {
     var w = current(), s = rec(w);
     if (s.done) return '<div class="trow"><span class="tic ok">★</span><span class="grow"><b>Themenwoche: ' + esc(w.c) + '</b><span class="small mute">geschafft · nächste Woche neues Thema</span></span></div>';
-    return '<button class="trow" data-act="weekgo" data-c="' + esc(w.c) + '"><span class="tic">★</span><span class="grow"><b>Woche: ' + esc(w.c) + '</b><span class="small mute">' + Math.min(s.r, GOAL) + " / " + GOAL + " richtig · noch " + w.left + (w.left === 1 ? " Tag" : " Tage") + '</span></span><span class="tgo">Spielen</span></button>';
+    return '<button class="trow" data-act="weekgo" data-c="' + esc(w.c) + '"><span class="tic">★</span><span class="grow"><b>Woche: ' + esc(w.c) + '</b><span class="small mute">' + Math.min(s.r, GOAL) + " / " + GOAL + " richtig · noch " + w.left + (w.left === 1 ? " Tag" : " Tage") + '</span><span class="tbar"><i style="width:' + Math.round(Math.min(s.r, GOAL) / GOAL * 100) + '%"></i></span></span><span class="tgo">Spielen</span></button>';
   } });
 })();

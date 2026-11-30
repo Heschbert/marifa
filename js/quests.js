@@ -94,7 +94,7 @@
     var Q = today(), done = Q.list.filter(function (q) { return q.p >= q.t; }).length;
     if (done === 3 && !Q.chest) { reward(Q); WF.store.save(); }
     if (done === 3) return '<div class="trow"><span class="tic ok">✓</span><span class="grow"><b>Tagesaufgaben</b><span class="small mute">alle erledigt · +' + BONUS + " XP</span></span></div>";
-    var h = '<details class="trow" data-keep="quests"' + ui.keepOpen("quests") + '><summary><span class="tic">◎</span><span class="grow"><b>Tagesaufgaben</b><span class="small mute">' + done + " von 3 · alle erledigt = +" + BONUS + ' XP</span></span><span class="tchev" aria-hidden="true">›</span></summary><div class="tin">';
+    var h = '<details class="trow" data-keep="quests"' + ui.keepOpen("quests") + '><summary><span class="tic">◎</span><span class="grow"><b>Tagesaufgaben</b><span class="small mute">' + done + " von 3 erledigt · +" + BONUS + ' XP</span><span class="tbar"><i style="width:' + Math.round(done / 3 * 100) + '%"></i></span></span><span class="tchev" aria-hidden="true">›</span></summary><div class="tin">';
     Q.list.forEach(function (q) {
       var ok = q.p >= q.t, p = Math.round(q.p / q.t * 100);
       /* Offene Aufgaben sind Knöpfe, die direkt das passende Spiel starten */

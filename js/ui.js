@@ -104,7 +104,7 @@
   };
   /* Einheitliche Startseite eines Spiels: Zurück, Titel, ein Satz, Einstellungen in einer Karte, Startknopf unten fest. */
   ui.setupPage = function (p) {
-    return '<button class="ghost" data-act="' + (p.back || "home") + '">‹ Zurück</button><h1>' + esc(p.title) + "</h1>" + (p.desc ? '<p class="mute sdesc">' + esc(p.desc) + "</p>" : "") +
+    return '<button class="ghost" data-act="' + (p.back || "home") + '">‹ Zurück</button><h1>' + esc(p.title) + "</h1>" + (p.desc ? '<p class="mute sdesc">' + esc(p.desc) + "</p>" : "") + (p.top || "") +
       (p.opts ? '<div class="card scard">' + p.opts + "</div>" : "") + (p.body || "") +
       (p.start ? '<div class="nextbar">' + btn(p.start.act, p.start.label, { primary: true, sub: p.start.sub, data: p.start.data, off: p.start.off }) + "</div>" : "");
   };
@@ -217,7 +217,7 @@
       (openState.topicpick ? '<div class="cfgin">' + ui.rubrikSel() + ui.diffSeg() + '<div style="margin-top:12px">' + btn("topicpick", "Fertig") + "</div></div>" : "") + "</div>";
     var ctx = { st: st };
     var today2 = WF.slot("today", ctx);
-    if (today2) h += '<h2>Heute</h2><div class="card tlist">' + today2 + "</div>";
+    if (today2) h += '<h2>Heute</h2><div class="tgrid">' + today2 + "</div>";
     h += '<h2>Weitere Spiele</h2><div class="tiles mini">' + WF.slot("home", ctx, 11, 40) + "</div>";
     var fr = WF.slot("home", ctx, 40);
     if (fr) h += '<h2>Mit Freunden</h2><div class="tiles mini">' + fr + "</div>";
