@@ -1,4 +1,4 @@
-/* Fakt des Tages: zeigt auf der Startseite eine Erklärung aus dem Fragenbestand (nur Kernwissen).
+/* Fakt des Tages: zeigt unter Lernen (nicht mehr auf der Spielen-Seite, 3.25) eine Erklärung aus dem Fragenbestand (nur Kernwissen).
    Jeden Tag für alle gleich ausgelost. Die Texte sind die geprüften Erklärungen der Fragen, keine eigenen Behauptungen. */
 (function () {
   "use strict";
@@ -12,8 +12,8 @@
     return pool[Math.floor(rng() * pool.length)];
   }
   H.factmore = function (d) { ui.startWith("learn", { c: d.c, s: d.s }); };
-  WF.registerEntry({ where: "today", order: 4, render: function () {
+  WF.registerEntry({ where: "areas", order: 50, render: function () {
     var x = today(); if (!x) return "";
-    return '<details class="trow" data-keep="fact"' + ui.keepOpen("fact") + '><summary><span class="tic">💡</span><span class="grow"><b>Wusstest du?</b><span class="small mute">Fakt des Tages · ' + esc(x.c) + '</span></span><span class="tchev" aria-hidden="true">›</span></summary><div class="tin"><p style="margin:0 0 10px;line-height:1.5">' + esc(x.e) + "</p>" + btn("factmore", "Mehr zu " + x.s + " lernen", { data: { c: x.c, s: x.s } }) + "</div></details>";
+    return '<details class="trow factrow" data-keep="fact"' + ui.keepOpen("fact") + '><summary><span class="tic">💡</span><span class="grow"><b>Wusstest du?</b><span class="small mute">Fakt des Tages · ' + esc(x.c) + '</span></span><span class="tchev" aria-hidden="true">›</span></summary><div class="tin"><p style="margin:0 0 10px;line-height:1.5">' + esc(x.e) + "</p>" + btn("factmore", "Mehr zu " + x.s + " lernen", { data: { c: x.c, s: x.s } }) + "</div></details>";
   } });
 })();

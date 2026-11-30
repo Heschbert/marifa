@@ -158,7 +158,14 @@
   H.boot = function () { WF.boot(); };
 
   ui.views = ui.views || {};
-  ui.go = function (name, a, b) { (({ home: home, areas: areas, profile: profile, scope: scope })[name] || ui.views[name])(a, b); };
+  /* Zurück: Man kommt dorthin zurück, woher man kam. lastTab ist die zuletzt gewählte Rubrik (Spielen, Lernen, Kurse, Profil),
+     ret die Seite, von der aus ein Spiel gestartet wurde (z. B. Einstellungen, Themenseite). */
+  var lastTab = "home", ret = null, TABS = { home: 1, areas: 1, courses: 1, profile: 1 };
+  ui.go = function (name, a, b) { if (TABS[name]) { lastTab = name; ret = null; } (({ home: home, areas: areas, profile: profile, scope: scope })[name] || ui.views[name])(a, b); };
+  ui.tab = function () { return lastTab; };
+  ui.back = function () { var r = ret; ret = null; if (r) r(); else ui.go(lastTab); };
+  H.back = function () { ui.back(); };
+  ui.markRet = function () { if (view) ret = view; };
   tabs.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) ui.go(b.dataset.t); });
   app.addEventListener("click", function (e) {
     var t = e.target.closest("[data-act]");
@@ -168,11 +175,13 @@
   });
 
   function start(id, c, s) {
+    if (view) ret = view;
     if (!E.start(id, { c: c || null, s: s || null })) { toast({ title: "Keine passenden Fragen", sub: id === "missed" ? "Hier gibt es noch keine Fehler." : "" }); return; }
     quiz();
   }
   H.start = function (d) { start(d.m, d.c, d.s); };
   ui.startWith = function (id, scope, opts) {
+    if (view) ret = view;
     if (!E.start(id, scope, opts)) { toast({ title: "Keine passenden Fragen" }); return; }
     quiz();
   };
@@ -254,6 +263,8 @@
       h += '<button class="ttile" data-act="start" data-m="learn" data-c="' + esc(t.c) + '" data-s="">' + ring(p, ui.topicColor(t.c), E.fmtPct(p) + "%") + '<span class="t">' + esc(t.c) + "</span></button>";
     });
     h += '</div><button class="link small" style="margin-top:10px" data-act="setup" data-m="learn">Bereiche einzeln auswählen ›</button>';
+    var ways = WF.slot("learnways", { st: st });
+    if (ways) h += '<h2>Mehr Lernwege</h2><div class="tiles mini">' + ways + "</div>";
     h += WF.slot("paths", { st: st });
     var more = WF.slot("areas", { st: st });
     h += '<details class="card more" data-keep="learnmore"' + ui.keepOpen("learnmore") + '><summary><b>Mehr</b><span class="small mute">Wiederholen, Merkliste, Suche, Schwierigkeit</span></summary><div class="morein">' + more +
@@ -410,7 +421,7 @@
   H.quit = function () {
     var s = E.s;
     E.clearAdv();
-    if (s.score + s.wrong.length === 0) { s.over = true; home(); return; }
+    if (s.score + s.wrong.length === 0) { s.over = true; ui.back(); return; }
     E.finish(); result();
   };
 
@@ -424,7 +435,7 @@
       '<p class="small mute" style="margin:2px 0 0">+' + s.roundXP + " XP · beste Serie " + s.best + (s.record ? " · neuer Rekord" : "") + (s.mastNew ? " · " + s.mastNew + " neu gemeistert" : "") + "</p></div>" + WF.slot("resulthead", { s: s }) + "</div>";
     h += WF.slot("result", { s: s });
     s.newBadges.forEach(function (b) { h += '<div class="card"><b>Abzeichen: ' + esc(b.n) + "</b><br><span class=\"small mute\">" + esc(b.d) + "</span></div>"; });
-    h += '<div style="margin:16px 0">' + (m.daily ? btn("home", "Fertig", { primary: true }) : btn("again", "Nochmal", { primary: true }) + '<div style="height:8px"></div>' + btn("home", "Zur Startseite")) + "</div>";
+    h += '<div style="margin:16px 0">' + (m.daily ? btn("home", "Fertig", { primary: true }) : btn("again", "Nochmal", { primary: true }) + '<div style="height:8px"></div>' + btn("back", "Zurück")) + "</div>";
     if (s.wrong.length) {
       h += "<h2>Das kannst du noch mitnehmen</h2>" + '<div class="card">';
       s.wrong.forEach(function (w) {
@@ -434,7 +445,7 @@
     }
     show(h, null, !!m.learn);
   }
-  H.home = function () { home(); };
+  H.home = function () { ui.go(lastTab); };
   H.again = function () { var s = E.s; ui.startWith(s.m.id, s.scope, s.opts); };
 
   /* ---------- Profil ---------- */

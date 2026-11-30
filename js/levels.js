@@ -34,7 +34,7 @@
       h += '<div class="lvrow' + (got ? " got" : "") + (cur ? " cur" : "") + '"><span class="ico">' + i + '</span><span>' + (newTitle ? "<b>" + esc(E.titleOf(i)) + "</b>" : esc(E.titleOf(i))) + '</span><span class="xpneed">' + (got ? (cur ? "aktuell" : "✓") : fmt(need) + " XP") + "</span></div>";
     }
     h += "</div>";
-    ui.show(h, "home", false);
+    ui.show(h, ui.tab(), false);
   }
   H.levels = function () { view(); };
 
@@ -49,7 +49,7 @@
       '<p style="margin:10px 0 0">Verpasst du einen Tag, wird <b>automatisch</b> ein Serienschutz verbraucht und deine Serie läuft weiter. Du musst nichts einlösen.</p>' +
       '<p class="small mute" style="margin:8px 0 0">Du bekommst einen Serienschutz für je 7 Tage in Folge, höchstens 2 auf Vorrat.' + (fr < 2 ? " Der nächste kommt in " + next + (next === 1 ? " Tag." : " Tagen.") : " Dein Vorrat ist voll.") + "</p></div>";
     h += '<h2>Abzeichen</h2><div class="card"><p style="margin:0">Abzeichen sind Erinnerungen an besondere Leistungen, zum Sammeln. Sie bringen keine Punkte und lassen sich nicht einlösen. Alle findest du im <button class="link" data-act="goprofile">Profil</button>.</p></div>';
-    ui.show(h, "home", false);
+    ui.show(h, ui.tab(), false);
   }
   H.streakinfo = function () { streakView(); };
   H.goprofile = function () { ui.go("profile"); };

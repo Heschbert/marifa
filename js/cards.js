@@ -4,9 +4,11 @@
   var WF = window.WF, E = WF.engine, D = WF.data, U = WF.util, esc = U.esc, ui = WF.ui, H = ui.H, btn = ui.btn;
   var C = null;
 
+  WF.registerEntry({ where: "learnways", order: 30, render: function () { return ui.row("cards", "▤", "Karteikarten", "Aus allen Themen: Antwort aufdecken, selbst bewerten", { c: "", s: "" }); } });
   WF.registerEntry({ where: "scope", order: 10, render: function (c) { return ui.row("cards", "▤", "Karteikarten", "Antwort aufdecken, selbst bewerten", { c: c.c, s: c.s || "" }, !c.n); } });
 
   H.cards = function (d) {
+    ui.markRet();
     var list = E.orderLearn(D.realList(d.c, d.s || null)).slice(0, 20).map(function (x) { return E.prep(x); });
     if (!list.length) { ui.toast({ title: "Keine Karten" }); return; }
     C = { list: list, i: 0, known: 0, scope: d };
@@ -36,7 +38,7 @@
   H.fcno = function () { rate(false); };
   function done() {
     ui.show("<h1>Karten durch</h1>" + '<div class="score">' + C.known + " von " + C.list.length + "</div><p class=\"mute\">gewusst</p>" +
-      '<div style="margin:16px 0">' + btn("cards", "Noch eine Runde", { primary: true, data: C.scope }) + '<div style="height:8px"></div>' + btn("home", "Zur Startseite") + "</div>", null, true);
+      '<div style="margin:16px 0">' + btn("cards", "Noch eine Runde", { primary: true, data: C.scope }) + '<div style="height:8px"></div>' + btn("back", "Zurück") + "</div>", null, true);
   }
-  H.fcquit = function () { if (C.i) done(); else H.areas(); };
+  H.fcquit = function () { if (C.i) done(); else ui.back(); };
 })();

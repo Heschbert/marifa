@@ -64,7 +64,7 @@
   };
   H.lnext = function () { L.i++; L.hidden = []; L.answered = false; q(); };
   H.lquit = function () {
-    if (L.i === 0 && !L.answered) return ui.go("home");
+    if (L.i === 0 && !L.answered) return ui.back();
     H.lend({ p: L.answered ? (L.lastOk ? PTS[L.i] : L.keep || 0) : PTS[L.i - 1], stopped: L.answered ? (L.lastOk ? 1 : 0) : 1 });
   };
   H.lend = function (d) {

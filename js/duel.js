@@ -29,7 +29,7 @@
       seg("Spielart", "dmode", c.mode, [["classic", "Klassisch"], ["bet", "Mit Einsatz"]], c.mode === "bet" ? "Vor der Auflösung setzt jeder 1 bis 3 Punkte. Richtig: + Einsatz. Falsch: Einsatz 2 kostet 1 Punkt, Einsatz 3 kostet 2." : "Jede richtige Antwort bringt 1 Punkt.") +
       seg("Schätzfragen", "dest", c.est ? 1 : 0, [[1, "Einstreuen"], [0, "Ohne"]]) +
       seg("50:50-Joker", "djoker", c.joker ? 1 : 0, [[1, "Einer pro Spieler"], [0, "Ohne"]]);
-    ui.show(ui.setupPage({ title: "Duell", desc: "Ein Handy, mehrere Spieler. Jeder antwortet geheim, dann wird gemeinsam aufgelöst.", opts: opts, start: { act: "dstart", label: "Los geht’s", sub: c.n + " Spieler · " + c.rounds + " Fragen" } }), "home");
+    ui.show(ui.setupPage({ title: "Duell", desc: "Ein Handy, mehrere Spieler. Jeder antwortet geheim, dann wird gemeinsam aufgelöst.", opts: opts, start: { act: "dstart", label: "Los geht’s", sub: c.n + " Spieler · " + c.rounds + " Fragen" } }), ui.tab());
   }
   H.duel = setup;
   H.dnum = function (d) { readNames(); cfg().n = +d.v; WF.store.save(); setup(); };

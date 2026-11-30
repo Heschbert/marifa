@@ -41,7 +41,7 @@
     });
     h += "</details>";
     var n = count(c.sel);
-    ui.show(ui.setupPage({ title: m.title, desc: m.desc || "", opts: opts, body: h, start: { act: "sugo", label: "Los geht’s", sub: (allOn ? "Alle Themen" : n + " Fragen zur Auswahl"), off: !n } }), "home", SU.m === "learn");
+    ui.show(ui.setupPage({ title: m.title, desc: m.desc || "", opts: opts, body: h, start: { act: "sugo", label: "Los geht’s", sub: (allOn ? "Alle Themen" : n + " Fragen zur Auswahl"), off: !n } }), ui.tab(), SU.m === "learn");
   }
   function count(sel) {
     if (!sel.length) return D.Q.length;

@@ -46,4 +46,6 @@
     });
     return out;
   };
+  /* Lernen: eigener Einstieg, damit Flaggen nicht nur unter Geographie zu finden sind */
+  WF.registerEntry({ where: "learnways", order: 20, render: function () { return WF.ui.row("start", "⚑", "Flaggen", "Flaggen der Welt lernen, ähnliche werden gezielt unterschieden", { m: "learn", c: "Geographie", s: "Flaggen" }); } });
 })();

@@ -85,7 +85,7 @@
     var nb = document.querySelector('[data-act="estnext"]'); if (nb) try { nb.focus({ preventScroll: true }); } catch (e) {}
   };
   H.estnext = function () { G.i++; if (G.i >= N) return end(); q(); };
-  H.estquit = function () { if (G.res.length) end(); else ui.go("home"); };
+  H.estquit = function () { if (G.res.length) end(); else ui.back(); };
   function end() {
     var st = S(), max = G.res.length * 3, rec = false;
     st.best.est = st.best.est || 0;

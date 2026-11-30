@@ -96,7 +96,7 @@
     return h + "</ol></div>";
   }
   H.tlnext = function () { T.i++; if (T.i >= ROUNDS) return end(); task(); };
-  H.tlquit = function () { if (T.tasks.some(function (t) { return t.done; })) end(); else ui.go("home"); };
+  H.tlquit = function () { if (T.tasks.some(function (t) { return t.done; })) end(); else ui.back(); };
   function end() {
     var st = S(), tl = st.tl || (st.tl = { games: 0, perfect: 0 }), done = T.tasks.filter(function (t) { return t.done; }).length;
     tl.games++; tl.perfect = Math.max(tl.perfect, T.perfect);

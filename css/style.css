@@ -1159,3 +1159,23 @@ button.shic svg { margin-left: 2px; }
 .kzb { width: 38px; height: 38px; border-radius: 10px; border: 1px solid rgba(0,0,0,.18); background: rgba(255,255,255,.92); color: #222; font-size: 20px; font-weight: 700; line-height: 1; display: grid; place-items: center; box-shadow: 0 2px 6px rgba(0,0,0,.15); cursor: pointer; padding: 0; }
 .kzb:active { transform: scale(.94); }
 .kmap { max-height: 60vh; }
+/* 3.25: Karte – deutlichere Grenzen, Kreise für Kleinstaaten, ruhige Schrift */
+.kc, .kc.in { stroke: #4d463a; stroke-width: 1; }
+.kc.foc { stroke-width: 1.2; }
+.ksmall { stroke: #4d463a; stroke-width: 1.4; vector-effect: non-scaling-stroke; fill-opacity: .85; cursor: pointer; }
+.ksmall:not(.foc):not(.ok):not(.bad):not(.lbl):not(.tint) { fill-opacity: .5; }
+.klabel { stroke-width: 3.5px; }
+.klabel.ok { fill: #14532d; }
+/* 3.25: Fortschritt der Karte als Weiter-Karte */
+.kprog { width: 100%; text-align: left; font: inherit; color: inherit; border: 2px solid var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--card)); border-radius: 18px; padding: 14px 16px; cursor: pointer; }
+.kprog .kgo { margin-top: 4px; font-weight: 700; color: var(--accent); font-size: 14px; }
+.kprog:active { transform: scale(.99); }
+/* 3.25: Spielen im Dunkelmodus heller (weniger tiefes Nachtblau), Karten heben sich klarer ab */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body.play { background: #2c3550; }
+  :root:not([data-theme="light"]) body.play .nextbar { background: linear-gradient(to bottom, transparent, #2c3550 40%); }
+  :root:not([data-theme="light"]) body.play .card, :root:not([data-theme="light"]) body.play .item, :root:not([data-theme="light"]) body.play .mainplay { background: #384260; }
+}
+:root[data-theme="dark"] body.play { background: #2c3550; }
+:root[data-theme="dark"] body.play .nextbar { background: linear-gradient(to bottom, transparent, #2c3550 40%); }
+:root[data-theme="dark"] body.play .card, :root[data-theme="dark"] body.play .item, :root[data-theme="dark"] body.play .mainplay { background: #384260; }
