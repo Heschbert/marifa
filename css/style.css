@@ -1244,3 +1244,24 @@ details.trow > summary { padding: 11px 14px; }
 .tlist .tin .qrow .ring { width: 34px; height: 34px; }
 .tlist .tin .qrow .t { font-size: 14px; }
 .tlist .tin .qrow .tgo { padding: 5px 11px; }
+/* 3.28: Einheitliches Spielende: Ergebnis-Kopf und feste Aktionsleiste */
+.endhero { text-align: center; margin: 8px 0 16px; padding: 22px 18px 18px; border-radius: 24px; background: var(--card); box-shadow: var(--shadow); }
+.ehk { font-size: 12.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.ehbig { font-size: 44px; font-weight: 900; letter-spacing: -.03em; line-height: 1.1; margin-top: 4px; }
+.ehsub { color: var(--mute); font-size: 15px; margin-top: 2px; }
+.endhero .rstars { display: flex; flex-direction: column; align-items: center; margin-top: 10px; }
+.ehchips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 14px; }
+.ehchip { font-size: 13px; font-weight: 700; padding: 5px 11px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); }
+.endbar { position: sticky; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 4; display: flex; gap: 8px; margin: 18px 0 0; padding: 8px; border-radius: 22px; background: color-mix(in srgb, var(--card) 92%, transparent); box-shadow: 0 8px 28px rgba(0,0,0,.18), 0 0 0 1px var(--line); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.endsec, .endmain { font: inherit; border: 0; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; border-radius: 16px; }
+.endsec { flex: none; flex-direction: column; gap: 2px; min-width: 64px; padding: 8px 10px; background: var(--soft); color: var(--fg); font-size: 12px; font-weight: 700; }
+.endsec .eic { font-size: 18px; line-height: 1; }
+.endmain { flex: 1; min-width: 0; padding: 12px 14px; background: var(--accent); color: var(--accent-fg); font-size: 17px; font-weight: 800; }
+.endmain .eic { font-size: 20px; }
+.endmain > span:last-child { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.15; min-width: 0; }
+.endmain small { font-size: 12px; font-weight: 600; opacity: .85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.endsec:active, .endmain:active { transform: scale(.97); }
+/* Karte: Lösung nach Fehler */
+.ksolve { fill: none; stroke: #2f9e44; stroke-width: 3; vector-effect: non-scaling-stroke; pointer-events: none; animation: kpulse 1.2s ease-in-out infinite; }
+@keyframes kpulse { 0%, 100% { stroke-opacity: 1; } 50% { stroke-opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .ksolve { animation: none; } }

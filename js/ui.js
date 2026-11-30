@@ -108,6 +108,19 @@
       (p.opts ? '<div class="card scard">' + p.opts + "</div>" : "") + (p.body || "") +
       (p.start ? '<div class="nextbar">' + btn(p.start.act, p.start.label, { primary: true, sub: p.start.sub, data: p.start.data, off: p.start.off }) + "</div>" : "");
   };
+  /* Einheitliches Spielende: großer Ergebnis-Kopf und unten fest eine Aktionsleiste
+     (links kleine Zweit-Aktionen mit Symbol, rechts der große Hauptknopf). */
+  ui.endHero = function (o) {
+    return '<div class="endhero' + (o.tone ? " " + o.tone : "") + '">' + (o.k ? '<div class="ehk">' + esc(o.k) + "</div>" : "") + '<div class="ehbig">' + o.big + "</div>" +
+      (o.sub ? '<div class="ehsub">' + o.sub + "</div>" : "") + (o.extra || "") +
+      (o.chips && o.chips.length ? '<div class="ehchips">' + o.chips.map(function (c) { return '<span class="ehchip">' + c + "</span>"; }).join("") + "</div>" : "") + "</div>";
+  };
+  ui.endBar = function (main, more) {
+    function data(d) { var x = ""; for (var k in (d || {})) x += " data-" + k + '="' + esc(d[k]) + '"'; return x; }
+    return '<div class="endbar">' + (more || []).map(function (b) {
+      return '<button class="endsec" data-act="' + b.act + '"' + data(b.data) + '><span class="eic" aria-hidden="true">' + (b.icon || "‹") + "</span><span>" + esc(b.label) + "</span></button>";
+    }).join("") + '<button class="endmain" data-act="' + main.act + '"' + data(main.data) + '><span class="eic" aria-hidden="true">' + (main.icon || "↻") + "</span><span>" + esc(main.label) + (main.sub ? "<small>" + esc(main.sub) + "</small>" : "") + "</span></button></div>";
+  };
   ui.rubrikSel = function () {
     var cur = S().settings.playC || "";
     return '<div class="cfg"><label>Rubrik</label><select id="rub" class="inp"><option value="">Alle Themen</option>' + D.topics.map(function (t) { return '<option value="' + esc(t.c) + '"' + (t.c === cur ? " selected" : "") + ">" + esc(t.c) + "</option>"; }).join("") + "</select></div>";
@@ -429,13 +442,11 @@
   function result() {
     view = null;
     var s = E.s, m = s.m, n = s.score + s.wrong.length;
-    var h = '<h1>' + esc(m.title) + (s.scope.sel ? " · Eigene Auswahl" : s.scope.s || s.scope.c ? " · " + esc(s.scope.s || s.scope.c) : "") + "</h1>";
-    /* Kopf: Ergebnis links, Sterne rechts (Sterne kommen aus game.js über den Slot "resulthead") */
-    h += '<div class="card reshead"><div class="grow"><div class="score">' + (m.timer || m.lives ? s.score + " richtig" : s.score + " von " + n) + "</div>" +
-      '<p class="small mute" style="margin:2px 0 0">+' + s.roundXP + " XP · beste Serie " + s.best + (s.record ? " · neuer Rekord" : "") + (s.mastNew ? " · " + s.mastNew + " neu gemeistert" : "") + "</p></div>" + WF.slot("resulthead", { s: s }) + "</div>";
+    /* Kopf: Ergebnis groß, Sterne aus game.js (Slot "resulthead"), Kennzahlen als Chips */
+    var h = ui.endHero({ k: m.title + (s.scope.sel ? " · Eigene Auswahl" : s.scope.s || s.scope.c ? " · " + (s.scope.s || s.scope.c) : ""), big: m.timer || m.lives ? s.score + " richtig" : s.score + " von " + n,
+      extra: WF.slot("resulthead", { s: s }), chips: ["+" + s.roundXP + " XP", "Beste Serie " + s.best].concat(s.record ? ["Neuer Rekord"] : []).concat(s.mastNew ? [s.mastNew + " neu gemeistert"] : []) });
     h += WF.slot("result", { s: s });
     s.newBadges.forEach(function (b) { h += '<div class="card"><b>Abzeichen: ' + esc(b.n) + "</b><br><span class=\"small mute\">" + esc(b.d) + "</span></div>"; });
-    h += '<div style="margin:16px 0">' + (m.daily ? btn("home", "Fertig", { primary: true }) : btn("again", "Nochmal", { primary: true }) + '<div style="height:8px"></div>' + btn("back", "Zurück")) + "</div>";
     if (s.wrong.length) {
       h += "<h2>Das kannst du noch mitnehmen</h2>" + '<div class="card">';
       s.wrong.forEach(function (w) {
@@ -443,6 +454,7 @@
       });
       h += "</div>";
     }
+    h += m.daily ? ui.endBar({ act: "back", label: "Fertig", icon: "✓" }) : ui.endBar({ act: "again", label: "Nochmal", sub: m.title }, [{ act: "back", label: "Zurück" }]);
     show(h, null, !!m.learn);
   }
   H.home = function () { ui.go(lastTab); };

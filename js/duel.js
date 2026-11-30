@@ -180,7 +180,7 @@
     h += '<details class="card"><summary><b>Alle Fragen im Rückblick</b></summary><ol class="recap">' + G.hist.map(function (r) {
       return "<li>" + esc(r.q) + '<div class="who">' + G.pl.map(function (p, i) { return '<span class="whochip p' + p.c + (r.res[i] ? "" : " off") + '">' + esc(p.name) + (r.res[i] ? " ✓" : " ✗") + "</span>"; }).join("") + "</div></li>";
     }).join("") + "</ol></details>";
-    h += '<div style="margin:16px 0">' + btn("dstart", "Revanche", { primary: true, sub: "gleiche Spieler und Einstellungen, neue Fragen" }) + '<div style="height:8px"></div>' + btn("duel", "Einstellungen ändern") + '<div style="height:8px"></div>' + btn("home", "Zur Startseite") + "</div>";
+    h += ui.endBar({ act: "dstart", label: "Revanche", sub: "neue Fragen" }, [{ act: "back", label: "Zurück" }, { act: "duel", label: "Einstellen", icon: "⚙" }]);
     ui.show(h, null);
   }
 })();

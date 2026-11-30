@@ -81,7 +81,7 @@
     ui.show('<div class="lend">' + '<div class="lend-medal' + (top15 ? " gold" : p ? "" : " zero") + '"><b>' + p + "</b><span>Punkte</span></div>" +
       "<h1>" + esc(msg) + '</h1><p class="mute">Stufe ' + top + " von 15" + (st.best.ladder ? " · Rekord " + st.best.ladder : "") + "</p>" + lad +
       '<div class="lend-chips"><span class="chip">+' + xp + " XP</span>" + (rec ? '<span class="chip recchip">Neuer Rekord</span>' : "") + "</div></div>" +
-      '<div class="nextbar">' + btn("ladder", "Nochmal", { primary: true }) + '<div style="height:8px"></div>' + btn("home", "Zur Startseite") + "</div>", null);
+      ui.endBar({ act: "ladder", label: "Nochmal", sub: "Wissensleiter" }, [{ act: "back", label: "Zurück" }]), null);
     if (rec && p > 0) WF.emit("celebrate", { icon: "⇧", kind: "record", title: "Neuer Rekord", sub: "Wissensleiter · " + p + " Punkte" });
   };
   WF.registerEntry({ where: "home", order: 25, render: function (c) {

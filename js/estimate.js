@@ -92,10 +92,9 @@
     if (G.res.length === N && G.pts > st.best.est) { st.best.est = G.pts; rec = true; }
     WF.emit("estimateEnd", { pts: G.pts });
     WF.store.save();
-    ui.show("<h1>Schätzen</h1>" + '<div class="score">' + G.pts + " von " + max + "</div>" +
-      '<p class="mute">Punkte · +' + G.xp + " XP" + (rec ? " · neuer Rekord" : "") + "</p>" +
+    ui.show(ui.endHero({ k: "Schätzen", big: G.pts + " von " + max, sub: "Punkte", chips: ["+" + G.xp + " XP"].concat(rec ? ["Neuer Rekord"] : []) }) +
       '<p class="small mute">' + esc(X.pointsInfo) + "</p>" +
-      '<div style="margin:16px 0">' + btn("est", "Nochmal", { primary: true }) + '<div style="height:8px"></div>' + btn("home", "Zur Startseite") + "</div>", null, false);
+      ui.endBar({ act: "est", label: "Nochmal", sub: "5 neue Schätzfragen" }, [{ act: "back", label: "Zurück" }]), null, false);
   }
   WF.registerEntry({ where: "home", order: 36, render: function (c) {
     return ui.row("est", "≈", "Schätzen", "5 Zahlenfragen · Punkte nach Nähe" + (c.st.best.est ? " · Rekord " + c.st.best.est : ""), {});

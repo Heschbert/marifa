@@ -102,9 +102,8 @@
     tl.games++; tl.perfect = Math.max(tl.perfect, T.perfect);
     WF.emit("timelineEnd", { perfect: T.perfect, done: done });
     WF.store.save();
-    ui.show("<h1>Zeitstrahl</h1>" + '<div class="score">' + T.perfect + " von " + done + "</div>" +
-      '<p class="mute">Reihen komplett richtig · ' + T.pos + " von " + done * N + " Positionen · +" + T.xp + " XP</p>" +
-      '<div style="margin:16px 0">' + btn("tl", "Nochmal", { primary: true, data: { c: T.c || "", s: T.s || "" } }) + '<div style="height:8px"></div>' + btn("home", "Zur Startseite") + "</div>", null, false);
+    ui.show(ui.endHero({ k: "Zeitstrahl", big: T.perfect + " von " + done, sub: "Reihen komplett richtig", chips: [T.pos + " von " + done * N + " Positionen", "+" + T.xp + " XP"] }) +
+      ui.endBar({ act: "tl", label: "Nochmal", sub: "5 neue Runden", data: { c: T.c || "", s: T.s || "" } }, [{ act: "back", label: "Zurück" }]), null, false);
   }
 
   WF.registerEntry({ where: "home", order: 35, render: function () {

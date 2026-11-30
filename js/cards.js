@@ -37,8 +37,8 @@
   H.fcyes = function () { rate(true); };
   H.fcno = function () { rate(false); };
   function done() {
-    ui.show("<h1>Karten durch</h1>" + '<div class="score">' + C.known + " von " + C.list.length + "</div><p class=\"mute\">gewusst</p>" +
-      '<div style="margin:16px 0">' + btn("cards", "Noch eine Runde", { primary: true, data: C.scope }) + '<div style="height:8px"></div>' + btn("back", "Zurück") + "</div>", null, true);
+    ui.show(ui.endHero({ k: "Karteikarten", big: C.known + " von " + C.list.length, sub: "gewusst" }) +
+      ui.endBar({ act: "cards", label: "Noch eine Runde", data: C.scope }, [{ act: "back", label: "Zurück" }]), null, true);
   }
   H.fcquit = function () { if (C.i) done(); else ui.back(); };
 })();
