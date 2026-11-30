@@ -1228,3 +1228,19 @@ body.play .nextbar { background: linear-gradient(to bottom, transparent, color-m
 .khero .ring { background: conic-gradient(#fff calc(var(--p) * 1%), rgba(255,255,255,.25) 0); }
 .khero .ring::before { background: #1590c4; inset: 6px; }
 .khero .ring b { font-size: 14px; }
+/* 3.27: Heute wieder als kompakte Liste in einer Karte, Tagesrätsel farbig hervorgehoben, schmale Fortschrittsbalken */
+.tlist .trow { padding: 11px 14px; gap: 12px; min-height: 0; }
+details.trow > summary { padding: 11px 14px; }
+.tlist .trow.hot { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.tlist .tic { width: 34px; height: 34px; border-radius: 10px; }
+.tlist .grow .small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tlist .tbar { height: 4px; margin-top: 6px; max-width: 160px; }
+.tlist details.trow .tin { padding: 0 14px 10px 60px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) body.play .tlist { background: #2f3a46; } }
+:root[data-theme="dark"] body.play .tlist { background: #2f3a46; }
+.tlist details.trow { padding: 0; }
+.tlist .tbar { display: none; }
+.tlist .tin .qrow { padding: 6px 0; gap: 10px; }
+.tlist .tin .qrow .ring { width: 34px; height: 34px; }
+.tlist .tin .qrow .t { font-size: 14px; }
+.tlist .tin .qrow .tgo { padding: 5px 11px; }
