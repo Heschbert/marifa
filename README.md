@@ -6,8 +6,8 @@ Läuft im Browser und lässt sich als App auf den Home-Bildschirm legen (PWA, au
 **Live:** https://heschbert.github.io/marifa/
 
 ## Was drin ist
-- **Spielen:** Tagesrätsel, Test, Blitz, Überleben, Wissensleiter, Zeitstrahl, Schätzen, Kartenquiz (Länder, Hauptstädte, Flüsse, Gebirge, je Kontinent; Lernen in Regionsgruppen, Zoomen in der Karte, fingerfreundliche Bewertung mit km-Angabe), Flaggen (Lernen in Regionsgruppen oder Quiz, ähnliche Flaggen gezielt als Falschantworten), Duell per Link, Themenwoche.
-- **Lernen:** Endlos-Lernmodus mit adaptive Wiederholung (Abstand je Frage nach Antwortqualität, Tempo und Fehlern, angelehnt an FSRS), Kernwissen zuerst, Eselsbrücken, Karteikarten, Fakt des Tages.
+- **Spielen:** Tagesrätsel, Test, Blitz, Überleben, Wissensleiter (15 Stufen, 3 Joker, Sicherheitsstufen), Zeitstrahl, Schätzen, Kartenquiz (Länder, Hauptstädte, Flüsse, Gebirge, je Kontinent; Zoomen in der Karte, fingerfreundliche Bewertung mit km-Angabe), Flaggenquiz (ähnliche Flaggen gezielt als Falschantworten), Duell per Link, Themenwoche.
+- **Lernen:** Endlos-Lernmodus mit adaptive Wiederholung (Abstand je Frage nach Antwortqualität, Tempo und Fehlern, angelehnt an FSRS), Kernwissen zuerst, Eselsbrücken, Karteikarten, Karte und Flaggen in Regionsgruppen lernen, Fakt des Tages.
 - **Profil:** Level, Lernkalender, Wissensstand je Thema, Abzeichen, Einstellungen, Sicherungscode.
 - Jede Rubrik beginnt mit derselben Übersicht (ui.hub): Kennzahlen, ein Hauptknopf, Weiteres aufklappbar.
 - **Kurse:** Mehrteilige Kurse mit Lektionen, Übungen und Karteikarten (z. B. Batteriespeicher, KI).

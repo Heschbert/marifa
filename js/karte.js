@@ -307,8 +307,8 @@
   function setup() {
     ui.setView(setup);
     var c = cfg(), regs = regionNames().concat(["Welt"]), learn = c.mode === "learn";
-    var opts = ui.optSeg("Modus", "kset", c.mode, [["learn", "Lernen"], ["quiz", "Quiz"]], { data: { f: "mode" }, note: learn ? "In kleinen Teilen: erst ansehen, dann üben, bis alles sitzt." : "10 zufällige Fragen. Tipps kosten XP." }) +
-      ui.optSeg("Was", "kset", c.k, KINDS, { data: { f: "k" }, cols: 2 }) +
+    /* Der Modus ergibt sich aus dem Einstieg: unter Lernen nur Lernen in Gruppen, unter Spielen nur das Quiz */
+    var opts = ui.optSeg("Was", "kset", c.k, KINDS, { data: { f: "k" }, cols: 2, note: learn ? "In kleinen Gruppen: erst ansehen, dann üben, bis alles sitzt." : "10 zufällige Fragen. Tipps kosten XP." }) +
       ui.optSeg("Gebiet", "kset", c.r, regs.map(function (r) { return [r, RLAB[r] || r]; }), { data: { f: "r" }, cols: 3 });
     var body = "", start, hero = "";
     if (!learn) {
@@ -316,7 +316,7 @@
       start = { act: "kquiz", label: "Quiz starten", sub: "10 Fragen · " + kindName(c.k) + " · " + (RLAB[c.r] || c.r) + (best ? " · Rekord " + best : "") };
     } else {
       var P = packs(c.k, c.r), all = [].concat.apply([], P), ok = all.filter(sure).length, lr = all.filter(learned).length, pd = P.filter(packDone).length, next = nextPack(P, -1);
-      var go = next >= 0 ? (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name : "Alles sicher. Zum Quiz";
+      var go = next >= 0 ? (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name : "Alles sicher. Im Quiz testen";
       var pct = all.length ? Math.round(lr / all.length * 100) : 0;
       hero = '<button class="khero" data-act="' + (next >= 0 ? "kexp" : "kset") + '"' + (next >= 0 ? ' data-p="' + next + '"' : ' data-f="mode" data-v="quiz"') + ">" +
         '<div class="khtop"><div><div class="khk">Dein Fortschritt · ' + esc(kindName(c.k)) + " · " + esc(RLAB[c.r] || c.r) + '</div><div class="khbig">' + pct + ' %</div><div class="khsub">' + lr + " von " + all.length + " gelernt · " + ok + " sicher · " + pd + " von " + P.length + " Gruppen</div></div>" +
@@ -330,11 +330,13 @@
       });
       body += "</div>";
       if (next >= 0) start = { act: "kexp", label: (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name, sub: P[next].length + " Orte · " + kindName(c.k) + " · " + (RLAB[c.r] || c.r), data: { p: next } };
-      else if (all.length) { body += '<p class="small mute">Alles sicher. Stark! Teste dich im Quiz.</p>'; start = { act: "kset", label: "Zum Quiz", data: { f: "mode", v: "quiz" } }; }
+      else if (all.length) { body += '<p class="small mute">Alles sicher. Stark! Teste dich im Quiz.</p>'; start = { act: "kset", label: "Im Quiz testen", data: { f: "mode", v: "quiz" } }; }
     }
-    ui.show(ui.setupPage({ title: "Karte", desc: "Länder, Hauptstädte, Flüsse und Gebirge auf der Karte finden.", top: hero, opts: opts, body: body, start: start }), null);
+    showPage(ui.setupPage({ title: learn ? "Karte lernen" : "Karte: Quiz", desc: learn ? "Länder, Hauptstädte, Flüsse und Gebirge Gruppe für Gruppe lernen." : "Zehn Orte auf der Karte finden.", top: hero, opts: opts, body: body, start: start }));
   }
   H.kset = function (d) { cfg()[d.f] = d.v; WF.store.save(); setup(); };
+  /* Alle Bildschirme der Karte: unter Lernen im Lern-Farbton (orange), unter Spielen im Spiel-Farbton */
+  function showPage(h) { ui.show(h, null, cfg().mode === "learn"); }
   H.kstart = function (d) { if (d && d.m) cfg().mode = d.m; ui.loading(); load().then(setup).catch(fail); };
   function fail(e) { console.error(e); ui.toast({ title: "Karte konnte nicht geladen werden" }); ui.go("home"); }
 
@@ -348,7 +350,7 @@
     var mapH = draw({ vb: vb, lim: G.lim, k: c.k, focus: focus, show: show, dots: c.k === "cap" ? p.map(function (it) { return { x: it.x, y: it.y, cls: "ok" }; }) : null,
       labels: p.map(function (it) { return labelFor(it, "ok", 0.95); }) });
     var list = p.map(function (it) { return '<li>' + flag(it.a) + "<b>" + esc(it.n) + "</b>" + (it.k === "cap" ? ' <span class="mute">' + esc(it.land) + "</span>" : "") + (sure(it) ? ' <span class="okc">✓</span>' : "") + "</li>"; }).join("");
-    ui.show('<div class="topbar"><button class="ghost" data-act="kstart">‹ Übersicht</button><span class="chip">' + esc(p.name) + "</span></div>" +
+    showPage('<div class="topbar"><button class="ghost" data-act="kstart">‹ Übersicht</button><span class="chip">' + esc(p.name) + "</span></div>" +
       '<p class="kq">Schau dir die Lage an. Danach übst du.</p>' + mapBox(mapH) + '<ul class="klist">' + list + "</ul>" +
       '<div class="nextbar">' + btn("kprac", "Jetzt üben", { primary: true, data: { p: d.p } }) + "</div>", null);
     gestures(null); rescale();
@@ -403,7 +405,7 @@
     var hintBox = !q.done && q.hint >= 2 ? '<p class="khinttxt">💡 ' + esc(hintText(it)) + "</p>" : !q.done && q.hint === 1 ? '<p class="khinttxt">💡 Es liegt im eingekreisten Bereich.</p>' : "";
     var foot = q.done ? (msg || "") + '<div class="nextbar">' + btn("knext", "Weiter", { primary: true }) + "</div>"
       : hintBox + '<div class="kfoot"><span class="small mute">' + howTo(it.k) + "</span>" + (q.hint < 2 ? '<button class="btn khbtn" data-act="khint">💡 Tipp' + (G.mode === "quiz" ? " (−5 XP)" : "") + "</button>" : "") + "</div>";
-    ui.show(head() + '<p class="kq">' + (it.rev && G.mode === "learn" ? '<span class="krev">Wiederholung</span>' : "") + promptOf(it) + "</p>" + mapBox(mapH) + foot, null);
+    showPage(head() + '<p class="kq">' + (it.rev && G.mode === "learn" ? '<span class="krev">Wiederholung</span>' : "") + promptOf(it) + "</p>" + mapBox(mapH) + foot, null);
     rescale();
     gestures(q.done ? null : function (t, pt, ppu) { var hit = t && t.closest ? t.closest("[data-c]") : null; answer(hit ? hit.getAttribute("data-c") : null, pt, ppu); });
   }
@@ -476,7 +478,7 @@
     var c = cfg(), st = S();
     if (G.mode === "quiz") {
       var k = "map_" + G.k, best = st.best[k] || 0; if (G.score > best) st.best[k] = G.score; WF.store.save();
-      ui.show(ui.endHero({ k: "Kartenquiz · " + kindName(G.k) + " · " + (RLAB[c.r] || c.r), big: G.score + " von " + G.total, sub: "beim ersten Versuch richtig", chips: ["+" + G.xp + " XP", "Rekord " + Math.max(best, G.score)].concat(G.score > best && best ? ["Neuer Rekord"] : []) }) +
+      showPage(ui.endHero({ k: "Kartenquiz · " + kindName(G.k) + " · " + (RLAB[c.r] || c.r), big: G.score + " von " + G.total, sub: "beim ersten Versuch richtig", chips: ["+" + G.xp + " XP", "Rekord " + Math.max(best, G.score)].concat(G.score > best && best ? ["Neuer Rekord"] : []) }) +
         '<div class="card"><div class="kdots">' + G.log.map(function (o) { return '<span class="' + (o.ok ? "ok" : "bad") + '">' + esc(o.n) + "</span>"; }).join("") + "</div></div>" +
         ui.endBar({ act: "kquiz", label: "Nochmal", sub: "10 neue Fragen" }, [{ act: "kstart", label: "Auswahl" }]), null);
       return;
@@ -487,10 +489,14 @@
     if (nextI >= 0 && packDone(p)) { main = { act: "kexp", label: packDone(P[nextI]) ? "Festigen" : "Weiter", sub: P[nextI].name, icon: "›", data: { p: nextI } }; if (s < p.length) more.push({ act: "kprac", label: "Nochmal", icon: "↻", data: { p: G.pack } }); }
     else if (s < p.length) main = { act: "kprac", label: "Gleich nochmal üben", sub: p.name, data: { p: G.pack } };
     else main = { act: "kstart", label: "Zur Übersicht", icon: "✓" }, more = [];
-    ui.show(ui.endHero({ k: kindName(G.k) + " · " + (RLAB[c.r] || c.r), big: esc(p.name), sub: packDone(p) ? "geschafft" : "noch nicht ganz", chips: [G.score + " von " + G.total + " beim ersten Versuch", s + " von " + p.length + " sicher", "+" + G.xp + " XP"] }) +
+    showPage(ui.endHero({ k: kindName(G.k) + " · " + (RLAB[c.r] || c.r), big: esc(p.name), sub: packDone(p) ? "geschafft" : "noch nicht ganz", chips: [G.score + " von " + G.total + " beim ersten Versuch", s + " von " + p.length + " sicher", "+" + G.xp + " XP"] }) +
       (s < p.length ? '<p class="small mute">Sicher ist ein Ort, wenn du ihn zweimal beim ersten Versuch richtig hattest. Am besten morgen noch einmal üben.</p>' : "") +
       ui.endBar(main, more), null);
   }
   H.kquit = function () { setup(); };
-  WF.registerEntry({ where: "home", order: 37, render: function () { return ui.row("kstart", ui.ICO.map, "Karte", "Länder, Hauptstädte, Flüsse und Gebirge", {}); } });
+  /* Spielen: nur das Quiz. Lernen: nur das Lernen in Gruppen (Kachel bei den Themen) */
+  WF.registerEntry({ where: "home", order: 37, render: function () { return ui.row("kstart", ui.ICO.map, "Karte", "Länder, Hauptstädte, Flüsse und Gebirge finden", { m: "quiz" }); } });
+  WF.registerEntry({ where: "learntiles", order: 10, render: function () {
+    return '<button class="ttile tcards" data-act="kstart" data-m="learn"><span class="ring tico" aria-hidden="true"><b>' + ui.ICO.map + '</b></span><span class="t">Karte<small>Länder, Städte, Flüsse</small></span></button>';
+  } });
 })();

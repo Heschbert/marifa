@@ -17,6 +17,7 @@
     document.body.classList.toggle("learn", learn === true);
     document.body.classList.toggle("course", learn === "course");
     document.body.classList.toggle("pub", learn === "pub");
+    document.body.classList.toggle("ldr", learn === "ldr");
     document.body.classList.toggle("prof", tab === "profile" && !learn);
     document.body.classList.toggle("play", !learn && tab !== "profile" && tab !== "courses");
     tabs.hidden = !tab;
@@ -254,7 +255,7 @@
     var ctx = { st: st };
     var today2 = WF.slot("today", ctx);
     if (today2) h += '<h2>Heute</h2><div class="card tlist">' + today2 + "</div>";
-    h += '<h2>Weitere Spiele</h2><div class="tiles mini">' + WF.slot("home", ctx, 11, 40) + "</div>";
+    h += '<h2>Weitere Spiele</h2><div class="card glist gamelist">' + WF.slot("home", ctx, 11, 40) + "</div>";
     var fr = WF.slot("home", ctx, 40);
     if (fr) h += '<h2>Mit Freunden</h2><div class="tiles mini">' + fr + "</div>";
     show(h, "home", false);
@@ -303,6 +304,7 @@
       h += '<button class="ttile" data-act="start" data-m="learn" data-c="' + esc(t.c) + '" data-s="">' + ring(p, ui.topicColor(t.c), E.fmtPct(p) + "%") + '<span class="t">' + esc(t.c) + "</span></button>";
     });
     h += '<button class="ttile tcards" data-act="cards" data-c="" data-s=""><span class="ring tico" aria-hidden="true"><b>' + ICO.cards + '</b></span><span class="t">Karteikarten<small>aus allen Themen</small></span></button>';
+    h += WF.slot("learntiles", { st: st });
     h += '</div><button class="link small" style="margin-top:10px" data-act="setup" data-m="learn">Bereiche einzeln auswählen ›</button>';
     show(h, "areas", true);
   }

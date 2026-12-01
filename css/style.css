@@ -1455,3 +1455,88 @@ h2::before { content: ""; width: 4px; height: 14px; border-radius: 4px; backgrou
 .oblogo { width: 96px; height: 96px; border-radius: 27px; background: #0b7cc1; font-size: 0; box-shadow: 0 8px 22px rgba(11, 124, 193, .35); }
 .oblogo span { position: absolute; left: 12px; bottom: 19px; font-size: 62px; font-weight: 800; line-height: 1; color: #fff; }
 .oblogo i { position: absolute; right: 13px; top: 8px; width: auto; height: auto; border-radius: 0; background: none; font: 800 40px/1 Inter, system-ui, sans-serif; color: #ffd43b; }
+
+/* ---------- 3.37: Wissensleiter im Quizshow-Stil: dunkelblaue Bühne, goldene Akzente, 15 Stufen, 3 Joker ---------- */
+body.ldr { --bg: #0b1740; --card: #162a66; --fg: #f4f6ff; --mute: #b3bfeb; --line: #2b4190; --soft: #1d3278; --accent: #f5c542; --accent-fg: #1b1500; --accent-soft: #2a3d85;
+  --ok: #5eead4; --ok-bg: #0e4a46; --bad: #ff8d8d; --bad-bg: #5a1f36; --shadow: none;
+  background: radial-gradient(120% 70% at 50% -8%, #2a47a8 0%, #12246a 45%, #0b1740 100%); color: var(--fg); }
+body.ldr .nextbar { background: linear-gradient(to bottom, transparent, #0b1740 40%); }
+body.ldr .chip { background: rgba(255,255,255,.12); color: var(--fg); border-radius: 99px; padding: 5px 12px; }
+body.ldr .ghost { color: var(--mute); }
+body.ldr .q { font-size: 21px; line-height: 1.3; font-weight: 700; margin: 6px 0 12px; }
+body.ldr .qmeta { color: var(--mute); }
+body.ldr #opts .ans { border-radius: 999px; padding: 13px 18px; background: linear-gradient(180deg, #1f3a8c, #162a66); border: 1.5px solid #3b57b8; box-shadow: none; min-height: 52px; }
+body.ldr #opts .ans::before { background: var(--accent); color: var(--accent-fg); border-radius: 50%; }
+body.ldr #opts .ans.ok { background: linear-gradient(180deg, #14706a, #0e4a46); border-color: var(--ok); }
+body.ldr #opts .ans.bad { background: linear-gradient(180deg, #8a2b4d, #5a1f36); border-color: var(--bad); }
+body.ldr #opts .ans.dim { opacity: .45; }
+body.ldr #opts .ans.gone { opacity: .2; }
+body.ldr .fb { background: rgba(255,255,255,.08); border: 1px solid var(--line); color: var(--fg); }
+body.ldr .fb.ok { border-color: var(--ok); } body.ldr .fb.bad { border-color: var(--bad); }
+body.ldr .btn { background: var(--soft); border-color: var(--line); color: var(--fg); }
+body.ldr .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+body.ldr .ladbox { background: transparent; border: 0; box-shadow: none; padding: 2px 0 4px; }
+body.ldr .ladbox summary { color: var(--mute); }
+body.ldr .ladder li.done { color: var(--accent); }
+body.ldr .ladder li.safe { color: #8fd3ff; }
+body.ldr .ladder li.cur { background: var(--accent); color: var(--accent-fg); }
+.lhead { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; margin: 8px 0 10px; }
+.lstn { font-size: 32px; font-weight: 900; letter-spacing: -.02em; line-height: 1.05; }
+.lstn small { font-size: 15px; font-weight: 700; color: var(--mute); margin-left: 5px; }
+.lfor { display: block; color: var(--mute); font-size: 14px; margin-top: 2px; }
+.lfor b { color: var(--accent); font-size: 19px; }
+.lmeta { display: grid; gap: 2px; text-align: right; font-size: 12.5px; color: var(--mute); }
+.lmeta b { color: #fff; font-size: 14px; }
+.lsegs { display: grid; grid-template-columns: repeat(15, 1fr); gap: 3px; align-items: end; height: 18px; }
+.lsegs i { display: block; height: 8px; border-radius: 3px; background: rgba(255,255,255,.17); transition: background .3s, transform .3s; }
+.lsegs i.safe { height: 14px; box-shadow: inset 0 0 0 1.5px #5cc8f5; background: transparent; }
+.lsegs i.done { background: var(--accent); box-shadow: none; }
+.lsegs i.cur { background: #fff; animation: lpulse 1.4s ease-in-out infinite; }
+.lsegs i.safe.cur { background: #fff; box-shadow: none; }
+.lsegs i.won { background: var(--accent); animation: lpop .55s ease-out; box-shadow: none; }
+.lgoal { margin: 8px 0 2px; color: var(--mute); }
+.ljoks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0 12px; }
+.ljok { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 58px; padding: 7px 4px; border-radius: 16px; border: 1.5px solid #3b57b8; background: rgba(255,255,255,.07); color: var(--fg); font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+.ljok svg { color: var(--accent); }
+.ljok:active:not(:disabled) { transform: scale(.96); }
+.ljok.used { opacity: .4; }
+.ljok.used::after { content: ""; position: absolute; inset: 8px 14px; background: linear-gradient(to top right, transparent calc(50% - 1.2px), #ff8d8d, transparent calc(50% + 1.2px)); pointer-events: none; }
+.ljok:disabled:not(.used) { opacity: .55; }
+.lhint { margin: -4px 0 10px; text-align: center; }
+.lpanel { background: rgba(255,255,255,.08); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin: 0 0 12px; font-size: 14px; }
+.lpanel b { color: var(--accent); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+.lpanel p { margin: 4px 0 0; line-height: 1.4; }
+.lbar { display: grid; grid-template-columns: 18px 1fr 44px; gap: 8px; align-items: center; margin-top: 6px; font-weight: 700; }
+.lbar em { display: block; height: 10px; border-radius: 6px; background: rgba(255,255,255,.12); overflow: hidden; }
+.lbar i { display: block; height: 100%; border-radius: 6px; background: var(--accent); transition: width .5s ease-out; }
+.lbar span:last-child { text-align: right; color: var(--mute); font-weight: 600; }
+@keyframes lpulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+@keyframes lpop { 0% { transform: scaleY(1); } 40% { transform: scaleY(2.2) scaleX(1.4); } 100% { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .lsegs i.cur, .lsegs i.won { animation: none; } .lbar i { transition: none; } }
+body.ldr .lend-medal { background: radial-gradient(circle at 30% 25%, #ffe28a, #f5c542 70%); color: #1b1500; }
+body.ldr .lend-medal.zero { background: radial-gradient(circle at 30% 25%, #8392c8, #2b4190 70%); color: #fff; }
+body.ldr .lend-ladder i { background: rgba(255,255,255,.17); } body.ldr .lend-ladder i.on { background: var(--accent); }
+body.ldr .endhero, body.ldr .endbar { background: var(--card); }
+body.ldr .endmain { background: var(--accent); color: var(--accent-fg); } body.ldr .endsec { background: var(--soft); color: var(--fg); }
+
+/* 3.37: Weitere Spiele als ruhige Liste in einer Karte (Mit Freunden bleibt bei den Kacheln) */
+.gamelist { padding: 0; overflow: hidden; }
+.gamelist .item { margin: 0; border: 0; border-radius: 0; box-shadow: none; background: none; padding: 9px 14px; gap: 12px; }
+.gamelist .item + .item { border-top: 1px solid var(--line); }
+.gamelist .item .ico { width: 36px; height: 36px; border-radius: 11px; font-size: 15px; color: #fff; }
+.gamelist .item:nth-child(6n+1) .ico { background: #0b7cc1; }
+.gamelist .item:nth-child(6n+2) .ico { background: #e8590c; }
+.gamelist .item:nth-child(6n+3) .ico { background: #7a4bf0; }
+.gamelist .item:nth-child(6n+4) .ico { background: #d6336c; }
+.gamelist .item:nth-child(6n+5) .ico { background: #0c8599; }
+.gamelist .item:nth-child(6n+6) .ico { background: #2b8a3e; }
+.gamelist .item .grow { min-width: 0; }
+.gamelist .item .t { font-size: 15.5px; }
+.gamelist .item .small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+.gamelist .item:active:not(:disabled) { background: var(--soft); transform: none; }
+.gamelist .item svg { display: block; }
+
+/* 3.37: Fortschrittskarte unter Lernen in Orange */
+body.learn .khero { background: linear-gradient(135deg, #f59f00 0%, #e8590c 100%); box-shadow: 0 10px 24px rgba(232, 89, 12, .28); }
+body.learn .khero .ring::before { background: #ec7a08; }
+body.learn .khgo { color: #b34700; }

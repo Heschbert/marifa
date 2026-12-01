@@ -43,8 +43,7 @@
   function setup() {
     ui.setView(setup);
     var c = cfg(), learn = c.mode === "learn", regs = regionNames().concat(["Welt"]);
-    var opts = ui.optSeg("Modus", "fgset", c.mode, [["learn", "Lernen"], ["quiz", "Quiz"]], { data: { f: "mode" }, note: learn ? "In kleinen Gruppen: erst ansehen, dann üben, bis alles sitzt." : "10 zufällige Flaggen. Ähnliche Flaggen kommen gezielt als Falschantworten." }) +
-      ui.optSeg("Frage", "fgset", c.k, KINDS, { data: { f: "k" } }) +
+    var opts = ui.optSeg("Frage", "fgset", c.k, KINDS, { data: { f: "k" }, note: learn ? "In kleinen Gruppen: erst ansehen, dann üben, bis alles sitzt." : "10 zufällige Flaggen. Ähnliche Flaggen kommen gezielt als Falschantworten." }) +
       ui.optSeg("Gebiet", "fgset", c.r, regs.map(function (r) { return [r, RLAB[r] || r]; }), { data: { f: "r" }, cols: 3 });
     var body = "", start, hero = "";
     if (!learn) {
@@ -52,7 +51,7 @@
       start = { act: "fgquiz", label: "Quiz starten", sub: "10 Fragen · " + kindName(c.k) + " · " + (RLAB[c.r] || c.r) + (best ? " · Rekord " + best : "") };
     } else {
       var P = packs(c.r), all = [].concat.apply([], P), ok = all.filter(sure).length, lr = all.filter(learned).length, pd = P.filter(packDone).length, next = nextPack(P, -1);
-      var pct = all.length ? Math.round(lr / all.length * 100) : 0, go = next >= 0 ? (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name : "Alles sicher. Zum Quiz";
+      var pct = all.length ? Math.round(lr / all.length * 100) : 0, go = next >= 0 ? (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name : "Alles sicher. Im Quiz testen";
       hero = '<button class="khero" data-act="' + (next >= 0 ? "fgexp" : "fgset") + '"' + (next >= 0 ? ' data-p="' + next + '"' : ' data-f="mode" data-v="quiz"') + ">" +
         '<div class="khtop"><div><div class="khk">Dein Fortschritt · Flaggen · ' + esc(RLAB[c.r] || c.r) + '</div><div class="khbig">' + pct + ' %</div><div class="khsub">' + lr + " von " + all.length + " gelernt · " + ok + " sicher · " + pd + " von " + P.length + " Gruppen</div></div>" +
         ui.ring(pct, "#ffffff", pd + "/" + P.length) + "</div>" + '<div class="khbar"><i style="width:' + pct + '%"></i></div><div class="khgo">' + esc(go) + " ›</div></button>";
@@ -65,18 +64,20 @@
       });
       body += "</div>";
       if (next >= 0) start = { act: "fgexp", label: (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name, sub: P[next].length + " Flaggen · " + (RLAB[c.r] || c.r), data: { p: next } };
-      else if (all.length) start = { act: "fgset", label: "Zum Quiz", data: { f: "mode", v: "quiz" } };
+      else if (all.length) start = { act: "fgset", label: "Im Quiz testen", data: { f: "mode", v: "quiz" } };
     }
-    ui.show(ui.setupPage({ title: "Flaggen", desc: "Flaggen der Welt erkennen und unterscheiden.", top: hero, opts: opts, body: body, start: start }), null);
+    showPage(ui.setupPage({ title: learn ? "Flaggen lernen" : "Flaggen: Quiz", desc: learn ? "Flaggen der Welt Gruppe für Gruppe lernen." : "Zehn Flaggen erkennen.", top: hero, opts: opts, body: body, start: start }));
   }
-  H.fgstart = function () { setup(); };
+  H.fgstart = function (d) { if (d && d.m) cfg().mode = d.m; setup(); };
+  /* Alle Bildschirme der Flaggen: unter Lernen im Lern-Farbton, unter Spielen im Spiel-Farbton */
+  function showPage(h) { ui.show(h, null, cfg().mode === "learn"); }
   H.fgset = function (d) { cfg()[d.f] = d.v; WF.store.save(); setup(); };
 
   /* ---------- Ansehen ---------- */
   H.fgexp = function (d) {
     var c = cfg(), p = packs(c.r)[+d.p]; if (!p) return;
     var grid = p.map(function (it) { return '<div class="fgcard">' + img(it.a) + "<b>" + esc(it.n) + "</b>" + (sure(it) ? '<span class="okc">✓</span>' : "") + "</div>"; }).join("");
-    ui.show('<div class="topbar"><button class="ghost" data-act="fgstart">‹ Übersicht</button><span class="chip">' + esc(p.name) + "</span></div>" +
+    showPage('<div class="topbar"><button class="ghost" data-act="fgstart">‹ Übersicht</button><span class="chip">' + esc(p.name) + "</span></div>" +
       '<p class="kq">Präge dir die Flaggen ein. Danach übst du.</p><div class="fggrid">' + grid + "</div>" +
       '<div class="nextbar">' + btn("fgprac", "Jetzt üben", { primary: true, data: { p: d.p } }) + "</div>", null);
   };
@@ -133,7 +134,7 @@
       }).join("") + "</div>";
     }
     if (q.done) h += (msg || "") + '<div class="nextbar">' + btn("fgnext", "Weiter", { primary: true }) + "</div>";
-    ui.show(h, null);
+    showPage(h);
   }
   H.fgpick = function (d) {
     var q = G && G.q; if (!q || q.done) return;
@@ -162,7 +163,7 @@
     var c = cfg(), st = S();
     if (G.mode === "quiz") {
       var k = "flag_" + G.k, best = st.best[k] || 0; if (G.score > best) st.best[k] = G.score; WF.store.save();
-      ui.show(ui.endHero({ k: "Flaggen-Quiz · " + kindName(G.k) + " · " + (RLAB[c.r] || c.r), big: G.score + " von " + G.total, sub: "richtig", chips: ["+" + G.xp + " XP", "Rekord " + Math.max(best, G.score)].concat(G.score > best && best ? ["Neuer Rekord"] : []) }) +
+      showPage(ui.endHero({ k: "Flaggen-Quiz · " + kindName(G.k) + " · " + (RLAB[c.r] || c.r), big: G.score + " von " + G.total, sub: "richtig", chips: ["+" + G.xp + " XP", "Rekord " + Math.max(best, G.score)].concat(G.score > best && best ? ["Neuer Rekord"] : []) }) +
         '<div class="card"><div class="kdots">' + G.log.map(function (o) { return '<span class="' + (o.ok ? "ok" : "bad") + '">' + esc(o.n) + "</span>"; }).join("") + "</div></div>" +
         ui.endBar({ act: "fgquiz", label: "Nochmal", sub: "10 neue Flaggen" }, [{ act: "fgstart", label: "Auswahl" }]), null);
       return;
@@ -173,9 +174,12 @@
     if (nextI >= 0 && packDone(p)) { main = { act: "fgexp", label: packDone(P[nextI]) ? "Festigen" : "Weiter", sub: P[nextI].name, icon: "›", data: { p: nextI } }; if (s < p.length) more.push({ act: "fgprac", label: "Nochmal", icon: "↻", data: { p: G.pack } }); }
     else if (s < p.length) main = { act: "fgprac", label: "Gleich nochmal üben", sub: p.name, data: { p: G.pack } };
     else { main = { act: "fgstart", label: "Zur Übersicht", icon: "✓" }; more = []; }
-    ui.show(ui.endHero({ k: "Flaggen · " + (RLAB[c.r] || c.r), big: esc(p.name), sub: packDone(p) ? "geschafft" : "noch nicht ganz", chips: [G.score + " von " + G.total + " beim ersten Versuch", s + " von " + p.length + " sicher", "+" + G.xp + " XP"] }) +
+    showPage(ui.endHero({ k: "Flaggen · " + (RLAB[c.r] || c.r), big: esc(p.name), sub: packDone(p) ? "geschafft" : "noch nicht ganz", chips: [G.score + " von " + G.total + " beim ersten Versuch", s + " von " + p.length + " sicher", "+" + G.xp + " XP"] }) +
       (s < p.length ? '<p class="small mute">Sicher ist eine Flagge, wenn du sie zweimal beim ersten Versuch richtig hattest. Am besten morgen noch einmal üben.</p>' : "") +
       ui.endBar(main, more), null);
   }
-  WF.registerEntry({ where: "home", order: 38, render: function () { return ui.row("fgstart", ui.ICO.flag, "Flaggen", "Erkennen und unterscheiden, je Erdteil", {}); } });
+  WF.registerEntry({ where: "home", order: 38, render: function () { return ui.row("fgstart", ui.ICO.flag, "Flaggen", "Flaggen erkennen, je Erdteil", { m: "quiz" }); } });
+  WF.registerEntry({ where: "learntiles", order: 20, render: function () {
+    return '<button class="ttile tcards" data-act="fgstart" data-m="learn"><span class="ring tico" aria-hidden="true"><b>' + ui.ICO.flag + '</b></span><span class="t">Flaggen<small>je Erdteil in Gruppen</small></span></button>';
+  } });
 })();
