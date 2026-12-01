@@ -1450,3 +1450,8 @@ h2::before { content: ""; width: 4px; height: 14px; border-radius: 4px; backgrou
 .cday.part { border-width: 2px; }
 .calkey { margin-top: 8px; font-size: 11.5px; }
 .calkey .cday { width: 10px; height: 10px; }
+
+/* 3.34: Willkommens-Logo wie das App-Symbol (m mit gelbem ? auf Himmelblau) */
+.oblogo { width: 96px; height: 96px; border-radius: 27px; background: #0b7cc1; font-size: 0; box-shadow: 0 8px 22px rgba(11, 124, 193, .35); }
+.oblogo span { position: absolute; left: 12px; bottom: 19px; font-size: 62px; font-weight: 800; line-height: 1; color: #fff; }
+.oblogo i { position: absolute; right: 13px; top: 8px; width: auto; height: auto; border-radius: 0; background: none; font: 800 40px/1 Inter, system-ui, sans-serif; color: #ffd43b; }

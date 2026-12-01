@@ -8,7 +8,7 @@
   var pick = [];
   function dots(n) { return '<div class="obdots">' + [0, 1, 2].map(function (i) { return "<i" + (i === n ? ' class="on"' : "") + "></i>"; }).join("") + "</div>"; }
   function step1() {
-    ui.show('<div class="onb">' + dots(0) + '<div class="oblogo" aria-hidden="true">m<i></i></div><h1>Willkommen bei Marifa</h1>' +
+    ui.show('<div class="onb">' + dots(0) + '<div class="oblogo" aria-hidden="true"><span>m</span><i>?</i></div><h1>Willkommen bei Marifa</h1>' +
       '<p class="mute">Spielerisch das wichtigste Wissen lernen, ein paar Minuten am Tag.</p><ul class="obl">' +
       "<li><b>Spielen</b><span>Quiz, Blitz, Duelle und jeden Tag ein Rätsel</span></li>" +
       "<li><b>Lernen</b><span>Falsches kommt wieder, bis es sitzt; Kernwissen zuerst</span></li>" +
