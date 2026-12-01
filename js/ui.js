@@ -8,11 +8,14 @@
 
   function stopTick() { if (tick) { clearInterval(tick); tick = null; } }
   var view = null;
+  var keepScroll = false, keepTop = 0;
+  var KEEP = { diff: 1, pref: 1, kset: 1, fgset: 1, suopt: 1, sutog: 1, suall: 1, sutop: 1, susub: 1, suexp: 1, dnum: 1, drounds: 1, dmode: 1, dest: 1, djoker: 1, cfac: 1, cset: 1, calnav: 1, topicpick: 1, repdel: 1 };
   function show(html, tab, learn) {
     stopTick();
     if (ui.glow && !(E.s && !E.s.over && html.indexOf('id="opts"') >= 0)) ui.glow(0);
     /* Aufgeklappte Bereiche merken, bevor neu gezeichnet wird. */
     [].forEach.call(app.querySelectorAll("details[data-keep]"), function (d) { openState[d.dataset.keep] = d.open; });
+    keepTop = keepScroll ? (document.getElementById("scroller") || {}).scrollTop || 0 : 0;
     app.innerHTML = html;
     document.body.classList.toggle("learn", learn === true);
     document.body.classList.toggle("course", learn === "course");
@@ -24,7 +27,7 @@
     document.body.classList.toggle("hastabs", !!tab);
     [].forEach.call(tabs.children, function (b) { b.classList.toggle("on", b.dataset.t === tab); });
     [].forEach.call(tabs.children, function (b) { if (b.dataset.t === tab) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
-    var sc = document.getElementById("scroller"); if (sc) sc.scrollTop = 0; else window.scrollTo(0, 0);
+    var sc = document.getElementById("scroller"); if (sc) sc.scrollTop = keepScroll ? keepTop : 0; else window.scrollTo(0, 0);
     /* Bildschirmleser: Fokus auf die Überschrift bzw. Frage des neuen Bildschirms setzen. */
     var head = app.querySelector("h1, .q");
     if (head) { head.setAttribute("tabindex", "-1"); try { head.focus({ preventScroll: true }); } catch (e) {} }
@@ -204,7 +207,9 @@
     var t = e.target.closest("[data-act]");
     if (!t || t.disabled) return;
     var f = H[t.dataset.act];
-    if (f) f(t.dataset, t);
+    /* Auswahlknöpfe, die nur dieselbe Seite neu zeichnen: Die Seite bleibt an ihrer Stelle, statt nach oben zu springen */
+    keepScroll = !!KEEP[t.dataset.act];
+    try { if (f) f(t.dataset, t); } finally { keepScroll = false; }
   });
 
   function start(id, c, s) {
