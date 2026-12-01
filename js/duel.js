@@ -37,7 +37,7 @@
   H.dmode = function (d) { readNames(); cfg().mode = d.v; WF.store.save(); setup(); };
   H.dest = function (d) { readNames(); cfg().est = d.v === "1"; WF.store.save(); setup(); };
   H.djoker = function (d) { readNames(); cfg().joker = d.v === "1"; WF.store.save(); setup(); };
-  WF.registerEntry({ where: "home", order: 40, render: function () { return ui.row("duel", "2", "Duell", "2 bis 4 Spieler an einem Handy · mit Einsatz, Joker und Schätzfragen", {}); } });
+  WF.registerEntry({ where: "home", order: 40, render: function () { return ui.row("duel", "2", "Duell", "2 bis 4 Spieler an einem Handy", {}); } });
 
   /* ---------- Spiel ---------- */
   H.dstart = function () {

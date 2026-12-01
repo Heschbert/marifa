@@ -254,9 +254,9 @@
     var ctx = { st: st };
     var today2 = WF.slot("today", ctx);
     if (today2) h += '<h2>Heute</h2><div class="card tlist">' + today2 + "</div>";
-    h += '<h2>Weitere Spiele</h2><div class="tiles mini">' + WF.slot("home", ctx, 11, 40) + "</div>";
+    h += '<h2>Weitere Spiele</h2><div class="card glist gamelist">' + WF.slot("home", ctx, 11, 40) + "</div>";
     var fr = WF.slot("home", ctx, 40);
-    if (fr) h += '<h2>Mit Freunden</h2><div class="tiles mini">' + fr + "</div>";
+    if (fr) h += '<h2>Mit Freunden</h2><div class="card glist gamelist">' + fr + "</div>";
     show(h, "home", false);
   }
   /* Das Symbol im Kopfband ist selbst ein Startknopf (viele tippen intuitiv darauf) */

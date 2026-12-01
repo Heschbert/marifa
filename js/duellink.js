@@ -127,5 +127,5 @@
   WF.on("ready", openLink);
   window.addEventListener("hashchange", function () { if (D.ready) openLink(); });
 
-  WF.registerEntry({ where: "home", order: 45, render: function () { return ui.row("dl", "↗", "Duell per Link", "Freunde herausfordern, jeder spielt, wann er will", {}); } });
+  WF.registerEntry({ where: "home", order: 45, render: function () { return ui.row("dl", "↗", "Duell per Link", "Freunde herausfordern, ganz ohne Server", {}); } });
 })();

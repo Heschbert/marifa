@@ -85,6 +85,6 @@
     if (rec && p > 0) WF.emit("celebrate", { icon: "⇧", kind: "record", title: "Neuer Rekord", sub: "Wissensleiter · " + p + " Punkte" });
   };
   WF.registerEntry({ where: "home", order: 25, render: function (c) {
-    return ui.row("ladder", "⇧", "Wissensleiter", "15 Stufen, immer schwerer · aufhören oder alles riskieren" + (c.st.best.ladder ? " · Rekord " + c.st.best.ladder : ""), {});
+    return ui.row("ladder", "⇧", "Wissensleiter", "15 Stufen, immer schwerer" + (c.st.best.ladder ? " · Rekord " + c.st.best.ladder : ""), {});
   } });
 })();
