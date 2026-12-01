@@ -32,7 +32,7 @@ Dann http://localhost:8000 öffnen.
 - Regeln für gute Fragen: [LEITFADEN-FRAGEN.md](LEITFADEN-FRAGEN.md)
 - Kurse schreiben: [LEITFADEN-KURSE.md](LEITFADEN-KURSE.md)
 - Fehler in Fragen melden: in der App „Frage melden“ oder direkt als [Issue](https://github.com/Heschbert/marifa/issues).
-- Vor dem Veröffentlichen prüfen: `node tools/check.mjs` (Fragen) und `node tools/check-courses.mjs` (Kurse), Version erhöhen mit `node tools/version.mjs`.
+- Vor dem Veröffentlichen prüfen: `node tools/check.mjs` (Fragen) und `node tools/check-courses.mjs` (Kurse) und `node tools/check-handlers.mjs` (keine doppelten Knopf-Handler), Version erhöhen mit `node tools/version.mjs`.
 
 ## Fremde Bestandteile
 - Schrift [Inter](https://rsms.me/inter/), SIL Open Font License 1.1 – `fonts/OFL-Inter.txt`

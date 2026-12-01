@@ -181,7 +181,7 @@
     ui.show(h, "courses", "course");
   }
   /* ---------- Lektion in Schritten ---------- */
-  H.lnext = function (d, t) {
+  H.lstep = function (d, t) {
     var box = d.q && document.getElementById("kc-" + d.q);
     if (box && !box.classList.contains("done")) { box.classList.add("nudge"); setTimeout(function () { box.classList.remove("nudge"); }, 600); return ui.toast({ title: "Erst den Kurz-Check beantworten" }); }
     var art = t.closest("article"), k = +d.k + 1, sec = art.querySelector('.lstep[data-k="' + k + '"]'); if (!sec) return;
@@ -272,7 +272,7 @@
       });
       var q = k < steps.length - 1 ? pickCheck(idx, l.body, checks) : null;
       if (q) h += inlineCheck(cid, q);
-      if (!all && k < steps.length - 1) h += '<div class="lnext"><button class="btn primary" data-act="lnext" data-k="' + k + '"' + (q ? ' data-q="' + esc(q.id) + '"' : "") + ">Weiter ›</button></div>";
+      if (!all && k < steps.length - 1) h += '<div class="lnext"><button class="btn primary" data-act="lstep" data-k="' + k + '"' + (q ? ' data-q="' + esc(q.id) + '"' : "") + ">Weiter ›</button></div>";
       h += "</section>";
     });
     h += "</article>";
@@ -544,7 +544,7 @@
   };
   function kShow() {
     var k = K.list[K.i];
-    var h = '<div class="topbar"><button class="ghost" data-act="kquit">✕ Beenden</button><span class="chip">' + (K.i + 1) + " / " + K.list.length + "</span></div>" + ui.bar(K.i / K.list.length * 100, "Fortschritt");
+    var h = '<div class="topbar"><button class="ghost" data-act="ckquit">✕ Beenden</button><span class="chip">' + (K.i + 1) + " / " + K.list.length + "</span></div>" + ui.bar(K.i / K.list.length * 100, "Fortschritt");
     h += '<div class="qmeta">Karteikarten · ' + esc(K.cfg.title) + "</div>";
     h += '<button class="flash" data-act="kflip" aria-live="polite"><span class="small mute">Begriff</span><b>' + esc(k.f) + '</b><span class="small mute">Antippen zum Umdrehen</span></button>';
     ui.show(h, null, "course");
@@ -561,7 +561,7 @@
     WF.store.save();
     K.i++; if (K.i >= K.list.length) return kEnd(); kShow();
   };
-  H.kquit = function () { kEnd(); };
+  H.ckquit = function () { kEnd(); };
   function kEnd() {
     var k = K.cfg, total = K.list.length - Object.keys(K.again).length;
     Q = { cfg: k };
