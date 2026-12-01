@@ -1455,21 +1455,3 @@ h2::before { content: ""; width: 4px; height: 14px; border-radius: 4px; backgrou
 .oblogo { width: 96px; height: 96px; border-radius: 27px; background: #0b7cc1; font-size: 0; box-shadow: 0 8px 22px rgba(11, 124, 193, .35); }
 .oblogo span { position: absolute; left: 12px; bottom: 19px; font-size: 62px; font-weight: 800; line-height: 1; color: #fff; }
 .oblogo i { position: absolute; right: 13px; top: 8px; width: auto; height: auto; border-radius: 0; background: none; font: 800 40px/1 Inter, system-ui, sans-serif; color: #ffd43b; }
-
-/* 3.34: Weitere Spiele und Mit Freunden als ruhige Liste in einer Karte (keine Kacheln) */
-.gamelist { padding: 0; overflow: hidden; }
-.gamelist .item { margin: 0; border: 0; border-radius: 0; box-shadow: none; background: none; padding: 9px 14px; gap: 12px; }
-.gamelist .item + .item { border-top: 1px solid var(--line); }
-.gamelist .item .ico { width: 36px; height: 36px; border-radius: 11px; font-size: 15px; color: #fff; }
-.gamelist .item:nth-child(6n+1) .ico { background: #0b7cc1; }
-.gamelist .item:nth-child(6n+2) .ico { background: #e8590c; }
-.gamelist .item:nth-child(6n+3) .ico { background: #7a4bf0; }
-.gamelist .item:nth-child(6n+4) .ico { background: #d6336c; }
-.gamelist .item:nth-child(6n+5) .ico { background: #0c8599; }
-.gamelist .item:nth-child(6n+6) .ico { background: #2b8a3e; }
-.gamelist .item .grow { min-width: 0; }
-.gamelist .item .t { font-size: 15.5px; }
-.gamelist .item .small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; -webkit-line-clamp: unset; }
-.gamelist .item .chev { display: block; }
-.gamelist .item:active:not(:disabled) { background: var(--soft); transform: none; }
-.gamelist .item svg { display: block; }
