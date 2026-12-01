@@ -27,7 +27,7 @@
   function tile(act, ico, t, sub) { return '<button class="pubtile" data-act="' + act + '"><span class="pubico">' + ico + '</span><b>' + esc(t) + '</b><span>' + esc(sub) + "</span></button>"; }
   H.pub = function () { load(hub); };
   WF.registerEntry({ where: PLACE, order: ORDER, render: function () {
-    return '<h2>Für den Abend</h2><button class="pubentry" data-act="pub"><span>☘</span><div><b>Kneipe</b><small>Pub-Quiz, Mäxchen, Busfahrer, König, Ich hab noch nie</small></div><i>›</i></button>';
+    return '<h2>Easter Egg</h2><button class="pubentry" data-act="pub"><span>☘</span><div><b>Kneipe</b><small>Pub-Quiz, Mäxchen, Busfahrer, König, Ich hab noch nie</small></div><i>›</i></button>';
   } });
 
   /* ---------- Pub-Quiz ---------- */

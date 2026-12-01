@@ -1419,4 +1419,34 @@ h2::before { content: ""; width: 4px; height: 14px; border-radius: 4px; backgrou
 .cfilter button span { font-weight: 600; color: var(--mute); margin-left: 2px; }
 .cfilter button.on { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
 .cfilter button.on span { color: inherit; opacity: .8; }
-.cfilter { flex-wrap: wrap; overflow: visible; padding: 2px 0 6px; margin: 0; }
+
+/* 3.33: Tippen auf den oberen Rand scrollt nach oben */
+#totop { position: fixed; top: 0; left: 0; right: 0; height: max(22px, calc(env(safe-area-inset-top) + 6px)); z-index: 15; background: transparent; }
+
+/* ---------- 3.33: Kurse als Fachbereiche zum Aufklappen, Lernkalender klein im Profil ---------- */
+.facs { display: grid; gap: 10px; margin-top: 14px; }
+.facbox { background: var(--card); border: 1px solid color-mix(in srgb, var(--line) 80%, transparent); border-radius: 16px; box-shadow: 0 1px 2px rgba(16,24,40,.04), 0 4px 14px rgba(16,24,40,.05); overflow: hidden; }
+.fachd { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 14px; background: none; border: 0; text-align: left; font: inherit; color: var(--fg); cursor: pointer; }
+.fachd .grow { display: flex; flex-direction: column; min-width: 0; }
+.fachd b { font-size: 16px; }
+.fachd .facic { width: 34px; height: 34px; border-radius: 11px; font-size: 17px; flex: none; }
+.facbox.open .hubchev { transform: rotate(180deg); }
+.facin { border-top: 1px solid var(--line); }
+.facin .grow-row:first-child { border-top: 0; }
+/* Lernkalender: Punktezeile im Übersichtsfenster, Monat zum Aufklappen */
+.cstrip { display: grid; grid-template-columns: repeat(14, 1fr); gap: 3px; margin: 10px 0 2px; }
+.sd { display: grid; place-items: center; aspect-ratio: 1; border-radius: 50%; background: var(--soft); box-sizing: border-box; font-size: 9px; font-weight: 700; color: var(--mute); }
+.sd i { font-style: normal; }
+.sd.part { background: transparent; border: 2px solid var(--accent); color: var(--fg); }
+.sd.full { background: var(--accent); color: var(--accent-fg); }
+.sd.now { outline: 1.5px solid var(--fg); outline-offset: 1px; }
+.cstripl { margin: 2px 0 0; font-size: 11.5px; }
+.calm { padding: 0; }
+.calnav { width: 30px; height: 30px; font-size: 16px; }
+.calsum { text-align: center; margin: 6px 0 8px; font-size: 12px; }
+.calsum b { color: var(--fg); }
+.calmonth { gap: 4px; }
+.cday { width: 28px; height: 28px; font-size: 11.5px; }
+.cday.part { border-width: 2px; }
+.calkey { margin-top: 8px; font-size: 11.5px; }
+.calkey .cday { width: 10px; height: 10px; }

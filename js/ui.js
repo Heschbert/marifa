@@ -114,8 +114,10 @@
     var h = '<section class="hub">';
     h += '<div class="hubtop">' + (o.lead || "") + '<div class="grow">' + (o.k ? '<div class="hubk">' + esc(o.k) + "</div>" : "") + (o.t ? '<div class="hubt">' + o.t + "</div>" : "") + (o.sub ? '<div class="hubs">' + o.sub + "</div>" : "") + "</div></div>";
     if (o.stats && o.stats.length) h += '<div class="hubchips">' + o.stats.map(function (x) { return (x[2] ? '<button data-act="' + x[2] + '"' + (x[3] !== undefined ? ' data-c="' + esc(x[3]) + '"' : "") + ">" : "<span>") + "<b>" + x[0] + "</b> " + esc(x[1]) + (x[2] ? "</button>" : "</span>"); }).join("") + "</div>";
+    if (o.extra) h += o.extra;
     if (o.main) h += btn(o.main.act, o.main.label, { primary: true, data: o.main.data, sub: o.main.sub }).replace('class="btn primary"', 'class="btn primary hubgo"');
-    if (o.more) h += '<details class="hubmore" data-keep="' + o.more.key + '"' + ui.keepOpen(o.more.key) + '><summary><span>' + esc(o.more.label) + '</span><span class="hubchev" aria-hidden="true">⌄</span></summary><div class="hubin">' + o.more.html + "</div></details>";
+    /* more: ein Bereich oder eine Liste mehrerer aufklappbarer Bereiche { key, label, html } */
+    [].concat(o.more || []).forEach(function (m) { h += '<details class="hubmore" data-keep="' + m.key + '"' + ui.keepOpen(m.key) + '><summary><span>' + m.label + '</span><span class="hubchev" aria-hidden="true">⌄</span></summary><div class="hubin">' + m.html + "</div></details>"; });
     return h + "</section>";
   };
   /* Einheitliches Spielende: großer Ergebnis-Kopf und unten fest eine Aktionsleiste
@@ -190,6 +192,13 @@
   H.back = function () { ui.back(); };
   ui.markRet = function () { if (view) ret = view; };
   tabs.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) ui.go(b.dataset.t); });
+  /* Tippen auf den oberen Rand (schmaler Streifen ganz oben) oder auf freie Fläche im Kopfband scrollt nach oben */
+  function toTop() { var sc = document.getElementById("scroller"); if (!sc) return; try { sc.scrollTo({ top: 0, behavior: ui.reduced() ? "auto" : "smooth" }); } catch (e) { sc.scrollTop = 0; } }
+  var tt = document.getElementById("totop"); if (tt) tt.addEventListener("click", toTop);
+  app.addEventListener("click", function (e) {
+    if (e.target.closest("[data-act], a, button, input, textarea, select, summary")) return;
+    if (e.target.closest(".sechead, .topbar")) toTop();
+  });
   app.addEventListener("click", function (e) {
     var t = e.target.closest("[data-act]");
     if (!t || t.disabled) return;
@@ -479,19 +488,21 @@
     var st = S(), L = E.levelOf(st.xp), a = E.lvlStart(L), b = E.lvlStart(L + 1), t = st.tot, diff = st.settings.difficulty;
     /* Profil als „Ausweis“: bewusst anders als die Spiel-Rubriken (ruhig, mittig, gruppierte Listen). */
     var lp = L >= E.MAXLVL ? 100 : U.pct(st.xp - a, b - a), nm = (st.settings.myName || "").trim();
+    var nb = Object.keys(st.badges).length, badgeHtml = '<div class="badges">';
+    WF.badges.forEach(function (b) { badgeHtml += '<div class="badge' + (st.badges[b.id] ? "" : " off") + '"><b>' + esc(b.n) + "</b><span>" + esc(b.d) + "</span></div>"; });
+    badgeHtml += "</div>";
     var h = ui.sechead("prof", "Profil", "Dein Stand und deine Erfolge. Alles bleibt auf diesem Gerät.");
     h += ui.hub({ lead: '<button class="idav" data-act="levels" aria-label="Levelübersicht öffnen">' + ring(lp, "var(--prof)", String(L)) + "</button>",
       k: "Level " + L + " · " + esc(E.titleOf(L)), t: "", sub: '<button class="link" data-act="levels">' + (L >= E.MAXLVL ? "Höchstlevel erreicht" : st.xp + " XP · noch " + (b - st.xp) + " bis Level " + (L + 1)) + " ›</button>",
-      stats: [[String(t.r), "richtig"], [U.pct(t.r, t.t) + " %", "Trefferquote"], [String(st.streak.best), "beste Serie"]],
-      more: { key: "settings", label: "Einstellungen", html: ui.diffSeg() + prefSeg("Schrift", "font", [["s", "Klein"], ["m", "Normal"], ["l", "Groß"]]) + prefSeg("Darstellung", "theme", [["auto", "Auto"], ["light", "Hell"], ["dark", "Dunkel"]]) + WF.slot("settings") } });
+      stats: [[String(t.r), "richtig"], [U.pct(t.r, t.t) + " %", "Treffer"], [String(st.streak.best), "beste Serie"]],
+      extra: WF.calendar ? WF.calendar.strip() : "",
+      more: [{ key: "pcal", label: "Lernkalender", html: WF.calendar ? WF.calendar.month() : "" }, { key: "badges", label: "Abzeichen · " + nb + " von " + WF.badges.length, html: badgeHtml },
+        { key: "settings", label: "Einstellungen", html: ui.diffSeg() + prefSeg("Schrift", "font", [["s", "Klein"], ["m", "Normal"], ["l", "Groß"]]) + prefSeg("Darstellung", "theme", [["auto", "Auto"], ["light", "Hell"], ["dark", "Dunkel"]]) + WF.slot("settings") }] });
     h += WF.slot("profiletop", { st: st });
     h += "<h2>Was kann ich schon?</h2>" + knowledgeMap();
     h += WF.slot("profile", { st: st });
-    var nb = Object.keys(st.badges).length;
-    h += "<h2>Sammlung und Daten</h2>";
-    h += '<details class="card more" data-keep="badges"' + ui.keepOpen("badges") + '><summary><b>Abzeichen · ' + nb + " von " + WF.badges.length + '</b><span class="small mute">Sammeln für besondere Leistungen</span></summary><div class="morein"><div class="badges">';
-    WF.badges.forEach(function (b) { h += '<div class="badge' + (st.badges[b.id] ? "" : " off") + '"><b>' + esc(b.n) + "</b><span>" + esc(b.d) + "</span></div>"; });
-    h += '</div></div></details><details class="card more" data-keep="data"' + ui.keepOpen("data") + '><summary><b>Fortschritt sichern, Datenschutz</b><span class="small mute">Code für ein anderes Gerät, Zurücksetzen</span></summary><div class="morein">' + '<div><p class="small mute">Der Fortschritt liegt nur auf diesem Gerät. Mit dem Code ziehst du ihn auf ein anderes Gerät um.</p>';
+    h += "<h2>Daten</h2>";
+    h += '<details class="card more" data-keep="data"' + ui.keepOpen("data") + '><summary><b>Fortschritt sichern, Datenschutz</b><span class="small mute">Code für ein anderes Gerät, Zurücksetzen</span></summary><div class="morein">' + '<div><p class="small mute">Der Fortschritt liegt nur auf diesem Gerät. Mit dem Code ziehst du ihn auf ein anderes Gerät um.</p>';
     h += btn("copy", "Code kopieren", { primary: true }) + '<textarea id="code" placeholder="Hier erscheint dein Code. Zum Laden einen Code einfügen." spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off"></textarea>' + btn("imp", "Code laden") + "</div>";
     h += WF.slot("datamore", { st: st });
     h += '<h3 class="subh">Zurücksetzen</h3><div id="rs">' + btn("reset1", "Fortschritt löschen") + "</div>";

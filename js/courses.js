@@ -100,24 +100,29 @@
       main: ll ? { act: "cles", label: "▶ Weiterlernen", data: { c: lastC.id, l: ll.id } } : null,
       more: { key: "cset", label: "Einstellungen" + (plan.length ? " und geplante Kurse" : ""), html: ui.optSeg("Lektionen anzeigen", "cset", all ? 1 : 0, [[0, "In Schritten"], [1, "Am Stück"]], { note: all ? "Die ganze Lektion auf einmal, ohne Kurz-Checks dazwischen." : "Abschnitt für Abschnitt, mit kurzem Check vor dem Weiterlesen." }) +
         (plan.length ? '<div class="cfg ocfg"><label>In Vorbereitung</label><div class="cplanl">' + plan.map(function (x) { return '<span class="cpchip" title="' + esc(x.sub) + '">' + esc(x.t) + "</span>"; }).join("") + "</div></div>" : "") } });
-    /* Kurse als gegliederte Liste je Fakultät (keine Kacheln). Oben eine Auswahl, um nur eine Fakultät zu zeigen. */
+    /* Fachbereiche untereinander, jeder lässt sich aufklappen und zeigt dann seine Kurse. Wächst die Zahl der Fachbereiche,
+       bleibt die Liste kurz, weil nur der Bereich offen ist, in dem man zuletzt gelernt hat (bzw. der erste). */
     var facs = (C.idx.faculties || [{ id: "", t: "Kurse", ico: "🎓", sub: "" }]).filter(function (f) { return C.list.some(function (c) { return (c.fac || "") === f.id; }); });
-    var cf = S().settings.cfac || ""; if (cf && !facs.some(function (f) { return f.id === cf; })) cf = "";
-    h += '<h2>Fachbereiche</h2><div class="cfilter" role="group" aria-label="Fachbereich wählen"><button class="' + (!cf ? "on" : "") + '" data-act="cfac" data-v="" aria-pressed="' + !cf + '">Alle <span>' + C.list.length + "</span></button>" +
-      facs.map(function (f) { var n = C.list.filter(function (c) { return (c.fac || "") === f.id; }).length, on = cf === f.id; return '<button class="' + (on ? "on" : "") + '" data-act="cfac" data-v="' + esc(f.id) + '" aria-pressed="' + on + '">' + esc(f.ico) + " " + esc(f.t) + " <span>" + n + "</span></button>"; }).join("") + "</div>";
+    var op = S().settings.cfacOpen || {}, dflt = lastC ? (lastC.fac || "") : (facs[0] ? facs[0].id : "");
+    h += '<div class="facs">';
     facs.forEach(function (f) {
-      if (cf && f.id !== cf) return;
-      var cs = C.list.filter(function (c) { return (c.fac || "") === f.id; });
-      if (!cs.length) return;
-      h += '<div class="fac"><span class="facic" aria-hidden="true">' + esc(f.ico) + "</span><b>" + esc(f.t) + '</b><span class="facn">' + cs.length + (cs.length === 1 ? " Kurs" : " Kurse") + "</span></div><div class=\"glist\">";
-      cs.forEach(function (c) {
-        var p = progress(c), d = due(c), n = d.q.length + d.k.length, les = 0; c.modules.forEach(function (m) { les += (m.lessons || []).length; });
-        h += '<button class="grow-row" data-act="crs1" data-c="' + esc(c.id) + '">' + ui.ring(p, "var(--course)", Math.round(p) + "%") +
-          '<span class="grow"><b>' + esc(c.title) + '</b><span class="small mute">' + c.modules.length + " Module · " + les + " Lektionen" + (n ? ' · <b class="due">' + n + " fällig</b>" : "") + "</span></span>" +
-          '<span class="chev" aria-hidden="true">›</span></button>';
-      });
-      h += "</div>";
+      var cs = C.list.filter(function (c) { return (c.fac || "") === f.id; }), isOpen = op[f.id] === undefined ? f.id === dflt : !!op[f.id], pr = 0, dn = 0;
+      cs.forEach(function (c) { pr += progress(c); var d = due(c); dn += d.q.length + d.k.length; }); pr = cs.length ? pr / cs.length : 0;
+      h += '<section class="facbox' + (isOpen ? " open" : "") + '"><button class="fachd" data-act="cfac" data-v="' + esc(f.id) + '" aria-expanded="' + isOpen + '">' +
+        '<span class="facic" aria-hidden="true">' + esc(f.ico) + '</span><span class="grow"><b>' + esc(f.t) + '</b><span class="small mute">' + cs.length + (cs.length === 1 ? " Kurs" : " Kurse") + (pr >= 1 ? " · " + Math.round(pr) + " % durch" : "") + (dn ? ' · <b class="due">' + dn + " fällig</b>" : "") + '</span></span><span class="hubchev" aria-hidden="true">⌄</span></button>';
+      if (isOpen) {
+        h += '<div class="facin">';
+        cs.forEach(function (c) {
+          var p = progress(c), d = due(c), n = d.q.length + d.k.length, les = 0; c.modules.forEach(function (m) { les += (m.lessons || []).length; });
+          h += '<button class="grow-row" data-act="crs1" data-c="' + esc(c.id) + '">' + ui.ring(p, "var(--course)", Math.round(p) + "%") +
+            '<span class="grow"><b>' + esc(c.title) + '</b><span class="small mute">' + c.modules.length + " Module · " + les + " Lektionen" + (n ? ' · <b class="due">' + n + " fällig</b>" : "") + "</span></span>" +
+            '<span class="chev" aria-hidden="true">›</span></button>';
+        });
+        h += "</div>";
+      }
+      h += "</section>";
     });
+    h += "</div>";
     ui.show(h, "courses", "course");
   }
   function course(cid) {
@@ -209,7 +214,11 @@
     if (!art.querySelector('.lstep:not(.shown)')) document.getElementById("lend").classList.add("shown");
     sec.scrollIntoView({ behavior: ui.reduced() ? "auto" : "smooth", block: "start" });
   };
-  H.cfac = function (d) { S().settings.cfac = d.v; WF.store.save(); ui.refresh(); };
+  H.cfac = function (d) {
+    var st = S().settings, op = st.cfacOpen || (st.cfacOpen = {}), cur = op[d.v];
+    if (cur === undefined) { var lc = null; C.list.forEach(function (c) { var p = P(c.id); if (p.last && c.lById[p.last] && (!lc || (p.at || 0) > (P(lc.id).at || 0))) lc = c; }); var first = (C.idx.faculties || [])[0]; cur = d.v === (lc ? (lc.fac || "") : (first ? first.id : "")); }
+    op[d.v] = !cur; WF.store.save(); ui.refresh();
+  };
   H.cset = function (d) { S().settings.lessonAll = d.v === "1"; WF.store.save(); ui.refresh(); };
   H.lall = function () { var st = S().settings; st.lessonAll = !st.lessonAll; WF.store.save(); ui.refresh(); };
   /* Kurz-Check passend zum gerade gelesenen Abschnitt: die Frage mit der größten Wortüberschneidung, höchstens drei je Lektion */
