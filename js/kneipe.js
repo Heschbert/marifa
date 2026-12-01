@@ -4,7 +4,7 @@
 (function () {
   "use strict";
   var WF = window.WF, U = WF.util, esc = U.esc, ui = WF.ui, H = ui.H, btn = ui.btn;
-  var PLACE = "profile", ORDER = 30;
+  var PLACE = "profileend", ORDER = 50;
   var K = null; /* geladene Daten */
   function load(f) {
     if (K) return f();
@@ -27,7 +27,7 @@
   function tile(act, ico, t, sub) { return '<button class="pubtile" data-act="' + act + '"><span class="pubico">' + ico + '</span><b>' + esc(t) + '</b><span>' + esc(sub) + "</span></button>"; }
   H.pub = function () { load(hub); };
   WF.registerEntry({ where: PLACE, order: ORDER, render: function () {
-    return '<h2>Kneipe</h2><button class="pubentry" data-act="pub"><span>☘</span><div><b>Kneipe</b><small>Pub-Quiz, Mäxchen, Busfahrer, König, Ich hab noch nie</small></div><i>›</i></button>';
+    return '<h2>Für den Abend</h2><button class="pubentry" data-act="pub"><span>☘</span><div><b>Kneipe</b><small>Pub-Quiz, Mäxchen, Busfahrer, König, Ich hab noch nie</small></div><i>›</i></button>';
   } });
 
   /* ---------- Pub-Quiz ---------- */

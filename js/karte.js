@@ -72,28 +72,31 @@
     ["Südamerika", "Atlantikseite", "BR VE GY SR"], ["Südamerika", "Andenstaaten", "CO PE EC CL"], ["Südamerika", "Südkegel", "AR UY PY"],
     ["Ozeanien", "Australien und Neuseeland", "AU NZ PG"], ["Ozeanien", "Melanesien und Polynesien", "FJ SB VU WS TO TV"], ["Ozeanien", "Mikronesien", "KI FM MH PW"]
   ];
-  var MAXP = 7;
+  var MAXP = 8;
   function named(list, name) {
     /* Zu große Gruppen in gleich große Hälften (Reihenfolge bleibt: Bekanntes zuerst) */
     var n = Math.ceil(list.length / MAXP), out = [];
     for (var i = 0; i < n; i++) { var p = list.slice(Math.round(i * list.length / n), Math.round((i + 1) * list.length / n)); p.name = name + (n > 1 ? " " + (i + 1) : ""); out.push(p); }
     return out;
   }
+  /* Orte mit ISO-Code (it.a) in Regionsgruppen teilen; auch für das Flaggen-Spiel (WF.geoGroups) */
+  function groupPacks(all, region) {
+    var by = {}, out = [], used = {};
+    all.forEach(function (it) { by[it.a] = it; });
+    GROUPS.forEach(function (g) {
+      if (region !== "Welt" && g[0] !== region) return;
+      var list = g[2].split(" ").map(function (a) { return by[a]; }).filter(Boolean);
+      list.forEach(function (it) { used[it.a] = 1; });
+      if (list.length) out = out.concat(named(list, g[1]));
+    });
+    var rest = all.filter(function (it) { return !used[it.a]; });
+    if (rest.length) out = out.concat(named(rest, "Weitere"));
+    return out;
+  }
+  WF.geoGroups = groupPacks;
   function packs(k, region) {
     var all = items(k, region);
-    if (k === "land" || k === "cap") {
-      var by = {}, out = [], used = {};
-      all.forEach(function (it) { by[it.a] = it; });
-      GROUPS.forEach(function (g) {
-        if (region !== "Welt" && g[0] !== region) return;
-        var list = g[2].split(" ").map(function (a) { return by[a]; }).filter(Boolean);
-        list.forEach(function (it) { used[it.a] = 1; });
-        if (list.length) out = out.concat(named(list, g[1]));
-      });
-      var rest = all.filter(function (it) { return !used[it.a]; });
-      if (rest.length) out = out.concat(named(rest, "Weitere"));
-      return out;
-    }
+    if (k === "land" || k === "cap") return groupPacks(all, region);
     /* Flüsse und Gebirge: räumlich zusammenhängende Teile */
     return split(all.sort(function (a, b) { return a.id < b.id ? -1 : 1; })).map(function (p, i) {
       p.sort(function (a, b) { return center(a)[1] - center(b)[1] || center(a)[0] - center(b)[0]; }); p.name = "Teil " + (i + 1); return p;
@@ -489,6 +492,5 @@
       ui.endBar(main, more), null);
   }
   H.kquit = function () { setup(); };
-  WF.registerEntry({ where: "learnways", order: 10, render: function () { return ui.row("kstart", "🗺", "Karte", "Länder, Hauptstädte, Flüsse und Gebirge in kleinen Teilen", { m: "learn" }); } });
-  WF.registerEntry({ where: "home", order: 37, render: function () { return ui.row("kstart", "🗺", "Karte", "Länder, Hauptstädte, Flüsse und Gebirge lernen", {}); } });
+  WF.registerEntry({ where: "home", order: 37, render: function () { return ui.row("kstart", ui.ICO.map, "Karte", "Länder, Hauptstädte, Flüsse und Gebirge", {}); } });
 })();

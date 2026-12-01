@@ -50,7 +50,8 @@
     return '<button class="item path' + (s.done || today ? " off" : "") + '" data-act="pathgo" data-p="' + p.id + '"' + (s.done || today ? " disabled" : "") + '>' +
       ui.ring(pct, "var(--accent)", s.done ? "✓" : p.ico) + '<div class="grow"><div class="t">' + esc(p.t) + '</div><div class="small mute">' + esc(sub) + '</div></div><span class="chev" aria-hidden="true">›</span></button>';
   }
-  WF.registerEntry({ where: "paths", order: 1, render: function () {
+  /* 3.31: Lernpfade aus der Oberfläche genommen (Code bleibt für gespeicherte Stände) */
+  (function () {})({ where: "paths", order: 1, render: function () {
     var active = PATHS.filter(function (p) { var s = state(p); return s.d > 0 && !s.done; });
     var h = '<h2>Lernpfade</h2>';
     if (active.length) h += active.map(pathRow).join("");
@@ -59,7 +60,7 @@
     h += '<details class="card more" data-keep="paths"' + ui.keepOpen("paths") + '><summary><b>' + (active.length ? "Weitere Lernpfade" : "Lernpfad auswählen") + '</b><span class="small mute">' + rest.length + " zur Auswahl</span></summary><div class=\"morein\">" + rest.map(pathRow).join("") + "</div></details>";
     return h;
   } });
-  WF.registerEntry({ where: "profile", order: 12, render: function () {
+  (function () {})({ where: "profile", order: 12, render: function () {
     var done = PATHS.filter(function (p) { return state(p).done; });
     if (!done.length) return "";
     return "<h2>Urkunden</h2>" + done.map(function (p) {

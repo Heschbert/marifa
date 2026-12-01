@@ -1265,3 +1265,90 @@ details.trow > summary { padding: 11px 14px; }
 .ksolve { fill: none; stroke: #2f9e44; stroke-width: 3; vector-effect: non-scaling-stroke; pointer-events: none; animation: kpulse 1.2s ease-in-out infinite; }
 @keyframes kpulse { 0%, 100% { stroke-opacity: 1; } 50% { stroke-opacity: .35; } }
 @media (prefers-reduced-motion: reduce) { .ksolve { animation: none; } }
+
+/* ======================================================================
+   3.31: Einheitliches Erscheinungsbild
+   - Jede Rubrik: farbiges Kopfband mit dem „?“ aus dem App-Symbol als Wasserzeichen, darunter die Übersicht („Hub“).
+   - Abschnittstitel mit kleinem Farbstrich in der Rubrikfarbe, Karten mit feinem Rand statt schwerem Schatten.
+   ====================================================================== */
+.sh-prof { background: linear-gradient(135deg, #6741d9 0%, #9c36b5 100%); }
+.sechead::after { content: "?"; right: -6px; top: -38px; width: auto; height: auto; border-radius: 0; background: none; font: 900 190px/1 Inter, system-ui, sans-serif; color: rgba(255,255,255,.13); }
+.sechead::before { right: auto; left: -50px; bottom: -110px; width: 180px; height: 180px; background: rgba(255,255,255,.06); }
+h2 { display: flex; align-items: center; gap: 8px; color: var(--fg); opacity: .78; }
+h2::before { content: ""; width: 4px; height: 14px; border-radius: 4px; background: var(--accent); flex: none; }
+.card, .item, .ttile { border: 1px solid color-mix(in srgb, var(--line) 80%, transparent); box-shadow: 0 1px 2px rgba(16,24,40,.04), 0 4px 14px rgba(16,24,40,.05); }
+
+/* Hub: Übersicht unter dem Kopfband */
+.hub { position: relative; background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 7%, var(--card)) 0%, var(--card) 55%); border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--line)); border-radius: 22px; padding: 16px 16px 6px; margin: 0 0 6px; box-shadow: 0 6px 20px rgba(16,24,40,.07); }
+.hubtop { display: flex; align-items: center; gap: 14px; }
+.hubk { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.hubt { font-size: 21px; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; margin-top: 2px; overflow-wrap: anywhere; }
+.hubs { font-size: 14px; color: var(--mute); margin-top: 2px; }
+.hubs .link { font-size: 14px; padding: 0; }
+.hubstats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 14px 0 2px; }
+.hubstats > * { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; min-width: 0; padding: 10px 12px; border-radius: 14px; background: color-mix(in srgb, var(--accent) 8%, var(--soft)); border: 0; font: inherit; color: var(--fg); text-align: left; }
+.hubstats b { font-size: 17px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.hubstats span { font-size: 12px; color: var(--mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.hubstats button { cursor: pointer; } .hubstats button:active { transform: scale(.97); }
+.hub .hubgo { margin-top: 12px; }
+.hubmore { margin: 10px -16px 0; border-top: 1px solid var(--line); }
+.hubmore > summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 16px; list-style: none; cursor: pointer; font-size: 14px; font-weight: 700; color: var(--mute); }
+.hubmore > summary::-webkit-details-marker { display: none; }
+.hubchev { transition: transform .2s; font-size: 16px; }
+.hubmore[open] .hubchev { transform: rotate(180deg); }
+.hubin { padding: 0 16px 10px; }
+.hubin .item { box-shadow: none; }
+.hub .idav { border: 0; background: none; padding: 0; cursor: pointer; }
+.hub .idav .ring { width: 64px; height: 64px; }
+.hub .idav .ring::before { inset: 6px; }
+.hub .idav .ring b { font-size: 22px; font-weight: 900; }
+
+/* Lernen: Karteikarten als Themenkachel */
+.ttile .tico { background: color-mix(in srgb, var(--accent) 14%, var(--soft)); color: var(--accent); }
+.ttile .tico::before { display: none; }
+.ttile .t small { display: block; font-size: 12px; font-weight: 500; color: var(--mute); }
+
+/* Kurse: gegliederte Liste je Fakultät */
+.fac .facn { margin-left: auto; font-size: 13px; color: var(--mute); font-weight: 600; }
+.glist { background: var(--card); border: 1px solid color-mix(in srgb, var(--line) 80%, transparent); border-radius: 18px; overflow: hidden; box-shadow: 0 1px 2px rgba(16,24,40,.04), 0 4px 14px rgba(16,24,40,.05); }
+.grow-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 14px; background: none; border: 0; text-align: left; font: inherit; color: var(--fg); cursor: pointer; }
+.grow-row + .grow-row { border-top: 1px solid var(--line); }
+.grow-row .grow { display: flex; flex-direction: column; min-width: 0; gap: 1px; }
+.grow-row b { font-size: 15.5px; line-height: 1.25; }
+.grow-row .ring { width: 42px; height: 42px; }
+.grow-row .ring b { font-size: 11px; }
+.grow-row:active { background: var(--soft); }
+.cplanl { display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* Flaggen-Spiel */
+.fgmini { display: flex; gap: 4px; margin-top: 6px; flex-wrap: wrap; }
+.fgsm { height: 16px; width: auto; border-radius: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); vertical-align: -3px; }
+.fggrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 8px; }
+.fgcard { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 12px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+.fgcard .fgimg { width: 100%; max-width: 150px; height: auto; border-radius: 6px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
+.fgcard b { font-size: 14.5px; line-height: 1.25; }
+.fgq { display: flex; justify-content: center; margin: 6px 0 14px; }
+.fgbig { width: min(260px, 70vw); height: auto; border-radius: 10px; box-shadow: 0 0 0 1px rgba(0,0,0,.12), 0 8px 22px rgba(0,0,0,.15); }
+.fgopts { display: grid; gap: 8px; }
+.fgflags { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.fgf { background: var(--card); border: 2px solid var(--line); border-radius: 16px; padding: 12px; display: flex; flex-direction: column; align-items: center; gap: 6px; cursor: pointer; font: inherit; color: var(--fg); }
+.fgf img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
+.fgf span { font-size: 13px; font-weight: 700; }
+.fgf.ok { border-color: var(--ok); background: var(--ok-bg); } .fgf.bad { border-color: var(--bad); background: var(--bad-bg); } .fgf.dim { opacity: .55; }
+.fgf:active { transform: scale(.97); }
+.tiles .item .ico svg { display: block; }
+.kbox { padding: 0; overflow: hidden; }
+.kbox .ksum { padding: 16px; }
+.kin { border-top: 1px solid var(--line); display: block; }
+.kin > summary, .krow { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 13px 16px; list-style: none; cursor: pointer; font: inherit; font-weight: 700; font-size: 15px; color: var(--fg); background: none; border: 0; }
+.kin > summary::-webkit-details-marker { display: none; }
+.kin[open] .hubchev { transform: rotate(180deg); }
+.kin .ktiles { padding: 0 12px 12px; box-shadow: none; border: 0; }
+.krow { border-top: 1px solid var(--line); }
+.fgbig { width: min(200px, 55vw); }
+.fgq { margin: 2px 0 12px; }
+.fgopts .ans { padding-top: 11px; padding-bottom: 11px; }
+.fgf { padding: 8px; }
+.fggrid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.fgcard { padding: 10px 8px; }
+.fgcard b { font-size: 13px; }

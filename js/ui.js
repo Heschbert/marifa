@@ -108,6 +108,16 @@
       (p.opts ? '<div class="card scard">' + p.opts + "</div>" : "") + (p.body || "") +
       (p.start ? '<div class="nextbar">' + btn(p.start.act, p.start.label, { primary: true, sub: p.start.sub, data: p.start.data, off: p.start.off }) + "</div>" : "");
   };
+  /* Einheitliche Übersicht unter dem Kopfband jeder Rubrik („Hub“): Was steht an, drei Kennzahlen, EIN Hauptknopf,
+     alles Weitere in einem aufklappbaren Bereich. o: { lead, k, t, sub, stats: [[Wert, Text, act?]], main: {act,label,data}, more: {label, html, key} } */
+  ui.hub = function (o) {
+    var h = '<section class="hub">';
+    h += '<div class="hubtop">' + (o.lead || "") + '<div class="grow">' + (o.k ? '<div class="hubk">' + esc(o.k) + "</div>" : "") + '<div class="hubt">' + o.t + "</div>" + (o.sub ? '<div class="hubs">' + o.sub + "</div>" : "") + "</div></div>";
+    if (o.stats && o.stats.length) h += '<div class="hubstats">' + o.stats.map(function (x) { return (x[2] ? '<button data-act="' + x[2] + '"' + (x[3] ? ' data-c="' + esc(x[3]) + '"' : "") + ">" : "<div>") + "<b>" + x[0] + "</b><span>" + esc(x[1]) + "</span>" + (x[2] ? "</button>" : "</div>"); }).join("") + "</div>";
+    if (o.main) h += btn(o.main.act, o.main.label, { primary: true, data: o.main.data, sub: o.main.sub }).replace('class="btn primary"', 'class="btn primary big hubgo"');
+    if (o.more) h += '<details class="hubmore" data-keep="' + o.more.key + '"' + ui.keepOpen(o.more.key) + '><summary><span>' + esc(o.more.label) + '</span><span class="hubchev" aria-hidden="true">⌄</span></summary><div class="hubin">' + o.more.html + "</div></details>";
+    return h + "</section>";
+  };
   /* Einheitliches Spielende: großer Ergebnis-Kopf und unten fest eine Aktionsleiste
      (links kleine Zweit-Aktionen mit Symbol, rechts der große Hauptknopf). */
   ui.endHero = function (o) {
@@ -159,9 +169,10 @@
       t.subs.forEach(function (sb) { var sa = E.accIn(t.c, sb); if (sa.t >= 5 && (!worst || U.pct(sa.r, sa.t) < worst.p)) worst = { c: t.c, n: sb, p: U.pct(sa.r, sa.t) }; });
     });
     var tp = totN ? totM / totN : 0;
-    var h = '<div class="card ksum">' + ring(tp, "var(--play)", E.fmtPct(tp) + "%") + '<div class="grow"><b>Wissensstand ' + E.fmtPct(tp) + ' %</b><p class="small mute" style="margin:2px 0 0">' + totS + " von " + totN + " Fragen gewusst. Jede richtige Antwort füllt den Ring, Wiederholen nach Tagen füllt ihn ganz.</p></div></div>";
-    h += '<details class="card more kmore" data-keep="kmap"' + ui.keepOpen("kmap") + '><summary><b>Wissen je Thema</b><span class="small mute">14 Themen mit Fortschritt</span></summary><div class="morein"><div class="ktiles">' + tiles + "</div></div></details>";
-    h += '<div style="margin-top:10px">' + btn("stat", "Alle Statistiken ansehen", { data: { c: "" } }) + "</div>";
+    /* Eine Karte: Gesamtstand, darunter aufklappbar je Thema, dann der Weg zu allen Statistiken */
+    var h = '<div class="card kbox"><div class="ksum">' + ring(tp, "var(--accent)", E.fmtPct(tp) + "%") + '<div class="grow"><b>Wissensstand ' + E.fmtPct(tp) + ' %</b><p class="small mute" style="margin:2px 0 0">' + totS + " von " + totN + " Fragen gewusst. Wiederholen nach Tagen füllt den Ring ganz.</p></div></div>";
+    h += '<details class="kin" data-keep="kmap"' + ui.keepOpen("kmap") + '><summary><span>Wissen je Thema</span><span class="hubchev" aria-hidden="true">⌄</span></summary><div class="ktiles">' + tiles + "</div></details>";
+    h += '<button class="kin krow" data-act="stat" data-c=""><span>Alle Statistiken</span><span aria-hidden="true">›</span></button></div>';
     if (worst) h += '<div class="card note" style="margin-top:12px"><b>Schwächster Bereich: ' + esc(worst.n) + '</b><p class="small mute">' + worst.p + " % richtig</p>" + btn("start", "Gezielt üben", { primary: true, data: { m: "learn", c: worst.c, s: worst.n } }) + "</div>";
     return h;
   }
@@ -200,9 +211,15 @@
   };
 
   /* Kopfbereich der Rubriken: farbiges Band mit Symbol, damit man sofort sieht, wo man ist. */
-  var SECICO = {"play": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5v14l11-7z\"/></svg>", "learn": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 5h6a3 3 0 013 3v12a2 2 0 00-2-2H4zM20 5h-6a3 3 0 00-3 3v12a2 2 0 012-2h7z\"/></svg>", "course": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M2 9l10-5 10 5-10 5z\"/><path d=\"M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5\"/><path d=\"M22 9v6\"/></svg>"};
+  /* Schlichte Linien-Symbole (gleicher Stil wie die Menüleiste) */
+  var ICO = ui.ICO = {
+    map: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0113 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>',
+    flag: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>',
+    cards: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="14" height="12" rx="2"/><path d="M7 7V5a2 2 0 012-2h10a2 2 0 012 2v10a2 2 0 01-2 2h-2"/></svg>'
+  };
+  var SECICO = {"prof": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 21c0-4 4-6 8-6s8 2 8 6\"/></svg>", "play": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5v14l11-7z\"/></svg>", "learn": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 5h6a3 3 0 013 3v12a2 2 0 00-2-2H4zM20 5h-6a3 3 0 00-3 3v12a2 2 0 012-2h7z\"/></svg>", "course": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M2 9l10-5 10 5-10 5z\"/><path d=\"M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5\"/><path d=\"M22 9v6\"/></svg>"};
   ui.sechead = function (kind, title, sub, extra) {
-    return '<header class="sechead sh-' + kind + '"><div class="shrow"><button class="shic" data-act="secgo" data-k="' + kind + '" aria-label="' + ({ play: "Jetzt spielen", learn: "Lernen starten", course: "Kurs fortsetzen" }[kind] || title) + '">' + (SECICO[kind] || "") + '</button><div class="grow"><h1>' + esc(title) + "</h1>" + (sub ? "<p>" + esc(sub) + "</p>" : "") + "</div></div>" + (extra || "") + "</header>";
+    return '<header class="sechead sh-' + kind + '"><div class="shrow"><button class="shic" data-act="secgo" data-k="' + kind + '" aria-label="' + ({ play: "Jetzt spielen", learn: "Lernen starten", course: "Kurs fortsetzen", prof: "Level ansehen" }[kind] || title) + '">' + (SECICO[kind] || "") + '</button><div class="grow"><h1>' + esc(title) + "</h1>" + (sub ? "<p>" + esc(sub) + "</p>" : "") + "</div></div>" + (extra || "") + "</header>";
   };
 
   /* ---------- Spielen (Startseite, blau) ---------- */
@@ -222,12 +239,10 @@
     /* Kopfband wie bei den anderen Rubriken (ohne Zusatzzeile). Level und Serie stehen oben in der Hauptkarte. */
     var L = E.levelOf(st.xp), strk = E.curStreak(), fr = st.streak.freeze || 0;
     var h = ui.sechead("play", "Spielen", "Teste dein Wissen in kurzen Runden. Jeden Tag ein bisschen klüger.");
-    h += '<div class="mainplay"><div class="mpstat"><button class="mpchip" data-act="levels"><span class="mpk">Level ' + L + '</span><b>' + esc(E.titleOf(L)) + ' ›</b></button>' +
-      '<button class="mpchip" data-act="streakinfo"><span class="mpk">Serie</span><b>🔥 ' + strk + (strk === 1 ? " Tag" : " Tage") + (fr ? " · 🛡 " + fr : "") + " ›</b></button></div>" +
-      '<div class="row sb small" style="margin-top:14px"><b>Heute ' + today + " von " + goal + " Fragen</b>" + (today >= goal ? '<span class="okc">Tagesziel geschafft ✓</span>' : '<span class="mute">Tagesziel</span>') + "</div>" + bar(today / goal * 100, "Tagesziel") +
-      '<button class="btn primary big" data-act="quick"><span aria-hidden="true">▶</span> Jetzt spielen</button>' +
-      '<p class="small mute mp-sub">10 Fragen · ' + esc(topic) + ' · <button class="link small" data-act="topicpick">' + (openState.topicpick ? "Zuklappen ⌃" : "Thema ändern") + "</button></p>" +
-      (openState.topicpick ? '<div class="cfgin">' + ui.rubrikSel() + ui.diffSeg() + '<div style="margin-top:12px">' + btn("topicpick", "Fertig") + "</div></div>" : "") + "</div>";
+    h += ui.hub({ k: "Schnelle Runde", t: "10 Fragen · " + esc(topic), sub: today >= goal ? '<span class="okc">Tagesziel geschafft ✓</span>' : "Noch " + (goal - today) + " Fragen bis zum Tagesziel",
+      stats: [["Lv " + L, E.titleOf(L), "levels"], ["🔥 " + strk, strk === 1 ? "Tag Serie" : "Tage Serie", "streakinfo"], [today + "/" + goal, "Tagesziel"]],
+      main: { act: "quick", label: "▶ Jetzt spielen" },
+      more: { key: "playset", label: "Thema und Schwierigkeit", html: ui.rubrikSel() + ui.diffSeg() } });
     var ctx = { st: st };
     var today2 = WF.slot("today", ctx);
     if (today2) h += '<h2>Heute</h2><div class="card tlist">' + today2 + "</div>";
@@ -247,6 +262,7 @@
       return start("learn", null, null);
     }
     if (d.k === "course" && H.cgoany) return H.cgoany();
+    if (d.k === "prof" && H.levels) return H.levels();
   };
   H.quick = function () { ui.startWith("classic", { c: ui.playC(), s: null }); };
   H.topicpick = function () { openState.topicpick = !openState.topicpick; home(); };
@@ -266,22 +282,20 @@
     view = areas;
     var st = S(), last = st.settings.last, fav = st.settings.fav || [], due = E.dueList({}).length;
     var h = ui.sechead("learn", "Lernen", "Ohne Zeitdruck. Was du nicht weißt, kommt wieder, bis es sitzt.");
-    var title = last ? (last.s || last.c) : fav.length ? "Deine Themen" : "Alle Themen";
-    var sub = due ? due + (due === 1 ? " Wiederholung ist" : " Wiederholungen sind") + " heute fällig und kommen zuerst." : last ? "Dort machst du weiter." : "Du lernst, was noch nicht sitzt.";
-    h += '<div class="mainplay"><div class="small mute">' + (last ? "Weiter mit" : "Start") + '</div><div class="mp-t">' + esc(title) + '</div><p class="small mute" style="margin:2px 0 12px">' + esc(sub) + "</p>" +
-      (last || !fav.length ? btn("start", last ? "Weiterlernen" : "Lernen starten", { primary: true, data: { m: "learn", c: last ? last.c || "" : "", s: last ? last.s || "" : "" } }) : btn("favgo", "Lernen starten", { primary: true })).replace('class="btn primary"', 'class="btn primary big"') + "</div>";
-    h += '<h2>Thema wählen und loslegen</h2><div class="ttiles">';
+    var title = last ? (last.s || last.c) : fav.length ? "Deine Themen" : "Alle Themen", tp = 0, tn = 0, mis = E.missedList({}).length, sav = E.savedList().length;
+    D.topics.forEach(function (t) { var n = E.totalIn(t.c); tn += n; tp += E.levelPct(t.c) * n; }); tp = tn ? tp / tn : 0;
+    var sub = due ? due + (due === 1 ? " Wiederholung ist" : " Wiederholungen sind") + " fällig und kommen zuerst." : last ? "Dort machst du weiter." : "Du lernst, was noch nicht sitzt.";
+    h += ui.hub({ k: last ? "Weiter mit" : "Start", t: esc(title), sub: esc(sub),
+      stats: [[E.fmtPct(tp) + " %", "Wissen", "stat", ""], [String(due), "fällig"], [String(mis), "Fehler"]],
+      main: last || !fav.length ? { act: "start", label: last ? "Weiterlernen" : "Lernen starten", data: { m: "learn", c: last ? last.c || "" : "", s: last ? last.s || "" : "" } } : { act: "favgo", label: "Lernen starten" },
+      more: { key: "learnmore", label: "Wiederholen, Merkliste, Suche, Einstellungen", html: WF.slot("areas", { st: st }) + '<div style="margin-top:10px">' + ui.diffSeg() + "</div>" } });
+    h += '<h2>Themen</h2><div class="ttiles">';
     D.topics.forEach(function (t) {
       var p = E.levelPct(t.c);
       h += '<button class="ttile" data-act="start" data-m="learn" data-c="' + esc(t.c) + '" data-s="">' + ring(p, ui.topicColor(t.c), E.fmtPct(p) + "%") + '<span class="t">' + esc(t.c) + "</span></button>";
     });
+    h += '<button class="ttile tcards" data-act="cards" data-c="" data-s=""><span class="ring tico" aria-hidden="true"><b>' + ICO.cards + '</b></span><span class="t">Karteikarten<small>aus allen Themen</small></span></button>';
     h += '</div><button class="link small" style="margin-top:10px" data-act="setup" data-m="learn">Bereiche einzeln auswählen ›</button>';
-    var ways = WF.slot("learnways", { st: st });
-    if (ways) h += '<h2>Mehr Lernwege</h2><div class="tiles mini">' + ways + "</div>";
-    h += WF.slot("paths", { st: st });
-    var more = WF.slot("areas", { st: st });
-    h += '<details class="card more" data-keep="learnmore"' + ui.keepOpen("learnmore") + '><summary><b>Mehr</b><span class="small mute">Wiederholen, Merkliste, Suche, Schwierigkeit</span></summary><div class="morein">' + more +
-      '<div style="margin-top:10px">' + ui.diffSeg() + "</div></div></details>";
     show(h, "areas", true);
   }
   function progressItem(c, s, title, sub) {
@@ -466,15 +480,16 @@
     var st = S(), L = E.levelOf(st.xp), a = E.lvlStart(L), b = E.lvlStart(L + 1), t = st.tot, diff = st.settings.difficulty;
     /* Profil als „Ausweis“: bewusst anders als die Spiel-Rubriken (ruhig, mittig, gruppierte Listen). */
     var lp = L >= E.MAXLVL ? 100 : U.pct(st.xp - a, b - a), nm = (st.settings.myName || "").trim();
-    var h = '<section class="idcard"><button class="idav" data-act="levels" aria-label="Levelübersicht öffnen">' + ring(lp, "var(--prof)", String(L)) + "</button>" +
-      '<div class="idname">' + esc(nm || "Dein Profil") + '</div><div class="idtitle">Level ' + L + " · " + esc(E.titleOf(L)) + "</div>" +
-      '<button class="link idxp" data-act="levels">' + (L >= E.MAXLVL ? "Höchstlevel erreicht" : st.xp + " XP · noch " + (b - st.xp) + " bis Level " + (L + 1)) + " ›</button>" +
-      '<div class="idstats"><div><b>' + t.r + "</b><span>richtig</span></div><div><b>" + U.pct(t.r, t.t) + " %</b><span>Trefferquote</span></div><div><b>" + st.streak.best + "</b><span>beste Serie</span></div></div></section>";
+    var h = ui.sechead("prof", "Profil", "Dein Stand, deine Erfolge und Einstellungen. Alles bleibt auf diesem Gerät.");
+    h += ui.hub({ lead: '<button class="idav" data-act="levels" aria-label="Levelübersicht öffnen">' + ring(lp, "var(--prof)", String(L)) + "</button>",
+      k: "Level " + L + " · " + esc(E.titleOf(L)), t: esc(nm || "Dein Profil"), sub: '<button class="link" data-act="levels">' + (L >= E.MAXLVL ? "Höchstlevel erreicht" : st.xp + " XP · noch " + (b - st.xp) + " bis Level " + (L + 1)) + " ›</button>",
+      stats: [[String(t.r), "richtig"], [U.pct(t.r, t.t) + " %", "Trefferquote"], [String(st.streak.best), "beste Serie"]],
+      more: { key: "settings", label: "Einstellungen", html: ui.diffSeg() + prefSeg("Schrift", "font", [["s", "Klein"], ["m", "Normal"], ["l", "Groß"]]) + prefSeg("Darstellung", "theme", [["auto", "Auto"], ["light", "Hell"], ["dark", "Dunkel"]]) + WF.slot("settings") } });
     h += WF.slot("profiletop", { st: st });
     h += "<h2>Was kann ich schon?</h2>" + knowledgeMap();
     h += WF.slot("profile", { st: st });
-    h += '<details class="card more" data-keep="settings"' + ui.keepOpen("settings") + '><summary><b>Einstellungen</b><span class="small mute">Tagesziel, Schwierigkeit, Schrift, Darstellung …</span></summary><div class="morein">' + ui.diffSeg() + prefSeg("Schrift", "font", [["s", "Klein"], ["m", "Normal"], ["l", "Groß"]]) + prefSeg("Darstellung", "theme", [["auto", "Auto"], ["light", "Hell"], ["dark", "Dunkel"]]) + WF.slot("settings") + "</div></details>";
     var nb = Object.keys(st.badges).length;
+    h += "<h2>Sammlung und Daten</h2>";
     h += '<details class="card more" data-keep="badges"' + ui.keepOpen("badges") + '><summary><b>Abzeichen · ' + nb + " von " + WF.badges.length + '</b><span class="small mute">Sammeln für besondere Leistungen</span></summary><div class="morein"><div class="badges">';
     WF.badges.forEach(function (b) { h += '<div class="badge' + (st.badges[b.id] ? "" : " off") + '"><b>' + esc(b.n) + "</b><span>" + esc(b.d) + "</span></div>"; });
     h += '</div></div></details><details class="card more" data-keep="data"' + ui.keepOpen("data") + '><summary><b>Fortschritt sichern, Datenschutz</b><span class="small mute">Code für ein anderes Gerät, Zurücksetzen</span></summary><div class="morein">' + '<div><p class="small mute">Der Fortschritt liegt nur auf diesem Gerät. Mit dem Code ziehst du ihn auf ein anderes Gerät um.</p>';

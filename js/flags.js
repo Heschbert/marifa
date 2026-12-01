@@ -20,6 +20,7 @@
     ["Jemen", "Ägypten", "Syrien", "Irak", "Sudan"], ["Honduras", "Nicaragua", "El Salvador", "Guatemala"], ["Kuba", "Puerto Rico", "Chile", "Texas"], ["Ghana", "Bolivien", "Litauen"]];
   var EASY = { "Deutschland": 1, "Frankreich": 1, "Italien": 1, "Spanien": 1, "Österreich": 1, "Schweiz": 1, "Vereinigtes Königreich": 1, "Niederlande": 1, "Belgien": 1, "Polen": 1, "Griechenland": 1, "Schweden": 1, "Norwegen": 1, "Dänemark": 1, "Portugal": 1, "Türkei": 1, "China": 1, "Japan": 1, "USA": 1, "Kanada": 1, "Brasilien": 1, "Mexiko": 1, "Indien": 1, "Russland": 1, "Australien": 1, "Südkorea": 1, "Irland": 1, "Finnland": 1, "Ukraine": 1, "Argentinien": 1 };
   WF.countryISO = ISO;
+  WF.flagLookalike = LOOKALIKE;
   function flag(code) { return "flag:" + code.toLowerCase(); }
 
   WF.builders.flags = function (G) {
@@ -47,5 +48,4 @@
     return out;
   };
   /* Lernen: eigener Einstieg, damit Flaggen nicht nur unter Geographie zu finden sind */
-  WF.registerEntry({ where: "learnways", order: 20, render: function () { return WF.ui.row("start", "⚑", "Flaggen", "Flaggen der Welt lernen, ähnliche werden gezielt unterschieden", { m: "learn", c: "Geographie", s: "Flaggen" }); } });
 })();

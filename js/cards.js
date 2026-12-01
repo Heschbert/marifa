@@ -4,7 +4,6 @@
   var WF = window.WF, E = WF.engine, D = WF.data, U = WF.util, esc = U.esc, ui = WF.ui, H = ui.H, btn = ui.btn;
   var C = null;
 
-  WF.registerEntry({ where: "learnways", order: 30, render: function () { return ui.row("cards", "▤", "Karteikarten", "Aus allen Themen: Antwort aufdecken, selbst bewerten", { c: "", s: "" }); } });
   WF.registerEntry({ where: "scope", order: 10, render: function (c) { return ui.row("cards", "▤", "Karteikarten", "Antwort aufdecken, selbst bewerten", { c: c.c, s: c.s || "" }, !c.n); } });
 
   H.cards = function (d) {

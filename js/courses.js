@@ -85,20 +85,33 @@
   function list() {
     ui.setView(function () { withCourses(list); });
     var h = ui.sechead("course", "Kurse", "Deine Uni: Fachwissen Schritt für Schritt, vom Einstieg bis zum Experten.");
-    /* Kompakt: Fakultät als kleine Überschrift, Kurse als einzeilige Karten, geplante Kurse als Chips */
-    var lastC = null; C.list.forEach(function (c) { var p = P(c.id); if (p.last && c.lById[p.last] && (!lastC || (p.at || 0) > (P(lastC.id).at || 0))) lastC = c; });
-    if (lastC) { var ll = lastC.lById[P(lastC.id).last]; h += '<button class="cgo" data-act="cles" data-c="' + esc(lastC.id) + '" data-l="' + esc(ll.id) + '"><span class="cgoic" aria-hidden="true">▶</span><span class="grow"><span class="small">Weiter in ' + esc(lastC.title) + "</span><b>" + esc(ll.title) + "</b></span></button>"; }
+    /* Übersicht wie in den anderen Rubriken: wo es weitergeht, drei Kennzahlen, ein Hauptknopf, Einstellungen aufklappbar */
+    var lastC = null, started = 0, lDone = 0, lAll = 0, dueAll = 0;
+    C.list.forEach(function (c) {
+      var p = P(c.id), d = due(c); dueAll += d.q.length + d.k.length;
+      if (p.last && c.lById[p.last] && (!lastC || (p.at || 0) > (P(lastC.id).at || 0))) lastC = c;
+      var any = false; c.modules.forEach(function (m) { (m.lessons || []).forEach(function (l) { lAll++; if (p.lessons[l.id] !== undefined) { lDone++; any = true; } }); });
+      if (any) started++;
+    });
+    var ll = lastC && lastC.lById[P(lastC.id).last], all = !!S().settings.lessonAll;
+    var plan = (C.idx.planned || []);
+    h += ui.hub({ k: ll ? "Weiter in " + lastC.title : "Willkommen", t: ll ? esc(ll.title) : "Such dir einen Kurs aus", sub: ll ? "Dort, wo du aufgehört hast." : "Jeder Kurs führt in Modulen vom Einstieg bis zum Experten.",
+      stats: [[started + "/" + C.list.length, "begonnen"], [lDone + "/" + lAll, "Lektionen"], [String(dueAll), "fällig"]],
+      main: ll ? { act: "cles", label: "▶ Weiterlernen", data: { c: lastC.id, l: ll.id } } : null,
+      more: { key: "cset", label: "Einstellungen" + (plan.length ? " und geplante Kurse" : ""), html: ui.optSeg("Lektionen anzeigen", "cset", all ? 1 : 0, [[0, "In Schritten"], [1, "Am Stück"]], { note: all ? "Die ganze Lektion auf einmal, ohne Kurz-Checks dazwischen." : "Abschnitt für Abschnitt, mit kurzem Check vor dem Weiterlesen." }) +
+        (plan.length ? '<div class="cfg ocfg"><label>In Vorbereitung</label><div class="cplanl">' + plan.map(function (x) { return '<span class="cpchip" title="' + esc(x.sub) + '">' + esc(x.t) + "</span>"; }).join("") + "</div></div>" : "") } });
+    /* Kurse als gegliederte Liste je Fakultät (keine Kacheln) */
     (C.idx.faculties || [{ id: "", t: "Kurse", ico: "🎓", sub: "" }]).forEach(function (f) {
-      var cs = C.list.filter(function (c) { return (c.fac || "") === f.id; }), pl = (C.idx.planned || []).filter(function (x) { return x.fac === f.id; });
-      if (!cs.length && !pl.length) return;
-      h += '<div class="fac"><span class="facic" aria-hidden="true">' + esc(f.ico) + "</span><b>" + esc(f.t) + "</b></div>";
+      var cs = C.list.filter(function (c) { return (c.fac || "") === f.id; });
+      if (!cs.length) return;
+      h += '<div class="fac"><span class="facic" aria-hidden="true">' + esc(f.ico) + "</span><b>" + esc(f.t) + '</b><span class="facn">' + cs.length + (cs.length === 1 ? " Kurs" : " Kurse") + "</span></div><div class=\"glist\">";
       cs.forEach(function (c) {
         var p = progress(c), d = due(c), n = d.q.length + d.k.length, les = 0; c.modules.forEach(function (m) { les += (m.lessons || []).length; });
-        h += '<button class="ccard2" data-act="crs1" data-c="' + esc(c.id) + '">' + ui.ring(p, "var(--course)", Math.round(p) + "%") +
+        h += '<button class="grow-row" data-act="crs1" data-c="' + esc(c.id) + '">' + ui.ring(p, "var(--course)", Math.round(p) + "%") +
           '<span class="grow"><b>' + esc(c.title) + '</b><span class="small mute">' + c.modules.length + " Module · " + les + " Lektionen" + (n ? ' · <b class="due">' + n + " fällig</b>" : "") + "</span></span>" +
           '<span class="chev" aria-hidden="true">›</span></button>';
       });
-      if (pl.length) h += '<details class="cplan" data-keep="cplan-' + esc(f.id) + '"><summary class="small mute">' + (pl.length === 1 ? "1 Kurs" : pl.length + " Kurse") + " in Vorbereitung</summary><div>" + pl.map(function (x) { return '<span class="cpchip" title="' + esc(x.sub) + '">' + esc(x.t) + "</span>"; }).join("") + "</div></details>";
+      h += "</div>";
     });
     ui.show(h, "courses", "course");
   }
@@ -191,6 +204,7 @@
     if (!art.querySelector('.lstep:not(.shown)')) document.getElementById("lend").classList.add("shown");
     sec.scrollIntoView({ behavior: ui.reduced() ? "auto" : "smooth", block: "start" });
   };
+  H.cset = function (d) { S().settings.lessonAll = d.v === "1"; WF.store.save(); ui.refresh(); };
   H.lall = function () { var st = S().settings; st.lessonAll = !st.lessonAll; WF.store.save(); ui.refresh(); };
   /* Kurz-Check passend zum gerade gelesenen Abschnitt: die Frage mit der größten Wortüberschneidung, höchstens drei je Lektion */
   function pickCheck(idx, body, pool) {
