@@ -95,13 +95,18 @@
     });
     var ll = lastC && lastC.lById[P(lastC.id).last], all = !!S().settings.lessonAll;
     var plan = (C.idx.planned || []);
-    h += ui.hub({ k: ll ? "Weiter in " + lastC.title : "Willkommen", t: ll ? esc(ll.title) : "Such dir einen Kurs aus", sub: ll ? "Dort, wo du aufgehört hast." : "Jeder Kurs führt in Modulen vom Einstieg bis zum Experten.",
+    h += ui.hub({ k: ll ? "Weiter in " + lastC.title : "", t: ll ? esc(ll.title) : "Such dir unten einen Kurs aus", 
       stats: [[started + "/" + C.list.length, "begonnen"], [lDone + "/" + lAll, "Lektionen"], [String(dueAll), "fällig"]],
       main: ll ? { act: "cles", label: "▶ Weiterlernen", data: { c: lastC.id, l: ll.id } } : null,
       more: { key: "cset", label: "Einstellungen" + (plan.length ? " und geplante Kurse" : ""), html: ui.optSeg("Lektionen anzeigen", "cset", all ? 1 : 0, [[0, "In Schritten"], [1, "Am Stück"]], { note: all ? "Die ganze Lektion auf einmal, ohne Kurz-Checks dazwischen." : "Abschnitt für Abschnitt, mit kurzem Check vor dem Weiterlesen." }) +
         (plan.length ? '<div class="cfg ocfg"><label>In Vorbereitung</label><div class="cplanl">' + plan.map(function (x) { return '<span class="cpchip" title="' + esc(x.sub) + '">' + esc(x.t) + "</span>"; }).join("") + "</div></div>" : "") } });
-    /* Kurse als gegliederte Liste je Fakultät (keine Kacheln) */
-    (C.idx.faculties || [{ id: "", t: "Kurse", ico: "🎓", sub: "" }]).forEach(function (f) {
+    /* Kurse als gegliederte Liste je Fakultät (keine Kacheln). Oben eine Auswahl, um nur eine Fakultät zu zeigen. */
+    var facs = (C.idx.faculties || [{ id: "", t: "Kurse", ico: "🎓", sub: "" }]).filter(function (f) { return C.list.some(function (c) { return (c.fac || "") === f.id; }); });
+    var cf = S().settings.cfac || ""; if (cf && !facs.some(function (f) { return f.id === cf; })) cf = "";
+    h += '<h2>Fachbereiche</h2><div class="cfilter" role="group" aria-label="Fachbereich wählen"><button class="' + (!cf ? "on" : "") + '" data-act="cfac" data-v="" aria-pressed="' + !cf + '">Alle <span>' + C.list.length + "</span></button>" +
+      facs.map(function (f) { var n = C.list.filter(function (c) { return (c.fac || "") === f.id; }).length, on = cf === f.id; return '<button class="' + (on ? "on" : "") + '" data-act="cfac" data-v="' + esc(f.id) + '" aria-pressed="' + on + '">' + esc(f.ico) + " " + esc(f.t) + " <span>" + n + "</span></button>"; }).join("") + "</div>";
+    facs.forEach(function (f) {
+      if (cf && f.id !== cf) return;
       var cs = C.list.filter(function (c) { return (c.fac || "") === f.id; });
       if (!cs.length) return;
       h += '<div class="fac"><span class="facic" aria-hidden="true">' + esc(f.ico) + "</span><b>" + esc(f.t) + '</b><span class="facn">' + cs.length + (cs.length === 1 ? " Kurs" : " Kurse") + "</span></div><div class=\"glist\">";
@@ -204,6 +209,7 @@
     if (!art.querySelector('.lstep:not(.shown)')) document.getElementById("lend").classList.add("shown");
     sec.scrollIntoView({ behavior: ui.reduced() ? "auto" : "smooth", block: "start" });
   };
+  H.cfac = function (d) { S().settings.cfac = d.v; WF.store.save(); ui.refresh(); };
   H.cset = function (d) { S().settings.lessonAll = d.v === "1"; WF.store.save(); ui.refresh(); };
   H.lall = function () { var st = S().settings; st.lessonAll = !st.lessonAll; WF.store.save(); ui.refresh(); };
   /* Kurz-Check passend zum gerade gelesenen Abschnitt: die Frage mit der größten Wortüberschneidung, höchstens drei je Lektion */

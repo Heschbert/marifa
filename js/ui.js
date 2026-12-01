@@ -112,9 +112,9 @@
      alles Weitere in einem aufklappbaren Bereich. o: { lead, k, t, sub, stats: [[Wert, Text, act?]], main: {act,label,data}, more: {label, html, key} } */
   ui.hub = function (o) {
     var h = '<section class="hub">';
-    h += '<div class="hubtop">' + (o.lead || "") + '<div class="grow">' + (o.k ? '<div class="hubk">' + esc(o.k) + "</div>" : "") + '<div class="hubt">' + o.t + "</div>" + (o.sub ? '<div class="hubs">' + o.sub + "</div>" : "") + "</div></div>";
-    if (o.stats && o.stats.length) h += '<div class="hubstats">' + o.stats.map(function (x) { return (x[2] ? '<button data-act="' + x[2] + '"' + (x[3] ? ' data-c="' + esc(x[3]) + '"' : "") + ">" : "<div>") + "<b>" + x[0] + "</b><span>" + esc(x[1]) + "</span>" + (x[2] ? "</button>" : "</div>"); }).join("") + "</div>";
-    if (o.main) h += btn(o.main.act, o.main.label, { primary: true, data: o.main.data, sub: o.main.sub }).replace('class="btn primary"', 'class="btn primary big hubgo"');
+    h += '<div class="hubtop">' + (o.lead || "") + '<div class="grow">' + (o.k ? '<div class="hubk">' + esc(o.k) + "</div>" : "") + (o.t ? '<div class="hubt">' + o.t + "</div>" : "") + (o.sub ? '<div class="hubs">' + o.sub + "</div>" : "") + "</div></div>";
+    if (o.stats && o.stats.length) h += '<div class="hubchips">' + o.stats.map(function (x) { return (x[2] ? '<button data-act="' + x[2] + '"' + (x[3] !== undefined ? ' data-c="' + esc(x[3]) + '"' : "") + ">" : "<span>") + "<b>" + x[0] + "</b> " + esc(x[1]) + (x[2] ? "</button>" : "</span>"); }).join("") + "</div>";
+    if (o.main) h += btn(o.main.act, o.main.label, { primary: true, data: o.main.data, sub: o.main.sub }).replace('class="btn primary"', 'class="btn primary hubgo"');
     if (o.more) h += '<details class="hubmore" data-keep="' + o.more.key + '"' + ui.keepOpen(o.more.key) + '><summary><span>' + esc(o.more.label) + '</span><span class="hubchev" aria-hidden="true">⌄</span></summary><div class="hubin">' + o.more.html + "</div></details>";
     return h + "</section>";
   };
@@ -173,7 +173,6 @@
     var h = '<div class="card kbox"><div class="ksum">' + ring(tp, "var(--accent)", E.fmtPct(tp) + "%") + '<div class="grow"><b>Wissensstand ' + E.fmtPct(tp) + ' %</b><p class="small mute" style="margin:2px 0 0">' + totS + " von " + totN + " Fragen gewusst. Wiederholen nach Tagen füllt den Ring ganz.</p></div></div>";
     h += '<details class="kin" data-keep="kmap"' + ui.keepOpen("kmap") + '><summary><span>Wissen je Thema</span><span class="hubchev" aria-hidden="true">⌄</span></summary><div class="ktiles">' + tiles + "</div></details>";
     h += '<button class="kin krow" data-act="stat" data-c=""><span>Alle Statistiken</span><span aria-hidden="true">›</span></button></div>';
-    if (worst) h += '<div class="card note" style="margin-top:12px"><b>Schwächster Bereich: ' + esc(worst.n) + '</b><p class="small mute">' + worst.p + " % richtig</p>" + btn("start", "Gezielt üben", { primary: true, data: { m: "learn", c: worst.c, s: worst.n } }) + "</div>";
     return h;
   }
   H.diff = function (d) { S().settings.difficulty = d.v; WF.store.save(); if (view) view(); };
@@ -239,8 +238,8 @@
     /* Kopfband wie bei den anderen Rubriken (ohne Zusatzzeile). Level und Serie stehen oben in der Hauptkarte. */
     var L = E.levelOf(st.xp), strk = E.curStreak(), fr = st.streak.freeze || 0;
     var h = ui.sechead("play", "Spielen", "Teste dein Wissen in kurzen Runden. Jeden Tag ein bisschen klüger.");
-    h += ui.hub({ k: "Schnelle Runde", t: "10 Fragen · " + esc(topic), sub: today >= goal ? '<span class="okc">Tagesziel geschafft ✓</span>' : "Noch " + (goal - today) + " Fragen bis zum Tagesziel",
-      stats: [["Lv " + L, E.titleOf(L), "levels"], ["🔥 " + strk, strk === 1 ? "Tag Serie" : "Tage Serie", "streakinfo"], [today + "/" + goal, "Tagesziel"]],
+    h += ui.hub({ t: "10 Fragen · " + esc(topic),
+      stats: [["Level " + L, "", "levels"], ["🔥 " + strk, strk === 1 ? "Tag" : "Tage", "streakinfo"], [today >= goal ? "✓" : today + "/" + goal, "heute"]],
       main: { act: "quick", label: "▶ Jetzt spielen" },
       more: { key: "playset", label: "Thema und Schwierigkeit", html: ui.rubrikSel() + ui.diffSeg() } });
     var ctx = { st: st };
@@ -285,7 +284,7 @@
     var title = last ? (last.s || last.c) : fav.length ? "Deine Themen" : "Alle Themen", tp = 0, tn = 0, mis = E.missedList({}).length, sav = E.savedList().length;
     D.topics.forEach(function (t) { var n = E.totalIn(t.c); tn += n; tp += E.levelPct(t.c) * n; }); tp = tn ? tp / tn : 0;
     var sub = due ? due + (due === 1 ? " Wiederholung ist" : " Wiederholungen sind") + " fällig und kommen zuerst." : last ? "Dort machst du weiter." : "Du lernst, was noch nicht sitzt.";
-    h += ui.hub({ k: last ? "Weiter mit" : "Start", t: esc(title), sub: esc(sub),
+    h += ui.hub({ k: last ? "Weiter mit" : "", t: esc(title),
       stats: [[E.fmtPct(tp) + " %", "Wissen", "stat", ""], [String(due), "fällig"], [String(mis), "Fehler"]],
       main: last || !fav.length ? { act: "start", label: last ? "Weiterlernen" : "Lernen starten", data: { m: "learn", c: last ? last.c || "" : "", s: last ? last.s || "" : "" } } : { act: "favgo", label: "Lernen starten" },
       more: { key: "learnmore", label: "Wiederholen, Merkliste, Suche, Einstellungen", html: WF.slot("areas", { st: st }) + '<div style="margin-top:10px">' + ui.diffSeg() + "</div>" } });
@@ -480,9 +479,9 @@
     var st = S(), L = E.levelOf(st.xp), a = E.lvlStart(L), b = E.lvlStart(L + 1), t = st.tot, diff = st.settings.difficulty;
     /* Profil als „Ausweis“: bewusst anders als die Spiel-Rubriken (ruhig, mittig, gruppierte Listen). */
     var lp = L >= E.MAXLVL ? 100 : U.pct(st.xp - a, b - a), nm = (st.settings.myName || "").trim();
-    var h = ui.sechead("prof", "Profil", "Dein Stand, deine Erfolge und Einstellungen. Alles bleibt auf diesem Gerät.");
+    var h = ui.sechead("prof", "Profil", "Dein Stand und deine Erfolge. Alles bleibt auf diesem Gerät.");
     h += ui.hub({ lead: '<button class="idav" data-act="levels" aria-label="Levelübersicht öffnen">' + ring(lp, "var(--prof)", String(L)) + "</button>",
-      k: "Level " + L + " · " + esc(E.titleOf(L)), t: esc(nm || "Dein Profil"), sub: '<button class="link" data-act="levels">' + (L >= E.MAXLVL ? "Höchstlevel erreicht" : st.xp + " XP · noch " + (b - st.xp) + " bis Level " + (L + 1)) + " ›</button>",
+      k: "Level " + L + " · " + esc(E.titleOf(L)), t: "", sub: '<button class="link" data-act="levels">' + (L >= E.MAXLVL ? "Höchstlevel erreicht" : st.xp + " XP · noch " + (b - st.xp) + " bis Level " + (L + 1)) + " ›</button>",
       stats: [[String(t.r), "richtig"], [U.pct(t.r, t.t) + " %", "Trefferquote"], [String(st.streak.best), "beste Serie"]],
       more: { key: "settings", label: "Einstellungen", html: ui.diffSeg() + prefSeg("Schrift", "font", [["s", "Klein"], ["m", "Normal"], ["l", "Groß"]]) + prefSeg("Darstellung", "theme", [["auto", "Auto"], ["light", "Hell"], ["dark", "Dunkel"]]) + WF.slot("settings") } });
     h += WF.slot("profiletop", { st: st });
@@ -493,7 +492,8 @@
     h += '<details class="card more" data-keep="badges"' + ui.keepOpen("badges") + '><summary><b>Abzeichen · ' + nb + " von " + WF.badges.length + '</b><span class="small mute">Sammeln für besondere Leistungen</span></summary><div class="morein"><div class="badges">';
     WF.badges.forEach(function (b) { h += '<div class="badge' + (st.badges[b.id] ? "" : " off") + '"><b>' + esc(b.n) + "</b><span>" + esc(b.d) + "</span></div>"; });
     h += '</div></div></details><details class="card more" data-keep="data"' + ui.keepOpen("data") + '><summary><b>Fortschritt sichern, Datenschutz</b><span class="small mute">Code für ein anderes Gerät, Zurücksetzen</span></summary><div class="morein">' + '<div><p class="small mute">Der Fortschritt liegt nur auf diesem Gerät. Mit dem Code ziehst du ihn auf ein anderes Gerät um.</p>';
-    h += '<div class="grid2">' + btn("exp", "Code erzeugen") + btn("copy", "Kopieren") + '</div><textarea id="code" placeholder="Hier erscheint dein Code oder füge einen Code ein" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off"></textarea>' + btn("imp", "Code laden") + "</div>";
+    h += btn("copy", "Code kopieren", { primary: true }) + '<textarea id="code" placeholder="Hier erscheint dein Code. Zum Laden einen Code einfügen." spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off"></textarea>' + btn("imp", "Code laden") + "</div>";
+    h += WF.slot("datamore", { st: st });
     h += '<h3 class="subh">Zurücksetzen</h3><div id="rs">' + btn("reset1", "Fortschritt löschen") + "</div>";
     h += '<h3 class="subh">Datenschutz</h3><div class="small"><p style="margin:0">Marifa hat keine Konten, keine Werbung und kein Tracking. Dein Fortschritt wird nur auf diesem Gerät gespeichert (im Browser-Speicher) und nirgendwohin gesendet. Beim Laden der App verarbeitet der Hoster technisch bedingt deine IP-Adresse, wie bei jeder Website.</p></div></div></details>';
     h += WF.slot("profileend", { st: st });
@@ -502,7 +502,7 @@
   H.exp = function () { document.getElementById("code").value = WF.store.exportCode(); };
   H.copy = function () {
     var ta = document.getElementById("code");
-    if (!ta.value) ta.value = WF.store.exportCode();
+    ta.value = WF.store.exportCode();
     ta.select();
     try { navigator.clipboard.writeText(ta.value).then(function () { toast({ title: "Kopiert" }); }, function () { toast({ title: "Zum Kopieren Text markieren" }); }); } catch (e) { toast({ title: "Zum Kopieren Text markieren" }); }
   };

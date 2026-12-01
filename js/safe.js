@@ -20,12 +20,14 @@
   WF.store.exportCode = function () { S().backupAt = U.today(); WF.store.save(); return orig(); };
 
   function daysSince(d) { return d ? Math.round((new Date(U.today()) - new Date(d)) / 864e5) : 999; }
-  H.bk = function () {
+  /* Kopieren lässt die Karte stehen (der Knopf zeigt „Nochmal kopieren“), damit man den Code erneut kopieren kann */
+  H.bk = function (d, t) {
     var code = WF.store.exportCode();
-    var done = function () { ui.toast({ title: "Code kopiert", sub: "Am besten in Notizen einfügen." }); ui.go("profile"); };
-    try { navigator.clipboard.writeText(code).then(done, function () { ui.go("profile"); }); } catch (e) { ui.go("profile"); }
+    var done = function () { ui.toast({ title: "Code kopiert", sub: "Am besten in Notizen einfügen." }); if (t) t.textContent = "✓ Kopiert · nochmal kopieren"; };
+    var fail = function () { H.bkload(); var ta = document.getElementById("code"); if (ta) { ta.value = code; ta.select(); } ui.toast({ title: "Code unten markieren und kopieren" }); };
+    try { navigator.clipboard.writeText(code).then(done, fail); } catch (e) { fail(); }
   };
-  H.bkload = function () { ui.go("profile"); setTimeout(function () { var t = document.getElementById("code"); if (t) { t.scrollIntoView({ block: "center" }); t.focus(); } }, 50); };
+  H.bkload = function () { var dt = document.querySelector('details[data-keep="data"]'); if (dt) dt.open = true; else ui.go("profile"); setTimeout(function () { var dd = document.querySelector('details[data-keep="data"]'); if (dd) dd.open = true; var t = document.getElementById("code"); if (t) { t.scrollIntoView({ block: "center" }); t.focus(); } }, 50); };
 
   WF.registerEntry({ where: "profiletop", order: 0, render: function () {
     var st = S();

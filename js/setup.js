@@ -29,17 +29,22 @@
     var opts = ui.diffSeg();
     (OPTS[SU.m] || []).forEach(function (o) { opts += ui.optSeg(o[1], "suopt", c.o[o[0]], o[2], { data: { k: o[0] } }); });
     var h = "";
-    h += '<h2>Themen</h2><div class="schips">' + chip("", "Alle Themen", allOn, "suall");
-    D.topics.forEach(function (t) { h += chip(t.c, t.c, sel.indexOf(t.c) >= 0); });
-    h += "</div>";
-    var subsOn = sel.some(function (k) { return k.indexOf("|") > 0; });
-    h += '<details class="card sudet"' + (subsOn ? " open" : "") + '><summary class="small"><b>Bereiche genauer wählen</b>' + (subsOn ? " · " + sel.filter(function (k) { return k.indexOf("|") > 0; }).length + " gewählt" : "") + "</summary>";
+    /* Themen als geordnete Liste: Häkchen wählt das ganze Thema, „Bereiche“ klappt die Unterbereiche auf */
+    var open = SU.open || (SU.open = {});
+    h += '<h2>Themen</h2><div class="glist sulist">';
+    h += '<button class="surow' + (allOn ? " on" : "") + '" data-act="suall"><span class="sucheck" aria-hidden="true">' + (allOn ? "✓" : "") + '</span><span class="grow"><b>Alle Themen</b><span class="small mute">gemischt aus allem</span></span></button>';
     D.topics.forEach(function (t) {
-      h += '<div class="small mute" style="margin:10px 0 6px">' + esc(t.c) + '</div><div class="schips">';
-      t.subs.forEach(function (sb) { var k = t.c + "|" + sb; h += chip(k, sb, sel.indexOf(k) >= 0); });
-      h += "</div>";
+      var whole = sel.indexOf(t.c) >= 0, part = sel.filter(function (k) { return k.indexOf(t.c + "|") === 0; }).length, isOpen = open[t.c] || part > 0 && open[t.c] !== false;
+      h += '<div class="surow' + (whole ? " on" : part ? " part" : "") + '"><button class="sucheck" data-act="sutop" data-k="' + esc(t.c) + '" aria-pressed="' + whole + '" aria-label="' + esc(t.c) + ' ganz wählen">' + (whole ? "✓" : part ? "–" : "") + "</button>" +
+        '<button class="grow sulabel" data-act="sutop" data-k="' + esc(t.c) + '"><b>' + esc(t.c) + '</b><span class="small mute">' + (whole ? "ganzes Thema" : part ? part + " von " + t.subs.length + " Bereichen" : t.subs.length + " Bereiche") + "</span></button>" +
+        '<button class="suopen" data-act="suexp" data-k="' + esc(t.c) + '" aria-expanded="' + !!isOpen + '">Bereiche <span aria-hidden="true">' + (isOpen ? "⌃" : "⌄") + "</span></button></div>";
+      if (isOpen) {
+        h += '<div class="susubs"><div class="schips">';
+        t.subs.forEach(function (sb) { var k = t.c + "|" + sb; h += chip(k, sb, whole || sel.indexOf(k) >= 0, "susub"); });
+        h += "</div></div>";
+      }
     });
-    h += "</details>";
+    h += "</div>";
     var n = count(c.sel);
     ui.show(ui.setupPage({ title: m.title, desc: m.desc || "", opts: opts, body: h, start: { act: "sugo", label: "Los geht’s", sub: (allOn ? "Alle Themen" : n + " Fragen zur Auswahl"), off: !n } }), ui.tab(), SU.m === "learn");
   }
@@ -58,6 +63,21 @@
     if (i >= 0) c.sel.splice(i, 1); else c.sel.push(d.k);
     WF.store.save(); view();
   };
+  /* Ganzes Thema an/aus (Unterbereiche dieses Themas fallen dabei weg) */
+  H.sutop = function (d) {
+    var c = conf(SU.m), on = c.sel.indexOf(d.k) >= 0;
+    c.sel = c.sel.filter(function (k) { return k !== d.k && k.indexOf(d.k + "|") !== 0; });
+    if (!on) c.sel.push(d.k);
+    WF.store.save(); view();
+  };
+  /* Einzelner Bereich: ist das ganze Thema gewählt, wird es in „alle Bereiche außer diesem“ aufgelöst */
+  H.susub = function (d) {
+    var c = conf(SU.m), t = d.k.split("|")[0], i = c.sel.indexOf(d.k), ti = c.sel.indexOf(t);
+    if (ti >= 0) { c.sel.splice(ti, 1); D.topics.filter(function (x) { return x.c === t; })[0].subs.forEach(function (sb) { if (t + "|" + sb !== d.k) c.sel.push(t + "|" + sb); }); }
+    else if (i >= 0) c.sel.splice(i, 1); else c.sel.push(d.k);
+    WF.store.save(); view();
+  };
+  H.suexp = function (d) { var o = SU.open || (SU.open = {}); var part = conf(SU.m).sel.some(function (k) { return k.indexOf(d.k + "|") === 0; }); var cur = o[d.k] || part && o[d.k] !== false; o[d.k] = !cur; view(); };
   H.suall = function () { conf(SU.m).sel = []; WF.store.save(); view(); };
   H.suopt = function (d) { conf(SU.m).o[d.k] = d.v; WF.store.save(); view(); };
   H.sugo = function () {

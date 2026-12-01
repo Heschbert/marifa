@@ -43,15 +43,15 @@
   H.repdel = function (d) { list().splice(+d.i, 1); WF.store.save(); ui.refresh(); };
   H.repclear = function () { S().reports = []; WF.store.save(); ui.refresh(); };
 
-  WF.registerEntry({ where: "profile", order: 30, render: function () {
+  /* Kompakt im Bereich „Fortschritt sichern, Datenschutz“: eine Zeile je Meldung */
+  WF.registerEntry({ where: "datamore", order: 10, render: function () {
     var l = list();
     if (!l.length) return "";
-    var h = "<h2>Gemeldete Fragen · " + l.length + '</h2><div class="card">';
+    var h = '<h3 class="subh">Gemeldete Fragen · ' + l.length + '</h3><div class="replist">';
     l.forEach(function (r, i) {
-      h += '<div class="wrong"><b>' + esc(r.q) + "</b>" + (r.a ? '<br><span class="mute">Antwort laut App: ' + esc(r.a) + "</span>" : "") +
-        '<br><span class="small mute">' + esc(r.at) + (r.c ? " · " + esc(r.c) : "") + '</span> <a class="small" href="' + esc(ghLink(r)) + '" target="_blank" rel="noopener noreferrer">Auf GitHub melden</a> · <button class="link small" data-act="repdel" data-i="' + i + '">Entfernen</button></div>';
+      h += '<div class="reprow"><span class="grow" title="' + esc(r.q) + '">' + esc(r.q) + '</span><a href="' + esc(ghLink(r)) + '" target="_blank" rel="noopener noreferrer" aria-label="Auf GitHub melden">GitHub</a><button class="link" data-act="repdel" data-i="' + i + '" aria-label="Entfernen">✕</button></div>';
     });
-    h += '<div class="grid2" style="margin-top:8px">' + btn("repcopy", "Als Text kopieren") + btn("repclear", "Liste leeren") + "</div>";
-    return h + '<textarea id="reptext" hidden readonly></textarea></div>';
+    h += '</div><div class="grid2" style="margin-top:8px">' + btn("repcopy", "Als Text kopieren") + btn("repclear", "Liste leeren") + "</div>";
+    return h + '<textarea id="reptext" hidden readonly></textarea>';
   } });
 })();
