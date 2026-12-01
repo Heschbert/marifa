@@ -319,8 +319,8 @@
       var go = next >= 0 ? (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name : "Alles sicher. Im Quiz testen";
       var pct = all.length ? Math.round(lr / all.length * 100) : 0;
       hero = '<button class="khero" data-act="' + (next >= 0 ? "kexp" : "kset") + '"' + (next >= 0 ? ' data-p="' + next + '"' : ' data-f="mode" data-v="quiz"') + ">" +
-        '<div class="khtop"><div><div class="khk">Dein Fortschritt · ' + esc(kindName(c.k)) + " · " + esc(RLAB[c.r] || c.r) + '</div><div class="khbig">' + pct + ' %</div><div class="khsub">' + lr + " von " + all.length + " gelernt · " + ok + " sicher · " + pd + " von " + P.length + " Gruppen</div></div>" +
-        ui.ring(pct, "#ffffff", pd + "/" + P.length) + "</div>" + '<div class="khbar"><i style="width:' + pct + '%"></i></div><div class="khgo">' + esc(go) + " ›</div></button>";
+        '<div class="khrow">' + ui.ring(pct, "#ffffff", pct + "%") + '<div class="grow"><div class="khn">' + esc(go) + '</div><div class="khs">' + lr + "/" + all.length + " gelernt · " + ok + " sicher · " + pd + "/" + P.length + " Gruppen</div>" +
+        '<div class="khbar"><i style="width:' + pct + '%"></i></div></div><span class="khc" aria-hidden="true">›</span></div></button>';
       body += '<h2 class="khead">Gruppen</h2><div class="kparts">';
       P.forEach(function (p, i) {
         var s = p.filter(sure).length, l = p.filter(learned).length, done = l === p.length, all2 = s === p.length, names = p.map(function (x) { return x.n; });
@@ -332,7 +332,7 @@
       if (next >= 0) start = { act: "kexp", label: (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name, sub: P[next].length + " Orte · " + kindName(c.k) + " · " + (RLAB[c.r] || c.r), data: { p: next } };
       else if (all.length) { body += '<p class="small mute">Alles sicher. Stark! Teste dich im Quiz.</p>'; start = { act: "kset", label: "Im Quiz testen", data: { f: "mode", v: "quiz" } }; }
     }
-    showPage(ui.setupPage({ title: learn ? "Karte lernen" : "Karte: Quiz", desc: learn ? "Länder, Hauptstädte, Flüsse und Gebirge Gruppe für Gruppe lernen." : "Zehn Orte auf der Karte finden.", top: hero, opts: opts, body: body, start: start }));
+    showPage(ui.setupPage({ title: learn ? "Karte lernen" : "Karte: Quiz", desc: "", top: hero, opts: opts, body: body, start: start }));
   }
   H.kset = function (d) { cfg()[d.f] = d.v; WF.store.save(); setup(); };
   /* Alle Bildschirme der Karte: unter Lernen im Lern-Farbton (orange), unter Spielen im Spiel-Farbton */

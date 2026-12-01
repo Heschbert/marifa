@@ -53,8 +53,8 @@
       var P = packs(c.r), all = [].concat.apply([], P), ok = all.filter(sure).length, lr = all.filter(learned).length, pd = P.filter(packDone).length, next = nextPack(P, -1);
       var pct = all.length ? Math.round(lr / all.length * 100) : 0, go = next >= 0 ? (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name : "Alles sicher. Im Quiz testen";
       hero = '<button class="khero" data-act="' + (next >= 0 ? "fgexp" : "fgset") + '"' + (next >= 0 ? ' data-p="' + next + '"' : ' data-f="mode" data-v="quiz"') + ">" +
-        '<div class="khtop"><div><div class="khk">Dein Fortschritt · Flaggen · ' + esc(RLAB[c.r] || c.r) + '</div><div class="khbig">' + pct + ' %</div><div class="khsub">' + lr + " von " + all.length + " gelernt · " + ok + " sicher · " + pd + " von " + P.length + " Gruppen</div></div>" +
-        ui.ring(pct, "#ffffff", pd + "/" + P.length) + "</div>" + '<div class="khbar"><i style="width:' + pct + '%"></i></div><div class="khgo">' + esc(go) + " ›</div></button>";
+        '<div class="khrow">' + ui.ring(pct, "#ffffff", pct + "%") + '<div class="grow"><div class="khn">' + esc(go) + '</div><div class="khs">' + lr + "/" + all.length + " gelernt · " + ok + " sicher · " + pd + "/" + P.length + " Gruppen</div>" +
+        '<div class="khbar"><i style="width:' + pct + '%"></i></div></div><span class="khc" aria-hidden="true">›</span></div></button>';
       body += '<h2 class="khead">Gruppen</h2><div class="kparts">';
       P.forEach(function (p, i) {
         var s = p.filter(sure).length, l = p.filter(learned).length, done = l === p.length, all2 = s === p.length;
@@ -66,7 +66,7 @@
       if (next >= 0) start = { act: "fgexp", label: (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name, sub: P[next].length + " Flaggen · " + (RLAB[c.r] || c.r), data: { p: next } };
       else if (all.length) start = { act: "fgset", label: "Im Quiz testen", data: { f: "mode", v: "quiz" } };
     }
-    showPage(ui.setupPage({ title: learn ? "Flaggen lernen" : "Flaggen: Quiz", desc: learn ? "Flaggen der Welt Gruppe für Gruppe lernen." : "Zehn Flaggen erkennen.", top: hero, opts: opts, body: body, start: start }));
+    showPage(ui.setupPage({ title: learn ? "Flaggen lernen" : "Flaggen: Quiz", desc: "", top: hero, opts: opts, body: body, start: start }));
   }
   H.fgstart = function (d) { if (d && d.m) cfg().mode = d.m; setup(); };
   /* Alle Bildschirme der Flaggen: unter Lernen im Lern-Farbton, unter Spielen im Spiel-Farbton */

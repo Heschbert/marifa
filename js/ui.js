@@ -108,7 +108,7 @@
   };
   /* Einheitliche Startseite eines Spiels: Zurück, Titel, ein Satz, Einstellungen in einer Karte, Startknopf unten fest. */
   ui.setupPage = function (p) {
-    return '<button class="ghost" data-act="' + (p.back || "home") + '">‹ Zurück</button><h1>' + esc(p.title) + "</h1>" + (p.desc ? '<p class="mute sdesc">' + esc(p.desc) + "</p>" : "") + (p.top || "") +
+    return '<button class="ghost" data-act="' + (p.back || "home") + '">‹ Zurück</button><h1 class="sph1">' + esc(p.title) + "</h1>" + (p.desc ? '<p class="mute sdesc">' + esc(p.desc) + "</p>" : "") + (p.top || "") +
       (p.opts ? '<div class="card scard">' + p.opts + "</div>" : "") + (p.body || "") +
       (p.start ? '<div class="nextbar">' + btn(p.start.act, p.start.label, { primary: true, sub: p.start.sub, data: p.start.data, off: p.start.off }) + "</div>" : "");
   };

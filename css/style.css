@@ -1540,3 +1540,30 @@ body.ldr .endmain { background: var(--accent); color: var(--accent-fg); } body.l
 body.learn .khero { background: linear-gradient(135deg, #f59f00 0%, #e8590c 100%); box-shadow: 0 10px 24px rgba(232, 89, 12, .28); }
 body.learn .khero .ring::before { background: #ec7a08; }
 body.learn .khgo { color: #b34700; }
+
+/* ---------- 3.39: Fortschritt bei Karte und Flaggen kompakt, kleinerer Seitentitel bei Einstellungsseiten ---------- */
+.sph1 { font-size: 26px; margin: 4px 0 12px; }
+.khero { padding: 12px 14px; border-radius: 18px; margin: 0 0 12px; box-shadow: 0 6px 16px rgba(11, 124, 193, .22); }
+body.learn .khero { box-shadow: 0 6px 16px rgba(232, 89, 12, .22); }
+.khrow { display: flex; align-items: center; gap: 12px; }
+.khrow .grow { min-width: 0; }
+.khero .ring { width: 46px; height: 46px; }
+.khero .ring::before { inset: 5px; }
+.khero .ring b { font-size: 12px; }
+.khn { font-size: 16px; font-weight: 800; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.khs { font-size: 12.5px; opacity: .92; margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.khero .khbar { height: 5px; margin: 7px 0 0; }
+.khc { font-size: 22px; font-weight: 700; opacity: .9; flex: none; }
+
+/* ---------- 3.39: Wissensleiter im Ton der App: Nacht-Himmelblau statt Königsblau, Gelb aus dem App-Symbol ---------- */
+body.ldr { --bg: #111a24; --card: #1a2a3a; --fg: #f2f6fa; --mute: #a7bccd; --line: #2b4357; --soft: #1f3447; --accent: #ffd43b; --accent-fg: #1f1a00; --accent-soft: #24394d;
+  --ok: #5eead4; --ok-bg: #0f3f3d; --bad: #ff9a9a; --bad-bg: #4a2230;
+  background: radial-gradient(120% 70% at 50% -8%, #0d5f92 0%, #133650 42%, #111a24 100%); }
+body.ldr .nextbar { background: linear-gradient(to bottom, transparent, #111a24 40%); }
+body.ldr #opts .ans { background: linear-gradient(180deg, #1f3d55, #182c3e); border-color: #2f5a78; }
+body.ldr #opts .ans.ok { background: linear-gradient(180deg, #13615c, #0f3f3d); }
+body.ldr #opts .ans.bad { background: linear-gradient(180deg, #6e2a3f, #4a2230); }
+.ljok { border-color: #2f5a78; }
+.lsegs i.safe { box-shadow: inset 0 0 0 1.5px #5cc8f5; }
+body.ldr .ladder li.safe { color: #7fd0f5; }
+body.ldr .lend-medal.zero { background: radial-gradient(circle at 30% 25%, #6f8aa0, #2b4357 70%); }
