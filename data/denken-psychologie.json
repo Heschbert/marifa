@@ -18,7 +18,9 @@
   "e": "Die abgeschossenen Flugzeuge fehlten in der Stichprobe. Treffer an den Stellen der Heimkehrer waren überlebbar, verstärkt werden sollten die unbeschädigten Stellen.",
   "h": "Wessen Daten fehlen in der Auswertung?",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "wk2kbq",
@@ -39,7 +41,8 @@
   "e": "Das Geld ist in beiden Fällen weg. Entscheidend ist nur, was ab jetzt die bessere Option ist.",
   "h": "Das Geld ist so oder so weg. Zählt das für die Entscheidung?",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "396qmr",
@@ -60,7 +63,8 @@
   "e": "Die erste genannte Zahl wirkt als Bezugspunkt, an dem spätere Schätzungen hängen bleiben (Tversky und Kahneman, 1974).",
   "h": "Schiffsteil, der festhält",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "19bxt5l",
@@ -81,7 +85,8 @@
   "e": "Zentraler Baustein der Prospect Theory von Kahneman und Tversky (1979): Ein Verlust von 100 € schmerzt mehr, als ein Gewinn von 100 € freut.",
   "h": "Verlieren tut mehr weh",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "5bbrii",
@@ -102,7 +107,8 @@
   "e": "Im Nachhinein wirkt alles zwangsläufig. Das verleitet dazu, die eigene Vorhersagekraft zu überschätzen.",
   "h": "„Ich wusste es schon immer“",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "mghr4c",
@@ -123,7 +129,8 @@
   "e": "Von Kahneman und Tversky 1979 beschrieben. Gegenmittel: Referenzklassen nutzen, also schauen, wie lange ähnliche Vorhaben tatsächlich gedauert haben.",
   "h": "Zu optimistischer Zeitplan",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "10qoxm0",
@@ -144,7 +151,8 @@
   "e": "Gegenmittel: gezielt nach Argumenten suchen, die gegen die eigene Annahme sprechen.",
   "h": "Bestätigung gesucht",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ie0col",
@@ -164,7 +172,9 @@
   ],
   "e": "Ein auffälliges positives Merkmal strahlt auf die Beurteilung anderer Merkmale ab (Thorndike, 1920).",
   "h": "Heiligenschein",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "c8ubbl",
@@ -185,7 +195,8 @@
   "e": "Was uns leicht einfällt, halten wir für häufig. Tatsächlich sind Autounfälle pro Kilometer viel gefährlicher.",
   "h": "Leicht erinnerbar",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rwjwke",
@@ -205,8 +216,9 @@
   ],
   "e": "Die Formulierung rahmt dieselbe Information als Gewinn oder Verlust (Tversky und Kahneman, 1981).",
   "h": "Verpackung der Information",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ejnstd",
@@ -227,7 +239,8 @@
   "e": "Von Robert Cialdini popularisiert. Deshalb wirken Bewertungen und volle Restaurants so überzeugend.",
   "h": "Die Menge kann nicht irren?",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kjhte7",
@@ -248,7 +261,8 @@
   "e": "Von 1000 Personen sind 10 krank (9 erkannt), 990 gesund (rund 89 falsche Alarme). Also 9 von 98 positiv Getesteten, etwa 9 %.",
   "h": "Natürliche Häufigkeiten rechnen",
   "d": 3,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xm55ub",
@@ -268,7 +282,9 @@
   ],
   "e": "Eine Kombination zweier Eigenschaften kann nie wahrscheinlicher sein als eine einzelne davon (Tversky und Kahneman, 1983).",
   "h": "Teilmenge vs. Menge",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "wqost6",
@@ -289,7 +305,8 @@
   "e": "Würfe sind unabhängig, die Chance auf Zahl liegt bei jedem Wurf bei 50 %. Berühmt: Monte Carlo 1913, Schwarz kam 26-mal in Folge.",
   "h": "Zufall hat kein Gedächtnis",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "16css13",
@@ -309,7 +326,9 @@
   ],
   "e": "Extremwerte enthalten oft Zufallsglück und fallen bei Wiederholung zurück zum Durchschnitt (Francis Galton, 1886). Fehldeutung: „Das Lob hat geschadet.“",
   "h": "Zurück zum Durchschnitt",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15maez0",
@@ -330,7 +349,8 @@
   "e": "Korrelation beweist keine Kausalität. Eine Störvariable (Confounder) beeinflusst beide Größen.",
   "h": "Dritte Größe",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1y2ti67",
@@ -351,7 +371,8 @@
   "e": "Lateinisch für „danach, also deswegen“. Zeitliche Abfolge allein belegt keine Ursache.",
   "h": "Danach heißt nicht deswegen",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "9xurug",
@@ -371,8 +392,9 @@
   ],
   "e": "Gruppenweise Trends können sich beim Zusammenfassen umkehren, wenn die Gruppengrößen verschieden sind. Bekannt: Zulassungsdaten Berkeley 1973.",
   "h": "Aggregation kippt den Trend",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "2osadj",
@@ -392,7 +414,9 @@
   ],
   "e": "Man sucht Muster erst nachträglich in den Daten und hält zufällige Häufungen für bedeutsam. Hypothesen müssen vor der Datenauswertung stehen.",
   "h": "Erst schießen, dann zielen",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1t0yxov",
@@ -413,7 +437,8 @@
   "e": "Wir erklären fremdes Verhalten zu stark mit Persönlichkeit und unterschätzen die Situation (Lee Ross, 1977). Bei uns selbst verhält es sich umgekehrt.",
   "h": "Person statt Situation",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "93b80z",
@@ -433,7 +458,9 @@
   ],
   "e": "Sie schützt das Selbstwertgefühl, verzerrt aber die Fehleranalyse.",
   "h": "Ich war’s nie",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "3w6rzn",
@@ -453,7 +480,9 @@
   ],
   "e": "Von Richard Thaler 1980 benannt, typisch durch Tassen-Experimente (Kahneman, Knetsch, Thaler, 1990). Eng verwandt mit Verlustaversion.",
   "h": "Meins ist mehr wert",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bmeulm",
@@ -474,7 +503,8 @@
   "e": "Samuelson und Zeckhauser prägten den Begriff 1988. Zusammen mit Verlustaversion erklärt sie viele Standardeffekte.",
   "h": "Alles soll so bleiben",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "uqdwcx",
@@ -494,7 +524,9 @@
   ],
   "e": "Robert Zajonc zeigte ihn 1968 mit unbekannten Zeichen. Er erklärt, warum Werbung wiederholt wird.",
   "h": "Vertrautheit macht beliebt",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "3wf061",
@@ -514,7 +546,9 @@
   ],
   "e": "Bertram Forer ließ 1948 Studierende identische Texte bewerten, im Schnitt hielten sie ihn für sehr treffend. Erklärt die Wirkung von Horoskopen.",
   "h": "Für jeden etwas dabei",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "g6dzi4",
@@ -534,7 +568,9 @@
   ],
   "e": "Gilovich ließ Studierende ein auffälliges T-Shirt tragen: Sie überschätzten stark, wie viele es bemerkten.",
   "h": "Scheinwerfer auf mich",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "lk3r5e",
@@ -555,7 +591,8 @@
   "e": "Darley und Latané (1968) erklärten ihn mit Verantwortungsdiffusion. Der Mordfall Genovese 1964 wurde in den Medien übertrieben dargestellt.",
   "h": "Verantwortung verteilt sich",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "17s1hxm",
@@ -575,7 +612,9 @@
   ],
   "e": "Ellen Langer zeigte 1975, dass Menschen für selbst gewählte Lose mehr verlangten als für zugeteilte.",
   "h": "Ich habe die Hand im Spiel",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1awvmg2",
@@ -595,7 +634,9 @@
   ],
   "e": "Tali Sharot zeigte, dass Menschen gute Nachrichten stärker als schlechte in ihre Erwartungen einbauen.",
   "h": "Mir passiert das nicht",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rdw9tk",
@@ -615,7 +656,9 @@
   ],
   "e": "Elizabeth Newton ließ 1990 Lieder per Klopfen vorspielen: „Klopfer“ schätzten 50 % Erkennung, real waren es etwa 2,5 %.",
   "h": "Experten erklären schlecht",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "l9onqt",
@@ -635,7 +678,10 @@
   ],
   "e": "Die Gegenwart wird überproportional gewichtet, was zu inkonsistenten Plänen führt, etwa bei Diäten und Sparen.",
   "h": "Jetzt zählt mehr",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "lh8qb7",
@@ -655,7 +701,9 @@
   ],
   "e": "Urteil nach Ähnlichkeit mit einem Prototyp, bei Missachtung der Basisrate (Tversky und Kahneman, 1974).",
   "h": "Passt zum Klischee",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o29av4",
@@ -675,7 +723,9 @@
   ],
   "e": "Paul Slovic: Gefühle ersetzen die Abwägung, man sieht Risiko und Nutzen oft als gegenläufig.",
   "h": "Bauchgefühl entscheidet",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1e3857a",
@@ -695,7 +745,9 @@
   ],
   "e": "Ball x, Schläger x + 1: 2x + 1 = 1,10, also x = 0,05. Die Aufgabe aus dem Cognitive Reflection Test (Frederick, 2005) zeigt die intuitive Fehlantwort.",
   "h": "Gleichung aufstellen",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "9u5uxa",
@@ -716,7 +768,8 @@
   "e": "System 1 denkt schnell und intuitiv, System 2 langsam und anstrengend. Kahneman erhielt 2002 den Wirtschaftsnobelpreis.",
   "h": "Nobelpreisträger 2002",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lmzqq2",
@@ -737,7 +790,8 @@
   "e": "Die erste Wahl hat 1/3. Die übrige Wahrscheinlichkeit von 2/3 bündelt sich auf die andere Tür, weil der Moderator wissentlich eine Ziegentür öffnet.",
   "h": "Vorwissen des Moderators",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mtsb2k",
@@ -758,7 +812,8 @@
   "e": "Es gibt 253 mögliche Paare. Der Zahlenwert ist als Geburtstagsparadoxon bekannt.",
   "h": "Paare zählen, nicht Personen",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "957uux",
@@ -778,12 +833,14 @@
   ],
   "e": "Es verwechselt P(Spur | unschuldig) mit P(unschuldig | Spur). In einer großen Stadt passen auch mehrere Personen zur Spur.",
   "h": "Bedingte Wahrscheinlichkeit",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "yvij58",
   "s": "Denkfehler",
-  "q": "Etwa 80 % der Autofahrer halten sich für überdurchschnittlich gute Fahrer. Wie heißt dieses Phänomen?",
+  "q": "Die meisten Autofahrer halten sich für überdurchschnittlich gute Fahrer. Wie heißt dieses Phänomen?",
   "a": [
    "Better-than-average",
    "Spotlight-Effekt",
@@ -796,9 +853,11 @@
    "Dieser Fehler betrifft nachträgliche Urteile.",
    "Dieser Effekt betrifft vage Beschreibungen, die als zutreffend gelten."
   ],
-  "e": "Svenson (1981) fand dieses Ergebnis bei Fahrern. Weniger als die Hälfte kann überdurchschnittlich sein, wenn alle gleich gewichtet werden.",
+  "e": "Svenson (1981): 93 % der befragten US-Studierenden sahen sich über dem Median, doch höchstens die Hälfte kann besser als der Median sein.",
   "h": "Alle über dem Schnitt",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "gqa8ht",
@@ -818,7 +877,9 @@
   ],
   "e": "Emily Pronin zeigte 2002, dass Menschen sich selbst für weniger voreingenommen halten als andere.",
   "h": "Die anderen sind befangen",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "nvl4st",
@@ -838,7 +899,9 @@
   ],
   "e": "Beispiel: Raucher, die wissen, dass Rauchen schadet, reden sich Vorteile ein oder werten die Warnung ab.",
   "h": "Spannung durch Widerspruch",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "xe7d",
@@ -859,7 +922,8 @@
   "e": "Die Adressen stammten aus Telefon- und Autoregistern, wohlhabendere Wähler waren überrepräsentiert. Gallup lag mit kleiner, repräsentativer Stichprobe richtig.",
   "h": "Wer wurde gefragt?",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "g7jm2s",
@@ -879,7 +943,9 @@
   ],
   "e": "Auch „File-Drawer-Problem“ genannt: Nullergebnisse landen in der Schublade, die Literatur zeigt zu große Effekte.",
   "h": "Schubladenproblem",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ijvzi3",
@@ -899,7 +965,9 @@
   ],
   "e": "In einer Studie von Kahneman u. a. (1993) wurde eine längere Prozedur mit milderem Ende besser bewertet.",
   "h": "Höhepunkt und Schluss",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1s791w5",
@@ -919,7 +987,9 @@
   ],
   "e": "Bei asymmetrischer Dominanz wird die dominierende Option häufiger gewählt (Huber, Payne und Puto, 1982).",
   "h": "Der Dritte im Bunde",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "l4unl7",
@@ -937,9 +1007,11 @@
    "Dieses Phänomen betrifft Trends, die sich bei Aggregation umkehren.",
    "Dieser Fehler betrifft kombinierte Wahrscheinlichkeiten."
   ],
-  "e": "Chapman und Chapman (1967) zeigten dies bei Rorschach-Tests. Auch Aberglaube und Stereotype leben davon.",
+  "e": "Chapman und Chapman zeigten dies Ende der 1960er bei projektiven Tests wie Draw-a-Person und Rorschach. Auch Aberglaube und Stereotype leben davon.",
   "h": "Zusammenhang eingebildet",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1sc5lgs",
@@ -959,7 +1031,9 @@
   ],
   "e": "Die Wahrnehmung findet vertraute Muster in zufälligen Reizen. Das übergeordnete Prinzip heißt Apophänie.",
   "h": "Gesicht im Mond",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "nta28q",
@@ -979,7 +1053,9 @@
   ],
   "e": "Zusammenhänge auf Gruppenebene gelten nicht automatisch für Einzelne (W. S. Robinson, 1950).",
   "h": "Gruppe ≠ Einzelner",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "r7vjzd",
@@ -999,7 +1075,9 @@
   ],
   "e": "Der Mittelwert ist ausreißeranfällig. Bei schiefen Verteilungen wie Einkommen ist der Median aussagekräftiger.",
   "h": "Ausreißer",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ieispg",
@@ -1020,7 +1098,8 @@
   "e": "Relative Zahlen klingen dramatisch. Bekannt: 1995 stieg das Thrombose-Risiko einer Pille „um 100 %“, absolut von 1 auf 2 pro 7000 Frauen.",
   "h": "Zwei Arten, ein Risiko anzugeben.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mwx44o",
@@ -1040,7 +1119,9 @@
   ],
   "e": "Man sucht dort, wo es leicht ist, statt dort, wo die Antwort liegt. Typisch für Forschung, die nur messbare Größen beachtet.",
   "h": "Suche im Hellen",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "197ogvf",
@@ -1060,7 +1141,9 @@
   ],
   "e": "Ritov und Baron (1990): Viele lehnten Impfungen ab, obwohl Unterlassen mehr Todesfälle bedeutete.",
   "h": "Tun vs. Lassen",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "gpusgb",
@@ -1080,7 +1163,9 @@
   ],
   "e": "Default-Effekt: Die Mehrheit bleibt bei der Voreinstellung. In Opt-out-Ländern liegen die Zustimmungsraten weit höher.",
   "h": "Was passiert, wenn man selbst gar nichts unternimmt?",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "i3tsuw",
@@ -1100,7 +1185,10 @@
   ],
   "e": "Von Richard Thaler. Beispiel: Gewonnenes Geld wird eher verspielt als Erspartes.",
   "h": "Gedankliche Geldtöpfe",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tqb54r",
@@ -1121,7 +1209,8 @@
   "e": "Hasher, Goldstein und Toppino (1977): Vertrautheit wird mit Wahrheit verwechselt. Schon bekannte Falschaussagen profitieren davon.",
   "h": "Wiederholung",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ais3gc",
@@ -1141,7 +1230,9 @@
   ],
   "e": "Anfang: Primacy, Ende: Recency. Die Mitte der Liste wird am häufigsten vergessen.",
   "h": "Anfang und Ende",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "18tk36m",
@@ -1162,7 +1253,8 @@
   "e": "Der größte Teil des Gelernten geht schnell verloren, danach flacht die Kurve ab. Wiederholung in Abständen wirkt dagegen.",
   "h": "Silben ohne Sinn",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xcntbl",
@@ -1182,8 +1274,9 @@
   ],
   "e": "Die Formulierung einer Frage verändert die Erinnerung (Suggestivfrage, Misinformation-Effekt) und hat Folgen für Zeugenaussagen.",
   "h": "Starkes Verb",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "meqdlt",
@@ -1203,7 +1296,9 @@
   ],
   "e": "Wason-Aufgabe (1966): Nur ein Gegenbeispiel (Vokal und ungerade Zahl) kann die Regel widerlegen. Die meisten wählen E und 4, ein Beispiel für Bestätigungsfehler.",
   "h": "Wo kann die Regel scheitern?",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "139313n",
@@ -1223,7 +1318,9 @@
   ],
   "e": "Gesetz der kleinen Zahlen (Tversky und Kahneman, 1971): Kleine Stichproben schwanken stärker und liefern öfter Extremwerte.",
   "h": "Denk daran, wie viele Geburten es pro Tag in jedem Haus gibt.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "fi8tdm",
@@ -1243,7 +1340,9 @@
   ],
   "e": "Für Wirksamkeit braucht es Kontrollgruppe, idealerweise randomisiert und verblindet.",
   "h": "Kontrollgruppe",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1knoz9g",
@@ -1263,7 +1362,9 @@
   ],
   "e": "Gruppen sortieren die Welt in „wir“ und „die“, oft schon bei Zufallsgruppen.",
   "h": "Wir gegen die",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "195gvma",
@@ -1283,7 +1384,9 @@
   ],
   "e": "Lepper, Greene und Nisbett (1973): Kinder, die fürs Malen Belohnungen erwarteten, malten später weniger. Extrinsische Belohnung kann intrinsische Motivation schwächen.",
   "h": "Belohnung verdrängt Freude",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "76esmf",
@@ -1304,7 +1407,8 @@
   "e": "Verblindung verhindert, dass Erwartungen (Placebo, Versuchsleiter-Effekt) das Ergebnis verfälschen.",
   "h": "Niemand weiß es",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "u31i22",
@@ -1324,7 +1428,9 @@
   ],
   "e": "Wer Programmierer nach Zeilen Code bezahlt, bekommt aufgeblähten Code. Benannt nach dem Ökonomen Charles Goodhart.",
   "h": "Was tun Menschen, sobald sie an einer Zahl gemessen werden?",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "8rzx9y",
@@ -1344,7 +1450,9 @@
   ],
   "e": "Eine Theorie, die jede denkbare Beobachtung erklären kann, sagt nichts über die Welt. Poppers Abgrenzungskriterium stammt aus „Logik der Forschung“ (1934).",
   "h": "Scheitern können",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "yglvdv",
@@ -1364,7 +1472,9 @@
   ],
   "e": "Wer nicht weiß, wozu ein Zaun gebaut wurde, sollte ihn nicht einreißen (G. K. Chesterton, 1929).",
   "h": "Zaun mitten auf der Straße",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1iogvn1",
@@ -1384,7 +1494,9 @@
   ],
   "e": "Hanlons Regel schützt vor vorschnellen Unterstellungen. Sie ist eine Faustregel, keine Garantie.",
   "h": "Es geht um eine wohlwollende Erklärung für Fehler anderer.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xly49c",
@@ -1405,7 +1517,8 @@
   "e": "Man widerlegt eine Karikatur der Position statt der Position selbst.",
   "h": "Pappkamerad",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "2i6027",
@@ -1425,7 +1538,9 @@
   ],
   "e": "Faustregel, kein Naturgesetz. Vilfredo Pareto beobachtete um 1900, dass in Italien etwa 80 % des Landes 20 % der Bevölkerung gehörten.",
   "h": "80 zu 20",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "pw60sq",
@@ -1446,7 +1561,8 @@
   "e": "Ob ein Argument stimmt, hängt nicht davon ab, wer es vorbringt. Wörtlich: „gegen den Menschen“.",
   "h": "Gegen den Menschen",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1irg8yn",
@@ -1466,7 +1582,9 @@
   ],
   "e": "Lateinisch petitio principii. Beispiel: „Das Buch ist wahr, weil es in dem Buch steht.“",
   "h": "Kreis",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1eeyw5c",
@@ -1487,7 +1605,8 @@
   "e": "Wilhelm von Ockham, 14. Jahrhundert. Faustregel, kein Beweis.",
   "h": "Sparsamkeit",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "jfv9j7",
@@ -1507,7 +1626,9 @@
   ],
   "e": "Gary Klein: Das Team stellt sich vor, das Projekt sei gescheitert, und sammelt Gründe. So werden Risiken früh sichtbar.",
   "h": "Man tut so, als läge das Ende schon hinter einem.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tr2zs",
@@ -1527,7 +1648,9 @@
   ],
   "e": "Wichtig und dringend sofort erledigen, wichtig und nicht dringend einplanen, dringend und unwichtig abgeben, der Rest entfällt.",
   "h": "Vier Felder",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ujdtds",
@@ -1547,7 +1670,9 @@
   ],
   "e": "Es ist das Gegenteil des Strohmann-Arguments und fördert faire Debatten.",
   "h": "Stahl statt Stroh",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kxqcfc",
@@ -1567,7 +1692,9 @@
   ],
   "e": "Es werden nur zwei Optionen gezeigt, obwohl es weitere gibt (Schwarz-Weiß-Denken).",
   "h": "Nur zwei Optionen",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1sspaoj",
@@ -1587,7 +1714,9 @@
   ],
   "e": "Er behauptet eine zwangsläufige Kette ohne Belege für jeden Schritt.",
   "h": "Schiefe Ebene",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gy28vk",
@@ -1608,7 +1737,8 @@
   "e": "Verbreitung einer Überzeugung ist kein Beleg für ihre Wahrheit. Früher glaubten alle, die Erde sei Zentrum des Universums.",
   "h": "Volkes Stimme",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "yfasx5",
@@ -1628,7 +1758,9 @@
   ],
   "e": "Autorität zählt nur im eigenen Fachgebiet. Ein Schauspieler ist keine Quelle für Pharmakologie.",
   "h": "Fachfremder Zeuge",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "4itxkf",
@@ -1648,7 +1780,9 @@
   ],
   "e": "Die Kritik wird mit Verweis auf Fehler des Kritikers abgewehrt. Ob Kritik berechtigt ist, hängt aber nicht davon ab.",
   "h": "Du auch",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "u0js68",
@@ -1668,7 +1802,9 @@
   ],
   "e": "Es ist ein Ad hominem (Umstands-Variante). Argumente werden an ihrer Stichhaltigkeit gemessen, nicht an der Person.",
   "h": "Wer etwas sagt, ändert nichts daran, ob es stimmt.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1w4deuz",
@@ -1688,7 +1824,9 @@
   ],
   "e": "Der Begriff stammt aus der Jagd: Ein stark riechender Hering lenkt Hunde von der Fährte ab.",
   "h": "Falsche Fährte",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "efefvm",
@@ -1708,7 +1846,9 @@
   ],
   "e": "Lateinisch für „es folgt nicht“. Überbegriff für Fehlschlüsse ohne logischen Zusammenhang.",
   "h": "Es folgt nicht",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1v0ogc2",
@@ -1728,7 +1868,9 @@
   ],
   "e": "Die Straße kann auch durch Straßenreinigung nass sein. Gültig wäre: „Straße nicht nass, also kein Regen“ (Modus tollens).",
   "h": "Andere Ursachen?",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1uj7cjq",
@@ -1748,7 +1890,9 @@
   ],
   "e": "Modus ponens, „Weg des Setzens“: Aus A und „A impliziert B“ folgt B.",
   "h": "Bejahen",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "l5vxab",
@@ -1768,7 +1912,9 @@
   ],
   "e": "Modus tollens, „Weg des Aufhebens“. Hierauf beruht die Falsifikation: Wenn die Vorhersage falsch ist, ist die Theorie falsch.",
   "h": "Verneinen",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19orqwm",
@@ -1788,7 +1934,9 @@
   ],
   "e": "Beispiel: „Alle Fische können fliegen. Lachs ist ein Fisch. Also kann er fliegen.“ Gültig, aber nicht stichhaltig.",
   "h": "Form, nicht Inhalt",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19bisor",
@@ -1808,7 +1956,9 @@
   ],
   "e": "Klassisch: „Alle Menschen sind sterblich, Sokrates ist ein Mensch, also ist Sokrates sterblich.“",
   "h": "Die Richtung des Schließens ist entscheidend.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mkk5ej",
@@ -1828,7 +1978,9 @@
   ],
   "e": "Induktion liefert nur Wahrscheinlichkeit: Ein schwarzer Schwan (1697 in Australien entdeckt) widerlegt die Regel.",
   "h": "Vom Einzelnen zum Allgemeinen",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wy7702",
@@ -1848,7 +2000,9 @@
   ],
   "e": "Abduktion ist der Schluss auf die beste Erklärung, sie liefert keine Gewissheit.",
   "h": "Beste Erklärung",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "5gyg4g",
@@ -1869,7 +2023,8 @@
   "e": "Wer behauptet, muss belegen. Fehler: Beweislast umkehren („Beweis mir das Gegenteil“).",
   "h": "Wer behauptet, belegt",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1owal1y",
@@ -1890,7 +2045,8 @@
   "e": "Russell (1952): Man kann die Teekanne nicht widerlegen, daraus folgt aber nicht, dass man sie annehmen muss.",
   "h": "Kein Gegenbeweis nötig",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "aqyrcz",
@@ -1910,7 +2066,9 @@
   ],
   "e": "Fehlender Gegenbeweis ist kein Beweis. Die Beweislast liegt beim Behauptenden.",
   "h": "Kein Gegenbeweis",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "obgyrd",
@@ -1930,7 +2088,9 @@
   ],
   "e": "Der Wert einer Aussage hängt nicht von ihrer Herkunft ab, sondern von Begründung und Belegen.",
   "h": "Herkunft statt Inhalt",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a7qxok",
@@ -1950,7 +2110,9 @@
   ],
   "e": "Sein-Sollen-Fehlschluss, nach David Hume (1739): Aus Tatsachen allein folgt kein Werturteil. Beispiel: „Gewalt gibt es, also ist sie in Ordnung.“ Den Begriff „naturalistischer Fehlschluss“ prägte G. E. Moore 1903.",
   "h": "Zwei Arten von Aussagen werden vermischt: beschreibende und fordernde.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "goy5qj",
@@ -1970,7 +2132,9 @@
   ],
   "e": "Natürlich bedeutet nicht gesund oder gut. Giftpilze und Botulinumtoxin sind natürlich.",
   "h": "Auch Giftpilze und Schlangengift sind völlig ursprünglich.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "sctjks",
@@ -1990,8 +2154,9 @@
   ],
   "e": "Ein Wort wechselt unbemerkt seine Bedeutung. Der Schluss ist nur durch diese Mehrdeutigkeit scheinbar gültig.",
   "h": "Doppelte Bedeutung",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jh5m9v",
@@ -2011,8 +2176,9 @@
   ],
   "e": "Eine Aussage wird durch nachträgliche Umdefinition immun gegen Gegenbeispiele (Antony Flew, 1975).",
   "h": "Definition nachträglich ändern",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "debrb8",
@@ -2032,7 +2198,9 @@
   ],
   "e": "Eigenschaften der Teile gelten nicht automatisch für das Ganze. Umgekehrt: Divisionsfehlschluss.",
   "h": "Teile und Ganzes",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "3e60mv",
@@ -2052,7 +2220,9 @@
   ],
   "e": "Aus wenigen Einzelfällen folgt keine Regel. Ein Einzelfall kann ein Ausreißer sein.",
   "h": "Zu wenig Fälle",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "u1qoa5",
@@ -2073,7 +2243,8 @@
   "e": "Gegenmittel: systematische Übersichten (Meta-Analysen) statt Einzelstudien.",
   "h": "Nur die besten Stücke",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "12tigsf",
@@ -2093,7 +2264,9 @@
   ],
   "e": "Man vergleicht mit einer perfekten Lösung statt mit realen Alternativen. Gut ist oft besser als perfekt.",
   "h": "Perfekt oder gar nicht",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "bboggj",
@@ -2113,7 +2286,9 @@
   ],
   "e": "Suggestivfrage (Fangfrage): Jede Ja/Nein-Antwort räumt die Unterstellung ein.",
   "h": "Eingebaute Unterstellung",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "rgw420",
@@ -2133,8 +2308,9 @@
   ],
   "e": "Der Gegner kann nicht jede Behauptung rechtzeitig widerlegen. Benannt nach Duane Gish, einem Kreationisten.",
   "h": "Überrollen mit Behauptungen",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "fl1tk7",
@@ -2154,8 +2330,9 @@
   ],
   "e": "Ethos: Glaubwürdigkeit des Redners, Pathos: Gefühle des Publikums, Logos: sachliche Argumente.",
   "h": "Glaubwürdigkeit, Gefühl, Vernunft",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "7tkmr1",
@@ -2175,7 +2352,9 @@
   ],
   "e": "Sokrates fragte bohrend nach, bis der Gesprächspartner Widersprüche in seinen Annahmen erkannte (Elenchos).",
   "h": "Der Lehrer behauptet wenig und fragt viel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19i6if5",
@@ -2195,8 +2374,9 @@
   ],
   "e": "Beispiel: 50 % auf 100 € ergibt 50 €. Er betrachtet nur Mittelwerte, nicht die Streuung.",
   "h": "Gewichteter Mittelwert",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wc5r7r",
@@ -2216,7 +2396,9 @@
   ],
   "e": "0,5 × 200 € + 0,5 × 0 € = 100 €. Ein risikoscheuer Mensch würde 100 € sicher meist vorziehen.",
   "h": "Hälfte von 200",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dqeycg",
@@ -2236,7 +2418,9 @@
   ],
   "e": "Verluste wiegen schwerer als Gewinne, und kleine Wahrscheinlichkeiten werden über-, große unterschätzt.",
   "h": "Kahneman erhielt dafür 2002 den Nobelpreis.",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hvvoje",
@@ -2256,7 +2440,9 @@
   ],
   "e": "Bei Gewinnen meiden Menschen Risiko, bei Verlusten suchen sie es eher (Kahneman und Tversky, 1979).",
   "h": "Sicher ist sicher",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "17tiuqx",
@@ -2276,7 +2462,9 @@
   ],
   "e": "Gestehen ist für jeden die beste Antwort, obwohl beide Schweigen besser stünden. Das Dilemma zeigt den Konflikt zwischen Einzel- und Gruppeninteresse.",
   "h": "Dominante Strategie",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "102psq1",
@@ -2297,7 +2485,8 @@
   "e": "John Nash (Nobelpreis 1994) zeigte, dass jedes endliche Spiel mindestens ein solches Gleichgewicht hat (gemischte Strategien erlaubt).",
   "h": "Keine einseitige Verbesserung",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "alc7a6",
@@ -2317,7 +2506,9 @@
   ],
   "e": "Pareto-optimal ist ein Zustand, in dem keine Verbesserung ohne Nachteil für jemanden mehr möglich ist.",
   "h": "Achte darauf, wer dabei etwas abgeben muss.",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gnd5re",
@@ -2337,8 +2528,9 @@
   ],
   "e": "Simon (Nobelpreis 1978): Begrenzte Rationalität. Wegen Zeit- und Informationsgrenzen suchen Menschen nach „gut genug“.",
   "h": "Gut genug",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fieba2",
@@ -2359,7 +2551,8 @@
   "e": "Jede Wahl verzichtet auf Alternativen. Wer abends lernt, verzichtet etwa auf Freizeit.",
   "h": "Entgangener Nutzen",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ekimuw",
@@ -2379,7 +2572,9 @@
   ],
   "e": "Bayes (posthum veröffentlicht 1763): Das Vorwissen wird mit neuen Daten zur aktualisierten Wahrscheinlichkeit verrechnet.",
   "h": "Reverend, 18. Jahrhundert",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "j7txma",
@@ -2399,7 +2594,9 @@
   ],
   "e": "Der Prior ist die Ausgangswahrscheinlichkeit, etwa die Basisrate einer Krankheit. Daten verwandeln ihn in den Posterior.",
   "h": "Vorwissen",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1w4sbn8",
@@ -2420,7 +2617,8 @@
   "e": "Sie bildet den Ausgangspunkt jeder Schätzung. Wer sie ignoriert, begeht den Basisratenfehler.",
   "h": "Wie häufig insgesamt?",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "13gpecg",
@@ -2441,7 +2639,8 @@
   "e": "Jeder Hirte profitiert von einer zusätzlichen Kuh, die Kosten der Überweidung tragen alle. Elinor Ostrom (Nobelpreis 2009) zeigte, dass Gemeinschaften dies oft regeln können.",
   "h": "Gemeinweide",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o6o7pg",
@@ -2461,7 +2660,9 @@
   ],
   "e": "Beispiele: Voreinstellung (Default) auf Organspende oder Altersvorsorge. Ob Nudges breit wirken, ist teils umstritten.",
   "h": "Anstupsen",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "r80pgz",
@@ -2481,8 +2682,9 @@
   ],
   "e": "Stärken und Schwächen sind intern, Chancen und Risiken extern. Ein Vier-Felder-Raster zur Lagebeurteilung.",
   "h": "Vier Begriffe",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mdc1ft",
@@ -2503,7 +2705,8 @@
   "e": "Sakichi Toyoda entwickelte sie. Beispiel: Maschine steht, weil Sicherung durchgebrannt, weil Lager überlastet, weil Schmierung fehlte, usw.",
   "h": "Die Methode fragt nicht nur einmal nach.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "b73iqv",
@@ -2524,7 +2727,8 @@
   "e": "Weisheit der vielen: Unabhängige Fehler heben sich im Durchschnitt auf (Galton, Nature 1907). Das gilt nur bei Unabhängigkeit und Vielfalt der Urteile (Surowiecki, 2004).",
   "h": "Weisheit der Menge",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "gngp0",
@@ -2544,7 +2748,9 @@
   ],
   "e": "Janis analysierte die Schweinebucht-Invasion 1961. Gegenmittel: Advocatus diaboli, anonyme Meinungsabfrage.",
   "h": "Einmütigkeit um jeden Preis",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1krrbt3",
@@ -2565,7 +2771,8 @@
   "e": "Der Anwalt des Teufels sollte Einwände gegen eine Heiligsprechung vorbringen. Heute: Rolle des Widersprechenden zur Prüfung von Entscheidungen.",
   "h": "Der Begriff stammt aus einem kirchlichen Verfahren.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "k7g77z",
@@ -2585,7 +2792,9 @@
   ],
   "e": "Referenzklassen-Prognose (Flyvbjerg): Wie lange dauerten ähnliche Vorhaben tatsächlich? Gegenmittel zur Planungsillusion.",
   "h": "Referenzklasse",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "z93w1m",
@@ -2605,7 +2814,9 @@
   ],
   "e": "Benannt nach Enrico Fermi. Klassisch: Wie viele Klavierstimmer gibt es in Chicago? Fehler nach oben und unten gleichen sich oft aus.",
   "h": "Größenordnung",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "qpvsuz",
@@ -2626,7 +2837,8 @@
   "e": "Odysseus ließ sich an den Mast binden. Beispiele: Sparplan per Dauerauftrag, Handy im anderen Zimmer.",
   "h": "Am Mast festgebunden",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dweagb",
@@ -2646,7 +2858,9 @@
   ],
   "e": "Pronovost-Studie (2006) in Michigan: Eine Fünf-Punkte-Checkliste senkte Katheterinfektionen stark. Atul Gawande popularisierte den Ansatz.",
   "h": "Abhaken",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "dc4gaz",
@@ -2666,7 +2880,9 @@
   ],
   "e": "Von Carl Sagan popularisiert, sinngemäß bayesianisch: Ein niedriger Prior erfordert starke Daten.",
   "h": "Sagan-Standard",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ugd1mz",
@@ -2686,8 +2902,9 @@
   ],
   "e": "Blaise Pascal (17. Jh.): Bei unendlichem Gewinn wiegt die geringe Wahrscheinlichkeit auf. Sie gilt als frühes Beispiel für Entscheidungstheorie.",
   "h": "Wette auf Gott",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1piaqaz",
@@ -2707,8 +2924,9 @@
   ],
   "e": "Vereinfachtes Modell der klassischen Ökonomie. Die Verhaltensökonomik zeigt, wo Menschen davon abweichen.",
   "h": "Rationaler Nutzenmaximierer",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ptn2wu",
@@ -2728,7 +2946,9 @@
   ],
   "e": "Unabhängige Wahrscheinlichkeiten werden multipliziert: 1/2 × 1/2 × 1/2 = 1/8.",
   "h": "Multiplizieren",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lyf4nv",
@@ -2748,7 +2968,9 @@
   ],
   "e": "Beispiel: „Wenn Hund, dann Tier“ gilt, „wenn Tier, dann Hund“ nicht. Verwechslung liegt der Bejahung des Konsequens zugrunde.",
   "h": "Vertausche Bedingung und Folge und prüfe ein Beispiel.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dss78s",
@@ -2769,7 +2991,8 @@
   "e": "Beispiele: kopernikanische Wende, Relativitätstheorie. Normale Wissenschaft löst Rätsel im bestehenden Paradigma.",
   "h": "Paradigma",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "jdin3r",
@@ -2789,7 +3012,9 @@
   ],
   "e": "Alter ist kein Beweis für Wahrheit: Der Aderlass war jahrhundertelang üblich.",
   "h": "Schon immer so",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "u3fs10",
@@ -2809,7 +3034,9 @@
   ],
   "e": "Kriterien werden gewichtet und jede Option mit Punkten bewertet. Die Summe der gewichteten Punkte ergibt den Nutzwert.",
   "h": "Gewichtete Kriterien",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "s": "Denkfehler",
@@ -2830,7 +3057,8 @@
   "h": "Denk an den Merksatz über Korrelation.",
   "d": 1,
   "id": "nf0a95c3",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Denkfehler",
@@ -2851,7 +3079,8 @@
   "h": "Es geht um die Menge, die noch übrig ist.",
   "d": 1,
   "id": "n51a7b1c",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Denkfehler",
@@ -2870,9 +3099,10 @@
   ],
   "e": "Menschen fühlen sich verpflichtet, Gefälligkeiten zu erwidern. Kleine Geschenke erhöhen deshalb die Kaufbereitschaft.",
   "h": "Etwas zurückgeben wollen.",
-  "d": 2,
+  "d": 1,
   "id": "n35fa53c",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Entscheiden & Argumentieren",
@@ -2893,7 +3123,8 @@
   "h": "Zeitabstände spielen eine Rolle.",
   "d": 1,
   "id": "ncea376b",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Entscheiden & Argumentieren",
@@ -2914,7 +3145,8 @@
   "h": "Aktives Erinnern statt passives Lesen.",
   "d": 2,
   "id": "nb3da99f",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Denkfehler",
@@ -2935,7 +3167,8 @@
   "h": "Es geht um die Leserichtung von links nach rechts.",
   "d": 1,
   "id": "n4ff5392",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Denkfehler",
@@ -2956,7 +3189,8 @@
   "h": "Eine Ausnahme ist nicht die Regel.",
   "d": 1,
   "id": "n8e159f0",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Denkfehler",
@@ -2977,7 +3211,8 @@
   "h": "Lateinisch: „Ich werde gefallen.“",
   "d": 1,
   "id": "n467e900",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Entscheiden & Argumentieren",
@@ -2998,7 +3233,8 @@
   "h": "Situation und Handlung fest verknüpfen.",
   "d": 2,
   "id": "n63e37f2",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Entscheiden & Argumentieren",
@@ -3019,7 +3255,8 @@
   "h": "Herkunft und Nachweise.",
   "d": 1,
   "id": "n0942b16",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Entscheiden & Argumentieren",
@@ -3039,7 +3276,9 @@
   "e": "Die Pomodoro-Technik (Francesco Cirillo) teilt Arbeit in kurze, konzentrierte Abschnitte. Benannt ist sie nach einer Küchenuhr in Tomatenform.",
   "h": "Italienisch für Tomate.",
   "d": 1,
-  "id": "ne5bdadf"
+  "id": "ne5bdadf",
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "s": "Denkfehler",
@@ -3060,7 +3299,8 @@
   "h": "Von wie viel auf wie viel?",
   "d": 1,
   "p": 1,
-  "id": "n74bada4"
+  "id": "n74bada4",
+  "rv": "2026-12-03"
  },
  {
   "s": "Denkfehler",
@@ -3081,7 +3321,8 @@
   "h": "Verlorenes Geld bleibt verloren.",
   "d": 1,
   "p": 1,
-  "id": "nc57727b"
+  "id": "nc57727b",
+  "rv": "2026-12-03"
  },
  {
   "s": "Entscheiden & Argumentieren",
@@ -3102,7 +3343,8 @@
   "h": "Hektik ist ein schlechter Ratgeber.",
   "d": 1,
   "p": 1,
-  "id": "n23b56ee"
+  "id": "n23b56ee",
+  "rv": "2026-12-03"
  },
  {
   "s": "Denkfehler",
@@ -3123,6 +3365,7 @@
   "h": "Wer taucht nie in den Nachrichten auf?",
   "d": 1,
   "p": 1,
-  "id": "n7b54b6c"
+  "id": "n7b54b6c",
+  "rv": "2026-12-03"
  }
 ]
