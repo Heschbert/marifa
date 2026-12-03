@@ -18,7 +18,8 @@
   "e": "Die Iberische Halbinsel ist nach den Iberern benannt und wird im Nordosten von den Pyrenäen begrenzt.",
   "h": "Benannt nach einem antiken Volk.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "9kink8",
@@ -38,7 +39,9 @@
   ],
   "e": "Die Pyrenäen sind rund 430 km lang, der höchste Gipfel ist der Aneto (3.404 m). Im Gebirge liegt auch Andorra.",
   "h": "Dort liegt der Zwergstaat Andorra.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "lq15lm",
@@ -58,7 +61,9 @@
   ],
   "e": "Die Ukraine hat rund 604.000 km². Russland ist größer, liegt aber zugleich in Asien.",
   "h": "Ein Land im Osten, das an das Schwarze Meer grenzt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "d6mesg",
@@ -79,7 +84,8 @@
   "e": "Die Vatikanstadt ist mit etwa 0,44 km² kleiner als die meisten Parks und liegt mitten in Rom.",
   "h": "Er liegt vollständig innerhalb einer Hauptstadt.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "r7zh4s",
@@ -99,7 +105,9 @@
   ],
   "e": "An der engsten Stelle, der Straße von Dover, sind es nur rund 33 km. Dort verläuft auch der Eurotunnel.",
   "h": "Die engste Stelle heißt Straße von Dover.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nhr06c",
@@ -119,7 +127,10 @@
   ],
   "e": "Der Elbrus im Kaukasus misst rund 5.642 m. Ohne Kaukasus wäre der Mont Blanc (4.806 m) der höchste.",
   "h": "Er liegt in Russland, nicht in den Alpen.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vgsx8",
@@ -139,7 +150,9 @@
   ],
   "e": "Die Donau bildet an der Grenze Rumäniens zur Ukraine ein großes Delta, das zum UNESCO-Welterbe gehört.",
   "h": "Sie fließt nach Osten.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1p49umy",
@@ -159,8 +172,9 @@
   ],
   "e": "Der Nordatlantikstrom, die Fortsetzung des Golfstroms, bringt warmes Wasser nach Europa. Deshalb ist Norwegen viel milder als Gebiete auf gleicher Breite in Kanada.",
   "h": "Er ist die Fortsetzung des Golfstroms.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "dvz9hx",
@@ -180,8 +194,9 @@
   ],
   "e": "Der Mistral weht mit bis zu über 100 km/h aus Norden zum Mittelmeer und prägt die Provence.",
   "h": "Er trägt den Namen „Meister“ in provenzalischer Sprache.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1sysquw",
@@ -202,7 +217,8 @@
   "e": "Die Meseta liegt auf durchschnittlich rund 600 bis 700 m Höhe und nimmt etwa zwei Fünftel der Iberischen Halbinsel ein.",
   "h": "Ihr Name bedeutet „kleiner Tisch“.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dg20g0",
@@ -223,7 +239,8 @@
   "e": "Die Karpaten bilden einen rund 1.500 km langen Bogen durch Mittel- und Osteuropa; höchster Gipfel ist die Gerlachovský štít (2.655 m).",
   "h": "Der Bogen reicht von der Slowakei bis Rumänien.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1sia2h0",
@@ -243,7 +260,9 @@
   ],
   "e": "Das Abkommen wurde 1985 auf einem Schiff auf der Mosel bei Schengen unterzeichnet, im Dreiländereck von Luxemburg, Deutschland und Frankreich.",
   "h": "Es ist ein Dreiländereck an der Mosel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "gz0qip",
@@ -263,7 +282,9 @@
   ],
   "e": "San Marino und die Vatikanstadt sind Enklaven in Italien. Beide sind Staaten mit eigener Souveränität.",
   "h": "Eine Enklave ist ein vollständig umschlossenes Gebiet.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n149zb",
@@ -283,7 +304,9 @@
   ],
   "e": "Kaliningrad (früher Königsberg) liegt an der Ostsee und ist vom russischen Kernland getrennt.",
   "h": "Die Stadt hieß früher Königsberg.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nl4kv",
@@ -304,7 +327,8 @@
   "e": "Estland, Lettland und Litauen liegen am Ostufer der Ostsee und waren bis 1991 Teil der Sowjetunion.",
   "h": "Alle drei liegen an der Ostsee.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1uv91hf",
@@ -325,7 +349,8 @@
   "e": "Das Marmarameer liegt vollständig in der Türkei und verbindet über Bosporus und Dardanellen Schwarzes Meer und Mittelmeer.",
   "h": "Es liegt komplett in der Türkei.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "18b2blf",
@@ -345,7 +370,9 @@
   ],
   "e": "Die Skandinavische Halbinsel ist rund 1.850 km lang. Teile Nordfinnlands gehören geografisch ebenfalls dazu.",
   "h": "Sie ist nach der Region Skandinavien benannt.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "127v18l",
@@ -365,7 +392,9 @@
   ],
   "e": "Die Azoren sind eine autonome Region Portugals und liegen rund 1.400 km westlich von Lissabon auf dem Mittelatlantischen Rücken.",
   "h": "Sie liegen mitten im Atlantik.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1niijby",
@@ -385,7 +414,10 @@
   ],
   "e": "Kreta hat rund 8.300 km² und ist die größte Insel Griechenlands und eine der größten im Mittelmeer.",
   "h": "Hier lag die minoische Kultur.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "s3srlt",
@@ -406,7 +438,8 @@
   "e": "Lappland ist die Heimat der Samen und reicht von Nordnorwegen bis zur russischen Kola-Halbinsel.",
   "h": "Es liegt im äußersten Norden der Skandinavischen Halbinsel.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "v1v5sk",
@@ -426,7 +459,9 @@
   ],
   "e": "Das Matterhorn ist 4.478 m hoch. Die Nordwand gehört zu Zermatt in der Schweiz, die Südseite zu Breuil-Cervinia in Italien.",
   "h": "Berühmt durch die Form einer Pyramide.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cbzjhq",
@@ -446,8 +481,9 @@
   ],
   "e": "Der Gotthard-Basistunnel in der Schweiz ist rund 57 km lang und wurde 2016 eröffnet.",
   "h": "Er führt durch die Alpen.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hfno3z",
@@ -467,7 +503,9 @@
   ],
   "e": "Die Puszta ist eine Graslandschaft in der Ungarischen Tiefebene mit Viehzucht und Pferdehaltung.",
   "h": "Das Land liegt an der Donau.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "n1pp9s",
@@ -487,7 +525,10 @@
   ],
   "e": "Der Ladogasee bei Sankt Petersburg hat eine Fläche von rund 17.700 km².",
   "h": "Er liegt in Russland.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "10u2318",
@@ -507,7 +548,9 @@
   ],
   "e": "Rund zwei Drittel der Schweizer sprechen Deutsch (meist als Dialekt). Rätoromanisch sprechen nur etwa 0,5 %.",
   "h": "Eine davon ist nur im Kanton Graubünden zu Hause.",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "yeza12",
@@ -527,7 +570,9 @@
   ],
   "e": "Andorra liegt in den östlichen Pyrenäen und hat rund 470 km² Fläche.",
   "h": "Es liegt in den Pyrenäen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "w7ec4p",
@@ -547,7 +592,9 @@
   ],
   "e": "Der Öresund ist an der engsten Stelle rund 4 km breit und wird von der Öresundbrücke überspannt.",
   "h": "Eine Brücke verbindet dort Kopenhagen und Malmö.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "cwlrnw",
@@ -568,7 +615,9 @@
   "e": "Der Aletschgletscher in der Schweiz ist rund 20 km lang und gehört zum UNESCO-Welterbe.",
   "h": "Er liegt in der Schweiz.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "ncr5yu",
@@ -588,7 +637,9 @@
   ],
   "e": "Der Balaton ist mit rund 600 km² der größte See Mittel- und Westeuropas.",
   "h": "Er ist der größte See Mitteleuropas.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "901aoc",
@@ -609,7 +660,8 @@
   "e": "Die Straße von Messina ist an der engsten Stelle rund 3 km breit.",
   "h": "Eine Stadt am Ufer trägt denselben Namen.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "zkjisd",
@@ -629,7 +681,9 @@
   ],
   "e": "Die Oder und ihr Nebenfluss Lausitzer Neiße bilden seit 1945 die Grenze, die Oder-Neiße-Linie.",
   "h": "Die Grenzlinie trägt auch den Namen eines Nebenflusses.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "c3p67x",
@@ -649,8 +703,10 @@
   ],
   "e": "Gibraltar ist seit 1713 britisch und rund 6,8 km² groß, mit dem Felsen von Gibraltar.",
   "h": "Der Felsen am Eingang zum Mittelmeer.",
-  "d": 2,
-  "lenOk": true
+  "d": 1,
+  "lenOk": true,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1f49yjw",
@@ -670,7 +726,9 @@
   ],
   "e": "Gletscher schürften U-förmige Täler aus, die nach der Eiszeit vom Meer geflutet wurden. Der Sognefjord ist rund 200 km lang.",
   "h": "Sie sind U-förmige Täler.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vbxh7o",
@@ -690,7 +748,9 @@
   ],
   "e": "Seit rund 100 Millionen Jahren schiebt sich die Afrikanische Platte mit der Adriatischen Mikroplatte gegen Eurasien und faltet die Alpen auf.",
   "h": "Kollision von Süden her.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "apbqvx",
@@ -710,7 +770,9 @@
   ],
   "e": "Island liegt auf dem Mittelatlantischen Rücken, an dem die Platten auseinanderdriften. Das erklärt Vulkane und Geysire.",
   "h": "Die Platten driften dort auseinander.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ape5jy",
@@ -730,7 +792,10 @@
   ],
   "e": "Der Ätna auf Sizilien ist rund 3.300 m hoch und gehört zu den aktivsten Vulkanen der Erde. Seine Höhe ändert sich mit Ausbrüchen.",
   "h": "Er liegt auf der größten Mittelmeerinsel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "k5epot",
@@ -750,8 +815,9 @@
   ],
   "e": "Rund 26 % der Niederlande liegen unter dem Meeresspiegel, rund 60 % sind hochwassergefährdet. Deiche, Polder und Sperrwerke schützen das Land.",
   "h": "Ein Viertel.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "w71788",
@@ -771,7 +837,9 @@
   ],
   "e": "Finnland hat rund 188.000 Seen, die meisten sind von Gletschern der Eiszeit geformt.",
   "h": "Eiszeitlich geformte Seenplatte im Norden.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "v5mrhs",
@@ -791,7 +859,9 @@
   ],
   "e": "Der Vesuv bei Neapel begrub Pompeji und Herculaneum unter Asche und Bimsstein.",
   "h": "Er liegt bei Neapel.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "my6a76",
@@ -811,7 +881,9 @@
   ],
   "e": "Die Insel Irland ist zwischen der Republik Irland und Nordirland, einem Teil des Vereinigten Königreichs, geteilt.",
   "h": "Der Norden gehört zu einem anderen Land.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fuxo8g",
@@ -831,7 +903,9 @@
   ],
   "e": "Die Dolomiten in Südtirol, Trentino und Venetien bestehen aus hellem Kalkgestein und sind UNESCO-Welterbe.",
   "h": "Das Gestein ist hell und kalkreich.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "gqhmq4",
@@ -851,7 +925,9 @@
   ],
   "e": "Das Nordkap liegt auf der Insel Magerøya in Norwegen auf rund 71° nördlicher Breite.",
   "h": "Ein skandinavisches Land.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1f7cut9",
@@ -871,7 +947,9 @@
   ],
   "e": "Der K2 im Karakorum an der Grenze von Pakistan und China misst rund 8.611 m und gilt als schwerer zu besteigen als der Everest.",
   "h": "Er hat keinen eigenen Namen, nur eine Vermessungsnummer.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xlgkki",
@@ -891,7 +969,9 @@
   ],
   "e": "Alle 14 Achttausender liegen in Himalaya und Karakorum. Reinhold Messner bestieg sie 1986 als erster Mensch alle.",
   "h": "Alle liegen in Asien.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1q5gdq2",
@@ -912,7 +992,9 @@
   "e": "Der Jangtse (rund 6.300 km) fließt vom Hochland von Tibet bis zum Ostchinesischen Meer bei Shanghai.",
   "h": "Er mündet bei Shanghai.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "k1031k",
@@ -932,7 +1014,9 @@
   ],
   "e": "Ganges und Brahmaputra bilden das größte Flussdelta der Erde in Bangladesch und Indien.",
   "h": "Es liegt zwischen Indien und Myanmar.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n5huax",
@@ -952,8 +1036,9 @@
   ],
   "e": "Der Südwestmonsun bringt von Juni bis September feuchte Luft vom Indischen Ozean und lässt die Flüsse anschwellen.",
   "h": "Er kommt von Südwest.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "7loa2b",
@@ -974,7 +1059,8 @@
   "e": "Der Mekong fließt durch China, Myanmar, Laos, Thailand, Kambodscha und Vietnam.",
   "h": "Mindestens fünf, maximal sieben.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "14gg6qv",
@@ -995,7 +1081,8 @@
   "e": "Der Fluss transportiert gewaltige Mengen gelben Löss. Er wird daher auch „Chinas Sorge“ genannt, wegen Überschwemmungen.",
   "h": "Das Sediment stammt aus Nordchina.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xnf7h3",
@@ -1016,7 +1103,8 @@
   "e": "Russland, Kasachstan, Turkmenistan, Iran und Aserbaidschan grenzen daran. Es ist mit rund 371.000 km² der größte See der Erde.",
   "h": "Russland und Iran gehören dazu.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "gmh7mr",
@@ -1037,7 +1125,8 @@
   "e": "Seit den 1960er-Jahren wurden Amudarja und Syrdarja für Baumwollfelder angezapft. Der Aralsee verlor den Großteil seiner Fläche.",
   "h": "Es hat mit Baumwolle zu tun.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "11swr8l",
@@ -1057,7 +1146,9 @@
   ],
   "e": "Der Baikalsee in Sibirien ist rund 1.640 m tief und enthält etwa ein Fünftel des flüssigen Süßwassers der Erde.",
   "h": "Er liegt in Sibirien.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zlagyq",
@@ -1077,7 +1168,9 @@
   ],
   "e": "Die Indische Platte schiebt sich seit rund 50 Millionen Jahren unter Eurasien und lässt den Himalaya um einige Millimeter pro Jahr wachsen.",
   "h": "Das Gebirge wächst noch heute.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "8atfpv",
@@ -1097,7 +1190,9 @@
   ],
   "e": "Die Gobi ist eine Kältewüste mit großen Temperaturunterschieden und rund 1,3 Millionen km².",
   "h": "Eine Kältewüste.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fo5jzx",
@@ -1117,7 +1212,10 @@
   ],
   "e": "Das Hochland von Tibet liegt im Durchschnitt über 4.500 m. Es ist die Quelle zahlreicher großer Flüsse Asiens.",
   "h": "Es ist die Quelle vieler großer Flüsse.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "a3ep9h",
@@ -1137,7 +1235,9 @@
   ],
   "e": "Durch die Straße von Malakka laufen große Teile des Seehandels zwischen Indischem und Pazifischem Ozean.",
   "h": "Sie liegt vor Singapur.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "nk98kg",
@@ -1157,7 +1257,9 @@
   ],
   "e": "Durch die Straße von Hormus wird ein erheblicher Teil des weltweit gehandelten Erdöls verschifft.",
   "h": "Dort wird viel Öl verschifft.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ggwcms",
@@ -1177,7 +1279,9 @@
   ],
   "e": "Euphrat und Tigris entspringen in der Türkei und fließen durch Syrien und den Irak zum Persischen Golf.",
   "h": "Sie entspringen in der Türkei.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1uxae6l",
@@ -1197,7 +1301,9 @@
   ],
   "e": "Die vier Hauptinseln machen über 95 % der Fläche Japans aus; Honshu ist die größte.",
   "h": "Honshu ist die größte.",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1r3oku7",
@@ -1217,7 +1323,10 @@
   ],
   "e": "Der Fuji ist ein Vulkan mit 3.776 m Höhe und seit 2013 UNESCO-Welterbe als Kulturlandschaft.",
   "h": "Ein Vulkan auf Honshu.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "h16scz",
@@ -1238,7 +1347,8 @@
   "e": "Die Philippinen haben rund 7.600 Inseln, von denen nur etwa 2.000 bewohnt sind. Luzon und Mindanao sind die größten.",
   "h": "Weniger als Indonesien, aber über 7.000.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "wo41u9",
@@ -1258,7 +1368,9 @@
   ],
   "e": "Die Insel südlich von Indien wurde 1972 zur Republik Sri Lanka, was „ehrwürdiges Land“ bedeutet. Ceylon-Tee trägt den alten Namen weiter.",
   "h": "Der Tee trägt noch den alten Namen.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "148qehv",
@@ -1278,7 +1390,10 @@
   ],
   "e": "Kasachstan hat rund 2,7 Millionen km² und grenzt nur an das Kaspische Meer, einen Binnensee.",
   "h": "Er liegt in Zentralasien.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1boxuqk",
@@ -1299,7 +1414,8 @@
   "e": "Rund 3 % der Fläche (Ostthrakien) liegen in Europa, der Rest in Asien. Istanbul liegt auf beiden Seiten des Bosporus.",
   "h": "Der Bosporus verläuft mitten durch Istanbul.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1r2lj6d",
@@ -1319,8 +1435,9 @@
   ],
   "e": "Die Mongolei hat rund 2 Einwohner pro km², etwa die Hälfte der Bevölkerung lebt in der Hauptstadtregion Ulan Bator.",
   "h": "Es liegt zwischen Russland und China.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "13ouxj1",
@@ -1341,7 +1458,9 @@
   "e": "Die rund 1.200 Koralleninseln der Malediven sind vom steigenden Meeresspiegel besonders bedroht.",
   "h": "Die Inseln bestehen aus Korallen.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "uab7f",
@@ -1361,7 +1480,9 @@
   ],
   "e": "Petra war die Hauptstadt der Nabatäer und ist teilweise in rosa Sandstein gehauen. Sie ist UNESCO-Welterbe.",
   "h": "Rosa Sandstein.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wfmdvj",
@@ -1381,7 +1502,9 @@
   ],
   "e": "Tropische Wirbelstürme heißen je nach Region Taifun, Hurrikan oder Zyklon, bei Windgeschwindigkeiten ab 118 km/h.",
   "h": "Der Name kommt aus Ostasien.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ewh7hp",
@@ -1401,7 +1524,9 @@
   ],
   "e": "Trotz fünf geografischer Zeitzonen gilt in ganz China die Pekinger Zeit (UTC+8). Im Westen wird es dadurch erst spät hell.",
   "h": "Einheitszeit für ein riesiges Land.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kvh6h",
@@ -1421,7 +1546,9 @@
   ],
   "e": "Der 38. Breitengrad wurde 1945 zur Demarkationslinie. Die heutige Grenze folgt dem Waffenstillstand von 1953.",
   "h": "Er verläuft heute etwas anders.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "jar99r",
@@ -1442,7 +1569,8 @@
   "e": "Die Strecke durchquert sieben Zeitzonen und gilt als längste durchgehende Bahnstrecke der Erde.",
   "h": "Sie durchquert sieben Zeitzonen.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ni3gor",
@@ -1462,7 +1590,9 @@
   ],
   "e": "Die Taiga ist der boreale Nadelwald und die größte zusammenhängende Waldzone der Erde.",
   "h": "Nadelwald.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1eldjc5",
@@ -1483,7 +1613,8 @@
   "e": "Beide Orte liegen im Bundesstaat Meghalaya. Dort stauen sich Monsunwolken am Gebirge.",
   "h": "Im Nordosten des Landes.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "8tfjx1",
@@ -1504,7 +1635,8 @@
   "e": "Die Lena ist rund 4.400 km lang und bildet ein riesiges Delta. Sie liegt fast ganz in Russland.",
   "h": "Ein Randmeer des Arktischen Ozeans.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "poeuh1",
@@ -1525,7 +1657,8 @@
   "e": "Bhutan führte in den 1970er-Jahren das Konzept des Bruttonationalglücks ein, das Wirtschaft, Kultur und Umwelt einbezieht.",
   "h": "Ein kleines Land zwischen China und Indien.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "rnsrq0",
@@ -1545,7 +1678,10 @@
   ],
   "e": "Die Rub al-Chali, „Leeres Viertel“, bedeckt rund 650.000 km² im Süden der Arabischen Halbinsel.",
   "h": "Der Name bedeutet „Leeres Viertel“.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kl2vsv",
@@ -1565,7 +1701,9 @@
   ],
   "e": "Laos ist der einzige Binnenstaat Südostasiens und wird vom Mekong geprägt.",
   "h": "Am Mekong gelegen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a184wj",
@@ -1585,7 +1723,9 @@
   ],
   "e": "Der Drei-Schluchten-Damm hat eine installierte Leistung von rund 22,5 Gigawatt und wurde 2012 vollendet.",
   "h": "Er liegt in China.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "3gv4k8",
@@ -1606,7 +1746,9 @@
   "e": "Der Nil ist rund 6.650 km lang und mündet ins Mittelmeer. Sein Einzugsgebiet umfasst elf Staaten.",
   "h": "Er mündet im Mittelmeer.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "19tkhp6",
@@ -1626,7 +1768,9 @@
   ],
   "e": "Die Namib ist rund 55 Millionen Jahre alt. Der Name bedeutet „Ort, an dem nichts ist“.",
   "h": "Ihr Name stammt aus der Sprache der Nama.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n7vgod",
@@ -1646,7 +1790,9 @@
   ],
   "e": "Der Victoriasee ist mit rund 68.000 km² der größte See Afrikas und das Quellgebiet des Weißen Nils.",
   "h": "Der größte See Afrikas.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "mammja",
@@ -1667,7 +1813,8 @@
   "e": "Der 1869 eröffnete Kanal ist rund 193 km lang und verkürzt den Seeweg zwischen Europa und Asien erheblich.",
   "h": "Er liegt in Ägypten.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ne5cmu",
@@ -1688,7 +1835,8 @@
   "e": "Sahel bedeutet „Ufer“ und beschreibt einen Streifen aus Trockensavanne, der anfällig für Dürre ist.",
   "h": "Der Name bedeutet Ufer.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tm4hrb",
@@ -1708,7 +1856,9 @@
   ],
   "e": "Madagaskar ist seit rund 88 Millionen Jahren eine isolierte Insel, von Afrika trennte es sich schon viel früher. Rund 90 % der Tier- und Pflanzenarten sind dort endemisch.",
   "h": "Sie leben nur auf der Insel.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "41l7p",
@@ -1728,7 +1878,9 @@
   ],
   "e": "Das Okavango-Delta in Botswana ist ein Binnendelta in der Kalahari und eines der größten der Welt. Es ist UNESCO-Welterbe.",
   "h": "Es liegt in der Kalahari.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n2apf7",
@@ -1748,7 +1900,9 @@
   ],
   "e": "Der Sambesi bildet an der Grenze zwischen Sambia und Simbabwe die Fälle. Einheimische nennen sie „Donnernder Rauch“.",
   "h": "Er bildet die Grenze zweier Staaten.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "11faxcn",
@@ -1768,7 +1922,9 @@
   ],
   "e": "Entlang des rund 6.000 km langen Grabens bricht die Afrikanische Platte langsam in zwei Teile. Hier liegen große Seen und Vulkane.",
   "h": "Er liegt an einer Plattengrenze.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "12pizdr",
@@ -1788,7 +1944,9 @@
   ],
   "e": "Der Atlas trennt die Mittelmeerküste von der Sahara. Sein höchster Gipfel ist der Toubkal (4.167 m) in Marokko.",
   "h": "Er trennt Küste und Sahara.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "z9ejtu",
@@ -1808,7 +1966,9 @@
   ],
   "e": "Die Drakensberge sind rund 1.000 km lang. Der Thabana Ntlenyana in Lesotho (3.482 m) ist der höchste Berg im südlichen Afrika.",
   "h": "Sie liegen im Osten des südlichen Afrikas.",
-  "d": 2
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "bh0u19",
@@ -1828,7 +1988,9 @@
   ],
   "e": "Lesotho ist eine Enklave mit rund 30.000 km². Das ganze Land liegt über 1.000 m hoch.",
   "h": "Das „Königreich im Himmel“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a7zl4q",
@@ -1848,7 +2010,9 @@
   ],
   "e": "Der Nassersee ist rund 500 km lang und liegt in Ägypten und dem Sudan. Der Damm wurde 1970 fertiggestellt.",
   "h": "Er trägt den Namen eines Präsidenten.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "vakuf1",
@@ -1868,7 +2032,9 @@
   ],
   "e": "Der Blaue Nil entspringt im Tanasee in Äthiopien. Bei Khartum fließen beide Quellflüsse zusammen.",
   "h": "Eine Hauptstadt.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "17bioaz",
@@ -1889,7 +2055,8 @@
   "e": "Kap Agulhas liegt rund 150 km südöstlich des Kaps der Guten Hoffnung und markiert die Grenze von Atlantik und Indischem Ozean.",
   "h": "Er liegt nicht am bekannteren Kap.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "12egun",
@@ -1910,7 +2077,8 @@
   "e": "Der Tschadsee verlor durch Dürre und Wasserentnahme über 90 % seiner früheren Fläche. Vier Staaten grenzen an ihn.",
   "h": "Er liegt im Sahel.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "13peou8",
@@ -1930,7 +2098,9 @@
   ],
   "e": "Nigeria hat rund 230 Millionen Einwohner, jeder sechste Afrikaner lebt dort.",
   "h": "Es liegt in Westafrika.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fye1fe",
@@ -1950,7 +2120,9 @@
   ],
   "e": "Der Arabica-Kaffee stammt aus den Bergwäldern Südwestäthiopiens, der Region Kaffa.",
   "h": "Es gibt eine Region mit ähnlichem Namen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1b50dj1",
@@ -1970,7 +2142,9 @@
   ],
   "e": "Die Elfenbeinküste liefert rund 40 % der weltweiten Kakaoernte.",
   "h": "Es liegt am Golf von Guinea.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kcee25",
@@ -1991,7 +2165,8 @@
   "e": "Die DR Kongo liefert rund 70 % des weltweiten Kobalts, das in Akkus gebraucht wird.",
   "h": "Es wird in Akkus verwendet.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "155xn7p",
@@ -2011,7 +2186,9 @@
   ],
   "e": "Sansibar ist teilautonom und bildet seit 1964 mit Tanganjika die Republik Tansania.",
   "h": "Es liegt im Indischen Ozean.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lezcc",
@@ -2032,7 +2209,8 @@
   "e": "Swahili wird von rund 100 Millionen Menschen gesprochen und ist Amtssprache in Tansania und Kenia.",
   "h": "Eine Handelssprache der Küste.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jjvcgx",
@@ -2053,7 +2231,8 @@
   "e": "Der Harmattan bringt Staub und trockene Luft bis an den Golf von Guinea.",
   "h": "Er weht von Nordost.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1sljo9z",
@@ -2073,7 +2252,9 @@
   ],
   "e": "Der Kongo-Regenwald erstreckt sich über sechs Länder und ist rund 1,8 Millionen km² groß.",
   "h": "Er liegt im Zentrum Afrikas.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lppghv",
@@ -2094,7 +2275,8 @@
   "e": "Zwischen Spanien und Marokko trennen nur rund 14 km den Atlantik vom Mittelmeer.",
   "h": "Gut ein Dutzend Kilometer.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "193e9dr",
@@ -2114,7 +2296,9 @@
   ],
   "e": "Rund 95 % der Ägypter leben auf nur etwa 5 % der Landesfläche entlang des Nils.",
   "h": "Wasser entscheidet über die Siedlung.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1viz9hz",
@@ -2134,7 +2318,9 @@
   ],
   "e": "Maghreb bedeutet auf Arabisch „Westen“. Auch Libyen und Mauretanien werden oft dazugezählt.",
   "h": "Der Name bedeutet „Westen“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gq8a79",
@@ -2154,7 +2340,9 @@
   ],
   "e": "Das Horn von Afrika ragt zwischen dem Golf von Aden und dem Indischen Ozean ins Meer.",
   "h": "Es ragt wie ein Horn ins Meer.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "b280rq",
@@ -2174,7 +2362,9 @@
   ],
   "e": "Algerien hat rund 2,38 Millionen km² und liegt zu über 80 % in der Sahara.",
   "h": "Er liegt am Mittelmeer.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "clk9vu",
@@ -2194,7 +2384,9 @@
   ],
   "e": "Die Seychellen haben nur rund 460 km² Fläche auf mehr als 100 Inseln im Indischen Ozean.",
   "h": "Ein Inselstaat.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1up1x76",
@@ -2214,7 +2406,9 @@
   ],
   "e": "Der Sueskanal gilt als Grenze zwischen Afrika und Asien. Der Sinai liegt östlich davon.",
   "h": "Östlich des Sueskanals.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "7mrm9i",
@@ -2235,7 +2429,8 @@
   "e": "Die Danakil-Senke liegt bis rund 125 m unter dem Meeresspiegel. Die mittleren Tagestemperaturen liegen bei rund 35 °C.",
   "h": "Sie liegt an einer Plattengrenze.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "mw8b7q",
@@ -2255,7 +2450,9 @@
   ],
   "e": "Pretoria ist Regierungssitz, Kapstadt Sitz des Parlaments, Bloemfontein Sitz des obersten Gerichts.",
   "h": "Die Hauptstadt ist aufgeteilt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vv1zfj",
@@ -2276,7 +2473,8 @@
   "e": "Kanada ist rund 9,98 Millionen km² groß; nur Russland ist größer.",
   "h": "Nur ein Land ist größer.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "akcpg3",
@@ -2296,7 +2494,9 @@
   ],
   "e": "Der Mississippi bildet ein großes Delta bei New Orleans; mit dem Missouri bildet er eines der längsten Flusssysteme der Erde.",
   "h": "Das Delta liegt in Louisiana.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1b6i3yc",
@@ -2316,7 +2516,9 @@
   ],
   "e": "Superior, Huron, Erie und Ontario liegen an der Grenze zu Kanada. Nur der Michigansee gehört ganz zu den USA.",
   "h": "Er liegt neben Chicago.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "fez8af",
@@ -2336,7 +2538,9 @@
   ],
   "e": "Der Grand Canyon ist rund 446 km lang, bis zu 1.800 m tief und vom Colorado River geschaffen.",
   "h": "Der Colorado River hat ihn geschaffen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cmvp6b",
@@ -2356,8 +2560,9 @@
   ],
   "e": "Das Badwater Basin liegt rund 86 m unter dem Meeresspiegel. Im Death Valley wurden 1913 rund 56,7 °C gemessen.",
   "h": "Ein Tal, das nach dem Tod benannt ist.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fnhesi",
@@ -2378,7 +2583,10 @@
   "e": "Der Denali in Alaska ist 6.190 m hoch. Auf US-Bundesebene heißt er seit 2025 offiziell wieder Mount McKinley, Alaska und der Nationalpark bleiben bei Denali.",
   "h": "Er liegt im nördlichsten US-Bundesstaat.",
   "d": 2,
-  "src": "Executive Order 14172 (2025): federalregister.gov/documents/2025/01/31/2025-02096/restoring-names-that-honor-american-greatness"
+  "src": "Executive Order 14172 (2025): federalregister.gov/documents/2025/01/31/2025-02096/restoring-names-that-honor-american-greatness",
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "s3ihiw",
@@ -2399,7 +2607,8 @@
   "e": "Der rund 82 km lange Kanal wurde 1914 eröffnet und nutzt Schleusen, um die Landenge zu überwinden.",
   "h": "Er liegt in einem Land, das nach ihm benannt ist.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xw054",
@@ -2419,7 +2628,10 @@
   ],
   "e": "Kuba ist rund 105.000 km² groß und die größte Insel der Großen Antillen.",
   "h": "Sie liegt südlich von Florida.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "rt5u4w",
@@ -2439,7 +2651,9 @@
   ],
   "e": "Im Westen liegt Haiti, im Osten die Dominikanische Republik. Hispaniola ist die zweitgrößte Karibikinsel.",
   "h": "Eine Insel, zwei Staaten.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "mlmvda",
@@ -2459,7 +2673,9 @@
   ],
   "e": "Die Saison erreicht ihren Höhepunkt im September, wenn das Meer am wärmsten ist.",
   "h": "Im Spätsommer am häufigsten.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "waos40",
@@ -2479,8 +2695,9 @@
   ],
   "e": "Grönland ist ein autonomer Teil des Königreichs Dänemark und geografisch Teil Nordamerikas.",
   "h": "Es hat Selbstverwaltung innerhalb eines Königreichs.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "4wqu5b",
@@ -2500,7 +2717,9 @@
   ],
   "e": "Der Yellowstone-Nationalpark wurde 1872 als erster Nationalpark der Welt gegründet. Unter ihm liegt ein Magmareservoir mit Geysiren wie Old Faithful.",
   "h": "Dort gibt es viele Geysire.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "uedcl2",
@@ -2520,7 +2739,9 @@
   ],
   "e": "An dieser rund 1.200 km langen Störung gleiten Pazifische und Nordamerikanische Platte aneinander vorbei, ein Erdbebenrisiko für Kalifornien.",
   "h": "Platten gleiten seitlich aneinander vorbei.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "16bj3ho",
@@ -2540,7 +2761,10 @@
   ],
   "e": "Im Mittleren Westen treffen kalte Luft aus Kanada und feuchte warme Luft aus dem Golf von Mexiko aufeinander.",
   "h": "Der Mittlere Westen.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "gbt0l",
@@ -2560,7 +2784,9 @@
   ],
   "e": "Die USA zahlten 7,2 Millionen Dollar für Alaska. Es wurde 1959 der 49. Bundesstaat.",
   "h": "Ein Staat in Eurasien.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qdiz46",
@@ -2580,7 +2806,9 @@
   ],
   "e": "Die Pazifische Platte bewegt sich über einen ortsfesten Hotspot, wodurch eine Inselkette entsteht. Mauna Kea ist von der Basis aus der höchste Berg der Erde.",
   "h": "Die Inseln werden nach Südosten immer jünger.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zyv0nv",
@@ -2600,7 +2828,9 @@
   ],
   "e": "Der Chicxulub-Krater hat einen Durchmesser von rund 180 km und ist zum Teil unter dem Meer.",
   "h": "Er liegt in Mexiko.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mcov8z",
@@ -2620,7 +2850,9 @@
   ],
   "e": "Belize war als Britisch-Honduras eine britische Kolonie und wurde 1981 unabhängig.",
   "h": "Eine ehemalige britische Kolonie.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hx7qwc",
@@ -2640,7 +2872,9 @@
   ],
   "e": "Costa Rica schaffte sein Militär 1948 ab. Panama folgte 1990.",
   "h": "Die Abschaffung geschah 1948.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1m3l20p",
@@ -2658,10 +2892,12 @@
    "Der Atitlánsee in Guatemala ist deutlich kleiner.",
    "Der Managuasee ist kleiner."
   ],
-  "e": "Der Nicaraguasee ist rund 8.000 km² groß und beherbergt die Süßwasserhaie.",
+  "e": "Der Nicaraguasee ist rund 8.000 km² groß. In ihm leben sogar Bullenhaie, die über den Río San Juan aus der Karibik einwandern.",
   "h": "Er liegt im Staat mit dem gleichen Namen.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1w1ho8e",
@@ -2681,7 +2917,9 @@
   ],
   "e": "Québec hat rund 9 Millionen Einwohner, die Mehrheit spricht Französisch. Kanada ist bundesweit zweisprachig.",
   "h": "Die größte Provinz nach Fläche.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fdmkum",
@@ -2702,7 +2940,8 @@
   "e": "Die Hudsonbai ist rund 1,2 Millionen km² groß und im Winter weitgehend vom Eis bedeckt.",
   "h": "Ein Binnenmeer des Nordens.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "13jitdg",
@@ -2723,7 +2962,8 @@
   "e": "Die Nordwestpassage wird durch das Abschmelzen von Meereis zunehmend nutzbar.",
   "h": "Der Weg führt durch Kanadas Norden.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nro0l",
@@ -2743,7 +2983,9 @@
   ],
   "e": "Der Sankt-Lorenz-Seeweg ermöglicht Seeschiffen die Fahrt bis in das Innere Nordamerikas.",
   "h": "Er fließt an Québec vorbei.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kk0zwc",
@@ -2764,7 +3006,8 @@
   "e": "Die Athabasca-Ölsande in Alberta gehören zu den größten Ölreserven der Erde.",
   "h": "Die Provinz grenzt an die Rocky Mountains.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n596tn",
@@ -2784,7 +3027,9 @@
   ],
   "e": "Kolumbus erreichte am 12. Oktober 1492 eine Bahamas-Insel, die er San Salvador nannte.",
   "h": "Sie liegen östlich von Florida.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o49k97",
@@ -2804,7 +3049,9 @@
   ],
   "e": "Der Rio Grande ist rund 3.000 km lang und bildet rund 2.000 km der Grenze zwischen Texas und Mexiko.",
   "h": "Sein Name heißt „großer Fluss“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "leub9j",
@@ -2824,7 +3071,10 @@
   ],
   "e": "Alaska ist mit rund 1,7 Millionen km² mehr als doppelt so groß wie Texas.",
   "h": "Er ist der nördlichste.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "ycgv9k",
@@ -2844,12 +3094,14 @@
   ],
   "e": "Alaska und Hawaii kamen 1959 als 49. und 50. Bundesstaat dazu.",
   "h": "Ein runder Wert.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1uv7ukd",
   "s": "Nord- & Mittelamerika",
-  "q": "Welches Gebirge verläuft entlang der Ostküste Nordamerikas?",
+  "q": "Welches Gebirge verläuft im Osten Nordamerikas parallel zur Atlantikküste?",
   "a": [
    "Appalachen",
    "Rocky Mountains",
@@ -2864,7 +3116,9 @@
   ],
   "e": "Die Appalachen sind rund 2.400 km lang und mit etwa 480 Millionen Jahren eines der ältesten Gebirge Nordamerikas.",
   "h": "Sie sind älter und niedriger als die Rocky Mountains.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1aa0274",
@@ -2884,7 +3138,9 @@
   ],
   "e": "Rund 90 % der Kanadier leben innerhalb von etwa 160 km zur US-Grenze.",
   "h": "Klimatisch bedingt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zhr16i",
@@ -2898,14 +3154,15 @@
   ],
   "w": [
    "",
-   "Der Admiral wandert nur in Europa.",
-   "Das Tagpfauenauge ist ein europäischer Falter.",
-   "Der Distelfalter wandert in Europa."
+   "Der Admiral wandert zwar auch, aber über deutlich kürzere Strecken.",
+   "Das Tagpfauenauge ist ein Standfalter und wandert nicht so weit.",
+   "Der Distelfalter wandert vor allem zwischen Afrika und Europa."
   ],
   "e": "Die Monarchfalter überwintern in den Bergwäldern Mexikos. Es sind mehrere Generationen, die den Weg bewältigen.",
   "h": "Er ist orange und schwarz.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "fvab29",
@@ -2926,7 +3183,8 @@
   "e": "Baja California ist rund 1.250 km lang und ein schmaler Streifen zwischen Pazifik und Golf.",
   "h": "Eine lange schmale Halbinsel im Westen.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "k5oxe0",
@@ -2946,7 +3204,9 @@
   ],
   "e": "Der Isthmus von Panama entstand vor rund 3 Millionen Jahren und ermöglichte den Tieraustausch zwischen den Kontinenten.",
   "h": "Dort steht ein berühmter Kanal.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "lhx22q",
@@ -2967,7 +3227,9 @@
   "e": "Rund 60 % des Amazonas-Regenwalds liegen in Brasilien. Das Becken umfasst rund 6 Millionen km².",
   "h": "Das größte Land des Kontinents.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "j6cdta",
@@ -2987,7 +3249,9 @@
   ],
   "e": "Die Anden berühren Venezuela, Kolumbien, Ecuador, Peru, Bolivien, Chile und Argentinien. Paraguay, Uruguay und Brasilien liegen außerhalb.",
   "h": "Ein Binnenstaat im Osten.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "13u7kfv",
@@ -3008,7 +3272,8 @@
   "e": "Der Titicacasee liegt auf rund 3.800 m Höhe an der Grenze von Peru und Bolivien.",
   "h": "Er liegt an einer Grenze.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "16mh8vs",
@@ -3029,7 +3294,9 @@
   "e": "Der Salar de Uyuni ist rund 10.000 km² groß und enthält einen großen Teil der bekannten Lithiumreserven.",
   "h": "Spiegelt bei Regen den Himmel.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "wsm8el",
@@ -3050,7 +3317,8 @@
   "e": "Die Magellanstraße wurde 1520 von Fernando Magellan entdeckt und verband lange den Atlantik und Pazifik.",
   "h": "Benannt nach einem Weltumsegler.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "gim4b7",
@@ -3070,7 +3338,9 @@
   ],
   "e": "Kap Hoorn liegt auf einer Insel in Chile. Wegen Stürmen und Eisbergen war die Umsegelung gefürchtet.",
   "h": "Ein niederländischer Stadtname steckt darin.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "eu910u",
@@ -3090,7 +3360,9 @@
   ],
   "e": "Die Galápagos liegen rund 1.000 km vor der Küste. Darwins Beobachtungen dort beeinflussten seine Evolutionstheorie.",
   "h": "Das Land trägt den Namen einer Linie.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1txkho",
@@ -3110,7 +3382,10 @@
   ],
   "e": "Der Salto Ángel in Venezuela ist rund 979 m hoch, mit einem freien Fall von rund 807 m.",
   "h": "Er liegt in Venezuela.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "t5wrlj",
@@ -3130,7 +3405,9 @@
   ],
   "e": "Die Fälle bestehen aus rund 275 Einzelfällen. Sie liegen im Dreiländereck mit Paraguay.",
   "h": "Im Dreiländereck mit Paraguay.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "nw601a",
@@ -3150,7 +3427,9 @@
   ],
   "e": "Der Strom bringt nährstoffreiches Wasser nach Norden und macht die Küste Perus zu einem der fischreichsten Gebiete der Erde.",
   "h": "Er macht Chile und Peru fischreich.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "djzcty",
@@ -3170,7 +3449,9 @@
   ],
   "e": "El Niño tritt alle paar Jahre auf, lässt die Fischerei einbrechen und bringt Starkregen an die Küsten Perus.",
   "h": "Der Name stammt von Weihnachten.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lte4dr",
@@ -3190,7 +3471,9 @@
   ],
   "e": "Die Pampa ist fruchtbar und Zentrum der argentinischen Rinderzucht und des Getreideanbaus.",
   "h": "Gauchos arbeiten dort.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1326mv1",
@@ -3211,7 +3494,8 @@
   "e": "Die Llanos sind große Grasebenen mit Rinderzucht und jahreszeitlichen Überschwemmungen.",
   "h": "Am Orinoco.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "19eztca",
@@ -3232,7 +3516,9 @@
   "e": "Das Pantanal ist rund 150.000 km² groß und beherbergt Jaguare, Kaimane und viele Vogelarten.",
   "h": "Der Name kommt von „Sumpf“.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rhecih",
@@ -3252,7 +3538,9 @@
   ],
   "e": "Der Vertrag teilte die Welt zwischen Spanien und Portugal. Brasilien fiel an Portugal.",
   "h": "Eine Teilung der Welt in zwei Mächte.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1i84h4q",
@@ -3273,7 +3561,8 @@
   "e": "Chile ist rund 4.300 km lang, aber nie breiter als etwa 440 km, zwischen Anden und Pazifik.",
   "h": "Lang und sehr schmal.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "umbivp",
@@ -3293,7 +3582,9 @@
   ],
   "e": "Quechua war die Sprache des Inkareichs und wird in Peru, Bolivien und Ecuador gesprochen.",
   "h": "Sprache des Inkareichs.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "p3hatc",
@@ -3313,7 +3604,9 @@
   ],
   "e": "Machu Picchu liegt auf rund 2.400 m Höhe in den Anden und ist UNESCO-Welterbe.",
   "h": "Das Land liegt am Pazifik.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "163qmgv",
@@ -3333,7 +3626,9 @@
   ],
   "e": "Der Río de la Plata ist bis zu 220 km breit und gilt als Trichtermündung von Paraná und Uruguay.",
   "h": "Der Name bedeutet „Silberfluss“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "yr50gh",
@@ -3353,7 +3648,9 @@
   ],
   "e": "Bolivien verlor im Salpeterkrieg von 1879 bis 1884 seinen Küstenzugang an Chile.",
   "h": "Beide liegen in der Mitte des Kontinents.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "tnpoig",
@@ -3373,7 +3670,9 @@
   ],
   "e": "Suriname war bis 1975 niederländische Kolonie und ist das einzige Land Südamerikas mit Niederländisch als Amtssprache.",
   "h": "Eine Kolonie der Niederlande.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o4fv3u",
@@ -3393,7 +3692,9 @@
   ],
   "e": "Ecuador bedeutet „Äquator“, der Breitengrad 0° geht durch das Land nördlich von Quito.",
   "h": "Spanisches Wort für Gleicher.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "141uil0",
@@ -3414,7 +3715,8 @@
   "e": "Wegen der Erdabplattung liegt der Gipfel des Chimborazo in Ecuador rund 2 km weiter vom Erdmittelpunkt als der des Everest.",
   "h": "Die Erde ist am Äquator breiter.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "2dpjab",
@@ -3428,13 +3730,16 @@
   ],
   "w": [
    "",
-   "Peru ist der zweitgrößte.",
-   "Die DR Kongo ist dritt- bis zweitgrößter Produzent.",
-   "China fördert weniger als Chile."
+   "Peru gehört zu den großen Produzenten, liegt aber hinter Chile.",
+   "Die DR Kongo hat zuletzt stark zugelegt, liegt aber hinter Chile.",
+   "China fördert weniger als Chile, verarbeitet aber am meisten."
   ],
   "e": "Chile fördert rund ein Viertel des weltweiten Kupfers, vor allem in der Atacama.",
   "h": "Die Atacama ist dort.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "gtkttk",
@@ -3454,7 +3759,9 @@
   ],
   "e": "Brasilien liefert rund ein Drittel der weltweiten Kaffeeernte.",
   "h": "Es ist auch das größte Land des Kontinents.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "sz92en",
@@ -3475,7 +3782,9 @@
   "e": "Der Ojos del Salado liegt an der Grenze zwischen Chile und Argentinien und ist der höchste Vulkan der Erde.",
   "h": "Er liegt in der Atacama-Region.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n8b463",
@@ -3495,7 +3804,9 @@
   ],
   "e": "Die Linien und Figuren entstanden vor rund 2.000 Jahren und sind nur aus der Luft vollständig erkennbar.",
   "h": "Sie sind nur von oben vollständig erkennbar.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ylkwiy",
@@ -3516,7 +3827,8 @@
   "e": "Argentinien und das Vereinigte Königreich kämpften 1982 um die Falklandinseln (Islas Malvinas).",
   "h": "Argentinien nennt sie Malvinas.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "nlojrm",
@@ -3536,7 +3848,9 @@
   ],
   "e": "Die Nazca-Platte taucht unter Südamerika ab (Subduktion). Das verursacht Erdbeben und Vulkane.",
   "h": "Benannt nach einer peruanischen Wüstenstadt.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "vxgqwv",
@@ -3556,7 +3870,9 @@
   ],
   "e": "Brasilien hat über 210 Millionen Einwohner, rund die Hälfte der Bevölkerung Südamerikas.",
   "h": "Auch das flächenmäßig größte Land.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "y14axy",
@@ -3574,9 +3890,11 @@
    "Der Osten Brasiliens ist feucht-tropisch.",
    "Der Westen Venezuelas hat den Maracaibosee."
   ],
-  "e": "Die Atacama liegt zwischen Anden und Pazifik und profitiert wegen der klaren Luft von Observatorien wie dem ALMA.",
+  "e": "Die Atacama liegt zwischen Anden und Pazifik. Wegen der trockenen, klaren Luft stehen dort große Observatorien wie ALMA.",
   "h": "Zwischen Anden und Pazifik.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "utlda1",
@@ -3596,7 +3914,9 @@
   ],
   "e": "Mate wird aus den Blättern der Stechpalmenart Ilex paraguariensis zubereitet und aus einer Kalebasse getrunken.",
   "h": "Ein Heißaufguss aus Blättern.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1r4v9zw",
@@ -3616,7 +3936,9 @@
   ],
   "e": "Der Amazonas entsteht aus Quellflüssen im Hochland Perus (Apurímac, Ucayali, Marañón).",
   "h": "In großer Höhe.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pm0jaj",
@@ -3637,7 +3959,8 @@
   "e": "Sucre ist die verfassungsmäßige Hauptstadt, Regierung und Parlament sitzen in La Paz, dem höchstgelegenen Regierungssitz der Erde.",
   "h": "Auf rund 3.600 m Höhe.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o78tnj",
@@ -3657,7 +3980,9 @@
   ],
   "e": "Manche Orte der Atacama haben jahrelang keinen Regen; die Wüste liegt zwischen Anden und Pazifik.",
   "h": "Ein langgezogenes Land am Pazifik.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cqhbgd",
@@ -3677,7 +4002,9 @@
   ],
   "e": "Australien hat rund 7,7 Millionen km² und ist das sechstgrößte Land der Erde.",
   "h": "Es ist zugleich ein Kontinent.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "swsdej",
@@ -3697,7 +4024,9 @@
   ],
   "e": "Der Uluru ist ein rund 348 m hoher Inselberg aus Sandstein. Er ist den Anangu heilig und UNESCO-Welterbe.",
   "h": "Ein heiliger Inselberg.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xbn6bc",
@@ -3706,18 +4035,21 @@
   "a": [
    "Great Barrier Reef",
    "Belize-Barriere-Riff",
-   "Rotes Meer",
-   "Nowra-Riff"
+   "Ningaloo-Riff",
+   "Rotes Meer"
   ],
   "w": [
    "",
    "Das Belize-Riff ist deutlich kleiner.",
-   "Das Rote Meer hat Riffe, aber kein einzelnes so großes.",
-   "Nowra ist kein Riff."
+   "Das Ningaloo-Riff in Westaustralien ist deutlich kleiner.",
+   "Das Rote Meer hat Riffe, aber kein einzelnes so großes."
   ],
   "e": "Das Great Barrier Reef vor Queensland ist rund 2.300 km lang und aus rund 2.900 Einzelriffen aufgebaut.",
   "h": "Es liegt vor Queensland.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "vhwrso",
@@ -3738,7 +4070,9 @@
   "e": "Der Murray ist rund 2.500 km lang. Das Becken bewässert einen großen Teil der australischen Landwirtschaft.",
   "h": "Er bewässert die Landwirtschaft des Südostens.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1yfr2ny",
@@ -3746,19 +4080,21 @@
   "q": "Wie nennt man das trockene Landesinnere Australiens?",
   "a": [
    "Outback",
-   "Bush",
-   "Savannah",
+   "Pampa",
+   "Prärie",
    "Tundra"
   ],
   "w": [
    "",
-   "Bush ist ein allgemeiner Begriff für Buschland.",
-   "Savannah ist keine Bezeichnung.",
-   "Die Tundra gibt es dort nicht."
+   "Die Pampa liegt in Südamerika.",
+   "Die Prärie liegt in Nordamerika.",
+   "Tundra gibt es in Australien nicht."
   ],
   "e": "Das Outback ist dünn besiedelt, rot von Eisenoxid und umfasst den größten Teil des Kontinents.",
   "h": "Dünn besiedelt und rot.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "tkgeqo",
@@ -3778,7 +4114,9 @@
   ],
   "e": "Die beiden Inseln werden durch die Cookstraße getrennt. Die Südinsel ist etwas größer.",
   "h": "Von der Cookstraße getrennt.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "lj46ih",
@@ -3799,7 +4137,9 @@
   "e": "Der Aoraki ist 3.724 m hoch und liegt in den Neuseeländischen Alpen auf der Südinsel.",
   "h": "Er liegt auf der Südinsel.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "vckxl2",
@@ -3820,7 +4160,8 @@
   "e": "Aotearoa wird meist mit „Land der langen weißen Wolke“ übersetzt und ist neben New Zealand ein offizieller Name.",
   "h": "Es geht um etwas am Himmel.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dfcjk3",
@@ -3840,7 +4181,9 @@
   ],
   "e": "Neuguinea ist rund 786.000 km² groß. Der Westteil gehört zu Indonesien, der Osten zu Papua-Neuguinea.",
   "h": "Westteil und Ostteil.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1b3g49r",
@@ -3861,7 +4204,8 @@
   "e": "Melanesien liegt im Südwesten, Mikronesien im Nordwesten und Polynesien im Osten des Pazifiks.",
   "h": "Alle enden auf -nesien.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "wlumfk",
@@ -3881,7 +4225,9 @@
   ],
   "e": "Nach Charles Darwins Theorie wächst das Riff, während die Vulkaninsel sinkt. Zurück bleibt die Lagune.",
   "h": "Darwin hat es erklärt.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rmd10a",
@@ -3902,7 +4248,8 @@
   "e": "Tasmanien ist rund 68.000 km² groß und Heimat des Tasmanischen Teufels.",
   "h": "Heimat des Tasmanischen Teufels.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fps9av",
@@ -3922,7 +4269,9 @@
   ],
   "e": "Beide bestehen größtenteils aus flachen Atollen, die kaum 3 m über dem Meer liegen.",
   "h": "Flache Atolle.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fpoqkk",
@@ -3942,7 +4291,9 @@
   ],
   "e": "Es sind New South Wales, Victoria, Queensland, South Australia, Western Australia und Tasmanien, dazu kommen Territorien.",
   "h": "Es sind weniger als zehn, dazu kommen Territorien.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vzn99g",
@@ -3962,7 +4313,9 @@
   ],
   "e": "Australien trennte sich vor Jahrmillionen von der Antarktis. Beuteltiere wie Känguru und Koala konnten sich ungestört entwickeln.",
   "h": "Denk an die Lage des Kontinents über Jahrmillionen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "16kruu8",
@@ -3983,7 +4336,8 @@
   "e": "Über 700 Eukalyptus-Arten wachsen in Australien; die Blätter sind die Nahrung der Koalas.",
   "h": "Nahrung der Koalas.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "47gxrb",
@@ -4004,7 +4358,8 @@
   "e": "Das Gebirge ist rund 3.500 km lang und trennt die feuchte Küste von dem trockenen Landesinneren.",
   "h": "Es trennt Küste und Landesinnere.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "xgiou4",
@@ -4024,7 +4379,9 @@
   ],
   "e": "Wegen der Lage am Feuerring hat Neuseeland aktive Vulkane und Erdbeben.",
   "h": "Ein Ring um den Pazifik.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "un4z3o",
@@ -4033,19 +4390,20 @@
   "a": [
    "Rund 840",
    "Rund 80",
-   "Rund 8",
+   "Rund 30",
    "Rund 8.000"
   ],
   "w": [
    "",
    "Das ist deutlich zu wenig.",
-   "Das ist zu wenig.",
+   "Das ist viel zu wenig.",
    "Das ist viel zu viel."
   ],
   "e": "Papua-Neuguinea ist das sprachenreichste Land der Erde. Amtssprachen sind Englisch, Tok Pisin und Hiri Motu.",
   "h": "Sprachenreichstes Land der Erde.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aettbc",
@@ -4059,13 +4417,15 @@
   ],
   "w": [
    "",
-   "Neuseeland besitzt etwa die Cookinseln im Assoziationsverhältnis.",
-   "Die USA besitzen Hawaii und Samoa.",
-   "Australien besitzt Norfolkinsel."
+   "Neuseeland ist etwa mit den Cookinseln assoziiert.",
+   "Die USA besitzen Hawaii und Amerikanisch-Samoa.",
+   "Australien besitzt etwa die Norfolkinsel."
   ],
   "e": "Tahiti ist Teil von Französisch-Polynesien, einem Überseeland Frankreichs.",
   "h": "Überseegebiet.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19mibi8",
@@ -4085,7 +4445,9 @@
   ],
   "e": "Die Insel liegt rund 3.700 km vor der chilenischen Küste und ist für die Moai-Statuen bekannt.",
   "h": "Südamerikanischer Staat.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "12it7bs",
@@ -4105,7 +4467,9 @@
   ],
   "e": "Hawaii wurde 1959 der 50. Bundesstaat der USA und liegt rund 3.900 km vom Festland entfernt.",
   "h": "Er ist der jüngste Bundesstaat.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "7ne5dk",
@@ -4125,7 +4489,9 @@
   ],
   "e": "Rund 85 % der Australier leben innerhalb von 50 km zur Küste, am dichtesten im Südosten.",
   "h": "Dort, wo es Wasser gibt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ny7iuw",
@@ -4146,7 +4512,8 @@
   "e": "Der Lake Eyre liegt rund 15 m unter dem Meeresspiegel und füllt sich nur selten mit Wasser.",
   "h": "Er füllt sich nur selten.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "9vpgz5",
@@ -4167,7 +4534,8 @@
   "e": "Rund 70 % der Fläche Australiens sind Trocken- oder Halbtrockengebiete.",
   "h": "Gemeint ist ein Kontinent mit Outback.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rl0742",
@@ -4187,7 +4555,9 @@
   ],
   "e": "Auf Neuseeland kommen rund vier bis fünf Schafe auf jeden Einwohner; Wolle und Lammfleisch sind wichtige Exportgüter.",
   "h": "Wolle ist ein wichtiges Exportgut.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "6hj7hu",
@@ -4208,7 +4578,8 @@
   "e": "Die Cookstraße ist an der engsten Stelle rund 22 km breit und nach James Cook benannt.",
   "h": "Ein Entdecker trägt den Namen.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n6peu0",
@@ -4229,7 +4600,8 @@
   "e": "Die Bass-Straße ist rund 240 km breit und nach dem Chirurgen George Bass benannt.",
   "h": "Nach einem Schiffsarzt benannt.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1y4xbm3",
@@ -4250,7 +4622,8 @@
   "e": "Die Torresstraße ist rund 150 km breit und enthält viele kleine Inseln, die zu Australien gehören.",
   "h": "Im Norden Australiens.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hmrs0q",
@@ -4270,7 +4643,9 @@
   ],
   "e": "Beuteltiere tragen ihre Jungen in einem Beutel. Auch Wombat und Tasmanischer Teufel gehören dazu.",
   "h": "Der Beutel gibt ihnen den Namen.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1w9vq84",
@@ -4291,7 +4666,8 @@
   "e": "Drei davon sind Stadtstaaten: Berlin, Hamburg und Bremen.",
   "h": "Eine Zahl über 15.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "wrn8u0",
@@ -4312,7 +4688,8 @@
   "e": "Berlin, Hamburg und Bremen (mit Bremerhaven) sind zugleich Stadt und Bundesland.",
   "h": "Sie sind zugleich Stadt und Bundesland.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "nxg7gk",
@@ -4333,7 +4710,9 @@
   "e": "Die Zugspitze (2.962 m) liegt an der Grenze zu Österreich im Wettersteingebirge.",
   "h": "Sie liegt an der Grenze zu Österreich.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1y6kp02",
@@ -4354,7 +4733,8 @@
   "e": "Dänemark, Polen, Tschechien, Österreich, die Schweiz, Frankreich, Luxemburg, Belgien und die Niederlande.",
   "h": "Zwischen acht und zehn.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "rwfj9l",
@@ -4375,7 +4755,9 @@
   "e": "Der Rhein ist in Deutschland rund 865 km lang, die Elbe rund 727 km, die Donau rund 647 km.",
   "h": "Er entspringt in den Alpen.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "8omqlp",
@@ -4395,7 +4777,9 @@
   ],
   "e": "Die Elbmündung liegt bei Cuxhaven. Der Hamburger Hafen liegt rund 100 km flussaufwärts.",
   "h": "Sie fließt an Hamburg vorbei.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "u4fem",
@@ -4416,7 +4800,8 @@
   "e": "Ein Grenzverlauf im See ist bis heute nicht vertraglich festgelegt.",
   "h": "Drei Anrainer.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "8sgl5d",
@@ -4437,7 +4822,8 @@
   "e": "Berlin hat rund 3,7 Millionen Einwohner und ist die größte Stadt der EU.",
   "h": "Zugleich Hauptstadt.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "5vn1um",
@@ -4458,7 +4844,8 @@
   "e": "NRW hat rund 18 Millionen Einwohner, etwa jeder fünfte Deutsche lebt dort.",
   "h": "Es liegt im Westen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "q6uthu",
@@ -4479,7 +4866,9 @@
   "e": "Bayern hat rund 70.500 km², Niedersachsen rund 47.700 km².",
   "h": "Es liegt im Süden.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "vvfelw",
@@ -4499,7 +4888,9 @@
   ],
   "e": "Das Saarland hat rund 2.570 km².",
   "h": "Es liegt an der Grenze zu Frankreich.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ui6s5e",
@@ -4519,7 +4910,10 @@
   ],
   "e": "Rügen in der Ostsee ist rund 926 km² groß und gehört zu Mecklenburg-Vorpommern.",
   "h": "Sie liegt in der Ostsee.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bv65eq",
@@ -4539,7 +4933,10 @@
   ],
   "e": "Die Müritz in der Mecklenburgischen Seenplatte ist rund 113 km² groß. Der Bodensee ist größer, grenzt aber an Österreich und die Schweiz.",
   "h": "Sie liegt in der Mecklenburgischen Seenplatte.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "vf8rdo",
@@ -4560,7 +4957,8 @@
   "e": "Brigach und Breg vereinigen sich bei Donaueschingen im Schwarzwald zur Donau.",
   "h": "Beide entspringen im Schwarzwald.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "hx5zay",
@@ -4580,7 +4978,9 @@
   ],
   "e": "Das Mittelrheintal mit dem Loreley-Felsen ist UNESCO-Welterbe und rund 130 m hoch.",
   "h": "Das Tal ist UNESCO-Welterbe.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "qkqvo8",
@@ -4600,7 +5000,9 @@
   ],
   "e": "Der Brocken ist mit 1.141 m der höchste Berg Norddeutschlands und liegt in Sachsen-Anhalt.",
   "h": "Der Berg ist bekannt aus Goethes Faust.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "12gtwt2",
@@ -4620,7 +5022,9 @@
   ],
   "e": "Im 19. und 20. Jahrhundert war das Ruhrgebiet das größte Industrierevier Europas. Heute ist es ein Ballungsraum mit rund 5 Millionen Einwohnern.",
   "h": "Industrie.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "x29ybk",
@@ -4641,7 +5045,8 @@
   "e": "Das Elbsandsteingebirge hat Felsformationen wie die Bastei. Es grenzt an Tschechien.",
   "h": "Es liegt an der Grenze zu Tschechien.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "hwip4v",
@@ -4661,7 +5066,9 @@
   ],
   "e": "Der 1895 eröffnete Kanal ist rund 98 km lang und gehört zu den meistbefahrenen künstlichen Wasserstraßen der Welt.",
   "h": "Er führt an Kiel vorbei.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1sbcg7q",
@@ -4681,7 +5088,9 @@
   ],
   "e": "Helgoland liegt rund 70 km vor der Küste in der Deutschen Bucht und ist für roten Buntsandstein bekannt.",
   "h": "Rot und felsig.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "nbsbcd",
@@ -4701,7 +5110,9 @@
   ],
   "e": "Die Ostfriesischen Inseln liegen im Wattenmeer, das als UNESCO-Welterbe geschützt ist.",
   "h": "Im Wattenmeer.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1v36u5r",
@@ -4721,7 +5132,9 @@
   ],
   "e": "Der nördlichste Punkt liegt bei List auf Sylt. Der südlichste liegt in den Allgäuer Alpen bei Oberstdorf.",
   "h": "List ist ein Ort auf der Insel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nbm94w",
@@ -4741,7 +5154,9 @@
   ],
   "e": "Deutschland misst rund 357.600 km² und ist von Nord nach Süd rund 876 km lang.",
   "h": "Gut ein Drittel einer Million km².",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1copjw5",
@@ -4762,7 +5177,9 @@
   "e": "Der Chiemsee ist rund 80 km² groß und wird „Bayerisches Meer“ genannt.",
   "h": "Er wird auch „Bayerisches Meer“ genannt.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ju64fd",
@@ -4782,7 +5199,10 @@
   ],
   "e": "Niedersachsen grenzt an neun Länder: Schleswig-Holstein, Hamburg, Bremen, Mecklenburg-Vorpommern, Brandenburg, Sachsen-Anhalt, Thüringen, Hessen und Nordrhein-Westfalen.",
   "h": "Bremen liegt als Enklave in seinem Gebiet.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "n9ryj5",
@@ -4802,7 +5222,9 @@
   ],
   "e": "Die Mosel entspringt in den Vogesen und fließt durch Frankreich, Luxemburg und Deutschland.",
   "h": "Sie kommt aus Frankreich.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zvq9w7",
@@ -4822,7 +5244,9 @@
   ],
   "e": "Der Spreewald ist ein Biosphärenreservat mit rund 200 Fließen, die mit Kähnen befahren werden.",
   "h": "Ein Gebiet südöstlich von Berlin.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nhwad9",
@@ -4840,9 +5264,11 @@
    "Ein Meteorit schuf das Nördlinger Ries.",
    "Salzauswaschung formt Senken, keine Maare."
   ],
-  "e": "Maare sind kreisrunde Explosionskrater, die sich mit Wasser füllten. Das jüngste Ausbruchsgebiet in Deutschland hat rund 11.000 Jahre.",
+  "e": "Maare sind kreisrunde Explosionskrater, die sich mit Wasser füllten. Der jüngste Ausbruch, am Ulmener Maar, liegt rund 11.000 Jahre zurück.",
   "h": "Vulkanismus.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1an3lvp",
@@ -4862,7 +5288,9 @@
   ],
   "e": "Vor rund 15 Millionen Jahren schlug dort ein Meteorit ein. Der Krater hat rund 25 km Durchmesser.",
   "h": "Er stammt aus dem All.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "z5zv6l",
@@ -4883,7 +5311,9 @@
   "e": "Rheinhessen hat rund 26.000 ha Rebfläche. Es liegt zwischen Mainz, Worms und Bingen.",
   "h": "Es liegt in Rheinland-Pfalz.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1d6rz3t",
@@ -4897,14 +5327,16 @@
   ],
   "w": [
    "",
-   "Dort wird eher Wein und Obst angebaut.",
-   "Dort liegt kein vergleichbares Gebiet.",
-   "Dort wird Getreide angebaut."
+   "Baden-Württemberg hat mit Tettnang nur ein kleineres Hopfengebiet.",
+   "In Sachsen liegt kein vergleichbares Gebiet.",
+   "In Niedersachsen liegt kein vergleichbares Gebiet."
   ],
   "e": "Die Hallertau liegt nördlich von München und liefert den Großteil des deutschen Hopfens.",
   "h": "Sie liegt nördlich von München.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "14u4z6o",
@@ -4925,7 +5357,8 @@
   "e": "Die Magdeburger Börde hat Schwarzerde und gehört zu den fruchtbarsten Böden Deutschlands.",
   "h": "Besonders gute Böden.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "12ofpdt",
@@ -4945,7 +5378,9 @@
   ],
   "e": "Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen gehörten zur früheren DDR.",
   "h": "Berlin zählt man dabei nicht mit.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "wy2uq4",
@@ -4965,7 +5400,9 @@
   ],
   "e": "Beide Länder liegen im Norden; die Küste ist stark gegliedert mit Förden, Bodden und Haffen.",
   "h": "Ein Land im Westen und eines im Osten.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "h6gtw7",
@@ -4986,7 +5423,8 @@
   "e": "Der Neckar entspringt bei Schwenningen im Moor und mündet bei Mannheim in den Rhein.",
   "h": "Er beginnt in Baden-Württemberg.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "jwlutq",
@@ -5007,28 +5445,31 @@
   "e": "Der Feldberg ist 1.493 m hoch und der höchste Berg Baden-Württembergs.",
   "h": "Auch Wintersportgebiet.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "k5n2el",
   "s": "Deutschland",
   "q": "Welches Klima prägt Deutschland?",
   "a": [
-   "Gemäßigt mit Westwindzone",
+   "Gemäßigt",
    "Subtropisch",
    "Kontinental-trocken",
    "Polar"
   ],
   "w": [
    "",
-   "Subtropisch ist es nur im Mittelmeerraum.",
-   "Trocken ist es nur im Landesinneren Asiens.",
-   "Polar ist es nur in der Arktis."
+   "Subtropisches Klima herrscht etwa im Mittelmeerraum.",
+   "Kontinental-trockenes Klima herrscht etwa in Zentralasien.",
+   "Polares Klima herrscht in Arktis und Antarktis."
   ],
-  "e": "Deutschland liegt im Übergang zwischen Seeklima im Westen und Kontinentalklima im Osten.",
+  "e": "Deutschland liegt in der gemäßigten Westwindzone, im Übergang zwischen Seeklima im Westen und Kontinentalklima im Osten.",
   "h": "Westwinde bringen Regen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "r4s782",
@@ -5048,7 +5489,9 @@
   ],
   "e": "Die Lüneburger Heide ist eine Altmoränenlandschaft mit Wacholder; um den Wilseder Berg liegt der Naturpark.",
   "h": "Die Heide blüht im August lila.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "22jdwg",
@@ -5069,7 +5512,8 @@
   "e": "Der Main ist rund 527 km lang und fließt durch Bayreuth, Würzburg und Frankfurt.",
   "h": "Er fließt durch Frankfurt.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "yah1mj",
@@ -5089,7 +5533,9 @@
   ],
   "e": "Man muss mindestens zwei Grenzen überqueren, um das Meer zu erreichen.",
   "h": "Man braucht zwei Grenzübertritte zum Meer.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "140m3tu",
@@ -5103,14 +5549,16 @@
   ],
   "w": [
    "",
-   "China hat Indien 2023 verloren und liegt auf Platz 2.",
+   "China wurde 2023 von Indien überholt und liegt auf Platz 2.",
    "Die USA haben rund 340 Millionen Einwohner.",
    "Indonesien hat rund 280 Millionen Einwohner."
   ],
   "e": "Indien hat China 2023 überholt und hat rund 1,4 Milliarden Einwohner.",
   "h": "Ein Land in Südasien.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pqfe8u",
@@ -5130,7 +5578,9 @@
   ],
   "e": "Afrika hat 54 von den Vereinten Nationen anerkannte Staaten.",
   "h": "Es sind 54.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "yovfyn",
@@ -5150,7 +5600,9 @@
   ],
   "e": "Die Straße von Gibraltar zwischen Spanien und Marokko ist an der engsten Stelle rund 14 km breit.",
   "h": "Zwischen Europa und Afrika.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "hj966b",
@@ -5170,7 +5622,10 @@
   ],
   "e": "Frankreich hat durch seine Überseegebiete 12 Zeitzonen (13 mit Antarktis-Anspruch), Russland 11 auf dem Festland.",
   "h": "Überseegebiete in mehreren Ozeanen.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hqb5jh",
@@ -5191,7 +5646,8 @@
   "e": "Der Ural verläuft rund 2.500 km von der Arktis nach Kasachstan und gilt als Grenze Europas im Osten.",
   "h": "Er verläuft in Nord-Süd-Richtung durch Russland.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1sylp4w",
@@ -5212,7 +5668,9 @@
   "e": "Der Amazonas transportiert etwa ein Fünftel des Flusswassers, das weltweit ins Meer fließt.",
   "h": "Sein Becken ist riesig und regenreich.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "2ug0wf",
@@ -5233,7 +5691,9 @@
   "e": "Der Kilimandscharo in Tansania ist 5.895 m hoch.",
   "h": "Er liegt in Tansania.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "7yu6y6",
@@ -5253,7 +5713,10 @@
   ],
   "e": "Der Aconcagua in Argentinien ist rund 6.960 m hoch und der höchste Berg außerhalb Asiens.",
   "h": "Er liegt in Argentinien.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1i41hjh",
@@ -5274,7 +5737,9 @@
   "e": "Der Mont Blanc (rund 4.806 m) liegt an der Grenze zwischen Frankreich und Italien.",
   "h": "Er liegt an der Grenze zweier Länder.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1567nl8",
@@ -5295,7 +5760,9 @@
   "e": "Die Sahara ist rund 9 Millionen km² groß. Die größte Wüste überhaupt ist die Antarktis.",
   "h": "Sie liegt in Nordafrika.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "12zsuyw",
@@ -5315,7 +5782,10 @@
   ],
   "e": "Grönland ist rund 2,2 Millionen km² groß und überwiegend von Eis bedeckt.",
   "h": "Von Eis bedeckt.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mws1ty",
@@ -5336,7 +5806,8 @@
   "e": "Das Challengertief im Marianengraben liegt knapp 11.000 m unter dem Meeresspiegel, die Messungen schwanken um einige Dutzend Meter.",
   "h": "Er liegt im Pazifik.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "vv5uab",
@@ -5356,7 +5827,9 @@
   ],
   "e": "Er führt unter anderem durch Ecuador, Brasilien, Gabun, Kenia und Indonesien.",
   "h": "Auch durch Indonesien.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "sprh5u",
@@ -5376,7 +5849,10 @@
   ],
   "e": "Die Anden erstrecken sich über rund 7.000 km entlang der Westküste Südamerikas.",
   "h": "Sie liegen an der Westküste Südamerikas.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "4819pf",
@@ -5396,7 +5872,9 @@
   ],
   "e": "Die Niagarafälle liegen zwischen den Seen Erie und Ontario an der Grenze von Ontario und New York.",
   "h": "Zwischen zwei Großen Seen.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "y3se6w",
@@ -5416,7 +5894,10 @@
   ],
   "e": "Der Obere See ist rund 82.000 km² groß. Das Kaspische Meer ist größer, hat aber Salzwasser.",
   "h": "Er liegt an der Grenze zwischen USA und Kanada.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "eqe8mf",
@@ -5436,7 +5917,9 @@
   ],
   "e": "Die Mündung liegt im Norden Brasiliens am Äquator.",
   "h": "Er fließt nach Osten.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n6jw89",
@@ -5456,7 +5939,9 @@
   ],
   "e": "Deutschland, Österreich, Slowakei, Ungarn, Kroatien, Serbien, Rumänien, Bulgarien, Moldau und Ukraine.",
   "h": "Mehr als sieben.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tgkaia",
@@ -5477,7 +5962,8 @@
   "e": "Australien/Ozeanien umfasst nur rund 8 Millionen km², Europa rund 10 Millionen.",
   "h": "Ein Kontinent mit nur einem Staat auf dem Festland.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lkv0w",
@@ -5497,7 +5983,9 @@
   ],
   "e": "Der Everest ist mit rund 8.849 m der höchste Berg über dem Meeresspiegel.",
   "h": "Der Gipfel liegt im Himalaya.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1p07z5v",
@@ -5517,7 +6005,9 @@
   ],
   "e": "Sie liegt zwischen Russland und Alaska und ist rund 82 km breit.",
   "h": "Zwischen Russland und Alaska.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "hxj8uu",
@@ -5538,7 +6028,9 @@
   "e": "Die Wolga ist rund 3.500 km lang und mündet ins Kaspische Meer.",
   "h": "Er mündet ins Kaspische Meer.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1prx0n0",
@@ -5558,7 +6050,9 @@
   ],
   "e": "Das Ufer des Toten Meeres liegt rund 430 m unter dem Meeresspiegel.",
   "h": "Es liegt in Vorderasien.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "10o3s1a",
@@ -5579,7 +6073,8 @@
   "e": "Indonesien ist der größte Inselstaat der Erde.",
   "h": "Der größte Inselstaat.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "163ivtr",
@@ -5600,7 +6095,8 @@
   "e": "Rund 90 % der Erdbeben und über die Hälfte der aktiven Vulkane liegen am Pazifischen Feuerring.",
   "h": "Der Name beschreibt einen Kreis.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1grwj94",
@@ -5621,7 +6117,9 @@
   "e": "Der Pazifik bedeckt rund 165 Millionen km² und damit etwa ein Drittel der Erdoberfläche.",
   "h": "Er ist größer als alle Landflächen zusammen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "qdofuz",
@@ -5641,7 +6139,9 @@
   ],
   "e": "Die Datumsgrenze folgt dem 180. Längengrad im Pazifik mit Ausnahmen, damit Inselstaaten nicht geteilt werden.",
   "h": "Gegenüber vom Nullmeridian.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "127bmq8",
@@ -5661,7 +6161,9 @@
   ],
   "e": "Die Platten bewegen sich mit etwa 2 bis 10 cm pro Jahr, ungefähr so schnell wie Fingernägel wachsen.",
   "h": "Etwa so schnell wie Fingernägel wachsen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1an3w3e",
@@ -5681,7 +6183,9 @@
   ],
   "e": "Seit 1884 gilt der Meridian durch die Sternwarte Greenwich als Nullmeridian der Erde.",
   "h": "Dort liegt die Königliche Sternwarte.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1r7u210",
@@ -5702,7 +6206,8 @@
   "e": "Der Wendekreis des Krebses liegt bei rund 23,4° Nord und markiert den nördlichsten Punkt mit senkrechter Sonne.",
   "h": "Etwa 23,4° nördlich des Äquators.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "mzxkt5",
@@ -5723,7 +6228,8 @@
   "e": "Nördlich von etwa 66,5° N geht die Sonne um die Sonnenwende nicht unter. Im Winter gibt es dort Polarnacht.",
   "h": "Die Sonne geht nicht unter.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fjqhya",
@@ -5744,7 +6250,8 @@
   "e": "Im Durchschnitt enthalten 1.000 g Meerwasser rund 35 g Salz, meist Natriumchlorid.",
   "h": "35 Gramm pro Kilogramm.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1oxt43k",
@@ -5765,7 +6272,8 @@
   "e": "Das Tote Meer enthält rund 30 % Salz, wodurch seine Dichte deutlich höher ist als die des Körpers.",
   "h": "Es hat viel höhere Dichte.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1liqjct",
@@ -5786,7 +6294,8 @@
   "e": "Die Anziehung von Mond und in geringerem Maße Sonne erzeugt zwei Flutberge. Bei Voll- und Neumond entsteht Springflut.",
   "h": "Ein Himmelskörper in der Nähe.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "115hg64",
@@ -5806,7 +6315,10 @@
   ],
   "e": "Ein Seebeben hebt oder senkt den Meeresboden und verdrängt dabei Wasser. In der Tiefsee sind die Wellen niedrig, aber schnell.",
   "h": "Der Boden bewegt sich.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "mkkgf8",
@@ -5827,7 +6339,8 @@
   "e": "Pro Magnitudenstufe steigt die Amplitude um das Zehnfache und die Energie um das rund 32-Fache.",
   "h": "Zehnfache Amplitude, aber mehr Energie.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "dbs03g",
@@ -5847,7 +6360,9 @@
   ],
   "e": "Passate wehen von den Rossbreiten zum Äquator und werden durch die Erdrotation nach Westen abgelenkt.",
   "h": "Sie wehen zum Äquator hin.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fupv3x",
@@ -5868,7 +6383,8 @@
   "e": "Am 21. Juli 1983 wurden an der Wostok-Station −89,2 °C gemessen.",
   "h": "Das Eisschild liegt hoch.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "nnd253",
@@ -5888,7 +6404,10 @@
   ],
   "e": "Das antarktische Eis macht rund 70 % des Süßwassers der Erde aus. Bei vollständigem Abschmelzen würde der Meeresspiegel um rund 58 m steigen.",
   "h": "Ganz im Süden.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "piyy7d",
@@ -5908,7 +6427,9 @@
   ],
   "e": "Der Meter wurde ursprünglich so definiert, dass der Erdumfang 40.000 km beträgt (Äquator rund 40.075 km).",
   "h": "Der Umfang der Erde.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "29ny1b",
@@ -5929,7 +6450,9 @@
   "e": "Der Mauna Kea auf Hawaii misst vom Meeresboden rund 10.200 m. Nur rund 4.200 m ragen über das Meer.",
   "h": "Er liegt auf einer Vulkaninsel.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "frgt9j",
@@ -5944,13 +6467,15 @@
   "w": [
    "",
    "Der Marianengraben ist ein Graben, kein Rücken.",
-   "Es liegt an Land, in der Antarktis.",
+   "Das Transantarktische Gebirge liegt an Land.",
    "Der Feuerring ist ein Gürtel aus Vulkanen und Erdbebenzonen, keine einzelne Gebirgskette."
   ],
   "e": "Der Mittelozeanische Rücken ist rund 65.000 km lang. An ihm entsteht neue Meereskruste.",
   "h": "Dort driften Platten auseinander.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1iyrhha",
@@ -5970,12 +6495,14 @@
   ],
   "e": "Der äußere Erdkern besteht aus flüssigem Eisen und Nickel und erzeugt durch Strömungen das Erdmagnetfeld.",
   "h": "Er erzeugt das Magnetfeld.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "13ftknh",
   "s": "Welt & Natur",
-  "q": "Welche der Folgenden ist eine Warmzeit?",
+  "q": "Welcher dieser Zeitabschnitte ist eine Warmzeit?",
   "a": [
    "Das Holozän",
    "Die Weichsel-Kaltzeit",
@@ -5991,7 +6518,8 @@
   "e": "Das Holozän begann vor rund 11.700 Jahren nach der letzten Kaltzeit. Die Weichsel-Kaltzeit endete damals.",
   "h": "Unsere Zeit gehört dazu.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1uc4ia4",
@@ -6012,7 +6540,9 @@
   "e": "Russland hat rund 17,1 Millionen km² und ist damit fast doppelt so groß wie Kanada.",
   "h": "Er erstreckt sich über elf Zeitzonen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "v8qsbk",
@@ -6032,7 +6562,10 @@
   ],
   "e": "Eine Wüste ist durch geringen Niederschlag definiert, nicht durch Hitze. Die Antarktis misst rund 14 Millionen km².",
   "h": "Es geht um Niederschlag, nicht Hitze.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "17e4tx4",
@@ -6053,6 +6586,8 @@
   "e": "Der Fichtelberg ist 1.215 m hoch und der höchste Berg Sachsens und der neuen Länder.",
   "h": "Er liegt an der Grenze zu Tschechien.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  }
 ]
