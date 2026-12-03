@@ -18,7 +18,8 @@
   "e": "Der Realzins ist ungefähr Nominalzins minus Inflation, hier also etwa minus 1 %.",
   "h": "Zinsen minus Inflation.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ouq2f7",
@@ -39,7 +40,8 @@
   "e": "Über Jahrzehnte macht der Unterschied zwischen 0,2 % und 1,5 % TER einen großen Teil des Endvermögens aus.",
   "h": "Die drei Buchstaben stehen für „Total Expense Ratio“.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1180zot",
@@ -59,8 +61,9 @@
   ],
   "e": "Passives Nachbilden hält die Kosten niedrig, Kursverluste des Index trägt man dennoch mit.",
   "h": "Ein Fondsmanager trifft keine eigenen Auswahlentscheidungen.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bmgske",
@@ -81,7 +84,8 @@
   "e": "Ein einzelnes Unternehmen kann auf null fallen, ein breiter Markt praktisch nicht.",
   "h": "Nicht alle Eier in einen Korb.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "10t8gcx",
@@ -102,7 +106,8 @@
   "e": "Aktionäre sind Miteigentümer, Anleihegläubiger bekommen Zinsen und die Rückzahlung, solange der Schuldner zahlen kann.",
   "h": "Eigentum gegen Kredit.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "16zu1c5",
@@ -122,7 +127,9 @@
   ],
   "e": "Tagesgeld ist sehr liquide, eine Immobilie ist es kaum.",
   "h": "Es geht um die Verfügbarkeit des Geldes.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "jn0r4p",
@@ -143,7 +150,8 @@
   "e": "Er soll Jobverlust oder größere Reparaturen abfedern, ohne dass man Geldanlagen verkaufen muss.",
   "h": "Ein Vierteljahr bis ein halbes Jahr.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "13qyful",
@@ -163,7 +171,9 @@
   ],
   "e": "Neue Anleihen werfen mehr ab, alte müssen im Preis nachgeben.",
   "h": "Zinsen rauf, Kurse runter.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "12n66rj",
@@ -183,8 +193,9 @@
   ],
   "e": "Ein KGV von 20 heißt: Man zahlt das 20-Fache des Jahresgewinns je Aktie.",
   "h": "Kurs durch Gewinn.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "9x3vgg",
@@ -206,7 +217,8 @@
   "h": "Eine Pizza in mehr Stücke schneiden ergibt nicht mehr Pizza.",
   "d": 2,
   "hintOk": true,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "18d4qfv",
@@ -227,7 +239,8 @@
   "e": "Wer ein Angebot mit hoher Rendite und angeblich null Risiko sieht, sollte misstrauisch werden.",
   "h": "Denk an Lotto und Sparbuch.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "8nyrws",
@@ -248,7 +261,8 @@
   "e": "Die gesetzliche Einlagensicherung gilt je Kunde und Bank in der EU, einzelne Banken bieten freiwillig mehr.",
   "h": "Sechsstellig, aber nicht unbegrenzt.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wxubu9",
@@ -269,7 +283,8 @@
   "e": "Bei 5 % Zins werden aus 1.000 € nach 10 Jahren rund 1.629 € statt 1.500 € ohne Zinseszins.",
   "h": "Zinsen auf Zinsen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "rqmmk",
@@ -290,7 +305,8 @@
   "e": "72 geteilt durch den Zinssatz in Prozent ergibt die Verdopplungszeit in Jahren: 72 : 6 = 12.",
   "h": "72 durch Zinssatz.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zwdfdz",
@@ -311,7 +327,8 @@
   "e": "Wer jeden Monat denselben Betrag investiert, kauft bei fallenden Kursen mehr Anteile und glättet so den Einstandspreis.",
   "h": "Fester Betrag, wechselnde Stückzahl.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "h61kjw",
@@ -331,7 +348,9 @@
   ],
   "e": "Die Hauptversammlung beschließt die Dividende, sie ist nicht garantiert.",
   "h": "Gewinnbeteiligung der Aktionäre.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "nh6yaw",
@@ -351,8 +370,9 @@
   ],
   "e": "Der Kupon wird auf den Nennwert gerechnet, daher sind Kupon und aktuelle Rendite nur bei Kurs 100 % gleich.",
   "h": "Kommt vom Zinsschein.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "fdvtxc",
@@ -372,7 +392,9 @@
   ],
   "e": "Zahlt der Schuldner nicht, droht ein Verlust bis zum Totalausfall.",
   "h": "Der Betrag, auf den die Anleihe lautet.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "j7cqi3",
@@ -392,7 +414,9 @@
   ],
   "e": "Hohe Volatilität bedeutet große Kursausschläge nach oben und unten, oft als Standardabweichung gemessen.",
   "h": "Auf und ab.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "155amtt",
@@ -412,7 +436,9 @@
   ],
   "e": "Nach Kursbewegungen weichen Anteile von der Zielaufteilung ab, Rebalancing stellt das gewünschte Risikoniveau wieder her.",
   "h": "Zurück zur Zielaufteilung.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "yp4bd8",
@@ -432,7 +458,9 @@
   ],
   "e": "Der Zinseszinseffekt wirkt im Fonds, Steuern können über die Vorabpauschale trotzdem anfallen.",
   "h": "Sammelt Erträge an.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mh4who",
@@ -453,7 +481,8 @@
   "e": "Verheiratete haben gemeinsam 2.000 €. Mit einem Freistellungsauftrag nutzt man ihn bei der Bank.",
   "h": "Vierstellig, seit 2023.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "184djcq",
@@ -474,7 +503,8 @@
   "e": "Mehrere Banken können den Betrag aufteilen, insgesamt darf er nicht überschritten werden.",
   "h": "Er hat mit dem jährlichen Sparerfreibetrag zu tun.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "65oyuu",
@@ -495,7 +525,8 @@
   "e": "Ein enger Spread zeigt meist hohe Liquidität, ein breiter versteckte Handelskosten.",
   "h": "Geld- und Briefkurs.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "mii3fm",
@@ -515,7 +546,9 @@
   ],
   "e": "Ohne Limit wird zum nächsten verfügbaren Kurs ausgeführt (Market-Order).",
   "h": "Ohne diese Angabe wird zum nächsten verfügbaren Kurs gehandelt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n54vmf",
@@ -535,7 +568,9 @@
   ],
   "e": "Wer vorzeitig an das Geld will, verliert oft Zinsen oder kommt gar nicht heran.",
   "h": "Ein Konto ist jederzeit verfügbar, das andere nicht.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1oq22r7",
@@ -555,7 +590,9 @@
   ],
   "e": "Das Darlehen ist meist günstiger, aber das Guthaben ist anfangs meist niedrig verzinst.",
   "h": "Erst sparen, dann leihen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "bjdxow",
@@ -575,7 +612,9 @@
   ],
   "e": "Benannt nach dem früheren Arbeitsminister Walter Riester, eingeführt 2002.",
   "h": "Zulage vom Staat.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zefufg",
@@ -596,7 +635,8 @@
   "e": "Beiträge können steuerlich absetzbar sein, aber das Kapital ist weder beleihbar noch kapitalisierbar.",
   "h": "Nur Rente, kein Kapital.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "223sq7",
@@ -616,7 +656,9 @@
   ],
   "e": "Dadurch sinken Steuern und teils Sozialabgaben, später sind Auszahlungen aber voll steuerpflichtig.",
   "h": "Aus dem Brutto.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "q9rdrx",
@@ -636,7 +678,9 @@
   ],
   "e": "Dieses Umlageverfahren hängt stark vom Verhältnis zwischen Beitragszahlern und Rentnern ab.",
   "h": "Umlage.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "dryus0",
@@ -657,7 +701,8 @@
   "e": "Zur Basisversorgung zählen auch Beamtenversorgung und Basisrente.",
   "h": "Fundament.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "r5kd61",
@@ -677,7 +722,9 @@
   ],
   "e": "Er enthält Aktien aus rund zwei Dutzend Industrieländern, die USA haben das größte Gewicht.",
   "h": "Industrieländer, weltweit.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1078vj1",
@@ -697,7 +744,9 @@
   ],
   "e": "Ein Ertrag entsteht nur durch Kursgewinne, Lagerung kann sogar Kosten verursachen.",
   "h": "Nur Preisgewinn.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wnpouu",
@@ -718,7 +767,8 @@
   "e": "Alle drei Ziele lassen sich nicht gleichzeitig maximieren, es besteht ein Zielkonflikt.",
   "h": "Verfügbarkeit gehört dazu.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "u9dob3",
@@ -738,7 +788,9 @@
   ],
   "e": "Der Kurssturz im Oktober 1929 (Schwarzer Donnerstag, 24. Oktober) war Auslöser, die Krise wirkte weltweit.",
   "h": "Oktober 1929.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1x1054l",
@@ -759,7 +811,8 @@
   "e": "Die Preise für Tulpenzwiebeln stiegen extrem und brachen 1637 ein, ein frühes Beispiel für eine Spekulationsblase.",
   "h": "Holland.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1d1v5bw",
@@ -780,7 +833,8 @@
   "e": "Es bricht zusammen, sobald nicht genug neue Anleger kommen, benannt nach Charles Ponzi.",
   "h": "Das System braucht ständig Nachschub.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1df7765",
@@ -801,7 +855,8 @@
   "e": "Der Bulle stößt mit den Hörnern nach oben, der Bär schlägt mit den Tatzen nach unten.",
   "h": "Bulle steigt.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "inucd1",
@@ -822,7 +877,8 @@
   "e": "Deutsche Wertpapiere beginnen mit DE und haben zwölf Stellen.",
   "h": "International Securities Identification Number.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a4mvss",
@@ -843,7 +899,8 @@
   "e": "Sie gleicht aus, dass der Fonds auf Unternehmensebene bereits Steuern zahlt.",
   "h": "Dreißig Prozent.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1t6ls08",
@@ -863,7 +920,9 @@
   ],
   "e": "Seit Einführung der Abgeltungsteuer 2009 führen Banken einen eigenen Verlusttopf für Aktien. Verluste aus Fonds und anderen Kapitalerträgen kommen in einen allgemeinen Topf.",
   "h": "Eigener Verlusttopf.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "3lbez6",
@@ -884,7 +943,8 @@
   "e": "Sie wird auf einen Basisertrag gerechnet und im Folgejahr von der Bank abgeführt.",
   "h": "Sie fällt auch bei thesaurierenden Fonds an, ohne Verkauf.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "y2i0ai",
@@ -904,7 +964,9 @@
   ],
   "e": "Wer 2.000 € verdient und 200 € spart, hat eine Sparquote von 10 %.",
   "h": "Gespart durch Einkommen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1brs5q",
@@ -924,7 +986,9 @@
   ],
   "e": "Bei einem Hebel von 10 führt eine Bewegung von 1 % des Basiswerts zu etwa 10 % Veränderung.",
   "h": "Gewinne und Verluste vervielfachen sich.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1f1jgvn",
@@ -944,7 +1008,9 @@
   ],
   "e": "Geht der Emittent pleite, kann das Zertifikat wertlos werden, auch wenn der Basiswert gut läuft.",
   "h": "Emittentenrisiko.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15jcudd",
@@ -964,7 +1030,9 @@
   ],
   "e": "Sie zeigt, was der Markt das Unternehmen aktuell kostet, und ändert sich mit dem Kurs.",
   "h": "Kurs mal Menge.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "cynsnw",
@@ -985,7 +1053,8 @@
   "e": "Der Begriff stammt vom Pokern, wo blaue Chips den höchsten Wert hatten.",
   "h": "Große Namen.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "wi0vyz",
@@ -1006,7 +1075,8 @@
   "e": "AAA gilt als beste Note der Skala, etwa bei S&P.",
   "h": "Dreimal A.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wu0zeu",
@@ -1026,7 +1096,9 @@
   ],
   "e": "Bundesanleihen gelten als sehr sicher, da der Bund als Schuldner gilt.",
   "h": "Der Bund.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ai68u8",
@@ -1047,7 +1119,8 @@
   "e": "Wer einen Abend mit einer Serie verbringt, zahlt dafür mit dem, was er sonst hätte tun können.",
   "h": "Der entgangene Nutzen.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tv3e10",
@@ -1067,7 +1140,9 @@
   ],
   "e": "Preisstabilität ist im EU-Vertrag als vorrangiges Ziel festgelegt, der Zielwert liegt bei 2 %.",
   "h": "Zwei Prozent.",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qwi4b9",
@@ -1088,7 +1163,8 @@
   "e": "Es sagt nichts über Verteilung, Umwelt oder unbezahlte Arbeit.",
   "h": "Leistung innerhalb der Grenzen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bm5grx",
@@ -1108,7 +1184,9 @@
   ],
   "e": "Wirtschaftsforscher betrachten zusätzlich Beschäftigung, Produktion und Einkommen.",
   "h": "Gemessen wird die Wirtschaftsleistung über ein halbes Jahr.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ve694w",
@@ -1128,7 +1206,9 @@
   ],
   "e": "Typisch sind Mobilfunk oder Mineralölmarkt, wo Anbieter ihre Preise aufeinander abstimmen können.",
   "h": "Wenige.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "v7ja6q",
@@ -1148,7 +1228,9 @@
   ],
   "e": "Exporte in den Dollarraum werden dagegen teurer.",
   "h": "Starker Euro, billiger Import.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vtj1a2",
@@ -1168,7 +1250,9 @@
   ],
   "e": "Bei Knappheit können Anbieter höhere Preise durchsetzen.",
   "h": "Mehr Käufer, höherer Preis.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ygwxeq",
@@ -1189,7 +1273,8 @@
   "e": "Für denselben Betrag bekommt man weniger Waren und Dienstleistungen.",
   "h": "Geld wird weniger wert.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "i17oss",
@@ -1210,7 +1295,8 @@
   "e": "Er steuert indirekt Kredit- und Sparzinsen.",
   "h": "Die EZB legt ihn fest.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "16fskrb",
@@ -1230,7 +1316,10 @@
   ],
   "e": "Seit September 2021 enthält der DAX 40 Unternehmen, vorher waren es 30.",
   "h": "Vierzig Werte.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "cztjjp",
@@ -1250,7 +1339,9 @@
   ],
   "e": "Sie kann gefährlich sein, weil Käufe aufgeschoben werden und die Wirtschaft schrumpft.",
   "h": "Sinkende Preise.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "amz04q",
@@ -1270,7 +1361,9 @@
   ],
   "e": "Deutschland hatte über viele Jahre hohe Handelsbilanzüberschüsse.",
   "h": "Mehr raus als rein.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1s5ukwa",
@@ -1290,7 +1383,9 @@
   ],
   "e": "Kartelle sind in der EU grundsätzlich verboten, in Deutschland verfolgt sie das Bundeskartellamt.",
   "h": "Absprachen.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "158wjbo",
@@ -1310,7 +1405,9 @@
   ],
   "e": "Smith beschrieb es im „Wohlstand der Nationen“ von 1776.",
   "h": "Schottischer Aufklärer.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "5894yw",
@@ -1330,7 +1427,9 @@
   ],
   "e": "Er begründete mit seinem Hauptwerk von 1936 die nachfrageorientierte Wirtschaftspolitik.",
   "h": "Antizyklisch.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xk052k",
@@ -1350,7 +1449,9 @@
   ],
   "e": "Typisch waren die Ölkrisen der 1970er Jahre.",
   "h": "Stillstand plus Teuerung.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hb0u19",
@@ -1366,12 +1467,13 @@
    "",
    "Die Reichsmark folgte erst 1924.",
    "Die D-Mark kam 1948.",
-   "Eine Goldmark als Umlaufwährung gab es nicht."
+   "„Goldmark“ nennt man rückblickend die goldgedeckte Mark des Kaiserreichs; 1923 war sie nur noch eine Rechengröße, keine neue Währung."
   ],
   "e": "Die Rentenmark war durch Grundbesitz und Industrie gedeckt und stabilisierte das Geld.",
   "h": "Eine Billion Mark.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vk1wni",
@@ -1391,8 +1493,9 @@
   ],
   "e": "Zuerst gab es den Euro 1999 für Konten und Überweisungen, Münzen und Scheine folgten 2002.",
   "h": "Zwei Tausend zwei.",
-  "d": 2,
-  "p": 3
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ai6xc7",
@@ -1413,7 +1516,10 @@
   "e": "Bulgarien ist seit 2026 dabei, Kroatien war seit 2023 das vorherige Mitglied.",
   "h": "Eins mehr als 2025.",
   "d": 2,
-  "src": "EZB, 01.01.2026: ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.de.html"
+  "src": "EZB, 01.01.2026: ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.de.html",
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "nxds2q",
@@ -1433,7 +1539,9 @@
   ],
   "e": "60 % des BIP ist die Grenze für den Gesamtschuldenstand.",
   "h": "Drei Prozent.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19wd528",
@@ -1454,7 +1562,8 @@
   "e": "Sie steht seit 2009 in den Artikeln 109 und 115.",
   "h": "Höchstes Gesetz.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "72qbz1",
@@ -1475,7 +1584,8 @@
   "e": "Das Statistische Bundesamt (Destatis) in Wiesbaden erfasst die Preise für einen festgelegten Warenkorb.",
   "h": "Wiesbaden.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nr69zw",
@@ -1495,7 +1605,9 @@
   ],
   "e": "Die Gewichtung folgt den tatsächlichen Konsumausgaben der Haushalte.",
   "h": "Destatis beobachtet damit Preise.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "73j0vl",
@@ -1516,7 +1628,8 @@
   "e": "Danach folgen Rezession bzw. Talsohle und dann wieder der Aufschwung.",
   "h": "Nach oben kommt unten.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cvhs7p",
@@ -1536,7 +1649,9 @@
   ],
   "e": "Nur das reale BIP zeigt, ob tatsächlich mehr produziert wurde und nicht bloß die Preise stiegen.",
   "h": "Ohne Preiseffekt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pgiwh5",
@@ -1556,7 +1671,9 @@
   ],
   "e": "Löhne erhöhen die Kosten der Firmen, diese erhöhen die Preise, worauf wieder höhere Löhne gefordert werden.",
   "h": "Ein sich selbst verstärkender Kreislauf.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "16ys33x",
@@ -1576,7 +1693,9 @@
   ],
   "e": "Typische Mittel sind Zölle, Importquoten und Subventionen.",
   "h": "Das Gegenteil von Freihandel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zi83xk",
@@ -1597,7 +1716,8 @@
   "e": "Jedes Land profitiert, wenn es sich auf das spezialisiert, was es relativ am besten kann.",
   "h": "Wein gegen Tuch.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ktawi3",
@@ -1618,7 +1738,8 @@
   "e": "Sie hat ihren Sitz in Genf und entstand 1995 aus dem GATT.",
   "h": "Die Organisation sitzt in Genf und entstand aus dem GATT.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15jj7da",
@@ -1639,7 +1760,8 @@
   "e": "Die Obergrenze ist im Protokoll festgelegt, die Währung wurde 2009 gestartet.",
   "h": "Eine Zahl mit zwei Ziffern.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "19eljqe",
@@ -1659,7 +1781,10 @@
   ],
   "e": "Bei einer Kreditvergabe schreibt die Bank das Geld dem Konto gut, es entsteht als Buchgeld.",
   "h": "Buchgeld.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1x1ht0w",
@@ -1680,7 +1805,8 @@
   "e": "Dadurch sollen Zinsen sinken und mehr Geld in die Wirtschaft fließen.",
   "h": "Anleihenkäufe.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ehjps1",
@@ -1701,7 +1827,8 @@
   "e": "Lehman meldete am 15. September 2008 Insolvenz an.",
   "h": "Fünfzehnter September.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1904o47",
@@ -1721,7 +1848,9 @@
   ],
   "e": "Das ist die Haftungsbeschränkung, die in der Rechtsform steckt (Gesellschaft mit beschränkter Haftung).",
   "h": "Beschränkt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xjqsaq",
@@ -1741,8 +1870,10 @@
   ],
   "e": "Die Aktivseite zeigt, wofür das Geld verwendet wurde, die Passivseite, woher es kommt.",
   "h": "Was man besitzt.",
-  "d": 2,
-  "m": "Aktiva: Wofür ist das Geld verwendet? Passiva: Woher kommt das Geld?"
+  "d": 3,
+  "m": "Aktiva: Wofür ist das Geld verwendet? Passiva: Woher kommt das Geld?",
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "snvxy0",
@@ -1762,7 +1893,9 @@
   ],
   "e": "Beispiele sind Miete und Gehälter.",
   "h": "Egal wie viel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rzs2kx",
@@ -1782,7 +1915,9 @@
   ],
   "e": "Darunter entsteht Verlust, darüber Gewinn.",
   "h": "Null Gewinn, null Verlust.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "4xpcm9",
@@ -1802,7 +1937,9 @@
   ],
   "e": "Große Hersteller verteilen Fixkosten auf viele Einheiten, das schafft Wettbewerbsvorteile.",
   "h": "Masse macht billiger.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qb659o",
@@ -1823,7 +1960,8 @@
   "e": "Der Wert 0 bedeutet völlige Gleichverteilung, 1 maximale Ungleichheit.",
   "h": "Zwischen null und eins.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "zje1o2",
@@ -1843,7 +1981,9 @@
   ],
   "e": "Beispiel: Fabrikabgase belasten Anwohner, ohne dass der Preis das abbildet.",
   "h": "Nicht im Preis.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "eq04wy",
@@ -1863,7 +2003,9 @@
   ],
   "e": "Typisch sind Landesverteidigung oder Straßenbeleuchtung, das erzeugt Trittbrettfahrer.",
   "h": "Alle dürfen mit.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1k9xp0m",
@@ -1883,7 +2025,9 @@
   ],
   "e": "Wer weniger ausstößt, kann Rechte verkaufen, so entsteht ein Preis für Emissionen.",
   "h": "Deckel und Handel.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "5xgayh",
@@ -1903,7 +2047,9 @@
   ],
   "e": "Fiskalpolitik steuert die Nachfrage, Geldpolitik die Geldmenge und Zinsen.",
   "h": "Staatshaushalt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "6rblpg",
@@ -1924,7 +2070,8 @@
   "e": "Die Fed wurde 1913 gegründet und hat ein doppeltes Mandat aus stabilen Preisen und Beschäftigung.",
   "h": "Kurz: die Fed.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "12ao0pu",
@@ -1944,7 +2091,9 @@
   ],
   "e": "Weitere Gründe sind drohende Zahlungsunfähigkeit und bei Kapitalgesellschaften Überschuldung.",
   "h": "Rechnungen nicht zahlen können.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19lq3ri",
@@ -1964,7 +2113,9 @@
   ],
   "e": "Sie können Wettbewerb verzerren, etwa bei Agrar- oder Energiesubventionen.",
   "h": "Staat zahlt dazu.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1t41vtk",
@@ -1985,7 +2136,8 @@
   "e": "Steigende Produktivität ermöglicht auf Dauer höhere Löhne ohne höhere Preise.",
   "h": "Leistung pro Stunde.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19x9trk",
@@ -2005,7 +2157,9 @@
   ],
   "e": "Die EZB wurde 1998 gegründet, die Bundesbank sitzt ebenfalls in Frankfurt.",
   "h": "Auch die Bundesbank sitzt in dieser Stadt.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "11vhrjn",
@@ -2026,7 +2180,8 @@
   "e": "Dazu kommt gegebenenfalls Kirchensteuer, die Bank führt die Steuer direkt ab.",
   "h": "Ein Viertel.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "dn4wf5",
@@ -2047,7 +2202,8 @@
   "e": "Er ist der Wert, mit dem man Kreditangebote vergleicht.",
   "h": "Gesamtkosten.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a1z8h",
@@ -2067,7 +2223,10 @@
   ],
   "e": "Ein höherer Grenzsteuersatz macht nicht das gesamte Einkommen teurer, nur den Teil darüber.",
   "h": "Es geht um den Zuwachs, nicht den Durchschnitt.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "nm6vpi",
@@ -2087,7 +2246,9 @@
   ],
   "e": "Sie senkt die Restschuld und spart Zinsen, wenn der Vertrag sie erlaubt.",
   "h": "Extra Tilgung.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "p8o7an",
@@ -2108,7 +2269,8 @@
   "e": "Sie schützt vor existenzbedrohenden Forderungen und kostet meist wenig.",
   "h": "Schadenersatz.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "809sxr",
@@ -2128,8 +2290,9 @@
   ],
   "e": "Die gesetzliche Erwerbsminderungsrente reicht oft nicht, um den Lebensstandard zu halten.",
   "h": "Einkommen sichern.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "qora7s",
@@ -2149,7 +2312,9 @@
   ],
   "e": "Die Frist beginnt mit dem Ende des Jahres der Rechnungsstellung.",
   "h": "Zwei Kalenderjahre.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vlnq4g",
@@ -2169,7 +2334,10 @@
   ],
   "e": "Die Frist endet vier Jahre nach Ablauf des Steuerjahres, 2022 also am 31. Dezember 2026.",
   "h": "Vier Jahre.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1htso24",
@@ -2189,9 +2357,10 @@
   ],
   "e": "Die Datenkopie ist gesetzlich kostenlos. Wie oft man sie gratis anfordern kann, legt das Gesetz nicht fest; die Verbraucherzentrale rät, mindestens einmal im Jahr nachzusehen.",
   "h": "Das Recht stammt aus der Datenschutz-Grundverordnung.",
-  "d": 1,
+  "d": 2,
   "src": "Verbraucherzentrale, Scoring und Auskunfteien: verbraucherzentrale.de/scoring",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1m6x0ex",
@@ -2212,7 +2381,9 @@
   "e": "Die Erstlaufzeit darf weiterhin bis zu zwei Jahre betragen, danach gilt die Monatsfrist.",
   "h": "Gesetz für faire Verbraucherverträge.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "rpggyu",
@@ -2233,12 +2404,13 @@
   "e": "Als Dauerlösung ist er meist sehr teuer.",
   "h": "Dispo.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "14mzb6m",
   "s": "Steuern, Verträge & Versicherungen",
-  "q": "Wie hoch ist der reguläre Mehrwertsteuersatz in Deutschland?",
+  "q": "Wie hoch ist der reguläre Mehrwertsteuersatz in Deutschland (Stand 2026)?",
   "a": [
    "19 %",
    "7 %",
@@ -2255,7 +2427,9 @@
   "h": "Neunzehn.",
   "d": 1,
   "src": "IHK Dresden, Jan. 2026: ihk.de/dresden/servicenavigation/presse-publikationen/meldungen/dauerhafte-steuersenkung-auf-speisen-seit-1-januar-in-kraft-6929266",
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "uxry1z",
@@ -2276,7 +2450,8 @@
   "e": "Auf einen steuerfreien Grundfreibetrag folgen steigende Sätze bis zum Spitzensteuersatz von 42 %, darüber 45 %.",
   "h": "Mehr verdienen, höherer Satz.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "o8t5n1",
@@ -2296,8 +2471,9 @@
   ],
   "e": "Bei der Klasse VI gibt es keinen Grundfreibetrag, daher fällt mehr Lohnsteuer an.",
   "h": "Letzte Klasse.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xk6bni",
@@ -2318,7 +2494,8 @@
   "e": "Beispiele sind Fahrtkosten zur Arbeit oder Arbeitsmittel, sie mindern das zu versteuernde Einkommen.",
   "h": "Berufsausgaben.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qf6bu9",
@@ -2338,7 +2515,9 @@
   ],
   "e": "Sonderausgaben sind unter anderem Spenden, Kirchensteuer und bestimmte Versicherungsbeiträge.",
   "h": "Ohne Bezug zum Beruf.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "vzccrq",
@@ -2359,7 +2538,9 @@
   "e": "Wegen hoher Freigrenzen zahlen ihn die meisten Steuerzahler seit 2021 nicht mehr.",
   "h": "Fünf Komma fünf.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wrb95b",
@@ -2379,7 +2560,9 @@
   ],
   "e": "Die Lohnsteuer ist eine Quellensteuer und wird direkt vom Bruttolohn einbehalten.",
   "h": "An der Quelle.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "9s41aj",
@@ -2399,7 +2582,9 @@
   ],
   "e": "Die elfstellige Nummer erhält man bei der Geburt, sie bleibt ein Leben lang gleich.",
   "h": "Man bekommt sie einmal und behält sie.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bk7odl",
@@ -2420,7 +2605,8 @@
   "e": "Die Frist beginnt mit Bekanntgabe des Bescheids, der Einspruch ist kostenlos.",
   "h": "Vier Wochen.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "blete6",
@@ -2440,8 +2626,9 @@
   ],
   "e": "Mit Steuerberater gilt eine längere Frist, eine Fristverlängerung gibt es nur in Ausnahmefällen.",
   "h": "Hochsommer.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bljfb4",
@@ -2462,7 +2649,8 @@
   "e": "Der Vorteil sind weniger Verwaltungsaufwand, der Nachteil, dass bezahlte Vorsteuer nicht erstattet wird.",
   "h": "Kleine Umsätze.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "lh5wts",
@@ -2483,7 +2671,8 @@
   "e": "So wird nur der Mehrwert besteuert, deshalb heißt sie Mehrwertsteuer.",
   "h": "So wird nur der Mehrwert besteuert.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "wiw8ay",
@@ -2504,7 +2693,8 @@
   "e": "Der Freibetrag gilt zusätzlich zum Versorgungsfreibetrag.",
   "h": "Eine halbe Million.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "137vrba",
@@ -2524,7 +2714,9 @@
   ],
   "e": "Schenkungen innerhalb von zehn Jahren werden zusammengerechnet.",
   "h": "Ein runder Zeitraum.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gatjpj",
@@ -2545,7 +2737,8 @@
   "e": "Die Sätze unterscheiden sich je nach Bundesland, die Einnahmen stehen den Ländern zu.",
   "h": "Länder.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "c3r0vn",
@@ -2566,7 +2759,8 @@
   "e": "Die Gemeinden erhalten die Einnahmen und bestimmen so die Höhe der Steuer.",
   "h": "Vor Ort.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "8oia9f",
@@ -2586,7 +2780,9 @@
   ],
   "e": "Die fünf Zweige sind Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung.",
   "h": "Privat statt gesetzlich.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ghlvxm",
@@ -2606,8 +2802,9 @@
   ],
   "e": "Die Berufsgenossenschaften finanzieren sich über Beiträge der Arbeitgeber.",
   "h": "Nur eine Seite.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tej3u3",
@@ -2627,7 +2824,9 @@
   ],
   "e": "Verdienst darüber ist beitragsfrei, die Grenze wird jährlich angepasst.",
   "h": "Wer sehr gut verdient, zahlt ab einem Punkt nicht mehr Beitrag.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "149o1g1",
@@ -2647,7 +2846,9 @@
   ],
   "e": "Voraussetzung sind unter anderem Einkommensgrenzen.",
   "h": "Mitversichert.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1krpyhz",
@@ -2668,7 +2869,8 @@
   "e": "Sie reguliert Schäden, die man mit dem Auto anderen zufügt.",
   "h": "Pflicht.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "14m3sue",
@@ -2688,7 +2890,9 @@
   ],
   "e": "Sie zahlt unter anderem bei Sturm, Hagel und Brand.",
   "h": "Teilweise.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mk3ll8",
@@ -2708,7 +2912,9 @@
   ],
   "e": "Wer unfallfrei fährt, rutscht in eine höhere Klasse und zahlt weniger Beitrag.",
   "h": "Unfallfrei belohnt.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1i5m049",
@@ -2728,7 +2934,9 @@
   ],
   "e": "Sie ersetzt den Neuwert der versicherten Gegenstände bis zur Versicherungssumme.",
   "h": "Alles, was beim Umzug mitkommt.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "x2lcqs",
@@ -2748,7 +2956,9 @@
   ],
   "e": "Sie sichert Hinterbliebene ab und ist günstig, weil nur der Todesfall abgedeckt ist.",
   "h": "Nur im Todesfall.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wxnwjo",
@@ -2768,7 +2978,9 @@
   ],
   "e": "Beispiel: Ein Hausrat im Wert von 60.000 €, versichert mit 30.000 €, wird nur anteilig ersetzt.",
   "h": "Zu niedrig versichert.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "50d7qt",
@@ -2789,7 +3001,8 @@
   "e": "Dafür sinkt meist der Beitrag.",
   "h": "Eigener Anteil.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "72ldw2",
@@ -2809,7 +3022,10 @@
   ],
   "e": "Verträge, die online abgeschlossen werden können, müssen auch online per Button kündbar sein.",
   "h": "Die Pflicht kam mit dem Gesetz für faire Verbraucherverträge.",
-  "d": 2
+  "d": 3,
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "5kwtxq",
@@ -2830,7 +3046,8 @@
   "e": "Das gilt nicht für alle Waren, z. B. nicht für individuell angefertigte oder schnell verderbliche.",
   "h": "Zwei Wochen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1426u3a",
@@ -2851,7 +3068,9 @@
   "e": "Seit 2022 gilt die Beweislastumkehr zugunsten des Käufers im ersten Jahr.",
   "h": "Ab Übergabe.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a7utyo",
@@ -2871,7 +3090,9 @@
   ],
   "e": "Die Frist beginnt mit dem Ende des Jahres, in dem der Anspruch entstand und der Gläubiger davon wusste.",
   "h": "Die Frist beginnt am Jahresende.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dgowux",
@@ -2891,7 +3112,10 @@
   ],
   "e": "Der Mieter darf die Kaution in drei Raten zahlen.",
   "h": "Drei Kaltmieten.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ybtyh",
@@ -2911,7 +3135,9 @@
   ],
   "e": "Für Vermieter verlängert sich die Frist mit der Wohndauer.",
   "h": "Für Vermieter ist die Frist oft länger, für Mieter nicht.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "m2w2zs",
@@ -2931,7 +3157,9 @@
   ],
   "e": "Ohne notarielle Beurkundung ist der Vertrag unwirksam.",
   "h": "Amtsperson.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "xwj7f6",
@@ -2951,8 +3179,9 @@
   ],
   "e": "Der Bürge haftet mit seinem gesamten Vermögen, daher ist das Risiko hoch.",
   "h": "Für andere einstehen.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "7h2hjp",
@@ -2972,7 +3201,9 @@
   ],
   "e": "Das Girokonto lässt sich bei der Bank in ein P-Konto umwandeln.",
   "h": "Pfändungsfrei.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1srh966",
@@ -2992,7 +3223,10 @@
   ],
   "e": "Seit der Reform 2020 beträgt das Verfahren grundsätzlich drei Jahre.",
   "h": "Früher dauerte es doppelt so lange.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "19ptfu6",
@@ -3013,7 +3247,8 @@
   "e": "Der Tilgungsanteil steigt dafür.",
   "h": "Lateinisch annus: das Jahr.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "13johqd",
@@ -3033,8 +3268,9 @@
   ],
   "e": "Danach folgt eine Anschlussfinanzierung zu den dann geltenden Zinsen.",
   "h": "Zinsen fix.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "5bwfqg",
@@ -3054,7 +3290,9 @@
   ],
   "e": "Bei Zahlungsausfall kann die Bank die Immobilie verwerten.",
   "h": "Eintragung im Grundbuch.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "onx1j3",
@@ -3075,7 +3313,8 @@
   "e": "Bei nicht autorisierten Lastschriften gilt eine deutlich längere Frist von 13 Monaten.",
   "h": "Zwei Monate.",
   "d": 3,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "11uwfcy",
@@ -3096,7 +3335,8 @@
   "e": "Sie beginnt mit DE, danach folgen zwei Prüfziffern, Bankleitzahl und Kontonummer.",
   "h": "Zwei mehr als zwanzig.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "59ghdx",
@@ -3116,7 +3356,9 @@
   ],
   "e": "Der Vorteil ist am größten bei ungleichen Einkommen.",
   "h": "Teilen und verdoppeln.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "h3bx1v",
@@ -3136,7 +3378,9 @@
   ],
   "e": "Er ist ein Geldanspruch naher Angehöriger, die enterbt wurden.",
   "h": "Halber Erbteil.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "e3ytqk",
@@ -3156,8 +3400,9 @@
   ],
   "e": "Unangemessene Klauseln sind nach den §§ 305 ff. BGB unwirksam.",
   "h": "Kleingedrucktes.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ydc4fz",
@@ -3177,7 +3422,9 @@
   ],
   "e": "Legal ist die Nutzung gesetzlicher Möglichkeiten, etwa Freibeträge.",
   "h": "Tricksen verboten.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Sparen & Anlegen",
@@ -3198,7 +3445,8 @@
   "h": "Es geht um das Konto im Minus.",
   "d": 1,
   "id": "nac97697",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Sparen & Anlegen",
@@ -3219,7 +3467,8 @@
   "h": "Denk an Unvorhergesehenes.",
   "d": 1,
   "id": "n27166c6",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Sparen & Anlegen",
@@ -3240,7 +3489,8 @@
   "h": "Denk an einen Dauerauftrag.",
   "d": 1,
   "id": "n4dae8fc",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Wirtschaft verstehen",
@@ -3261,7 +3511,8 @@
   "h": "Geld leihen wird …",
   "d": 1,
   "id": "n3068023",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Wirtschaft verstehen",
@@ -3282,7 +3533,8 @@
   "h": "Denk an den Einkauf im Supermarkt.",
   "d": 1,
   "id": "n68a24a1",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Steuern, Verträge & Versicherungen",
@@ -3303,7 +3555,8 @@
   "h": "Absichern, was existenzbedrohend wäre.",
   "d": 1,
   "id": "n3462344",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Steuern, Verträge & Versicherungen",
@@ -3324,7 +3577,8 @@
   "h": "Zeit lassen ist kein Fehler.",
   "d": 1,
   "id": "n9b3ba44",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Sparen & Anlegen",
@@ -3344,8 +3598,9 @@
   "e": "Wer Einnahmen und Ausgaben einige Monate notiert, sieht, wohin das Geld fließt – die Grundlage für jeden Sparplan.",
   "h": "Wohin geht das Geld?",
   "d": 1,
-  "p": 1,
-  "id": "n81f20b8"
+  "p": 2,
+  "id": "n81f20b8",
+  "rv": "2026-12-03"
  },
  {
   "s": "Sparen & Anlegen",
@@ -3366,7 +3621,8 @@
   "h": "Zu schön, um wahr zu sein.",
   "d": 1,
   "p": 1,
-  "id": "n17c801c"
+  "id": "n17c801c",
+  "rv": "2026-12-03"
  },
  {
   "s": "Sparen & Anlegen",
@@ -3387,7 +3643,8 @@
   "h": "Der Preis steigt.",
   "d": 1,
   "p": 1,
-  "id": "n5b4af39"
+  "id": "n5b4af39",
+  "rv": "2026-12-03"
  },
  {
   "s": "Steuern, Verträge & Versicherungen",
@@ -3406,9 +3663,11 @@
   ],
   "e": "Verbraucherzentralen raten, nur existenzbedrohende Risiken zu versichern. Kleine Schäden wie ein kaputtes Handy kann man meist selbst tragen.",
   "h": "Kleine Schäden selbst tragen.",
-  "d": 2,
+  "d": 1,
   "p": 1,
-  "id": "n8862ca3"
+  "id": "n8862ca3",
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "s": "Wirtschaft verstehen",
@@ -3429,7 +3688,8 @@
   "h": "Knappheit.",
   "d": 1,
   "p": 1,
-  "id": "n204c658"
+  "id": "n204c658",
+  "rv": "2026-12-03"
  },
  {
   "s": "Steuern, Verträge & Versicherungen",
@@ -3450,6 +3710,7 @@
   "h": "Häufig eine Erstattung.",
   "d": 1,
   "p": 1,
-  "id": "n01761b6"
+  "id": "n01761b6",
+  "rv": "2026-12-03"
  }
 ]
