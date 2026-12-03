@@ -17,7 +17,9 @@
   ],
   "e": "Polnisch gehört zu den slawischen Sprachen; die anderen drei entstanden aus dem gesprochenen Latein.",
   "h": "Eine slawische Sprache.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "29ye6j",
@@ -37,7 +39,9 @@
   ],
   "e": "Brasilien war portugiesische Kolonie; Portugiesisch ist Amtssprache seit der Unabhängigkeit.",
   "h": "Nicht die Sprache der Nachbarn.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1f0vzg5",
@@ -57,7 +61,9 @@
   ],
   "e": "Deutsch, Französisch, Italienisch und Rätoromanisch; Letzteres gilt im Umgang mit Rätoromanen als Amtssprache.",
   "h": "Rätoromanisch ist eine davon.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "2c0ud0",
@@ -78,7 +84,8 @@
   "e": "Die Kyrilliza ist nach dem Slawenapostel Kyrill benannt und entstand im 9./10. Jahrhundert.",
   "h": "Benannt nach Kyrill.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nl0q7p",
@@ -98,7 +105,9 @@
   ],
   "e": "Finnisch und Ungarisch gehören zur uralischen Sprachfamilie; auch Estnisch zählt dazu.",
   "h": "Keine indogermanische Sprache.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "13js983",
@@ -119,7 +128,8 @@
   "e": "Auch Hebräisch, Persisch und Urdu werden von rechts nach links geschrieben.",
   "h": "Auch Hebräisch läuft so.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "el5vvl",
@@ -139,7 +149,9 @@
   ],
   "e": "Spanisch ist Amtssprache in 20 Ländern, darunter Mexiko und Argentinien.",
   "h": "Sprache von Argentinien.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "17duuok",
@@ -160,7 +172,9 @@
   "e": "Mandarin hat rund eine Milliarde Muttersprachler, Spanisch knapp 500 Millionen und Englisch rund 400 Millionen. Die Zahlen schwanken je nach Zählweise.",
   "h": "Eine Sprache Chinas.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fnto3o",
@@ -176,12 +190,14 @@
    "",
    "Mandarin ist bei den Muttersprachlern vorn, insgesamt auf Platz zwei.",
    "Hindi liegt insgesamt auf Platz drei.",
-   "Hocharabisch liegt insgesamt bei Platz fünf."
+   "Hocharabisch liegt bei den Gesamtsprechern deutlich hinter Englisch."
   ],
   "e": "Englisch kommt auf etwa 1,5 Milliarden Sprecher, weil es weltweit als Zweitsprache gelernt wird.",
   "h": "Die wichtigste Zweitsprache.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "qjhioz",
@@ -201,8 +217,10 @@
   ],
   "e": "Papua-Neuguinea hat rund 840 lebende Sprachen (Ethnologue 2024) bei nur wenigen Millionen Einwohnern.",
   "h": "Ein Inselstaat in Ozeanien.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1213d7o",
@@ -222,7 +240,9 @@
   ],
   "e": "Baskisch (Euskara) wird in Nordspanien und Südwestfrankreich gesprochen und ist mit keiner anderen bekannten Sprache nachweislich verwandt.",
   "h": "Gesprochen in den Pyrenäen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ja1anz",
@@ -242,7 +262,9 @@
   ],
   "e": "Zamenhof veröffentlichte Esperanto 1887 unter dem Pseudonym „Doktoro Esperanto“.",
   "h": "Ein Augenarzt aus Białystok.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "fq6k",
@@ -262,8 +284,9 @@
   ],
   "e": "Sejong der Große ließ Hangul um 1443 entwickeln, 1446 wurde es verkündet; heute hat es 24 Grundbuchstaben.",
   "h": "Ein koreanischer Herrscher des 15. Jahrhunderts.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "134frfj",
@@ -283,7 +306,9 @@
   ],
   "e": "Kanji stammen aus China; Hiragana und Katakana sind daraus abgeleitete Silbenschriften.",
   "h": "Zwei Silbenschriften und eine Zeichenschrift.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1277fhg",
@@ -304,7 +329,8 @@
   "e": "Atatürk ersetzte 1928 die arabische Schrift durch das lateinische Alphabet.",
   "h": "Fünf Jahre nach der Republikgründung.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1th06ba",
@@ -324,8 +350,9 @@
   ],
   "e": "Maltesisch entstand aus einem arabischen Dialekt, ist aber in lateinischer Schrift geschrieben und von Italienisch beeinflusst.",
   "h": "Gesprochen auf einer Mittelmeerinsel.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1p3l7wd",
@@ -345,7 +372,9 @@
   ],
   "e": "Afrikaans ist eine westgermanische Sprache und gilt als Tochter des Niederländischen.",
   "h": "Der Name erinnert an „Afrika“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "o45kt2",
@@ -365,7 +394,9 @@
   ],
   "e": "Swahili ist eine Bantusprache mit vielen arabischen Lehnwörtern und wird in Ostafrika als Verkehrssprache genutzt.",
   "h": "Gesprochen in Tansania und Kenia.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1te5m5g",
@@ -385,7 +416,9 @@
   ],
   "e": "Alle sechs Sprachen sind weltweit stark verbreitet; Deutsch zählt trotz vieler Sprecher nicht dazu.",
   "h": "Beide Weltmächte des 20. Jahrhunderts sind vertreten.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "vtuml8",
@@ -405,7 +438,9 @@
   ],
   "e": "Champollion erkannte, dass Hieroglyphen sowohl Laut- als auch Bedeutungszeichen sind; der Stein trägt denselben Text in drei Schriften.",
   "h": "Ein französischer Gelehrter.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nu0owb",
@@ -425,8 +460,9 @@
   ],
   "e": "Die indogermanische (indoeuropäische) Familie erstreckt sich von Island bis Indien.",
   "h": "Von Island bis Indien.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "11k73ss",
@@ -447,7 +483,8 @@
   "e": "Eliezer Ben-Jehuda trieb im ausgehenden 19. Jahrhundert die Wiederbelebung voran; heute ist Ivrit Amtssprache Israels.",
   "h": "Sprache der Tora.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "h6alno",
@@ -467,7 +504,9 @@
   ],
   "e": "Mandarin hat vier Haupttöne, etwa mā (Mutter) und mǎ (Pferd).",
   "h": "Auf die Melodie der Silbe kommt es an.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "6vw824",
@@ -488,7 +527,8 @@
   "e": "Pinyin wurde in den 1950er Jahren in China offiziell eingeführt.",
   "h": "Der Name bedeutet „Laute zusammenfügen“.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "o0w7ll",
@@ -509,7 +549,8 @@
   "e": "Devanagari ist eine Silbenschrift mit einer durchgehenden Kopflinie und wird auch für Sanskrit und Marathi genutzt.",
   "h": "Schrift mit Querstrich am oberen Rand.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gm3yq2",
@@ -529,7 +570,9 @@
   ],
   "e": "Beispiele sind Englisch im Welthandel, Swahili in Ostafrika oder Latein im Mittelalter.",
   "h": "Wörtlich „fränkische Sprache“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "155z3cm",
@@ -549,7 +592,9 @@
   ],
   "e": "Wird ein Pidgin zur Muttersprache einer Generation, spricht man von einer Kreolsprache.",
   "h": "Entsteht im Handel zwischen Sprechergruppen.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1velzrr",
@@ -570,7 +615,8 @@
   "e": "Singapur hat vier Amtssprachen: Englisch, Malaiisch, Mandarin und Tamil.",
   "h": "Größte chinesische Sprache.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "k3k1r5",
@@ -590,7 +636,9 @@
   ],
   "e": "Kanada ist offiziell zweisprachig; Québec ist die einzige Provinz mit Französisch als einziger Amtssprache.",
   "h": "Sprachen der beiden Kolonialmächte.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qogw9d",
@@ -610,7 +658,9 @@
   ],
   "e": "Das österreichische Deutsch hat eigene Wörter wie „Erdäpfel“ und „Jänner“.",
   "h": "Österreichisch ist keine eigene Sprache.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "r1y36k",
@@ -631,7 +681,8 @@
   "e": "Navajo Code Talkers übermittelten im Pazifikkrieg Nachrichten, die japanische Dechiffrierer nie knackten.",
   "h": "Sprache eines Volkes im Südwesten der USA.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "aph2j",
@@ -652,7 +703,8 @@
   "e": "Quechua ist heute mit Millionen Sprechern die meistgesprochene indigene Sprache Amerikas.",
   "h": "Sprache der Anden.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bokqfc",
@@ -672,7 +724,9 @@
   ],
   "e": "Aus dem Vulgärlatein entstanden Französisch, Spanisch, Italienisch, Portugiesisch und Rumänisch.",
   "h": "Sprache des römischen Reichs.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ji6g1l",
@@ -693,7 +747,8 @@
   "e": "Isländer können mittelalterliche Sagas weitgehend ohne Übersetzung lesen.",
   "h": "Inselsprache im Nordatlantik.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xy53hg",
@@ -714,7 +769,8 @@
   "e": "Linear B ist eine frühe Form des Griechischen, aufgeschrieben auf Kreta und in Mykene.",
   "h": "Silbenschrift der Bronzezeit.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bi60m6",
@@ -735,7 +791,8 @@
   "e": "Niederdeutsch (Plattdeutsch) sagt „Water“ und „maken“, Hochdeutsch „Wasser“ und „machen“.",
   "h": "Auch „Platt“ genannt.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rbyui0",
@@ -755,7 +812,9 @@
   ],
   "e": "Rätoromanisch wird vor allem in Graubünden gesprochen und von rund 0,5 Prozent der Bevölkerung als Hauptsprache genannt.",
   "h": "Kanton Graubünden.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "vtgkso",
@@ -775,7 +834,9 @@
   ],
   "e": "Hocharabisch ist Schrift- und Amtssprache, im Alltag spricht man den ägyptischen Dialekt.",
   "h": "Sprache des Korans.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1idnxk6",
@@ -796,7 +857,8 @@
   "e": "Hocharabisch wird geschrieben und in Medien gesprochen, im Alltag nutzt man Dialekte.",
   "h": "„Zwei Zungen“.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ecead0",
@@ -816,7 +878,9 @@
   ],
   "e": "In Liechtenstein ist Deutsch alleinige Amtssprache; im Alltag spricht man alemannische Dialekte.",
   "h": "Ein Fürstentum zwischen Österreich und der Schweiz.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "x96ffe",
@@ -836,7 +900,9 @@
   ],
   "e": "Zucker kam über arabisch „sukkar“ nach Europa; die Araber vermittelten auch Alkohol, Kaffee und Sofa.",
   "h": "Ein süßes Wort mit „sukkar“ als Vorläufer.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ah6up1",
@@ -857,7 +923,8 @@
   "e": "Das Zitat stammt aus den Oden des römischen Dichters Horaz.",
   "h": "Ein Vers von Horaz über die Zeit.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "p625mx",
@@ -877,7 +944,9 @@
   ],
   "e": "Das finnische „sauna“ wurde im 19. und 20. Jahrhundert international übernommen.",
   "h": "Ein Land mit Tausenden Seen.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vlq2j7",
@@ -898,7 +967,8 @@
   "e": "Von griechisch „demos“ (Volk) und „kratia“ (Herrschaft).",
   "h": "Zwei griechische Wortteile.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nycgdt",
@@ -919,7 +989,8 @@
   "e": "Beispiele sind „Computer“ oder „Meeting“ im Deutschen.",
   "h": "„Meeting“ oder „Computer“ sind Beispiele.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "4mbm0f",
@@ -939,7 +1010,9 @@
   ],
   "e": "Italienische Vortragsbezeichnungen wie Allegro, Adagio und Forte wurden im 17. Jahrhundert üblich.",
   "h": "Ein Land der Oper.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "a2rtwt",
@@ -959,7 +1032,9 @@
   ],
   "e": "Im Alltag meint es „spontan, ohne Vorbereitung“.",
   "h": "„Hoc“ ist ein Demonstrativpronomen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "lqck0p",
@@ -979,7 +1054,9 @@
   ],
   "e": "„NATO“ steht für „North Atlantic Treaty Organization“.",
   "h": "Aus „Spitze“ und „Name“.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "3zjfd2",
@@ -999,7 +1076,9 @@
   ],
   "e": "Das Wort geht auf arabisch „qahwa“ zurück und gelangte über türkisch „kahve“ nach Europa.",
   "h": "Das Getränk kam aus dem Orient.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "18ctc9d",
@@ -1019,7 +1098,9 @@
   ],
   "e": "Von arabisch „al-kuhl“, ursprünglich ein feines Pulver zum Schminken, später Bezeichnung für Destillate.",
   "h": "Der Artikel „al-“ ist ein Hinweis.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15h1zln",
@@ -1039,7 +1120,9 @@
   ],
   "e": "Der latinisierte Name „Algoritmi“ des persischen Mathematikers al-Chwarizmi (um 780–850) wurde zum Fachwort.",
   "h": "Name eines persischen Gelehrten.",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "to5wxj",
@@ -1059,7 +1142,9 @@
   ],
   "e": "Arabisch „sifr“ (leer, null) wurde zu „Ziffer“ und „Zero“; Fibonacci brachte die Zahlen um 1200 nach Europa.",
   "h": "Hängt mit dem Wort „Null“ zusammen.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1f1fif3",
@@ -1079,7 +1164,9 @@
   ],
   "e": "Italienisch „quaranta giorni“; der Begriff entstand im Zusammenhang mit der Pest im 14. und 15. Jahrhundert.",
   "h": "Eine Zahl aus dem Italienischen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dugyta",
@@ -1099,7 +1186,9 @@
   ],
   "e": "Das Wort geht auf Hokkien „kê-tsiap“ zurück, eine fermentierte Fischsauce; Tomaten kamen erst im 19. Jahrhundert hinzu.",
   "h": "Anfangs mit Fisch, nicht Tomaten.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1z1409h",
@@ -1120,7 +1209,8 @@
   "e": "„Denim“ kommt von französisch „serge de Nîmes“, ein Stoff aus Nîmes.",
   "h": "Eine Stadt in Südfrankreich.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "2hvtgz",
@@ -1141,7 +1231,8 @@
   "e": "Von Hindi/Urdu „pājāma“ (Beinkleid); Europäer übernahmen die weite Hose in Indien.",
   "h": "Ursprünglich eine Hose.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "psgsvo",
@@ -1162,7 +1253,8 @@
   "e": "Türkisch „yoğurt“ bezeichnet eine gesäuerte Milch.",
   "h": "Ein Wort mit weichem „ğ“.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "rlsqu2",
@@ -1182,8 +1274,9 @@
   ],
   "e": "Karel Čapek benutzte das Wort in „R.U.R.“ (1920/21); sein Bruder Josef hatte es vorgeschlagen.",
   "h": "Arbeit im Dienst eines Gutsherrn.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "rv8zjp",
@@ -1203,7 +1296,9 @@
   ],
   "e": "Friedrich Fröbel prägte „Kindergarten“ 1840 in Bad Blankenburg; viele Sprachen übernahmen das Wort.",
   "h": "Ein Wort aus der Pädagogik.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "jvdctn",
@@ -1224,7 +1319,8 @@
   "e": "„Handy“ und „Beamer“ sind deutsche Bildungen aus englischem Material; Engländer sagen „mobile phone“ und „projector“.",
   "h": "Zum Beispiel „Handy“ oder „Beamer“.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "2a8vy5",
@@ -1244,7 +1340,9 @@
   ],
   "e": "Der irische Gutsverwalter Charles Boycott wurde 1880 von den Pächtern geächtet; sein Name wurde zum Begriff.",
   "h": "Ein Eigenname aus Irland.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "10uvx60",
@@ -1264,7 +1362,9 @@
   ],
   "e": "Von lateinisch „fenestra“, eingedeutscht schon in althochdeutscher Zeit; die Römer brachten das Glasfenster.",
   "h": "Ein altes Lehnwort der Römerzeit.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hyolcd",
@@ -1284,8 +1384,9 @@
   ],
   "e": "Konrad Duden schuf das Regelwerk, das 1901 für ganz Deutschland verbindlich wurde.",
   "h": "Der Name wurde zur Marke.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1maenfw",
@@ -1306,7 +1407,8 @@
   "e": "Das Wörterbuch wurde 1961 abgeschlossen, über 100 Jahre nach dem Tod beider Brüder.",
   "h": "Auch Märchensammler.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "7xv5o4",
@@ -1326,8 +1428,9 @@
   ],
   "e": "Der Begriff stammt von griechisch „etymon“ (wahre Bedeutung) und „logos“ (Lehre).",
   "h": "„Etymon“ heißt „das Wahre“.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qxgamt",
@@ -1347,7 +1450,9 @@
   ],
   "e": "Griechisch „mathema“ bedeutet „Lehrstoff, das Gelernte“.",
   "h": "Aus „lernen“.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "4h08qa",
@@ -1367,7 +1472,9 @@
   ],
   "e": "Von griechisch „philia“ (Liebe) und „sophia“ (Weisheit).",
   "h": "Die Wortteile „philo“ und „sophie“.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ordx07",
@@ -1388,7 +1495,8 @@
   "e": "Griechisch „hippos“ (Pferd) und „potamos“ (Fluss); das Wort bezeichnet das Nilpferd.",
   "h": "Pferd plus Fluss.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xj63yo",
@@ -1409,7 +1517,8 @@
   "e": "„Pecunia“ (Geld) geht auf „pecus“ (Vieh) zurück, weil Vieh einst Zahlungsmittel war.",
   "h": "Reichtum wurde in Tieren gemessen.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ph6ecw",
@@ -1429,7 +1538,9 @@
   ],
   "e": "Spätlateinisch „capitale“ (Hauptsumme) geht auf „caput“ zurück, wie „Kapitän“ und „Kapitel“.",
   "h": "Das Wichtigste, das Haupt.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dqgj58",
@@ -1450,7 +1561,8 @@
   "e": "Spanisch „tomate“ geht auf Nahuatl „tomatl“ zurück, die Sprache der Azteken.",
   "h": "Sprache der Azteken.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1v63tar",
@@ -1471,7 +1583,8 @@
   "e": "Inuit „qajaq“ bezeichnet das Jagdboot aus Fellen; auch „Anorak“ kommt aus der Arktis.",
   "h": "Ein Wort aus der Arktis.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pch1si",
@@ -1491,7 +1604,9 @@
   ],
   "e": "Japanisch „tsunami“ heißt wörtlich „Hafenwelle“.",
   "h": "Wörtlich Welle im Hafen.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "17bltsb",
@@ -1511,7 +1626,9 @@
   ],
   "e": "Das Wort stammt aus einer Sprache der Aborigines Südostaustraliens (Dharug).",
   "h": "Australiens Ureinwohner.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "172o51o",
@@ -1532,7 +1649,8 @@
   "e": "Von tahitianisch „tatau“; Seeleute brachten das Wort im 18. Jahrhundert nach Europa.",
   "h": "Südsee.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kxmjnz",
@@ -1546,14 +1664,15 @@
   ],
   "w": [
    "",
-   "Spanisch „patata“ kommt aus dem Taíno.",
+   "Spanisch „patata“ mischt Taíno „batata“ und Quechua „papa“.",
    "Quechua „papa“ ist Wort für die Knolle selbst.",
    "Portugiesisch hat „batata“ aus dem Taíno."
   ],
   "e": "Das Wort kommt von italienisch „tartufolo“ (Trüffel).",
   "h": "Wie eine Trüffel unter der Erde.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1612nww",
@@ -1573,8 +1692,9 @@
   ],
   "e": "Beispiele sind „googeln“ und „Selfie“; viele Neologismen verschwinden später wieder.",
   "h": "„Neo“ bedeutet „neu“.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1h27abr",
@@ -1594,7 +1714,9 @@
   ],
   "e": "Eine Lehnübersetzung überträgt die Bestandteile Wort für Wort: „sky“ als Wolke, „scraper“ als Kratzer.",
   "h": "Wörtlich übersetzt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "17md9k5",
@@ -1614,8 +1736,9 @@
   ],
   "e": "Beispiele sind „Diesel“, „Zeppelin“ und „Boykott“.",
   "h": "Aus „auf den Namen“.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "13c5zxz",
@@ -1636,7 +1759,8 @@
   "e": "Im Hochdeutschen wurde „p“ zu „pf“, im Englischen blieb „p“; ähnlich „Apfel“ und „apple“.",
   "h": "Konsonanten im Hochdeutschen verändert.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "s": "Wörter & Herkunft",
@@ -1656,7 +1780,9 @@
   "e": "„z. B.“ steht für „zum Beispiel“. Ähnlich: „u. a.“ (unter anderem), „d. h.“ (das heißt), „ggf.“ (gegebenenfalls).",
   "h": "Steht oft vor einer Aufzählung.",
   "d": 1,
-  "id": "n9337275"
+  "id": "n9337275",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Wörter & Herkunft",
@@ -1676,7 +1802,9 @@
   "e": "„etc.“ kommt vom lateinischen „et cetera“, „und das Übrige“. Auf Deutsch sagt man auch „usw.“.",
   "h": "Lateinisch „et cetera“.",
   "d": 1,
-  "id": "n52fd76a"
+  "id": "n52fd76a",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Wörter & Herkunft",
@@ -1697,7 +1825,8 @@
   "h": "Wie es jetzt ist.",
   "d": 1,
   "p": 1,
-  "id": "n8384272"
+  "id": "n8384272",
+  "rv": "2026-12-03"
  },
  {
   "s": "Wörter & Herkunft",
@@ -1718,7 +1847,8 @@
   "h": "Das Gegenteil ist „de jure“.",
   "d": 2,
   "p": 1,
-  "id": "n5cba46f"
+  "id": "n5cba46f",
+  "rv": "2026-12-03"
  },
  {
   "s": "Wörter & Herkunft",
@@ -1738,7 +1868,9 @@
   "e": "„Laser“ steht für „Light Amplification by Stimulated Emission of Radiation“. Weitere Beispiele: NATO, UNESCO.",
   "h": "Aus den ersten Buchstaben gebildet.",
   "d": 2,
-  "id": "n886686d"
+  "id": "n886686d",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Sprachen der Welt",
@@ -1758,7 +1890,9 @@
   "e": "Spanisch wird von rund 500 Millionen Menschen als Muttersprache gesprochen – nach Mandarin die zweitmeisten.",
   "h": "Spanien und Lateinamerika.",
   "d": 1,
-  "id": "n9f0e5dc"
+  "id": "n9f0e5dc",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Sprachen der Welt",
@@ -1778,7 +1912,9 @@
   "e": "Mexiko ist das Land mit den meisten Spanischsprechern der Welt. Daneben sind zahlreiche indigene Sprachen anerkannt.",
   "h": "Das Land mit den meisten Sprechern dieser Sprache.",
   "d": 1,
-  "id": "n02eb10e"
+  "id": "n02eb10e",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Sprachen der Welt",
@@ -1798,7 +1934,10 @@
   "e": "Englisch ist in fast allen Bundesländern ab der Grundschule erste Fremdsprache.",
   "h": "Die Weltsprache.",
   "d": 1,
-  "id": "naaee817"
+  "id": "naaee817",
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "s": "Sprachen der Welt",
@@ -1818,7 +1957,9 @@
   "e": "Dialekte wie Bairisch oder Plattdeutsch sind regionale Varietäten. Ob etwas Dialekt oder eigene Sprache ist, ist oft auch eine politische Frage.",
   "h": "Abhängig von der Gegend.",
   "d": 1,
-  "id": "n45653e9"
+  "id": "n45653e9",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Wörter & Herkunft",
@@ -1838,7 +1979,9 @@
   "e": "Deutsche Wörter wie „Schadenfreude“, „Angst“, „Zeitgeist“ und „Wanderlust“ wurden ins Englische übernommen.",
   "h": "Nicht nett, aber menschlich.",
   "d": 1,
-  "id": "n6b41728"
+  "id": "n6b41728",
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "s": "Wörter & Herkunft",
@@ -1858,7 +2001,9 @@
   "e": "Griechisch „tele“ = fern, „phone“ = Stimme, Ton. Ähnlich: Telegraf (Fernschreiber), Teleskop (Fernseher im Wortsinn).",
   "h": "Griechisch „tele“ = fern.",
   "d": 2,
-  "id": "n7036739"
+  "id": "n7036739",
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "s": "Wörter & Herkunft",
@@ -1878,6 +2023,8 @@
   "e": "Im 18. und 19. Jahrhundert prägte Frankreich die gehobene Küche Europas; viele Begriffe wurden übernommen.",
   "h": "Haute Cuisine.",
   "d": 1,
-  "id": "nfba4fbe"
+  "id": "nfba4fbe",
+  "p": 1,
+  "rv": "2026-12-03"
  }
 ]
