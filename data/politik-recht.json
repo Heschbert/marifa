@@ -18,7 +18,8 @@
   "e": "Nach Art. 63 GG wählt der Bundestag den Kanzler auf Vorschlag des Bundespräsidenten, ohne Aussprache.",
   "h": "Parlament, nicht Volk.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ypkctw",
@@ -39,7 +40,9 @@
   "e": "Seit der Wahlrechtsreform 2023 ist der Bundestag auf 630 Sitze begrenzt und die Zweitstimme bestimmt die Sitzzahl; ein Wahlkreissieg wird durch sie „gedeckt“.",
   "h": "Die Stimme für die Parteiliste.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "15lbd0n",
@@ -59,7 +62,9 @@
   ],
   "e": "In „Vom Geist der Gesetze“ (1748) trennt Montesquieu gesetzgebende, ausführende und richterliche Gewalt.",
   "h": "Französischer Baron, 18. Jahrhundert.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mznrhj",
@@ -80,7 +85,8 @@
   "e": "Art. 1 Abs. 1 GG darf nach der Ewigkeitsklausel (Art. 79 Abs. 3) nicht geändert werden. Vor Artikel 1 steht noch die Präambel.",
   "h": "Es geht um den obersten Wert der Verfassung.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1eiqt71",
@@ -100,8 +106,9 @@
   ],
   "e": "Die Bundesversammlung besteht aus allen Bundestagsabgeordneten und ebenso vielen von den Länderparlamenten gewählten Mitgliedern.",
   "h": "Tritt nur für diese Wahl zusammen.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "fxy3uj",
@@ -121,7 +128,9 @@
   ],
   "e": "Art. 54 GG: fünf Jahre, anschließende Wiederwahl nur einmal zulässig.",
   "h": "Länger als eine Bundestagswahlperiode.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jeg7ft",
@@ -141,12 +150,14 @@
   ],
   "e": "Auch der Bundesgerichtshof sitzt in Karlsruhe, das Bundesverwaltungsgericht in Leipzig.",
   "h": "Badische Stadt, „Residenz des Rechts“.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ym8f60",
   "s": "Staat & Wahlen",
-  "q": "Was gilt bei der Fünf-Prozent-Hürde zur Bundestagswahl?",
+  "q": "Was gilt bei der Fünf-Prozent-Hürde zur Bundestagswahl (Stand 2025)?",
   "a": [
    "Drei Direktmandate können sie ersetzen",
    "Unter 5 % bedeutet immer den Ausschluss",
@@ -162,7 +173,10 @@
   "e": "Das Bundesverfassungsgericht ließ 2024 die 5-%-Hürde bestehen und erhielt die Grundmandatsklausel (drei Direktmandate) bis zu einer Neuregelung.",
   "h": "Es gibt eine Ausnahme für starke Wahlkreisergebnisse.",
   "d": 3,
-  "p": 1
+  "p": 2,
+  "src": "Bundeswahlleiterin: bundeswahlleiterin.de (Glossar Grundmandatsklausel); BVerfG-Urteil vom 30.07.2024",
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "wgh1ua",
@@ -182,8 +196,9 @@
   ],
   "e": "Jeder Senat hat acht Mitglieder, gewählt für zwölf Jahre ohne Wiederwahl.",
   "h": "Zwei Senate.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1caju06",
@@ -204,7 +219,8 @@
   "e": "Art. 38 GG: Wahlberechtigt ist, wer das 18. Lebensjahr vollendet hat; 1970 wurde das Wahlalter von 21 auf 18 gesenkt.",
   "h": "Volljährigkeit.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "asav3k",
@@ -225,7 +241,8 @@
   "e": "Art. 39 GG regelt vier Jahre; vorzeitig endet sie nur durch Auflösung nach Art. 63 oder 68 GG.",
   "h": "Weniger als die Amtszeit des Präsidenten.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ltwhul",
@@ -245,7 +262,9 @@
   ],
   "e": "Die Kulturhoheit der Länder gilt als Kern ihrer Eigenstaatlichkeit; daher unterscheiden sich Schulsysteme.",
   "h": "Kultusministerien.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "v1f0e",
@@ -265,7 +284,9 @@
   ],
   "e": "Art. 76 GG: Vorlagen kommen von der Bundesregierung, aus der Mitte des Bundestages oder vom Bundesrat.",
   "h": "Drei Initiatoren.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "88707e",
@@ -285,8 +306,9 @@
   ],
   "e": "Art. 20 Abs. 2 GG nennt die Volkssouveränität; Wahlen und Abstimmungen sind ihr Ausdruck.",
   "h": "Zweistellig.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "bhpick",
@@ -306,7 +328,9 @@
   ],
   "e": "Art. 5 GG schützt Meinungs-, Presse-, Rundfunk-, Kunst- und Wissenschaftsfreiheit; eine Zensur findet nicht statt.",
   "h": "Artikel der Freiheitsrechte am Anfang.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "vc9sv1",
@@ -326,7 +350,9 @@
   ],
   "e": "Art. 79 Abs. 3 GG schützt Menschenwürde, Bundesstaat und Grundprinzipien aus Art. 1 und 20 vor jeder Änderung.",
   "h": "Regel für Verfassungsänderungen.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jlku1l",
@@ -347,7 +373,8 @@
   "e": "Art. 79 Abs. 2 GG verlangt je zwei Drittel der Mitglieder von Bundestag und Bundesrat.",
   "h": "Qualifizierte Mehrheit.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1u56hk0",
@@ -367,7 +394,9 @@
   ],
   "e": "Art. 67 GG: Der Bundestag kann den Kanzler nur abwählen, indem er mit Mehrheit zugleich einen Nachfolger wählt; so soll Weimar-Instabilität vermieden werden.",
   "h": "Der Bundestag kann den Kanzler nicht einfach nur abwählen.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ec4zrh",
@@ -387,7 +416,9 @@
   ],
   "e": "Verliert der Kanzler die Vertrauensfrage, kann der Bundespräsident auf seinen Vorschlag den Bundestag binnen 21 Tagen auflösen.",
   "h": "Der Kanzler fragt.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "14dsjd1",
@@ -409,7 +440,8 @@
   "h": "Ausführen.",
   "d": 1,
   "p": 1,
-  "m": "Exekutive = ausführen (execute): Regierung und Verwaltung führen Gesetze aus."
+  "m": "Exekutive = ausführen (execute): Regierung und Verwaltung führen Gesetze aus.",
+  "rv": "2026-12-03"
  },
  {
   "id": "p7z89s",
@@ -431,7 +463,8 @@
   "h": "Rechtsprechende Gewalt.",
   "d": 1,
   "p": 1,
-  "m": "Judikative wie lateinisch „iudex“ = Richter: die Gerichte."
+  "m": "Judikative wie lateinisch „iudex“ = Richter: die Gerichte.",
+  "rv": "2026-12-03"
  },
  {
   "id": "1crinuu",
@@ -452,7 +485,8 @@
   "e": "Im Bundesrat sitzen Mitglieder der Landesregierungen; die Länder wirken so an der Bundesgesetzgebung mit.",
   "h": "Länderkammer.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1e5cwtd",
@@ -473,7 +507,8 @@
   "e": "Art. 51 GG staffelt von 3 bis 6 Stimmen; insgesamt hat der Bundesrat 69 Stimmen.",
   "h": "Höchstwert der Staffelung.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "19ulzep",
@@ -493,7 +528,9 @@
   ],
   "e": "Zustimmungsgesetze brauchen das Ja des Bundesrates; ohne es scheitern sie. Einspruchsgesetze kann der Bundestag auch gegen den Bundesrat durchsetzen.",
   "h": "Wer hat das letzte Wort?",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "yif0aa",
@@ -514,7 +551,8 @@
   "e": "Das Bundestagswahlgesetz teilt Deutschland in 299 Wahlkreise; in jedem gibt es ein Direktmandat.",
   "h": "Etwa die Hälfte der Regelgröße vor 2023.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1g7pj7c",
@@ -534,8 +572,9 @@
   ],
   "e": "Art. 38 GG: allgemein, unmittelbar, frei, gleich und geheim; öffentliche Abstimmung widerspräche dem Wahlgeheimnis.",
   "h": "Das Gegenteil von geheim.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ah957m",
@@ -556,7 +595,9 @@
   "e": "Es gilt relative Mehrheitswahl; mit der Reform 2023 braucht das Mandat zusätzlich die Zweitstimmendeckung der Partei.",
   "h": "Relative Mehrheit.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "172dnre",
@@ -577,7 +618,8 @@
   "e": "Nach der Geschäftsordnung des Bundestags bilden Abgeordnete mit mindestens 5 % der Mitglieder eine Fraktion.",
   "h": "Kleiner Bruchteil der Abgeordneten.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "g9uauq",
@@ -598,7 +640,8 @@
   "e": "Art. 38 Abs. 1 GG: Abgeordnete sind Vertreter des ganzen Volkes, an Aufträge und Weisungen nicht gebunden.",
   "h": "Freies Mandat.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "54it1o",
@@ -618,7 +661,9 @@
   ],
   "e": "Der Bundespräsident ernennt den gewählten Kanzler (Art. 63 Abs. 2 GG) und händigt die Urkunde aus.",
   "h": "Staatsoberhaupt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19zmzei",
@@ -639,7 +684,8 @@
   "e": "Art. 54 GG: wählbar ist jeder Deutsche, der das Wahlrecht besitzt und das 40. Lebensjahr vollendet hat.",
   "h": "Höher als bei Kanzler und Abgeordneten.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "opt9nf",
@@ -659,7 +705,9 @@
   ],
   "e": "Art. 65 GG gibt dem Kanzler die Richtlinienkompetenz; die Minister leiten ihr Ressort selbstständig.",
   "h": "Kanzlerprinzip.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "dnzfl3",
@@ -680,7 +728,8 @@
   "e": "Jeder kann nach erschöpftem Rechtsweg Verfassungsbeschwerde einlegen, wenn er sich in Grundrechten verletzt sieht (Art. 93 GG).",
   "h": "Jedermann-Rechtsbehelf.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "pano4l",
@@ -700,7 +749,9 @@
   ],
   "e": "Mit Zweidrittelmehrheit wählen beide Organe je acht Richter; das soll Überparteilichkeit sichern.",
   "h": "Beide Kammern.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "uxqz3q",
@@ -720,7 +771,9 @@
   ],
   "e": "Das Grundgesetz begrenzt die Amtszeit des Kanzlers nicht; sie endet mit der Wahlperiode oder dem Rücktritt.",
   "h": "Keine Obergrenze.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lnes22",
@@ -741,7 +794,8 @@
   "e": "Art. 21 GG: Über die Verfassungswidrigkeit einer Partei entscheidet allein das Bundesverfassungsgericht (Parteienprivileg).",
   "h": "Parteienprivileg.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "12jl42q",
@@ -762,7 +816,8 @@
   "e": "Bei der Verhältniswahl spiegelt die Sitzverteilung die Stimmenanteile; Deutschland kombiniert sie mit Wahlkreisen.",
   "h": "Proporz.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cg7gbc",
@@ -782,7 +837,9 @@
   ],
   "e": "Der Kandidat mit den meisten Stimmen im Wahlkreis gewinnt („first past the post“); die übrigen Stimmen verfallen.",
   "h": "Der Erste gewinnt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a1pzjq",
@@ -802,7 +859,9 @@
   ],
   "e": "Seit 2008 muss kein Grund mehr genannt werden; die Briefwahl muss rechtzeitig beantragt werden.",
   "h": "Antrag genügt.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "188xgr",
@@ -822,7 +881,9 @@
   ],
   "e": "§ 16 Bundeswahlgesetz: Wahltag ist ein Sonntag oder gesetzlicher Feiertag.",
   "h": "Ruhetag.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "5cl9vs",
@@ -842,7 +903,9 @@
   ],
   "e": "Der Parlamentarische Rat verabschiedete es am 8. Mai 1949, in Kraft trat es am 23./24. Mai 1949.",
   "h": "Gründung der Bundesrepublik.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "17seaa",
@@ -863,7 +926,8 @@
   "e": "Adenauer leitete den Rat ab September 1948; 1949 wurde er erster Bundeskanzler.",
   "h": "Später erster Kanzler.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "h838s0",
@@ -883,8 +947,9 @@
   ],
   "e": "Gemeinden regeln örtliche Angelegenheiten im Rahmen der Gesetze selbst, etwa Kitas, Wasserversorgung und Bauleitplanung.",
   "h": "Eigenverantwortung vor Ort.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "sqdwe4",
@@ -904,7 +969,9 @@
   ],
   "e": "In den Stadtstaaten heißen die Regierungschefs Regierender Bürgermeister, Erster Bürgermeister oder Präsident des Senats.",
   "h": "Länderchef.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tg9l9f",
@@ -925,7 +992,8 @@
   "e": "Am 3. Oktober 1990 trat die DDR dem Geltungsbereich des Grundgesetzes bei; seit 1990 ist es gesetzlicher Feiertag.",
   "h": "Beitritt 1990.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "pwg56l",
@@ -946,7 +1014,8 @@
   "e": "Art. 29 GG sieht Volksentscheide bei der Länderneugliederung vor; Art. 146 erwähnt einen Verfassungsbeschluss des Volkes.",
   "h": "Repräsentative Demokratie.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ao8m4",
@@ -966,7 +1035,9 @@
   ],
   "e": "Er besteht aus je 16 Mitgliedern von Bundestag und Bundesrat und sucht Kompromisse bei strittigen Gesetzen.",
   "h": "Zwischen beiden Kammern.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "32nkaq",
@@ -986,7 +1057,9 @@
   ],
   "e": "Das Bundesverfassungsgericht entscheidet über Organstreit und Bund-Länder-Streit (Art. 93 GG).",
   "h": "Hüter der Verfassung.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "92y9dd",
@@ -1006,8 +1079,9 @@
   ],
   "e": "Das Amt hat traditionell die Präsidentin oder der Präsident des Statistischen Bundesamtes inne.",
   "h": "Organisator.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "4vudnm",
@@ -1027,7 +1101,10 @@
   ],
   "e": "In Berlin heißt es Abgeordnetenhaus, in Hamburg und Bremen Bürgerschaft.",
   "h": "Hat mit einem Land zu tun.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1i4hhcm",
@@ -1047,8 +1124,9 @@
   ],
   "e": "Art. 20 GG nennt Deutschland einen Bundesstaat; Länder haben eigene Staatsqualität und eigene Zuständigkeiten.",
   "h": "Deutschland ist ein Bundesstaat.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "62l7r",
@@ -1069,7 +1147,8 @@
   "e": "Der Bundestag tagt seit 1999 im Reichstagsgebäude mit der Glaskuppel von Norman Foster.",
   "h": "Kuppel.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "12sflon",
@@ -1090,7 +1169,8 @@
   "e": "§ 2247 BGB verlangt ein eigenhändig geschriebenes und unterschriebenes Testament; Ort und Datum sind empfehlenswert.",
   "h": "Eigenhändig.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1l4cefw",
@@ -1110,7 +1190,9 @@
   ],
   "e": "§ 622 BGB: vier Wochen zum 15. oder Monatsende; Arbeits- oder Tarifvertrag können längere Fristen regeln.",
   "h": "Zwei feste Termine im Monat.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o3nnrl",
@@ -1130,8 +1212,9 @@
   ],
   "e": "Verwandte erster Ordnung sind die Abkömmlinge; der Ehepartner erbt neben Kindern bei Zugewinngemeinschaft die Hälfte.",
   "h": "Erste Ordnung.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "jmx137",
@@ -1152,7 +1235,8 @@
   "e": "Art. 15 DSGVO: Auskunftsrecht; dazu kommen Berichtigung und unter Voraussetzungen Löschung (Art. 16, 17).",
   "h": "Zentrale Kontrollmöglichkeit über eigene Daten.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "11nlnwy",
@@ -1172,7 +1256,9 @@
   ],
   "e": "Bei Neuvermietung darf die Miete höchstens 10 % über der ortsüblichen Vergleichsmiete liegen; Ausnahmen gelten etwa für Neubauten.",
   "h": "Gilt nur in Gebieten mit Wohnungsmangel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19ye7c1",
@@ -1193,7 +1279,8 @@
   "e": "Unter 14 gilt man als schuldunfähig (§ 19 StGB); zwischen 14 und 17 gilt in der Regel Jugendstrafrecht.",
   "h": "Zwischen Kind und Jugendlichem.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "14txxtx",
@@ -1214,7 +1301,8 @@
   "e": "Gesetzlich gilt nur „ausreichender Abstand“ (§ 4 StVO); die Faustregel lautet halber Tacho oder zwei Sekunden.",
   "h": "Faustformel mit dem Tacho.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wdiuy9",
@@ -1234,7 +1322,9 @@
   ],
   "e": "Die Straßenverkehrs-Zulassungs-Ordnung verlangt mindestens 1,6 mm.",
   "h": "Weniger als 2 mm.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "mtrcaq",
@@ -1255,7 +1345,8 @@
   "e": "§ 2 BGB: Mit 18 beginnt die volle Geschäftsfähigkeit; 1975 wurde die Grenze von 21 gesenkt.",
   "h": "Zwischen 17 und 19.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "jg77th",
@@ -1275,7 +1366,9 @@
   ],
   "e": "§ 106 BGB: Minderjährige ab sieben Jahren sind beschränkt geschäftsfähig und brauchen für viele Geschäfte die Zustimmung der Eltern.",
   "h": "Etwa Grundschulalter.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ydwxhf",
@@ -1295,7 +1388,9 @@
   ],
   "e": "Ein Vertrag eines Minderjährigen gilt, wenn er ihn mit Mitteln erfüllt, die ihm überlassen wurden.",
   "h": "Mit eigenen Mitteln.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "7fkzqq",
@@ -1315,7 +1410,9 @@
   ],
   "e": "Es gilt Formfreiheit: Ein mündlicher Kauf ist wirksam; Schriftform dient vor allem der Beweisbarkeit.",
   "h": "Denk an den Kauf am Kiosk.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1itjapl",
@@ -1335,7 +1432,9 @@
   ],
   "e": "Die Ehe wird vor dem Standesamt geschlossen (§ 1310 BGB); die Kirche ist Zusatz, seit 2009 auch ohne vorherige Zivilehe möglich.",
   "h": "Amt, nicht Kirche.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jsrsk7",
@@ -1355,7 +1454,9 @@
   ],
   "e": "Bei der Zugewinngemeinschaft behält jeder sein Vermögen, der Zugewinn wird bei Scheidung ausgeglichen.",
   "h": "Der Name verrät, was ausgeglichen wird.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "b6aedz",
@@ -1375,7 +1476,9 @@
   ],
   "e": "§ 1566 BGB: Nach einem Jahr Trennung wird das Scheitern bei gemeinsamem Antrag vermutet; nach drei Jahren gilt es als unwiderlegbar.",
   "h": "Wartezeit, die auch Bedenkzeit ist.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "12192gi",
@@ -1396,7 +1499,8 @@
   "e": "§ 556 Abs. 3 BGB: Nach Ablauf der Frist sind Nachforderungen in der Regel ausgeschlossen.",
   "h": "Ausschlussfrist.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1r0w1mt",
@@ -1417,7 +1521,9 @@
   "e": "§ 622 Abs. 3 BGB: Während einer vereinbarten Probezeit von höchstens sechs Monaten gilt eine Kündigungsfrist von zwei Wochen.",
   "h": "Höchstgrenze im BGB-Kündigungsrecht.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "lj54uz",
@@ -1438,7 +1544,8 @@
   "e": "§ 3 Bundesurlaubsgesetz: 24 Werktage bei sechs Tagen; umgerechnet 20 Arbeitstage bei fünf Tagen.",
   "h": "Umrechnung von sechs auf fünf Tage.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "6t9i34",
@@ -1458,8 +1565,9 @@
   ],
   "e": "§ 3 Entgeltfortzahlungsgesetz: Entgeltfortzahlung bis zu sechs Wochen je Erkrankung.",
   "h": "Anschließend Krankengeld.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "10hpvi2",
@@ -1479,7 +1587,9 @@
   ],
   "e": "§ 23 KSchG: Der Kündigungsschutz greift in Betrieben mit mehr als zehn Beschäftigten, wenn man mehr als sechs Monate dort arbeitet.",
   "h": "Kleinbetriebe sind ausgenommen.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "r6qqwp",
@@ -1500,7 +1610,8 @@
   "e": "§ 623 BGB: Kündigungen und Aufhebungsverträge brauchen Schriftform, also ein Papierdokument mit Unterschrift.",
   "h": "Papier.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1x0qvv5",
@@ -1520,7 +1631,9 @@
   ],
   "e": "§ 3 Mutterschutzgesetz: sechs Wochen vor und acht Wochen nach der Geburt; bei Früh- oder Mehrlingsgeburten zwölf Wochen.",
   "h": "Länger als vor der Geburt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1djprd2",
@@ -1540,7 +1653,10 @@
   ],
   "e": "§ 15 BEEG: Anspruch auf bis zu drei Jahre unbezahlte Freistellung je Elternteil.",
   "h": "Länger als das Elterngeld.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1e384vn",
@@ -1560,8 +1676,9 @@
   ],
   "e": "§ 32 StGB: Die erforderliche Verteidigung ist gerechtfertigt; sie muss nicht verhältnismäßig sein, aber erforderlich.",
   "h": "Verteidigung gegen einen Angreifer.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "14k92u1",
@@ -1582,7 +1699,8 @@
   "e": "Ordnungswidrigkeiten wie Falschparken werden von Behörden mit Verwarnung oder Bußgeld geahndet; Straftaten verfolgt die Staatsanwaltschaft.",
   "h": "Falschparken ist ein typisches Beispiel.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "vs8uq2",
@@ -1602,7 +1720,9 @@
   ],
   "e": "§ 78 Abs. 2 StGB: Mord und Völkermord verjähren nicht.",
   "h": "Lebenslang.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xle1lk",
@@ -1623,7 +1743,8 @@
   "e": "§ 57a StGB: Aussetzung nach 15 Jahren, wenn nicht die besondere Schwere der Schuld eine längere Vollstreckung gebietet.",
   "h": "Weniger als 20 Jahre.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "smtinx",
@@ -1643,8 +1764,9 @@
   ],
   "e": "Die Unschuldsvermutung ist in Art. 6 EMRK verankert: Wer nicht überführt wird, ist freizusprechen.",
   "h": "Lateinisch.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "12ofqyb",
@@ -1664,7 +1786,9 @@
   ],
   "e": "Schöffen urteilen in Strafverfahren gleichberechtigt mit Berufsrichtern und werden für fünf Jahre gewählt.",
   "h": "Keine Juristen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "yqc5j9",
@@ -1685,7 +1809,8 @@
   "e": "In der Revision wird das Urteil nur auf Rechtsfehler untersucht.",
   "h": "Recht, nicht Tatsachen.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "16bywk0",
@@ -1706,7 +1831,8 @@
   "e": "Ordentliche, Arbeits-, Verwaltungs-, Sozial- und Finanzgerichtsbarkeit.",
   "h": "Neben der ordentlichen gibt es Arbeits-, Verwaltungs-, Sozial- und …",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "19nal5",
@@ -1727,7 +1853,8 @@
   "e": "§ 437 BGB: Vorrang hat die Nacherfüllung; erst danach kommen Rücktritt, Minderung oder Schadensersatz.",
   "h": "Erst reparieren.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1h9z12p",
@@ -1748,7 +1875,8 @@
   "e": "Garantien gibt der Hersteller oder Verkäufer freiwillig; die Gewährleistung des Verkäufers bleibt davon unberührt.",
   "h": "Freiwilligkeit.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1e136mc",
@@ -1768,8 +1896,9 @@
   ],
   "e": "Ab 1,1 Promille liegt immer eine Straftat vor (§ 316 StGB); für Radfahrer liegt die Grenze bei 1,6.",
   "h": "Straftat, keine Ordnungswidrigkeit.",
-  "d": 3,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1upol64",
@@ -1789,7 +1918,9 @@
   ],
   "e": "§ 2a StVG: Die Probezeit beträgt zwei Jahre; bei Verstößen droht ein Aufbauseminar.",
   "h": "Länger als ein Jahr.",
-  "d": 3
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1icjff9",
@@ -1810,7 +1941,8 @@
   "e": "Seit 2014 gilt: 1 bis 3 Punkte keine Maßnahme, ab 4 Ermahnung, ab 6 Verwarnung, ab 8 Entzug.",
   "h": "Niedriger als 18, höher als 6.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "krl53",
@@ -1831,7 +1963,8 @@
   "e": "§ 8 StVO: Wer von rechts kommt, hat Vorfahrt.",
   "h": "Aus der ersten Fahrstunde.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kvczu5",
@@ -1851,7 +1984,9 @@
   ],
   "e": "§ 48a FeV: Begleitetes Fahren ab 17 mit Begleitperson, ab 18 selbstständig.",
   "h": "Ein Jahr vor der Volljährigkeit.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gma05r",
@@ -1871,8 +2006,9 @@
   ],
   "e": "Pflicht sind Warndreieck, Verbandkasten und Warnweste.",
   "h": "Sichtbarkeit.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "115794f",
@@ -1892,7 +2028,9 @@
   ],
   "e": "§ 64 UrhG: Das Urheberrecht erlischt 70 Jahre nach dem Tod des Urhebers.",
   "h": "Länger als ein Menschenleben.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "qz9akb",
@@ -1912,8 +2050,9 @@
   ],
   "e": "§ 1827 BGB: Eine schriftliche Patientenverfügung bindet Ärzte und Betreuer.",
   "h": "Medizinischer Wille.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "k8e8xg",
@@ -1934,7 +2073,8 @@
   "e": "Mit ihr vermeidest du eine gerichtlich bestellte Betreuung, falls du Entscheidungen nicht mehr treffen kannst.",
   "h": "Man bestimmt selbst, wer im Ernstfall entscheidet.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xn44wt",
@@ -1955,7 +2095,8 @@
   "e": "Das gerichtliche Mahnverfahren (§ 688 ZPO) führt zum Vollstreckungsbescheid, wenn der Schuldner nicht widerspricht.",
   "h": "Mahnbescheid.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "pfo0p3",
@@ -1975,7 +2116,9 @@
   ],
   "e": "Bei verhaltensbedingter Kündigung ist meist zuerst eine Abmahnung nötig; sie rügt den Pflichtverstoß und warnt vor Folgen.",
   "h": "Gelbe Karte.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mnw7",
@@ -1995,7 +2138,9 @@
   ],
   "e": "Das Pflichtversicherungsgesetz verlangt die Kfz-Haftpflicht, damit Unfallopfer ihre Schäden ersetzt bekommen.",
   "h": "Opferschutz.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1c2c0eg",
@@ -2016,7 +2161,8 @@
   "e": "§ 536 BGB: Bei Mängeln mindert sich die Miete kraft Gesetzes in angemessener Höhe.",
   "h": "Kraft Gesetzes.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qsinqx",
@@ -2037,7 +2183,8 @@
   "e": "Die Vertragsfreiheit umfasst Abschluss- und Gestaltungsfreiheit; sie folgt aus der Privatautonomie.",
   "h": "Privatautonomie.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "qcblq2",
@@ -2057,7 +2204,9 @@
   ],
   "e": "Ständig sind USA, Russland, China, Frankreich und Großbritannien, alle mit Vetorecht.",
   "h": "Fünf Siegermächte von 1945.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "i74zmp",
@@ -2077,7 +2226,9 @@
   ],
   "e": "In der Regel legt die Kommission Vorschläge vor; Parlament und Rat beschließen.",
   "h": "Hüterin der Verträge.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bfh783",
@@ -2097,7 +2248,9 @@
   ],
   "e": "Das Prinzip gilt in der EU (Art. 5 EUV) und im deutschen Föderalismus: Höhere Ebenen handeln nur, wenn es nötig ist.",
   "h": "Das Prinzip stammt aus der katholischen Soziallehre.",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bfi797",
@@ -2117,8 +2270,9 @@
   ],
   "e": "Alfred Nobel verfügte in seinem Testament, dass das norwegische Nobelkomitee den Friedenspreis vergibt.",
   "h": "Nicht dort, wo die anderen Preise vergeben werden.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "3q9wn0",
@@ -2139,7 +2293,8 @@
   "e": "Der Bündnisfall wurde bisher nur einmal ausgerufen, nach den Anschlägen vom 11. September 2001.",
   "h": "Der Bündnisfall wurde nur nach dem 11. September 2001 ausgerufen.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ge5u4b",
@@ -2160,7 +2315,8 @@
   "e": "Seit dem Brexit 2020 hat die EU 27 Mitglieder; Kroatien trat 2013 als bisher letztes bei.",
   "h": "Nach dem Brexit.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1i28z0h",
@@ -2180,8 +2336,9 @@
   ],
   "e": "Der Sitz ist laut EU-Verträgen Straßburg; dort finden die Plenartagungen statt.",
   "h": "Grenzstadt zu Deutschland.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15ytjxp",
@@ -2196,13 +2353,14 @@
   "w": [
    "",
    "In Genf liegt das zweitgrößte UN-Büro.",
-   "In Wien sitzen unter anderem die Atomenergiebehörde und OPEC.",
+   "In Wien sitzen unter anderem die Atomenergiebehörde IAEO und die UNIDO.",
    "Den Haag ist Sitz des IGH."
   ],
   "e": "Weitere UN-Standorte sind Genf, Wien und Nairobi.",
   "h": "Östliche US-Metropole.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1p37gwq",
@@ -2222,8 +2380,9 @@
   ],
   "e": "Das Schengener Abkommen von 1985 hebt systematische Grenzkontrollen zwischen den Teilnehmerstaaten auf.",
   "h": "Grenzen.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "15hik4d",
@@ -2243,7 +2402,9 @@
   ],
   "e": "Im Rat sitzen die Fachminister der Mitgliedstaaten; er beschließt zusammen mit dem Parlament.",
   "h": "Minister der Länder.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15a8nw3",
@@ -2263,7 +2424,9 @@
   ],
   "e": "Die G7: USA, Japan, Deutschland, Vereinigtes Königreich, Frankreich, Italien, Kanada.",
   "h": "Nicht im Westen.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "jammsh",
@@ -2284,7 +2447,8 @@
   "e": "Gründer 1957 waren Belgien, Deutschland, Frankreich, Italien, Luxemburg und die Niederlande; Spanien trat 1986 bei.",
   "h": "Iberische Halbinsel.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1426x5w",
@@ -2305,7 +2469,8 @@
   "e": "Der Maastricht-Vertrag trat am 1. November 1993 in Kraft und schuf die Union und den Weg zum Euro.",
   "h": "Niederländische Stadt.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1yl8ptl",
@@ -2326,7 +2491,8 @@
   "e": "Seit 2009 gilt das ordentliche Gesetzgebungsverfahren mit Parlament und Rat als Regelfall.",
   "h": "Reformvertrag.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "okyni1",
@@ -2347,7 +2513,8 @@
   "e": "Sie umfassen stabile Institutionen, Marktwirtschaft und die Übernahme des EU-Rechts.",
   "h": "Beschlossen vom Europäischen Rat 1993.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1so7a9l",
@@ -2368,7 +2535,8 @@
   "e": "Der EuGH wacht über die einheitliche Auslegung des EU-Rechts.",
   "h": "Kleiner Staat, großes Gericht.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ozneul",
@@ -2388,7 +2556,9 @@
   ],
   "e": "Er gibt der Union allgemeine politische Impulse; er verabschiedet keine Gesetze.",
   "h": "Gipfel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "g6g5d8",
@@ -2409,7 +2579,8 @@
   "e": "Die erste Direktwahl fand im Juni 1979 statt; die Wahlperiode beträgt fünf Jahre.",
   "h": "Ende der 1970er.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "o0dnc9",
@@ -2430,7 +2601,8 @@
   "e": "Die DSGVO ist eine Verordnung und gilt direkt; Richtlinien müssen Staaten umsetzen.",
   "h": "Direkt oder umzusetzen.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "qyf790",
@@ -2450,7 +2622,9 @@
   ],
   "e": "Sie gewährt unter anderem Freizügigkeit und das Wahlrecht bei Europa- und Kommunalwahlen im Wohnsitzstaat.",
   "h": "Zusatz zur nationalen Staatsangehörigkeit.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fc10a",
@@ -2471,7 +2645,8 @@
   "e": "Der Binnenmarkt besteht seit 1993 und lässt Waren, Menschen, Dienstleistungen und Kapital frei zirkulieren.",
   "h": "Vier Bereiche des freien Verkehrs.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "cpnkat",
@@ -2492,7 +2667,8 @@
   "e": "Seit 2022 ist auch Irisch vollwertige Amtssprache; Deutsch gehört dazu.",
   "h": "Zwei Dutzend.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mr9ba",
@@ -2512,7 +2688,9 @@
   ],
   "e": "Norwegen gehört zum EWR, aber nicht zur EU.",
   "h": "Nordland.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1t9jbf3",
@@ -2532,8 +2710,9 @@
   ],
   "e": "Die Gründung war eine Antwort auf die Sicherheitslage nach dem Zweiten Weltkrieg; Deutschland trat 1955 bei.",
   "h": "Ende der 1940er.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "6w1mlp",
@@ -2553,8 +2732,9 @@
   ],
   "e": "Die Zentrale der NATO ist in Brüssel, Belgien.",
   "h": "Hauptstadt Belgiens.",
-  "d": 2,
-  "p": 3
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cgxidg",
@@ -2574,7 +2754,9 @@
   ],
   "e": "Der IGH ist das Hauptrechtsorgan der UN.",
   "h": "Staaten, nicht Personen.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "x39r78",
@@ -2594,8 +2776,9 @@
   ],
   "e": "Er gehört zum Europarat und prüft Verstöße gegen die EMRK.",
   "h": "Im Europarat, nicht in der EU.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "pze4nj",
@@ -2615,7 +2798,9 @@
   ],
   "e": "Die UN-Charta wurde 1945 in San Francisco unterzeichnet.",
   "h": "Ende des Zweiten Weltkriegs.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "jec9ar",
@@ -2635,7 +2820,9 @@
   ],
   "e": "Der Südsudan trat 2011 als 193. Mitglied bei.",
   "h": "Knapp unter 200.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hgoa7i",
@@ -2655,7 +2842,9 @@
   ],
   "e": "Fünf ständige und zehn nichtständige, Letztere für zwei Jahre gewählt.",
   "h": "Fünf plus zehn.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "u2ysph",
@@ -2676,7 +2865,8 @@
   "e": "Ein Nein eines ständigen Mitglieds verhindert den Beschluss; Enthaltung gilt nicht als Veto.",
   "h": "Fünf Mächte.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "uwgjgg",
@@ -2696,7 +2886,9 @@
   ],
   "e": "Sie wurde am 10. Dezember 1948 verabschiedet; der 10. Dezember ist Tag der Menschenrechte.",
   "h": "Zehnter Dezember.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "79f4md",
@@ -2717,7 +2909,8 @@
   "e": "Auch die Welthandelsorganisation hat ihren Sitz in Genf.",
   "h": "Schweizer Stadt am See.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "gkgnpp",
@@ -2738,7 +2931,8 @@
   "e": "Beide wurden 1944 in Bretton Woods gegründet.",
   "h": "US-Hauptstadt.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wvlb1c",
@@ -2759,7 +2953,8 @@
   "e": "Die OPEC wurde 1960 in Bagdad gegründet und zog 1965 nach Wien.",
   "h": "Donaustadt.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "5fb9im",
@@ -2780,7 +2975,8 @@
   "e": "Die AU löste 2002 die OAU ab.",
   "h": "Äthiopien.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "6q8z41",
@@ -2800,7 +2996,10 @@
   ],
   "e": "Am 23. Juni 2016 stimmten 51,9 % für den Austritt; am 31. Januar 2020 verließ das Königreich die EU.",
   "h": "Juni.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "hpi403",
@@ -2820,8 +3019,9 @@
   ],
   "e": "Art. 50 EUV: Der Austritt dauert zwei Jahre ab Mitteilung, sofern nichts Abweichendes vereinbart wird.",
   "h": "Austrittsklausel, seit 2009 in den Verträgen.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1c7pjsp",
@@ -2842,7 +3042,8 @@
   "e": "Die Sterne stehen für Vollkommenheit und Einheit, nicht für die Mitgliederzahl.",
   "h": "Zahl ohne Bezug zur Mitgliederzahl.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "5diewo",
@@ -2862,7 +3063,9 @@
   ],
   "e": "Die Melodie stammt aus der 9. Sinfonie von Beethoven; der Text ist nicht festgelegt.",
   "h": "Neunte Sinfonie.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "e0shwz",
@@ -2882,8 +3085,9 @@
   ],
   "e": "Am 9. Mai 1950 legte Robert Schuman den Plan für die Montanunion vor.",
   "h": "Schuman-Erklärung.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "175wqu4",
@@ -2903,8 +3107,9 @@
   ],
   "e": "Sie wurde 1951 von sechs Staaten gegründet und legte den Grundstein der heutigen EU.",
   "h": "Rohstoffe.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "gc3eqr",
@@ -2924,7 +3129,9 @@
   ],
   "e": "Neben 60 % Schuldenstand gilt 3 % Defizitgrenze.",
   "h": "Mehr als die Hälfte.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15ykylj",
@@ -2944,8 +3151,10 @@
   ],
   "e": "Die Staaten legen eigene Beiträge (NDCs) vor.",
   "h": "Zwei Grad.",
-  "d": 3,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1t7srfq",
@@ -2966,7 +3175,9 @@
   "e": "Auch die EU ist Vollmitglied der G20.",
   "h": "Kontinent.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "155ek3c",
@@ -2987,7 +3198,8 @@
   "e": "Die Zahl setzt sich aus 435 + 100 + 3 für Washington D.C. zusammen; 270 sind nötig.",
   "h": "Summe aus Kongress.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "qytv10",
@@ -3007,7 +3219,9 @@
   ],
   "e": "Der Senat hat 100 Mitglieder; Senatoren werden für sechs Jahre gewählt.",
   "h": "Pro Staat gleich.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "l9c12r",
@@ -3027,7 +3241,9 @@
   ],
   "e": "Das Unterhaus wird gewählt, das Oberhaus nicht.",
   "h": "Eine Kammer ist gewählt, die andere nicht.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1w7h3b8",
@@ -3048,7 +3264,8 @@
   "e": "Der Bundesrat besteht aus sieben gleichberechtigten Mitgliedern.",
   "h": "Sieben.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "12jrnf8",
@@ -3068,7 +3285,9 @@
   ],
   "e": "Seine Grundlage ist das Römische Statut von 1998.",
   "h": "Römisches Statut.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1yc2xnn",
@@ -3089,7 +3308,8 @@
   "e": "Sie definiert, wer als Flüchtling gilt, und verbietet Zurückweisung bei Verfolgung.",
   "h": "Nach dem Zweiten Weltkrieg.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1i5nbz5",
@@ -3110,7 +3330,8 @@
   "e": "Henry Dunant gründete es 1863; es wacht über die Genfer Konventionen.",
   "h": "Schweiz.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "s": "Recht im Alltag",
@@ -3131,7 +3352,8 @@
   "h": "Es gibt eine kurze Frist.",
   "d": 2,
   "id": "na14ac41",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Recht im Alltag",
@@ -3150,9 +3372,10 @@
   ],
   "e": "Beschuldigte müssen nur Angaben zur Person machen (Name, Anschrift usw.). Zur Sache dürfen sie schweigen; das darf ihnen nicht zum Nachteil ausgelegt werden.",
   "h": "Ein Grundrecht im Strafverfahren.",
-  "d": 2,
+  "d": 1,
   "id": "n7ed14fe",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Staat & Wahlen",
@@ -3173,7 +3396,8 @@
   "h": "Niemand steht über dem Recht.",
   "d": 1,
   "id": "n790daf7",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Recht im Alltag",
@@ -3194,7 +3418,8 @@
   "h": "Formfreiheit.",
   "d": 1,
   "p": 1,
-  "id": "n3388c12"
+  "id": "n3388c12",
+  "rv": "2026-12-03"
  },
  {
   "s": "Recht im Alltag",
@@ -3215,7 +3440,8 @@
   "h": "Erst sichern, dann dokumentieren.",
   "d": 1,
   "p": 1,
-  "id": "nd95f55d"
+  "id": "nd95f55d",
+  "rv": "2026-12-03"
  },
  {
   "s": "Recht im Alltag",
@@ -3236,7 +3462,8 @@
   "h": "Unverletzlichkeit der Wohnung.",
   "d": 1,
   "p": 1,
-  "id": "nee35a50"
+  "id": "nee35a50",
+  "rv": "2026-12-03"
  },
  {
   "s": "Staat & Wahlen",
@@ -3257,7 +3484,8 @@
   "h": "Volk und Länder.",
   "d": 1,
   "p": 1,
-  "id": "n0a4e0d1"
+  "id": "n0a4e0d1",
+  "rv": "2026-12-03"
  },
  {
   "s": "EU & Welt",
@@ -3276,8 +3504,9 @@
   ],
   "e": "Das alle fünf Jahre gewählte Parlament entscheidet mit dem Rat der EU über Gesetze und den Haushalt und wählt die Kommissionspräsidentin oder den -präsidenten.",
   "h": "Gesetzgebung mit dem Rat.",
-  "d": 1,
+  "d": 2,
   "p": 1,
-  "id": "nfddffba"
+  "id": "nfddffba",
+  "rv": "2026-12-03"
  }
 ]
