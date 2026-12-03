@@ -17,7 +17,9 @@
   ],
   "e": "Gastgeber Uruguay schlug im Finale von Montevideo Argentinien mit 4:2.",
   "h": "Gastgeber und kleiner Nachbar am Río de la Plata.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1u2ucfm",
@@ -38,7 +40,10 @@
   "e": "Brasilien gewann 1958, 1962, 1970, 1994 und 2002 und ist damit Rekordweltmeister.",
   "h": "Die Titel liegen zwischen 1958 und 2002.",
   "d": 2,
-  "src": "FIFA, Juli 2026: inside.fifa.com/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey"
+  "src": "FIFA, Juli 2026: inside.fifa.com/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wz52v6",
@@ -58,7 +63,9 @@
   ],
   "e": "Götze traf in der 113. Minute zum 1:0 im Maracanã von Rio de Janeiro. Es war Deutschlands vierter WM-Titel.",
   "h": "Ein Joker in der Verlängerung.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "kxsvk0",
@@ -79,7 +86,8 @@
   "e": "Maßgeblich ist der Moment des Zuspiels: Der Angreifer darf nicht näher am Tor sein als Ball und vorletzter Gegner. Der Torwart zählt meist als einer der beiden.",
   "h": "Der Torwart zählt mit.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "i6cdtf",
@@ -99,7 +107,10 @@
   ],
   "e": "Die erste WM im Winter fand im November und Dezember 2022 statt. Argentinien wurde Weltmeister.",
   "h": "Ein Golfstaat.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "163g322",
@@ -120,7 +131,10 @@
   "e": "Der FC Bayern München hat mit großem Abstand die meisten deutschen Meistertitel, inzwischen über 30.",
   "h": "Der Verein spielt in der Allianz Arena.",
   "d": 1,
-  "src": "FC Bayern, April 2026: fcbayern.com/de/news/2026/04/die-zahlen-zur-35-deutschen-meisterschaft"
+  "src": "FC Bayern, April 2026: fcbayern.com/de/news/2026/04/die-zahlen-zur-35-deutschen-meisterschaft",
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "t3yrmr",
@@ -140,7 +154,9 @@
   ],
   "e": "Messi gewann den Ballon d’Or achtmal (2009 bis 2023). Platini, Cruyff und van Basten haben je drei.",
   "h": "Ein Argentinier.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1l0e6oy",
@@ -161,7 +177,8 @@
   "e": "Zwei Halbzeiten à 45 Minuten, dazu Nachspielzeit. Eine Verlängerung dauert 2 × 15 Minuten.",
   "h": "Zweimal 45.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "b2ehyo",
@@ -181,7 +198,9 @@
   ],
   "e": "Die Bundesrepublik schlug Ungarn im Berner Wankdorfstadion mit 3:2. Helmut Rahn erzielte das Siegtor.",
   "h": "Rahn muss schießen.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "a96ciy",
@@ -201,7 +220,9 @@
   ],
   "e": "England besiegte die Bundesrepublik im Wembley-Stadion 4:2 nach Verlängerung. Dabei fiel das umstrittene „Wembley-Tor“.",
   "h": "Das Mutterland des Fußballs.",
-  "d": 1
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "11qafsp",
@@ -221,7 +242,9 @@
   ],
   "e": "Brehme traf in der 85. Minute im Olympiastadion von Rom. Es war Deutschlands dritter WM-Titel.",
   "h": "Ein Linksverteidiger.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "2tozlz",
@@ -241,7 +264,10 @@
   ],
   "e": "Deutschland siegte 1954, 1974, 1990 und 2014. Gleich viele Titel hat Italien.",
   "h": "Zwischen 1954 und 2014.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "facovn",
@@ -261,7 +287,10 @@
   ],
   "e": "Die WM 2026 in den USA, Kanada und Mexiko war die erste mit 48 Teams.",
   "h": "Mehr als je zuvor.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "c1nf83",
@@ -282,7 +311,10 @@
   "e": "Real Madrid gewann bis 2024 bereits 15 Titel, darunter die ersten fünf von 1956 bis 1960.",
   "h": "Die Königlichen.",
   "d": 2,
-  "src": "UEFA, 30.05.2026 (PSG gewann 2026): uefa.com/uefachampionsleague/news/02a5-20c02e59f219-15e92acdc717-1000/"
+  "src": "UEFA, 30.05.2026 (PSG gewann 2026): uefa.com/uefachampionsleague/news/02a5-20c02e59f219-15e92acdc717-1000/",
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "dzevwp",
@@ -302,7 +334,10 @@
   ],
   "e": "Bayern gewann 2013 und 2020 jeweils das Triple. Das Finale 2013 endete 2:1 gegen Dortmund in Wembley.",
   "h": "Wembley 2013.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "lmjb0r",
@@ -322,8 +357,9 @@
   ],
   "e": "Gerd Müller traf 365-mal in 427 Spielen, alle für den FC Bayern. Er wurde siebenmal Torschützenkönig.",
   "h": "Er spielte nur für einen Bundesligaklub.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "a4kzk3",
@@ -343,7 +379,9 @@
   ],
   "e": "Die erste Saison 1963/64 begann im August 1963. Erster Meister wurde der 1. FC Köln.",
   "h": "Beschluss in Dortmund 1962.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "478ns3",
@@ -363,7 +401,10 @@
   ],
   "e": "Matthäus spielte von 1980 bis 2000 für Deutschland und nahm an fünf Weltmeisterschaften teil.",
   "h": "Weltmeister-Kapitän von 1990.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1js8vfp",
@@ -383,7 +424,9 @@
   ],
   "e": "Klose erzielte 71 Tore in 137 Spielen. Gerd Müller steht mit 68 Toren in nur 62 Spielen auf Platz 2.",
   "h": "Auch WM-Rekordhalter bis 2026.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "10fpy76",
@@ -403,7 +446,10 @@
   ],
   "e": "Spanien gewann das Finale in Berlin 2:1 gegen England und holte seinen vierten EM-Titel.",
   "h": "Finale im Olympiastadion Berlin.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1p289tz",
@@ -424,7 +470,8 @@
   "e": "Dänemark rückte kurzfristig für das wegen des Krieges ausgeschlossene Jugoslawien nach und schlug im Finale Deutschland 2:0.",
   "h": "Skandinavisches Überraschungsteam.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cukys5",
@@ -444,7 +491,9 @@
   ],
   "e": "Das Tor ist 7,32 m breit und 2,44 m hoch, also 8 Yards mal 8 Fuß.",
   "h": "Acht Yards.",
-  "d": 2
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jutxqw",
@@ -464,7 +513,9 @@
   ],
   "e": "Im Viertelfinale von Mexiko 1986 siegte Argentinien 2:1. Maradona erzielte beide Tore.",
   "h": "Viertelfinale in Mexiko.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "5hor56",
@@ -485,7 +536,8 @@
   "e": "Pelé wurde im Oktober 1940 geboren und schoss 1958 im Finale gegen Schweden zwei Tore.",
   "h": "Noch minderjährig.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1yr1xiu",
@@ -505,7 +557,10 @@
   ],
   "e": "Bei der WM 2018 in Russland half der VAR erstmals den Schiedsrichtern bei klaren Fehlentscheidungen.",
   "h": "Russland.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1afb3i9",
@@ -526,7 +581,8 @@
   "e": "Der Begriff stammt aus dem Cricket. Ein Spieler erzielt drei Tore in einem Spiel.",
   "h": "Ursprung im Cricket.",
   "d": 1,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1iqsqwt",
@@ -547,7 +603,8 @@
   "e": "Die Football Association gründete sich 1863 in London und trennte damit Fußball von Rugby.",
   "h": "Association Football.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ecsy10",
@@ -567,7 +624,9 @@
   ],
   "e": "„Azzurri“ bedeutet „die Blauen“ nach den himmelblauen Trikots.",
   "h": "Blaue Trikots.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "7933xp",
@@ -588,7 +647,9 @@
   "e": "Leicester gewann 2015/16 unter Claudio Ranieri erstmals die Premier League.",
   "h": "Füchse.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1l09bs9",
@@ -609,7 +670,8 @@
   "e": "Juventus ist mit über 30 Meistertiteln Rekordmeister Italiens.",
   "h": "Schwarz-weiß gestreift.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1y9711z",
@@ -629,7 +691,10 @@
   ],
   "e": "Nach 3:3 nach Verlängerung gewann Argentinien 4:2 im Elfmeterschießen. Es war der dritte Titel.",
   "h": "Messi.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wnol85",
@@ -650,7 +715,8 @@
   "e": "Beckenbauer wurde 1974 als Kapitän und 1990 als Teamchef Weltmeister. Das gelang sonst nur Mário Zagallo und Didier Deschamps.",
   "h": "Erst Kapitän, dann Trainer.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1iu5kgy",
@@ -670,7 +736,9 @@
   ],
   "e": "Deutschland siegte 2003 in den USA und 2007 in China. Die USA haben vier Titel.",
   "h": "2003 und 2007.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "niqvut",
@@ -690,7 +758,10 @@
   ],
   "e": "England verteidigte im Juli 2025 in Basel den Titel. Die Trainerin hieß Sarina Wiegman.",
   "h": "Titelverteidiger.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bj3eee",
@@ -710,7 +781,9 @@
   ],
   "e": "Nach den Regeln darf ein Spiel nicht beginnen oder fortgesetzt werden, wenn eine Mannschaft weniger als sieben Spieler hat.",
   "h": "Weniger als die Hälfte von elf.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1oqrewd",
@@ -730,7 +803,9 @@
   ],
   "e": "Dortmund schlug im Münchner Olympiastadion Juventus mit 3:1. Lars Ricken traf kurz nach der Einwechslung.",
   "h": "Schwarz-gelb.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "5j8s36",
@@ -751,7 +826,8 @@
   "e": "Die FIFA sitzt seit 1932 in Zürich. Die UEFA hat ihren Sitz in Nyon.",
   "h": "Größte Stadt der Schweiz.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1we17r6",
@@ -772,7 +848,8 @@
   "e": "Brasilien gewann 1970 den dritten Titel und durfte die Trophäe behalten. Seit 1974 gibt es den FIFA-Weltpokal.",
   "h": "Dritter Titel.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "w0wd4d",
@@ -793,7 +870,8 @@
   "e": "Der Elfmeterpunkt liegt 11 m vor dem Tor, das sind 12 Yards. Daher der Name.",
   "h": "Der Name verrät es.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1yvbara",
@@ -813,7 +891,9 @@
   ],
   "e": "18 Teams spielen eine Doppelrunde mit 34 Spieltagen. Die letzten beiden steigen ab.",
   "h": "34 Spieltage.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qdwmwl",
@@ -834,7 +914,8 @@
   "e": "Die Spiele 1896 fanden in Athen statt, unter anderem im Panathenäischen Stadion.",
   "h": "Wiege der Antike.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "14lrsq",
@@ -855,7 +936,8 @@
   "e": "Sommerspiele laufen im Vier-Jahres-Takt, Winterspiele ebenfalls. Seit 1994 liegen sie zwei Jahre auseinander.",
   "h": "Ein Olympiade-Zyklus.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "xhxeth",
@@ -875,7 +957,9 @@
   ],
   "e": "Die Ringe stehen für die Verbundenheit der Kontinente Afrika, Amerika, Asien, Europa und Ozeanien.",
   "h": "Weltkarte.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qwkztl",
@@ -896,7 +980,8 @@
   "e": "Die Länge wurde 1921 nach dem Olympialauf von London 1908 standardisiert und beträgt 26 Meilen und 385 Yards.",
   "h": "Nach London 1908.",
   "d": 1,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hzz7kp",
@@ -916,7 +1001,9 @@
   ],
   "e": "Wimbledon ist das einzige der vier Grand-Slam-Turniere auf Rasen.",
   "h": "Grün.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "clh8x6",
@@ -936,7 +1023,9 @@
   ],
   "e": "Der Schwimmer Phelps holte 23 Mal Gold, insgesamt 28 Medaillen, zwischen 2004 und 2016.",
   "h": "Schwimmer.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "t8pi6y",
@@ -956,7 +1045,9 @@
   ],
   "e": "Australian Open, French Open, Wimbledon und US Open.",
   "h": "Melbourne, Paris, London und New York.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1omd0wv",
@@ -976,7 +1067,9 @@
   ],
   "e": "Jigoro Kano entwickelte Judo 1882 aus dem Jiu-Jitsu. Seit 1964 ist es olympisch.",
   "h": "„Sanfter Weg“.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "2rhv1e",
@@ -996,7 +1089,10 @@
   ],
   "e": "Dreimal die Triple 20 ergibt 180 Punkte.",
   "h": "Dreimal die höchste Dreifach.",
-  "d": 2
+  "d": 1,
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1et6ijq",
@@ -1016,7 +1112,9 @@
   ],
   "e": "Die Spiele wurden vom Attentat auf das israelische Team überschattet.",
   "h": "Bayerische Landeshauptstadt.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1m0vmdo",
@@ -1036,7 +1134,10 @@
   ],
   "e": "Los Angeles richtet 2028 zum dritten Mal nach 1932 und 1984 Sommerspiele aus.",
   "h": "Kalifornien.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "6f2s00",
@@ -1056,7 +1157,10 @@
   ],
   "e": "Die Spiele fanden im Februar 2026 in Italien statt, verteilt auf mehrere Austragungsorte in Norditalien.",
   "h": "Italien.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "10z4k1e",
@@ -1076,8 +1180,9 @@
   ],
   "e": "Die Flamme wird in Olympia im Heraion mit einem Hohlspiegel durch Sonnenlicht entzündet.",
   "h": "Antike Stätte auf dem Peloponnes.",
-  "d": 2,
-  "p": 3
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "hs3z9m",
@@ -1097,7 +1202,10 @@
   ],
   "e": "Das lateinische Motto stammt von Pater Didon und wurde von Coubertin übernommen. 2021 kam „communiter“ (gemeinsam) hinzu.",
   "h": "Steigerungsformen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "c6gu8j",
@@ -1118,7 +1226,8 @@
   "e": "Das IOC sitzt seit 1915 in Lausanne am Genfer See, das als Olympische Hauptstadt gilt.",
   "h": "Am Genfer See.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "4xkt3y",
@@ -1139,7 +1248,8 @@
   "e": "Der französische Pädagoge Coubertin rief 1894 den Kongress in Paris ein, der das IOC gründete.",
   "h": "Ein Franzose.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "lv9ocg",
@@ -1155,11 +1265,13 @@
    "",
    "9,63 s lief Bolt bei Olympia 2012 in London.",
    "9,69 s lief Bolt bei Olympia 2008 in Peking.",
-   "9,76 s war die Siegerzeit Bolts bei der WM 2015? Nein, 9,79."
+   "9,76 s ist schneller als viele Siegerzeiten, aber nicht Bolts Weltrekord von 9,58 s."
   ],
   "e": "Bolt lief 9,58 s bei der WM 2009 in Berlin. Der Rekord besteht seit dem 16. August 2009.",
   "h": "Berlin 2009.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tuozut",
@@ -1179,7 +1291,9 @@
   ],
   "e": "Die Reihenfolge lautet Schwimmen, Radfahren, Laufen. Seit 2000 ist Triathlon olympisch.",
   "h": "Drei Disziplinen nacheinander.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "t1l7oo",
@@ -1200,7 +1314,8 @@
   "e": "Ironman: 3,8 km Schwimmen, 180 km Radfahren, 42,195 km Laufen.",
   "h": "112 Meilen.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "vw4qn0",
@@ -1220,7 +1335,9 @@
   ],
   "e": "Ullrich siegte 1997 vor Richard Virenque und Marco Pantani. Er wurde später mehrfach Zweiter.",
   "h": "Kam aus Rostock.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "u15dei",
@@ -1241,7 +1358,8 @@
   "e": "Becker war der jüngste Herreneinzel-Sieger in Wimbledon, geboren im November 1967.",
   "h": "Noch nicht volljährig.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "q0dtkm",
@@ -1261,8 +1379,9 @@
   ],
   "e": "Der Davis Cup wurde 1900 von Dwight Davis gestiftet und wird als Länderwettbewerb gespielt.",
   "h": "Gestiftet von einem Amerikaner.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "kw6ato",
@@ -1282,7 +1401,9 @@
   ],
   "e": "Birdie ist ein Schlag unter Par. Das Wort stammt aus dem US-Slang für „toll“.",
   "h": "Vogel.",
-  "d": 1
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "15pj0e5",
@@ -1303,7 +1424,8 @@
   "e": "Seit 2010 gibt es 25, 18, 15, 12, 10, 8, 6, 4, 2 und 1 Punkte für die Top Ten.",
   "h": "Seit 2010.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xdfwto",
@@ -1323,7 +1445,9 @@
   ],
   "e": "Vettel gewann 2010 bis 2013 viermal in Folge mit Red Bull.",
   "h": "Vier Jahre in Folge.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "mhmyz2",
@@ -1343,7 +1467,9 @@
   ],
   "e": "Ein Handballteam besteht aus sechs Feldspielern und einem Torwart. Gespielt wird 2 × 30 Minuten.",
   "h": "Sechs plus einer.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "4v2nuq",
@@ -1363,7 +1489,9 @@
   ],
   "e": "Ein Team spielt mit einem Torwart und fünf Feldspielern. Gespielt wird dreimal 20 Minuten.",
   "h": "Fünf plus einer.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1c9w6au",
@@ -1383,7 +1511,9 @@
   ],
   "e": "Fünf Spieler pro Team, dazu gibt es Wechsel. Gespielt wird 4 × 10 Minuten.",
   "h": "Eine Hand voll Finger.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "17a7349",
@@ -1403,7 +1533,9 @@
   ],
   "e": "Owens siegte über 100 m, 200 m, im Weitsprung und mit der 4×100-m-Staffel.",
   "h": "Berlin 1936.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "roonmb",
@@ -1424,7 +1556,8 @@
   "e": "Bikila siegte 1960 barfuß und wiederholte den Sieg 1964 in Tokio mit Schuhen.",
   "h": "Barfuß.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "z2jsj5",
@@ -1444,7 +1577,10 @@
   ],
   "e": "Kipchoge lief 1:59:40 Stunden, mit Tempomachern und Windschatten, deshalb gilt die Zeit nicht als Weltrekord.",
   "h": "Ein Kenianer.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "18u44cm",
@@ -1465,7 +1601,8 @@
   "e": "Comăneci erhielt am Stufenbarren die erste glatte 10,0. Die Anzeige konnte nur „1,00“ darstellen.",
   "h": "Rumänin.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "w4ip7r",
@@ -1485,7 +1622,9 @@
   ],
   "e": "Ali schlug Titelverteidiger Foreman in der 8. Runde per K. o. Der Kampf fand in Zaire statt.",
   "h": "Schwergewicht.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fgnmgo",
@@ -1505,7 +1644,9 @@
   ],
   "e": "Deep Blue von IBM gewann das Rückmatch 1997 mit 3,5 zu 2,5.",
   "h": "Blaue IBM-Maschine.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gdusp8",
@@ -1525,7 +1666,9 @@
   ],
   "e": "Beim Biathlon laufen die Athleten auf Skiern und schießen mit dem Kleinkalibergewehr.",
   "h": "Gewehr auf dem Rücken.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "las5g6",
@@ -1545,8 +1688,9 @@
   ],
   "e": "Die Steine bestehen aus Granit von der schottischen Insel Ailsa Craig und wiegen bis zu 20 kg.",
   "h": "Aus Schottland.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wmi20g",
@@ -1566,8 +1710,9 @@
   ],
   "e": "Die Tournee beginnt Ende Dezember in Oberstdorf und endet Anfang Januar in Bischofshofen.",
   "h": "Im Allgäu.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "19oej7i",
@@ -1588,7 +1733,8 @@
   "e": "Bei den Spielen 1900 in Paris starteten die ersten Frauen, zum Beispiel im Tennis und Golf.",
   "h": "Zweite Spiele der Neuzeit.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "6i1lyt",
@@ -1608,7 +1754,10 @@
   ],
   "e": "Skateboarding debütierte bei den Spielen von Tokio 2020, die wegen Corona 2021 stattfanden.",
   "h": "Verschobene Spiele.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "swz3yo",
@@ -1629,7 +1778,8 @@
   "e": "Das Maglia Rosa geht auf die rosa Seiten der Zeitung „La Gazzetta dello Sport“ zurück.",
   "h": "Zeitungsfarbe.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "kub3ec",
@@ -1649,8 +1799,9 @@
   ],
   "e": "Das Bull zählt 50 Punkte und gilt als Doppelfeld. Der Ring darum bringt 25 Punkte.",
   "h": "Mitte der Scheibe.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "7qfi9a",
@@ -1670,7 +1821,9 @@
   ],
   "e": "Das Gelbe Trikot wurde 1919 eingeführt, nach der Farbe der Zeitung „L’Auto“.",
   "h": "Zeitungsfarbe.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "s": "Fußball",
@@ -1691,7 +1844,8 @@
   "h": "Zweimal Gelb.",
   "d": 1,
   "id": "na03111a",
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "s": "Olympia & mehr",
@@ -1712,7 +1866,8 @@
   "h": "Der Körper braucht eine Übergangsphase.",
   "d": 1,
   "p": 1,
-  "id": "ne83298c"
+  "id": "ne83298c",
+  "rv": "2026-12-03"
  },
  {
   "s": "Olympia & mehr",
@@ -1732,7 +1887,9 @@
   "e": "Doping umfasst verbotene Substanzen und Methoden, etwa Anabolika oder EPO. Die Welt-Anti-Doping-Agentur WADA führt die Verbotsliste.",
   "h": "Unerlaubt.",
   "d": 1,
-  "id": "n5341f05"
+  "id": "n5341f05",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Fußball",
@@ -1752,8 +1909,9 @@
   "e": "Abseits: Beim Abspiel ist ein Angreifer in der gegnerischen Hälfte näher an der Torlinie als Ball und vorletzter Gegenspieler und greift ins Spiel ein.",
   "h": "Hat mit der Linie des vorletzten Verteidigers zu tun.",
   "d": 1,
-  "p": 1,
-  "id": "n28d1b00"
+  "p": 2,
+  "id": "n28d1b00",
+  "rv": "2026-12-03"
  },
  {
   "s": "Olympia & mehr",
@@ -1773,7 +1931,9 @@
   "e": "Beim Hallenvolleyball spielen je sechs, beim Beachvolleyball je zwei.",
   "h": "Ein halbes Dutzend.",
   "d": 1,
-  "id": "n6c5fea5"
+  "id": "n6c5fea5",
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "s": "Olympia & mehr",
@@ -1793,7 +1953,9 @@
   "e": "Die Herzfrequenz zeigt, wie stark man sich belastet. Eine grobe, ungenaue Faustformel für den Maximalpuls ist 220 minus Lebensalter.",
   "h": "Schläge pro Minute.",
   "d": 1,
-  "id": "ne4c9201"
+  "id": "ne4c9201",
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "s": "Olympia & mehr",
@@ -1813,6 +1975,9 @@
   "e": "Der DFB hat über 7 Millionen Mitglieder, der Deutsche Turner-Bund rund 5 Millionen (Bestandserhebung des DOSB).",
   "h": "Elf gegen elf.",
   "d": 1,
-  "id": "n5956811"
+  "id": "n5956811",
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  }
 ]
