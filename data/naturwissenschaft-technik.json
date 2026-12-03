@@ -17,7 +17,9 @@
   ],
   "e": "Nach jeder Halbwertszeit halbiert sich die Menge: 100 % → 50 % → 25 %.",
   "h": "Halbieren, und dann nochmal halbieren.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "vxz4r7",
@@ -37,7 +39,9 @@
   ],
   "e": "Der Satz zur Energieerhaltung ist der erste Hauptsatz. Der zweite erklärt, warum Prozesse eine Richtung haben.",
   "h": "Es geht um Unordnung und die Richtung der Zeit.",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "jinlzr",
@@ -57,7 +61,9 @@
   ],
   "e": "Uhren im Orbit gehen wegen der schwächeren Gravitation schneller. Ohne Korrektur würde die Ortung pro Tag um Kilometer abweichen.",
   "h": "Uhren gehen nicht überall gleich schnell.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nos4ac",
@@ -77,7 +83,9 @@
   ],
   "e": "Es ist die Strecke, die Licht im Vakuum in einem Jahr zurücklegt.",
   "h": "Denke an Entfernungen, nicht an Zeit.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "3l967y",
@@ -97,8 +105,9 @@
   ],
   "e": "Nach Messungen der kosmischen Hintergrundstrahlung (u. a. Planck-Satellit) ist das Universum rund 13,8 Milliarden Jahre alt. Die Erde ist mit etwa 4,5 Milliarden Jahren viel jünger.",
   "h": "Zwischen 13 und 14 Milliarden.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rimvxk",
@@ -118,7 +127,9 @@
   ],
   "e": "Schall ist eine Druckwelle in Luft, Wasser oder Festkörpern.",
   "h": "Vakuum.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "24zqjt",
@@ -138,9 +149,10 @@
   ],
   "e": "Spannung gleich Widerstand mal Stromstärke.",
   "h": "Drei Größen: Spannung, Widerstand, Stromstärke.",
-  "d": 1,
-  "p": 1,
-  "m": "Merkwort „URI“ (wie der Schweizer Kanton): U = R · I."
+  "d": 2,
+  "p": 2,
+  "m": "Merkwort „URI“ (wie der Schweizer Kanton): U = R · I.",
+  "rv": "2026-12-03"
  },
  {
   "id": "1nwmaxn",
@@ -160,7 +172,9 @@
   ],
   "e": "Diese Rayleigh-Streuung ist bei Sonnenuntergang das Gegenteil: Der Lichtweg ist länger, das übrige Licht erscheint rot.",
   "h": "Blau hat die kürzere Wellenlänge.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "12o9jbr",
@@ -180,7 +194,9 @@
   ],
   "e": "Die Strecke beträgt rund 150 Millionen km. Wir sehen die Sonne so, wie sie vor gut 8 Minuten war.",
   "h": "Licht schafft rund 300.000 km pro Sekunde, die Sonne ist rund 150 Mio. km entfernt.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "16g3v9r",
@@ -200,7 +216,9 @@
   ],
   "e": "Wegen ihrer dichten CO₂-Atmosphäre und dem starken Treibhauseffekt hat die Venus rund 465 °C.",
   "h": "Es liegt an der Atmosphäre, nicht an der Nähe.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "wter1t",
@@ -214,14 +232,15 @@
   ],
   "w": [
    "",
-   "Masse wird in kg, Gewichtskraft in Newton angegeben und sie unterscheiden sich vom Ort.",
+   "Masse wird in kg, Gewichtskraft in Newton angegeben, und nur die Gewichtskraft hängt vom Ort ab.",
    "Gewicht hängt von der örtlichen Schwerkraft ab.",
    "Die Masse bleibt bei Erwärmung gleich."
   ],
   "e": "Auf dem Mond wiegst du etwa ein Sechstel, deine Masse bleibt gleich.",
   "h": "Auf dem Mond ändert sich nur eines.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fsj8gd",
@@ -241,8 +260,9 @@
   ],
   "e": "Watt misst die Leistung, Newton die Kraft, Pascal den Druck.",
   "h": "Benannt nach einem englischen Physiker.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xszuag",
@@ -262,8 +282,9 @@
   ],
   "e": "Genau sind es 299.792.458 m/s. Nichts mit Masse kann diese Geschwindigkeit erreichen.",
   "h": "Eine Drei mit fünf Nullen.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "9nsbm8",
@@ -283,8 +304,10 @@
   ],
   "e": "Reibung bremst, deshalb scheint Ruhe der Normalzustand. Im All fliegt eine Sonde ohne Antrieb weiter.",
   "h": "Denk an eine Raumsonde im All ohne Antrieb.",
-  "d": 1,
-  "hintOk": true
+  "d": 2,
+  "hintOk": true,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "w92kvb",
@@ -304,7 +327,9 @@
   ],
   "e": "Ein Pascal ist ein Newton pro Quadratmeter. Der Luftdruck liegt bei etwa 1013 Hektopascal.",
   "h": "Kraft pro Fläche.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kzehtv",
@@ -325,7 +350,8 @@
   "e": "Das entspricht 0 Kelvin. Kälter geht es nicht, weil die Teilchenbewegung auf ein Minimum fällt.",
   "h": "Die Kelvin-Skala beginnt dort.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "17uz98r",
@@ -346,7 +372,8 @@
   "e": "Die Protonenzahl bestimmt das Element, die Elektronen bilden die Hülle.",
   "h": "Positiv geladene und ungeladene Teilchen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nro2mo",
@@ -366,7 +393,10 @@
   ],
   "e": "Jupiter hat mehr als die doppelte Masse aller anderen Planeten zusammen.",
   "h": "Gasriese mit großem roten Fleck.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1obz34a",
@@ -387,7 +417,8 @@
   "e": "Proxima Centauri ist etwa 4,2 Lichtjahre entfernt und gehört zum Alpha-Centauri-System.",
   "h": "Er liegt im Sternbild Centaurus.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wsonmd",
@@ -407,7 +438,9 @@
   ],
   "e": "Die Milchstraße ist eine Balkenspiralgalaxie mit mehr als 100 Milliarden Sternen.",
   "h": "Wir sehen sie als Band am Nachthimmel.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1y6rklb",
@@ -427,7 +460,9 @@
   ],
   "e": "Ab etwa 20 Sonnenmassen bleibt nach der Supernova ein so dichter Rest, dass selbst Licht nicht entkommt.",
   "h": "Kleine Sterne enden als Weiße Zwerge.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "fwqs9x",
@@ -447,7 +482,9 @@
   ],
   "e": "Die Spezielle Relativitätstheorie folgte schon 1905.",
   "h": "Es ist die Theorie der Gravitation als Krümmung der Raumzeit.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1q5fiqv",
@@ -468,7 +505,8 @@
   "e": "Die Lichtquanten-Erklärung half bei der Entwicklung der Quantenphysik.",
   "h": "Es war ein Quanteneffekt bei Licht.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pvmqlz",
@@ -488,7 +526,9 @@
   ],
   "e": "Pro Sekunde Fall wächst die Geschwindigkeit um etwa 9,8 m/s (ohne Luftwiderstand).",
   "h": "Fast 10.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "aqh8n8",
@@ -509,7 +549,8 @@
   "e": "Ein Krankenwagen klingt beim Vorbeifahren erst höher, dann tiefer.",
   "h": "Denke an eine Sirene.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "18pdwyd",
@@ -530,7 +571,8 @@
   "e": "Je weiter eine Galaxie entfernt ist, desto schneller entfernt sie sich.",
   "h": "Die Wellenlänge wird länger.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1srr9hv",
@@ -550,8 +592,9 @@
   ],
   "e": "Bei Temperaturen von rund 15 Millionen Grad im Kern verschmelzen Wasserstoffkerne.",
   "h": "Leichte Kerne verschmelzen.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1y3v8gl",
@@ -571,7 +614,9 @@
   ],
   "e": "Dieser synodische Monat liegt leicht über der Umlaufzeit von 27,3 Tagen.",
   "h": "Ein gutes Stück weniger als ein Monat des Kalenders.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lm0tvs",
@@ -591,7 +636,9 @@
   ],
   "e": "Gezeitenreibung hat den Mond abgebremst, bis beide Dauern übereinstimmten.",
   "h": "Gezeitenkräfte haben den Mond gebremst.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "b7b4jg",
@@ -612,7 +659,9 @@
   "e": "Sie ist nur möglich bei Neumond.",
   "h": "Neumond.",
   "d": 1,
-  "m": "Bei der Sonnenfinsternis wird die Sonne verdeckt, also steht der Mond in der Mitte. Bei der Mondfinsternis steht die Erde in der Mitte."
+  "m": "Bei der Sonnenfinsternis wird die Sonne verdeckt, also steht der Mond in der Mitte. Bei der Mondfinsternis steht die Erde in der Mitte.",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "znoved",
@@ -633,7 +682,9 @@
   "e": "Die Internationale Astronomische Union definierte 2006 den Begriff neu.",
   "h": "Zwischen sieben und neun.",
   "d": 1,
-  "m": "„Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel“: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun."
+  "m": "„Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel“: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun.",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "nxx3sk",
@@ -653,7 +704,9 @@
   ],
   "e": "Der Flug mit Wostok 1 dauerte 108 Minuten.",
   "h": "Ein sowjetischer Kosmonaut.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "19sdpk5",
@@ -673,7 +726,9 @@
   ],
   "e": "Mission war Apollo 11.",
   "h": "Der Satz vom kleinen Schritt.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "14qq1hv",
@@ -689,11 +744,13 @@
    "",
    "Atomkerne bestehen aus Protonen und Neutronen.",
    "Das ist das Elektron.",
-   "Photonen gehören zur sichtbaren Strahlung."
+   "Photonen sind die Teilchen elektromagnetischer Strahlung, keine Dunkle Materie."
   ],
   "e": "Es hat keine Ruhemasse und bewegt sich im Vakuum mit Lichtgeschwindigkeit.",
   "h": "Quant des Lichts.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "7q04ie",
@@ -714,7 +771,8 @@
   "e": "Je genauer der Ort bekannt ist, desto unschärfer ist der Impuls.",
   "h": "Ein Grundprinzip der Quantenmechanik.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "tauihx",
@@ -735,7 +793,8 @@
   "e": "Es gilt P = U · I.",
   "h": "Spannung mal Stromstärke.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "dxm6z9",
@@ -755,7 +814,9 @@
   ],
   "e": "Dafür teilt sich in der Reihenschaltung die Spannung auf.",
   "h": "Es gibt nur einen Weg.",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "fxj4y",
@@ -776,7 +837,8 @@
   "e": "Entdeckt wurde sie 1911 von Heike Kamerlingh Onnes bei Quecksilber nahe 4 Kelvin.",
   "h": "Es geht um Kälte.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rf3tes",
@@ -790,13 +852,15 @@
   ],
   "w": [
    "",
-   "Die Gravitation des Wassers ist viel zu klein dafür.",
+   "Licht wird von Wasser nicht magnetisch angezogen.",
    "Absorption schwächt das Licht, sie lenkt es nicht um.",
    "Die Frequenz bleibt gleich, die Wellenlänge ändert sich."
   ],
   "e": "Das erklärt, warum ein Stab im Wasser geknickt wirkt.",
   "h": "Brechung.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "rvrgsw",
@@ -816,7 +880,9 @@
   ],
   "e": "Wegen der Dispersion wird das weiße Licht in Spektralfarben zerlegt.",
   "h": "Sonne im Rücken, Regen vor dir.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "yyyfvg",
@@ -836,7 +902,9 @@
   ],
   "e": "Gammastrahlung wird nur durch dicke Blei- oder Betonschichten stark abgeschwächt.",
   "h": "Elektromagnetisch, ohne Masse.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "8nog04",
@@ -856,7 +924,9 @@
   ],
   "e": "Meist wird Uran-235 durch Neutronen gespalten.",
   "h": "Der Kern wird geteilt.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jjqdsm",
@@ -877,7 +947,8 @@
   "e": "Er untersuchte Uransalze, die Fotoplatten schwärzten.",
   "h": "Er teilte sich 1903 den Nobelpreis mit den Curies.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1x47apk",
@@ -897,8 +968,9 @@
   ],
   "e": "Es stammt von Johannes Kepler (1609).",
   "h": "Kepler widerlegte die perfekten Kreisbahnen.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1iye0ql",
@@ -919,7 +991,8 @@
   "e": "Die Sonne steht im Mittelpunkt, die Erde ist ein Planet.",
   "h": "Das Werk heißt De revolutionibus.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "17r61gf",
@@ -935,11 +1008,13 @@
    "",
    "Das wäre nur etwa 120 km/h.",
    "Das wäre zehnmal so schnell wie tatsächlich.",
-   "Das ist in der Nähe der Lichtgeschwindigkeit in km/s."
+   "Die Zahl erinnert an die Lichtgeschwindigkeit in km/s, Schall ist fast eine Million Mal langsamer als Licht."
   ],
   "e": "Das entspricht gut 1.200 km/h.",
   "h": "Pro drei Sekunden etwa ein Kilometer.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a769vc",
@@ -960,7 +1035,8 @@
   "e": "Etwa 27 % sind Dunkle Materie und etwa 68 % Dunkle Energie (Planck-Daten).",
   "h": "Sehr wenig.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "yhe7zy",
@@ -980,7 +1056,9 @@
   ],
   "e": "David Scott zeigte das 1971 bei Apollo 15.",
   "h": "Vakuum.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "kt4i3l",
@@ -1000,7 +1078,9 @@
   ],
   "e": "Es gilt E = ½ · m · v², die Geschwindigkeit geht quadratisch ein.",
   "h": "Das ist ein Grund für Tempolimits.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "18shfrm",
@@ -1020,7 +1100,9 @@
   ],
   "e": "Ein Schiff schwimmt, wenn es genug Wasser verdrängt, um sein Gewicht auszugleichen.",
   "h": "Verdrängtes Wasser trägt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "4tux2d",
@@ -1040,8 +1122,9 @@
   ],
   "e": "Ein Teelöffel davon wöge Milliarden Tonnen.",
   "h": "Ein Pulsar ist ein Beispiel.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "9623fq",
@@ -1062,7 +1145,8 @@
   "e": "Die Korona ist erstaunlicherweise heißer als die Oberfläche.",
   "h": "Zwischen 5.000 und 6.000.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "jagsi3",
@@ -1082,7 +1166,9 @@
   ],
   "e": "1 Hz bedeutet eine Schwingung pro Sekunde.",
   "h": "Frequenz.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "12saz1e",
@@ -1102,8 +1188,9 @@
   ],
   "e": "Ein Gerät mit 1 kW Leistung braucht in einer Stunde 1 kWh, das sind 3,6 Megajoule.",
   "h": "Leistung mal Zeit.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "d3nokk",
@@ -1124,7 +1211,8 @@
   "e": "Die mRNA wird nach kurzer Zeit abgebaut und gelangt nicht in den Zellkern.",
   "h": "Die Zelle bekommt eine Anleitung, keinen fertigen Wirkstoff.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "egelj0",
@@ -1144,7 +1232,9 @@
   ],
   "e": "Als Medikament nutzbar machten es später Howard Florey und Ernst Chain.",
   "h": "Ein Schimmelpilz auf einer Petrischale.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1oray35",
@@ -1164,7 +1254,10 @@
   ],
   "e": "Chemie-Nobelpreis 2020 an Emmanuelle Charpentier und Jennifer Doudna.",
   "h": "Genschere.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hu6wvl",
@@ -1184,7 +1277,9 @@
   ],
   "e": "23 Chromosomenpaare, ein Satz von der Mutter und einer vom Vater.",
   "h": "Zwei mal 23.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "tggtfq",
@@ -1204,7 +1299,9 @@
   ],
   "e": "In der RNA ersetzt Uracil das Thymin.",
   "h": "A, T, G, C.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "fitok3",
@@ -1225,7 +1322,8 @@
   "e": "Unter 7 ist es sauer, darüber basisch. Die Skala ist logarithmisch.",
   "h": "Genau in der Mitte der Skala.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tigmu8",
@@ -1245,7 +1343,9 @@
   ],
   "e": "Kohlenstoff-12 und Kohlenstoff-14 sind Isotope. Letzteres dient der Altersbestimmung.",
   "h": "Gleiches Element, anderes Gewicht.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a15u23",
@@ -1265,7 +1365,9 @@
   ],
   "e": "Gemessen wird, wie viele Nachkommen ein Individuum zur nächsten Generation beiträgt.",
   "h": "Es geht um Gene in der nächsten Generation.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "7q9xci",
@@ -1285,8 +1387,9 @@
   ],
   "e": "Deshalb helfen Antibiotika nicht gegen Viren.",
   "h": "Viren haben keinen eigenen Stoffwechsel.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "b2578r",
@@ -1306,7 +1409,9 @@
   ],
   "e": "Das Symbol stammt vom lateinischen Natrium. Kochsalz ist NaCl.",
   "h": "Zwei Buchstaben.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lnmwep",
@@ -1326,7 +1431,9 @@
   ],
   "e": "Das Symbol stammt von lateinisch aurum.",
   "h": "Latein.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "183ugow",
@@ -1346,7 +1453,9 @@
   ],
   "e": "Die Protonenzahl ist die Ordnungszahl und legt das Element fest.",
   "h": "Ordnungszahl im Periodensystem.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wtxpo6",
@@ -1366,7 +1475,9 @@
   ],
   "e": "Edelgase haben eine volle Außenschale, etwa Helium, Neon und Argon.",
   "h": "Volle Außenschale.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "lafyqb",
@@ -1386,7 +1497,9 @@
   ],
   "e": "Natrium gibt ein Elektron an Chlor ab, Na⁺ und Cl⁻ ziehen sich an.",
   "h": "Geladene Teilchen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "qof8x9",
@@ -1407,7 +1520,8 @@
   "e": "Er sagte sogar noch unbekannte Elemente voraus.",
   "h": "Ein russischer Chemiker.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ohmjf8",
@@ -1427,7 +1541,9 @@
   ],
   "e": "Wasserstoff hat die Ordnungszahl 1.",
   "h": "Ordnungszahl 1.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qdyfma",
@@ -1447,7 +1563,9 @@
   ],
   "e": "Beispiel ist der Abgaskatalysator im Auto.",
   "h": "Beschleuniger.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1j1ho6l",
@@ -1467,7 +1585,9 @@
   ],
   "e": "Oxidation und Reduktion laufen immer gemeinsam als Redoxreaktion ab.",
   "h": "Merkregel: OIL RIG.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "nwggox",
@@ -1487,7 +1607,9 @@
   ],
   "e": "Trockeneis geht bei normalem Druck ohne zu schmelzen in Gas über.",
   "h": "Kein flüssiger Zwischenschritt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fv9ach",
@@ -1507,7 +1629,10 @@
   ],
   "e": "Deshalb schwimmt Eis oben und Seen frieren von oben zu.",
   "h": "Darum frieren Seen von oben zu.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "xbl97n",
@@ -1527,8 +1652,9 @@
   ],
   "e": "Ein Mol Wasser wiegt etwa 18 g.",
   "h": "Die Zahl ist nach Avogadro benannt.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fjbg47",
@@ -1548,7 +1674,9 @@
   ],
   "e": "Die unterschiedliche Anordnung der Atome führt zu völlig anderen Eigenschaften.",
   "h": "Modifikationen eines Elements.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "10f9epk",
@@ -1569,7 +1697,9 @@
   "e": "Daher der Name Kraftwerke der Zelle.",
   "h": "Man nennt sie die Kraftwerke der Zelle.",
   "d": 1,
-  "m": "Mitochondrien sind die „Kraftwerke der Zelle“."
+  "m": "Mitochondrien sind die „Kraftwerke der Zelle“.",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xo829f",
@@ -1589,7 +1719,9 @@
   ],
   "e": "Sie übersetzen die genetische Information in Aminosäurenketten.",
   "h": "Übersetzer in der Zelle.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hn0q1q",
@@ -1609,7 +1741,9 @@
   ],
   "e": "Bakterien sind Prokaryoten, Tiere, Pflanzen und Pilze Eukaryoten.",
   "h": "Pro bedeutet vor dem Kern.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "179x27k",
@@ -1629,7 +1763,9 @@
   ],
   "e": "So entstehen Keimzellen mit 23 Chromosomen beim Menschen.",
   "h": "Aus 46 werden 23.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "72kfkz",
@@ -1650,7 +1786,8 @@
   "e": "Seine Regeln veröffentlichte er 1866, sie wurden erst um 1900 wiederentdeckt.",
   "h": "Ein Augustinermönch aus Brünn.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1giqfqd",
@@ -1671,7 +1808,8 @@
   "e": "Rosalind Franklins Röntgenbeugungsbilder lieferten wichtige Daten.",
   "h": "Zwei Namen im Modell von 1953.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "12dj5o5",
@@ -1691,7 +1829,9 @@
   ],
   "e": "Sie arbeiten wie das Schlüssel-Schloss-Prinzip, passend zu einem bestimmten Stoff.",
   "h": "Biokatalysatoren.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1v47qxe",
@@ -1711,7 +1851,9 @@
   ],
   "e": "Es wird in der Bauchspeicheldrüse gebildet.",
   "h": "Zuckerhormon.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rrhvf2",
@@ -1731,7 +1873,9 @@
   ],
   "e": "Der Farbstoff Hämoglobin bindet den Sauerstoff.",
   "h": "Erythrozyten.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1uv4co2",
@@ -1747,11 +1891,14 @@
    "",
    "Die Leber ist das größte innere Organ.",
    "Die Lunge ist deutlich kleiner.",
-   "Der Darm ist lang, aber nicht das flächenmäßig größte Organ."
+   "Der Darm hat innen eine große Oberfläche, gilt aber nicht als größtes Organ."
   ],
-  "e": "Sie bedeckt etwa 1,5 bis 2 Quadratmeter.",
+  "e": "Die Haut wiegt mehrere Kilogramm und bedeckt etwa 1,5 bis 2 Quadratmeter. Sie gilt deshalb als größtes Organ.",
   "h": "Außen.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ixzwtu",
@@ -1771,7 +1918,9 @@
   ],
   "e": "Kinder haben mehr, weil manche Knochen später verwachsen.",
   "h": "Etwas über 200.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "vzgjv2",
@@ -1792,7 +1941,8 @@
   "e": "Beispiel ist Homo sapiens aus Gattung und Art.",
   "h": "Ein schwedischer Naturforscher des 18. Jahrhunderts.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "4q3n0s",
@@ -1812,7 +1962,9 @@
   ],
   "e": "Schnabeltier und Ameisenigel sind eierlegende Säugetiere, die Kloakentiere.",
   "h": "Lebt in Australien.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "5dzon4",
@@ -1833,7 +1985,8 @@
   "e": "Resistente Bakterien überleben und vermehren sich.",
   "h": "Evolution im Kleinen.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "mydet3",
@@ -1853,7 +2006,9 @@
   ],
   "e": "Beispiele sind Körpertemperatur von etwa 37 °C und Blutzucker.",
   "h": "Gleichgewicht im Körper.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "p9zr48",
@@ -1873,7 +2028,9 @@
   ],
   "e": "Es bildet die Grundlage für Stickstoffdünger und ernährt viele Menschen.",
   "h": "Dünger.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kpitii",
@@ -1894,7 +2051,9 @@
   "e": "Merke: Arterien führen vom Herzen weg, Venen zum Herzen hin.",
   "h": "A wie ab.",
   "d": 2,
-  "m": "Arterie wie „ab“: Arterien führen das Blut vom Herzen weg, Venen zum Herzen hin."
+  "m": "Arterie wie „ab“: Arterien führen das Blut vom Herzen weg, Venen zum Herzen hin.",
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1il2xad",
@@ -1915,7 +2074,8 @@
   "e": "Sie erhielt 1903 den Physik- und 1911 den Chemienobelpreis.",
   "h": "Entdeckerin von Polonium und Radium.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "eyy6lo",
@@ -1936,7 +2096,8 @@
   "e": "Ozon hat die Formel O₃, Luftsauerstoff ist O₂.",
   "h": "O und eine Zahl.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1owh2iq",
@@ -1957,7 +2118,8 @@
   "e": "Ein kalter Winter widerlegt deshalb nicht die Erwärmung. Er ist ein Wetterereignis.",
   "h": "Langer Zeitraum.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "9azmri",
@@ -1977,8 +2139,10 @@
   ],
   "e": "Methan wirkt pro Molekül stärker, CO₂ ist aber insgesamt der größte Treiber.",
   "h": "Entsteht bei Verbrennung fossiler Stoffe.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "10hrsgx",
@@ -1998,7 +2162,9 @@
   ],
   "e": "Alfred Wegener stellte 1912 die Idee der Kontinentalverschiebung vor.",
   "h": "Tektonik.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "kyo1gr",
@@ -2019,7 +2185,8 @@
   "e": "Im Winter der Nordhalbkugel ist die Erde der Sonne sogar am nächsten, Anfang Januar.",
   "h": "Etwa 23,4 Grad.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fxl3ak",
@@ -2040,7 +2207,8 @@
   "e": "Ohne ihn läge die mittlere Temperatur bei etwa −18 °C statt bei etwa 15 °C.",
   "h": "Ohne ihn wäre es eisig.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gfx0qv",
@@ -2060,7 +2228,9 @@
   ],
   "e": "Der größte Teil davon ist in Gletschern, Eis und Grundwasser gebunden.",
   "h": "Sehr wenig.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "eb4qx7",
@@ -2081,7 +2251,8 @@
   "e": "Ohne sie wäre Leben an Land durch UV-Strahlung stark gefährdet.",
   "h": "Sonnenschutz der Erde.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "co6d6u",
@@ -2101,7 +2272,9 @@
   ],
   "e": "Der Mantel reicht bis in etwa 2.900 km Tiefe.",
   "h": "Zwischen Kruste und Kern.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "en9ljy",
@@ -2121,7 +2294,10 @@
   ],
   "e": "Der Everest ist etwa 8.849 Meter hoch.",
   "h": "Im Himalaya.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "12bwvmc",
@@ -2141,7 +2317,9 @@
   ],
   "e": "Nach der gängigen Einteilung sind das Afrika, Antarktika, Asien, Australien/Ozeanien, Europa, Nord- und Südamerika.",
   "h": "Je nach Modell schwankt es.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "12sicj6",
@@ -2162,7 +2340,8 @@
   "e": "Die Mohs-Skala reicht von 1 (Talk) bis 10 (Diamant).",
   "h": "Höchste Stufe.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "3dgzt3",
@@ -2183,7 +2362,8 @@
   "e": "Granit erstarrt langsam tief in der Erde aus Magma. Granit gehört zu den Tiefengesteinen.",
   "h": "Aus Schmelze.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nmmsw2",
@@ -2203,7 +2383,9 @@
   ],
   "e": "Hitze und Druck lassen die Kalkkristalle neu wachsen.",
   "h": "Umgewandelt.",
-  "d": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "3zjki0",
@@ -2223,7 +2405,9 @@
   ],
   "e": "Lebewesen werden von Ablagerungen eingeschlossen und versteinern.",
   "h": "Schichtgesteine.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "8m8wel",
@@ -2243,7 +2427,9 @@
   ],
   "e": "Unter der Erde heißt sie Magma.",
   "h": "Aus einem Vulkan.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dtufvx",
@@ -2263,7 +2449,9 @@
   ],
   "e": "Island liegt direkt auf dieser Grenze.",
   "h": "Island liegt mittendrin und wächst langsam.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "5x5e3e",
@@ -2283,7 +2471,9 @@
   ],
   "e": "Sie reicht bis etwa 8 bis 18 km Höhe.",
   "h": "Unterste Schicht.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "wxfn0c",
@@ -2303,7 +2493,9 @@
   ],
   "e": "Die Luft strömt am Boden aus dem Hoch heraus und sinkt ab.",
   "h": "Absinken erwärmt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "i5kiq4",
@@ -2323,8 +2515,9 @@
   ],
   "e": "Deshalb drehen Hochs im Uhrzeigersinn.",
   "h": "Deshalb drehen Hochs auf der Nordhalbkugel im Uhrzeigersinn.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "m6xioz",
@@ -2344,7 +2537,9 @@
   ],
   "e": "So entstehen Wolken und Nebel.",
   "h": "Der Dampf wird flüssig.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "p9cios",
@@ -2364,7 +2559,9 @@
   ],
   "e": "Der Cumulonimbus ist eine hoch aufragende Quellwolke.",
   "h": "Gewitterwolke.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fkmke5",
@@ -2378,14 +2575,15 @@
   ],
   "w": [
    "",
-   "Das wäre bei einem Gewitter 1 km pro Sekunde.",
+   "Mal 3 ist falsch: Schall braucht für 1 km etwa 3 Sekunden.",
    "Die Zahl der Blitze zeigt nichts über die Entfernung.",
    "Die Lautstärke ist keine zuverlässige Größe."
   ],
   "e": "Schall braucht etwa drei Sekunden pro Kilometer, das Licht des Blitzes ist praktisch sofort da.",
   "h": "Licht schneller als Schall.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1w7lf7n",
@@ -2405,8 +2603,9 @@
   ],
   "e": "Frischer Schnee hat eine hohe Albedo, dunkles Wasser eine niedrige.",
   "h": "Spiegel.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "rko8so",
@@ -2427,7 +2626,8 @@
   "e": "Zwei Effekte: thermische Ausdehnung und Zufluss von schmelzenden Gletschern und Eisschilden.",
   "h": "Zwei Ursachen.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "j1hwt8",
@@ -2447,8 +2647,9 @@
   ],
   "e": "Schwimmendes Eis verdrängt schon sein Gewicht an Wasser (Archimedes).",
   "h": "Eiswürfel im Glas.",
-  "d": 3,
-  "p": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1222k49",
@@ -2468,7 +2669,9 @@
   ],
   "e": "Er fasst den Stand der Forschung in Sachstandsberichten zusammen.",
   "h": "Intergovernmental Panel on Climate Change.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hw1ebe",
@@ -2489,7 +2692,8 @@
   "e": "Seit etwa 1750 ist der Wert um rund die Hälfte gestiegen, derzeit über 420 ppm.",
   "h": "Zwei Siebener.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rcgsww",
@@ -2510,7 +2714,8 @@
   "e": "Deshalb setzen sie bei der Verbrennung gebundenes CO₂ frei.",
   "h": "Biomasse.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "25emjo",
@@ -2530,7 +2735,9 @@
   ],
   "e": "Diese Gase entstehen bei der Verbrennung von Kohle und Öl und bilden Säuren.",
   "h": "Industrie und Verkehr.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "11kkob7",
@@ -2550,7 +2757,9 @@
   ],
   "e": "Es wurde 1987 beschlossen und regelt den schrittweisen Ausstieg aus FCKW und anderen ozonschädlichen Stoffen. Das Ozonloch erholt sich langsam.",
   "h": "Stadt in Kanada.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "12u384i",
@@ -2571,7 +2780,8 @@
   "e": "Taut er auf, kann er CO₂ und Methan freisetzen.",
   "h": "Dauerfrost.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hm2594",
@@ -2592,7 +2802,9 @@
   "e": "Er wurde 1884 international festgelegt.",
   "h": "London.",
   "d": 1,
-  "m": "Greenwich = Null: Der Nullmeridian läuft durch die Sternwarte in Greenwich, London."
+  "m": "Greenwich = Null: Der Nullmeridian läuft durch die Sternwarte in Greenwich, London.",
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tl957c",
@@ -2612,7 +2824,9 @@
   ],
   "e": "CO₂-haltiges Regenwasser löst Kalk über sehr lange Zeit.",
   "h": "Kohlendioxid macht Regenwasser leicht sauer.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "lmcwrf",
@@ -2633,7 +2847,9 @@
   "e": "Wasserdampf trägt etwa die Hälfte oder mehr bei, hängt aber von der Temperatur ab.",
   "h": "Verdunstung.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "j3fh4p",
@@ -2653,7 +2869,9 @@
   ],
   "e": "Aus Schnee wird Firn und nach Jahren Eis.",
   "h": "Druck über viele Jahre verändert den Schnee.",
-  "d": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "vwcvog",
@@ -2674,7 +2892,8 @@
   "e": "Deshalb kann es plausibel klingende Fehler machen. Wichtige Fakten gehören geprüft.",
   "h": "Das Modell rechnet mit Wahrscheinlichkeiten.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1amsoce",
@@ -2695,7 +2914,8 @@
   "e": "Wiederverwendete Passwörter sind ein häufiger Grund für übernommene Konten.",
   "h": "Ein Tresor.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nicy9y",
@@ -2715,7 +2935,9 @@
   ],
   "e": "Gegenmittel sind mehr Daten, einfachere Modelle und Tests mit ungesehenen Daten.",
   "h": "Das Modell ist im Training sehr gut, im Alltag schlecht.",
-  "d": 2
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "dpzaab",
@@ -2736,7 +2958,8 @@
   "e": "Er schützt auch vor Phishing, weil er die echte Webseite prüft.",
   "h": "Ein physischer Gegenstand.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xm6qit",
@@ -2757,7 +2980,8 @@
   "e": "Eine lange Passphrase schlägt kurze, komplizierte Wörter.",
   "h": "Viele Zeichen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hmeax1",
@@ -2777,8 +3001,9 @@
   ],
   "e": "Sicherer ist es, die Webseite selbst aufzurufen, statt dem Link zu folgen.",
   "h": "Adresse prüfen.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ojwxhf",
@@ -2799,7 +3024,8 @@
   "e": "Auch der Anbieter des Dienstes kann die Nachrichten nicht entschlüsseln.",
   "h": "Nur die Enden haben Schlüssel.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1v3qji4",
@@ -2820,7 +3046,8 @@
   "e": "So überlebt deine Datensicherung einen Defekt, einen Diebstahl oder einen Brand.",
   "h": "Drei, zwei, eins.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "hpo00a",
@@ -2840,7 +3067,9 @@
   ],
   "e": "Ein Byte kann 256 verschiedene Werte darstellen.",
   "h": "Zweihoch drei.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "12qr2",
@@ -2860,8 +3089,9 @@
   ],
   "e": "HTTPS schützt die Übertragung, sagt aber nichts darüber, ob die Seite vertrauenswürdig ist.",
   "h": "Adresszeile.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "j3v8no",
@@ -2882,7 +3112,8 @@
   "e": "Wichtige Fakten aus KI-Antworten gehören deshalb geprüft.",
   "h": "Erfundene Fakten.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bjqc1h",
@@ -2902,7 +3133,9 @@
   ],
   "e": "Der Anbieter des VPN sieht den Datenverkehr, du musst ihm also vertrauen.",
   "h": "Virtual Private Network.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xwkx67",
@@ -2922,7 +3155,9 @@
   ],
   "e": "Sie führt Programmbefehle aus und rechnet.",
   "h": "Central Processing Unit.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dpnee4",
@@ -2942,7 +3177,9 @@
   ],
   "e": "RAM ist flüchtiger Speicher.",
   "h": "Strom aus, Inhalt weg.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xhewi4",
@@ -2962,7 +3199,9 @@
   ],
   "e": "Das macht sie schneller und stoßunempfindlicher.",
   "h": "Solid State.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ft7n50",
@@ -2982,7 +3221,9 @@
   ],
   "e": "Die Stellen stehen für 4, 2 und 1, also 4 + 1 = 5.",
   "h": "Vier plus eins.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1frojmc",
@@ -3002,7 +3243,9 @@
   ],
   "e": "Es nutzt die Ziffern 0 bis 9 und A bis F.",
   "h": "Ein Vielfaches von 8.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "rwd1qz",
@@ -3022,7 +3265,9 @@
   ],
   "e": "Daten werden anhand dieser Adresse zum Ziel geleitet.",
   "h": "Internet Protocol.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "htri2p",
@@ -3042,7 +3287,9 @@
   ],
   "e": "Es ist das Telefonbuch des Internets.",
   "h": "Namen statt Zahlen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "uxvzop",
@@ -3062,7 +3309,9 @@
   ],
   "e": "Das WWW ist eine Anwendung des Internets, nicht das Internet selbst.",
   "h": "Ein britischer Informatiker.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "q5brwq",
@@ -3078,12 +3327,13 @@
    "",
    "Ethernet ist eine Technik für lokale Netze.",
    "Bluetooth ist ein Funkstandard.",
-   "Das war ein Diskussionsnetz im Internet."
+   "Usenet entstand erst um 1980 als Diskussionsnetz."
   ],
   "e": "Es ging 1969 in den USA in Betrieb.",
   "h": "Behörde des US-Verteidigungsministeriums.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "r06qpn",
@@ -3104,7 +3354,8 @@
   "e": "Sie beschreibt die Struktur von Webseiten.",
   "h": "Auszeichnungssprache.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wkwam7",
@@ -3124,7 +3375,9 @@
   ],
   "e": "Nutzer dürfen den Code prüfen und meist weiterentwickeln.",
   "h": "Jeder darf hineinschauen.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "124t7p6",
@@ -3145,7 +3398,8 @@
   "e": "Der Kernel wird bis heute von einer großen Gemeinschaft weiterentwickelt.",
   "h": "Ein Finne.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "wkl3hm",
@@ -3165,7 +3419,9 @@
   ],
   "e": "Ein Kochrezept ist ein Beispiel.",
   "h": "Ein Kochrezept ist ein Beispiel.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "9vyb08",
@@ -3185,7 +3441,9 @@
   ],
   "e": "Zugriff ist von mehreren Geräten über das Internet möglich.",
   "h": "Fremde Rechner.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "10r4a3i",
@@ -3205,8 +3463,9 @@
   ],
   "e": "Eine wichtige Gegenmaßnahme sind Offline-Backups.",
   "h": "Die Erpresser wollen Geld, meist in Kryptowährung.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "qvb49g",
@@ -3227,7 +3486,8 @@
   "e": "Der Mensch ist oft das schwächste Glied.",
   "h": "Täuschung.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "t2oq5f",
@@ -3247,7 +3507,9 @@
   ],
   "e": "Je länger das Passwort, desto länger dauert es.",
   "h": "Rohe Gewalt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19pl04w",
@@ -3267,7 +3529,9 @@
   ],
   "e": "Ein guter Dienst speichert nur Hashes mit Salz.",
   "h": "Einwegfunktion.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "n4ftct",
@@ -3287,7 +3551,9 @@
   ],
   "e": "Der öffentliche Schlüssel verschlüsselt, nur der private entschlüsselt.",
   "h": "Zwei Schlüssel.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "vorlbd",
@@ -3307,7 +3573,9 @@
   ],
   "e": "Nachträgliche Änderungen würden alle folgenden Blöcke ungültig machen.",
   "h": "Verkettung.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "18ykz03",
@@ -3327,7 +3595,9 @@
   ],
   "e": "Der Hersteller hatte null Tage Zeit zur Reaktion.",
   "h": "Der Name zählt die Tage seit Bekanntwerden.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "16p1ubo",
@@ -3347,7 +3617,9 @@
   ],
   "e": "Die Gewichte werden beim Training angepasst.",
   "h": "Knoten und Verbindungen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "w0ba14",
@@ -3367,7 +3639,9 @@
   ],
   "e": "Alan Turing schlug ihn 1950 vor.",
   "h": "Imitationsspiel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "18az9b0",
@@ -3387,7 +3661,9 @@
   ],
   "e": "Er arbeitete in Bletchley Park.",
   "h": "Britischer Mathematiker.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "vupcym",
@@ -3408,7 +3684,8 @@
   "e": "Sie schrieb in den 1840er Jahren Notizen zu Babbages Analytical Engine.",
   "h": "Tochter eines Dichters.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ib1lp0",
@@ -3428,8 +3705,9 @@
   ],
   "e": "Gordon Moore beschrieb die Beobachtung 1965 zunächst mit einer jährlichen Verdopplung und korrigierte sie 1975 auf etwa zwei Jahre.",
   "h": "Verdopplung.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1udxigv",
@@ -3444,12 +3722,14 @@
   "w": [
    "",
    "Dann wäre es nutzlos.",
-   "Das wäre ein Byte.",
-   "Quantencomputer müssen sehr stark gekühlt werden."
+   "Acht Bit bilden ein Byte, ein Qubit ist ein einzelnes Quantenbit.",
+   "Quantencomputer brauchen Energie und müssen sehr stark gekühlt werden."
   ],
   "e": "Das nutzen Quantencomputer für bestimmte Rechenaufgaben.",
   "h": "Superposition.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "k2kz0i",
@@ -3469,8 +3749,9 @@
   ],
   "e": "Es ist ein Standard für Anschlüsse.",
   "h": "Bus.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "103ighd",
@@ -3490,7 +3771,9 @@
   ],
   "e": "Anwendungen sind etwa vernetzte Maschinen.",
   "h": "Fünfte Generation.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "laydqa",
@@ -3510,7 +3793,9 @@
   ],
   "e": "Totalreflexion hält das Licht im Kern der Faser.",
   "h": "Licht.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "x3vfhm",
@@ -3530,7 +3815,9 @@
   ],
   "e": "Dabei gehen Bilddetails unwiederbringlich verloren.",
   "h": "Foto.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "gsmjtg",
@@ -3551,7 +3838,8 @@
   "e": "Solarzellen nutzen den Photoeffekt in Halbleitern.",
   "h": "Licht zu Strom.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1irphsn",
@@ -3571,7 +3859,9 @@
   ],
   "e": "Ein Wirkungsgrad von 100 % ist nach dem 2. Hauptsatz nicht möglich.",
   "h": "Prozent.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "nnenpn",
@@ -3591,8 +3881,9 @@
   ],
   "e": "Mit 1 kWh Strom entstehen oft 3 bis 4 kWh Wärme.",
   "h": "Wie ein Kühlschrank rückwärts.",
-  "d": 3,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vqigp3",
@@ -3612,7 +3903,9 @@
   ],
   "e": "Beim Laden wandern sie zur Anode, beim Entladen zurück.",
   "h": "Ionenwanderung.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "u94pti",
@@ -3632,7 +3925,9 @@
   ],
   "e": "Rudolf Diesel erfand den Motor um 1893.",
   "h": "Ein Dieselmotor hat keine Zündkerze.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "icl4nx",
@@ -3652,7 +3947,9 @@
   ],
   "e": "Wasserstoff und Sauerstoff reagieren zu H₂O und liefern Strom.",
   "h": "Saubere Reaktion.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "uwldbs",
@@ -3672,8 +3969,9 @@
   ],
   "e": "Sie trieb die Industrielle Revolution an.",
   "h": "Eine Einheit trägt seinen Namen.",
-  "d": 2,
-  "p": 3
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1th20sj",
@@ -3693,7 +3991,9 @@
   ],
   "e": "Um 1450 entstand in Mainz die Gutenberg-Bibel.",
   "h": "In Mainz.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "i213ci",
@@ -3713,7 +4013,9 @@
   ],
   "e": "Es wird auch additive Fertigung genannt.",
   "h": "Man spricht auch von additiver Fertigung.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19tnoqb",
@@ -3733,7 +4035,9 @@
   ],
   "e": "Ein Wechselstrom schwingt 50-mal pro Sekunde hin und her.",
   "h": "Halbe hundert.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1w411ko",
@@ -3754,7 +4058,8 @@
   "e": "Das Netz arbeitet mit Wechselstrom.",
   "h": "Zwei Dreier.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Physik & Astronomie",
@@ -3774,7 +4079,9 @@
   "e": "Wasser dehnt sich beim Gefrieren um etwa 9 % aus. Deshalb schwimmt Eis und volle Flaschen können platzen.",
   "h": "Eis schwimmt auf Wasser.",
   "d": 1,
-  "id": "n8568bc9"
+  "id": "n8568bc9",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Physik & Astronomie",
@@ -3795,7 +4102,9 @@
   "h": "Denk an den Winter.",
   "d": 1,
   "id": "n8160840",
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "s": "Chemie & Biologie",
@@ -3816,7 +4125,8 @@
   "h": "Es kommt auf die Art des Erregers an.",
   "d": 1,
   "id": "nb6a2623",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Chemie & Biologie",
@@ -3837,7 +4147,8 @@
   "h": "Es entsteht etwas Gasförmiges.",
   "d": 1,
   "id": "n9a68676",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Erde & Klima",
@@ -3857,7 +4168,10 @@
   "e": "Windkraft war 2024 die wichtigste Stromquelle in Deutschland; erneuerbare Energien deckten zusammen gut die Hälfte des Stromverbrauchs.",
   "h": "Es dreht sich etwas.",
   "d": 2,
-  "id": "n037e376"
+  "id": "n037e376",
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "s": "Technik & IT",
@@ -3878,7 +4192,8 @@
   "h": "Eine Kopie an anderer Stelle.",
   "d": 1,
   "id": "nc24d411",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Technik & IT",
@@ -3899,7 +4214,8 @@
   "h": "Es geht um Schutz vor Angriffen.",
   "d": 1,
   "id": "n2e25ee2",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Technik & IT",
@@ -3920,7 +4236,8 @@
   "h": "Links in solchen Nachrichten sind oft Fallen.",
   "d": 1,
   "p": 1,
-  "id": "n4cee5ad"
+  "id": "n4cee5ad",
+  "rv": "2026-12-03"
  },
  {
   "s": "Technik & IT",
@@ -3941,7 +4258,8 @@
   "h": "Täuschend echt, aber unecht.",
   "d": 1,
   "p": 1,
-  "id": "n5c62d6d"
+  "id": "n5c62d6d",
+  "rv": "2026-12-03"
  },
  {
   "s": "Technik & IT",
@@ -3962,7 +4280,8 @@
   "h": "Banken fragen das nie.",
   "d": 1,
   "p": 1,
-  "id": "n4100036"
+  "id": "n4100036",
+  "rv": "2026-12-03"
  },
  {
   "s": "Physik & Astronomie",
@@ -3983,7 +4302,8 @@
   "h": "Glühbirnen werden sehr heiß.",
   "d": 1,
   "p": 1,
-  "id": "n3ed68a6"
+  "id": "n3ed68a6",
+  "rv": "2026-12-03"
  },
  {
   "s": "Erde & Klima",
@@ -4004,6 +4324,8 @@
   "h": "Die großen Brocken.",
   "d": 1,
   "p": 1,
-  "id": "nf701365"
+  "id": "nf701365",
+  "zOk": true,
+  "rv": "2026-12-03"
  }
 ]
