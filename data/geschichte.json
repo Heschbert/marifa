@@ -17,8 +17,9 @@
   ],
   "e": "König Johann Ohneland musste sich 1215 an Rechtsregeln binden, Willkür war eingeschränkt. Sie gilt als Wurzel des englischen Verfassungsdenkens.",
   "h": "Der Name bedeutet „Große Urkunde“.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1c1v3e4",
@@ -38,7 +39,10 @@
   ],
   "e": "Im 13./14. Jahrhundert reichte das Mongolenreich mit rund 24 Mio. km² vom Pazifik bis Osteuropa. Das Britische Empire war größer, aber nicht zusammenhängend.",
   "h": "Dschingis Khan und seine Nachfolger.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o7knru",
@@ -59,7 +63,8 @@
   "e": "Octavian erhielt 27 v. Chr. den Titel Augustus und begründete das Prinzipat.",
   "h": "Caesars Adoptivsohn.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1q8d1uv",
@@ -80,7 +85,8 @@
   "e": "Der Schwarze Tod erreichte Europa um 1347 über Handelsschiffe aus dem Schwarzmeerraum. Er kostete schätzungsweise 25 Millionen Menschen das Leben.",
   "h": "Der „Schwarze Tod“.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "u7ovov",
@@ -100,7 +106,9 @@
   ],
   "e": "Die Hanse sicherte Kaufleuten Privilegien und Schutz im Ostsee- und Nordseehandel. Lübeck war ihr wichtigstes Zentrum.",
   "h": "Lübeck war ihr Haupt.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1etbl68",
@@ -120,7 +128,9 @@
   ],
   "e": "Die Cheops-Pyramide entstand um 2600 v. Chr. in der 4. Dynastie des Alten Reichs. Sie war lange das höchste Bauwerk der Erde.",
   "h": "Alter Reich, 4. Dynastie.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1scb2of",
@@ -140,7 +150,9 @@
   ],
   "e": "Mit Truppen die Provinzgrenze zu überschreiten war verboten. Daher steht „den Rubikon überschreiten“ für einen unumkehrbaren Schritt.",
   "h": "Die Würfel waren gefallen.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "rr9n7c",
@@ -161,7 +173,8 @@
   "e": "Bürger ritzten einen Namen auf Tonscherben, bei mindestens 6000 Stimmen musste der Genannte die Stadt verlassen. So sollte Tyrannis verhindert werden. Die Verbannung dauerte zehn Jahre.",
   "h": "Namen auf Tonscherben.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "517mx0",
@@ -181,8 +194,9 @@
   ],
   "e": "Der Attische Seebund unter Athen kämpfte gegen den Peloponnesischen Bund unter Sparta. Sparta gewann mit persischem Geld, die Poliswelt war danach geschwächt.",
   "h": "Seebund gegen Landmacht.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "17iuo5l",
@@ -203,7 +217,8 @@
   "e": "Unter Themistokles lockten die Athener die persische Flotte in die enge Bucht von Salamis. Damit scheiterte der Feldzug des Xerxes.",
   "h": "Themistokles' Flottenplan.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ctdt8o",
@@ -223,7 +238,9 @@
   ],
   "e": "Philipp II. holte Aristoteles an den makedonischen Hof. Alexander eroberte später das Perserreich bis nach Indien.",
   "h": "Schüler Platons.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "18pwd9l",
@@ -243,7 +260,9 @@
   ],
   "e": "Von Alexander bis zur römischen Eroberung Ägyptens 30 v. Chr. prägte griechische Sprache und Kultur den Orient. Alexandria wurde ein Zentrum der Wissenschaft.",
   "h": "Die Epoche beginnt mit einem makedonischen Eroberer.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "18u44dc",
@@ -263,7 +282,9 @@
   ],
   "e": "Hannibal siegte u. a. 216 v. Chr. bei Cannae, konnte Rom aber nicht einnehmen. Karthago unterlag am Ende.",
   "h": "Feldherr aus Karthago.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "refajf",
@@ -283,8 +304,9 @@
   ],
   "e": "Cato beendete angeblich jede Senatsrede damit. 146 v. Chr. wurde Karthago im Dritten Punischen Krieg tatsächlich zerstört.",
   "h": "„Im Übrigen meine ich ...“",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pnrdgd",
@@ -304,7 +326,9 @@
   ],
   "e": "Rund zwei Jahrhunderte herrschte im Inneren des Reichs relativ Ruhe und Sicherheit. Das förderte Handel und Städtebau.",
   "h": "„Römischer Friede“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xbrkz4",
@@ -324,7 +348,9 @@
   ],
   "e": "Der Obergermanisch-Raetische Limes ist rund 550 km lang und seit 2005 UNESCO-Welterbe. Er trennte das Reich vom freien Germanien.",
   "h": "Wachtürme und Kastelle.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wxb6m8",
@@ -345,7 +371,8 @@
   "e": "Der Cheruskerfürst Arminius lockte das Heer in einen Hinterhalt. Rom gab danach die Pläne für eine Provinz bis zur Elbe auf.",
   "h": "Arminius war sein Gegner.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1r4txi",
@@ -365,7 +392,9 @@
   ],
   "e": "Konstantin und Licinius beendeten die Christenverfolgung und gaben den Kult frei. Zur Staatsreligion wurde das Christentum 380.",
   "h": "Toleranz, nicht Staatskirche.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ohpou5",
@@ -385,7 +414,9 @@
   ],
   "e": "Die Hunnen drängten die Goten nach Westen, andere Stämme folgten. Das schwächte das Weströmische Reich langfristig.",
   "h": "Reiter aus der Steppe.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fhhwrw",
@@ -406,7 +437,8 @@
   "e": "Das Werk prägte als „Römisches Recht“ die europäischen Rechtsordnungen bis in die Neuzeit. Justinian regierte das Oströmische Reich.",
   "h": "Ostrom, 6. Jahrhundert.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "qwfvdn",
@@ -426,7 +458,9 @@
   ],
   "e": "Päpstlicher Gesandter und Patriarch von Konstantinopel belegten sich gegenseitig mit dem Bann. Seitdem gibt es römisch-katholische und orthodoxe Kirche.",
   "h": "Rom gegen Konstantinopel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pzvwxt",
@@ -447,7 +481,8 @@
   "e": "Karl Martell war Hausmeier der Merowinger. Sein Sohn Pippin begründete die Dynastie der Karolinger.",
   "h": "Der „Hammer“.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "y1l3md",
@@ -467,8 +502,9 @@
   ],
   "e": "Die gut lesbare Schrift verbreitete sich von Klosterschulen aus. Humanisten griffen sie später wieder auf.",
   "h": "Hofschule Karls.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "15i0rrn",
@@ -489,7 +525,8 @@
   "e": "Aus Ost-, West- und Mittelreich entwickelten sich später Deutschland, Frankreich und Italien. Der Vertrag gilt als Beginn getrennter Entwicklungen.",
   "h": "Drei Enkel, drei Reiche.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1r7yv6x",
@@ -509,7 +546,9 @@
   ],
   "e": "Papst und König stritten um die Amtseinsetzung (Investitur) der Geistlichen. Der Streit endete 1122 mit dem Wormser Konkordat.",
   "h": "Amt, nicht Steuer.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "yj37yh",
@@ -529,7 +568,9 @@
   ],
   "e": "Heinrich IV. suchte als Büßer die Lösung vom Kirchenbann durch Papst Gregor VII. Der Satz „Nach Canossa gehen wir nicht“ stammt von Bismarck.",
   "h": "Im Büßergewand.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1af67gd",
@@ -549,8 +590,9 @@
   ],
   "e": "Kaiser Karl IV. legte fest, wer den römisch-deutschen König wählt. Das Gesetz galt bis 1806.",
   "h": "Es geht um die Wahl des römisch-deutschen Königs.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "daf9iw",
@@ -570,7 +612,9 @@
   ],
   "e": "Der Vasall schuldete Treue und Dienst, zum Beispiel Kriegshilfe. Das Lehen war Grundlage der Herrschaft im Mittelalter.",
   "h": "Lehen gegen Treue.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "tw5lg4",
@@ -590,7 +634,9 @@
   ],
   "e": "Entlaufene Hörige konnten nach Jahr und Tag der Stadt nicht mehr vom Grundherrn zurückgefordert werden. Das zog Menschen in die Städte.",
   "h": "Eine Frist spielte die entscheidende Rolle.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "w2t29w",
@@ -610,7 +656,9 @@
   ],
   "e": "Der Zunftzwang beschränkte Konkurrenz. Meister, Gesellen und Lehrlinge waren streng gegliedert.",
   "h": "Handwerker-Verband.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "17vdy58",
@@ -630,7 +678,9 @@
   ],
   "e": "Ein Drittel der Flur ruhte jeweils als Brache, damit sich der Boden erholte. Das steigerte die Erträge gegenüber der Zweifelderwirtschaft.",
   "h": "Jedes Jahr ruht ein Feld.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1feb0at",
@@ -650,7 +700,9 @@
   ],
   "e": "Der Aufruf löste den Ersten Kreuzzug aus. 1099 eroberten die Kreuzfahrer Jerusalem.",
   "h": "Heiliges Land.",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "15ogyfq",
@@ -670,8 +722,9 @@
   ],
   "e": "Der Vierte Kreuzzug wurde von Venedig gelenkt und endete mit der Eroberung der christlichen Hauptstadt. Das vertiefte die Spaltung zur Ostkirche.",
   "h": "Christen gegen Christen.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "oz0h2n",
@@ -691,7 +744,9 @@
   ],
   "e": "Nach dem Sieg bei Hattin nahm Saladin Jerusalem ein. Der Dritte Kreuzzug unter Richard Löwenherz konnte es nicht zurückgewinnen.",
   "h": "Sultan von Ägypten.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "5mv67i",
@@ -711,7 +766,9 @@
   ],
   "e": "Christliche Reiche verdrängten über Jahrhunderte die muslimischen Herrscher. Mit Granada endete sie 1492.",
   "h": "Von Asturien nach Granada.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "mkbk7k",
@@ -732,7 +789,8 @@
   "e": "Jeanne d'Arc führte französische Truppen und ermöglichte die Krönung Karls VII. 1431 wurde sie in Rouen als Ketzerin verbrannt.",
   "h": "„Jungfrau von Orléans“.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "2yq6i6",
@@ -752,7 +810,9 @@
   ],
   "e": "Man warf ihnen Brunnenvergiftung vor. In zahlreichen Städten kam es zu Pogromen.",
   "h": "Brunnenvergiftung.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tlfzqd",
@@ -772,8 +832,9 @@
   ],
   "e": "Der Name geht auf Simon den Magier zurück. Die Kirchenreformer des 11. Jahrhunderts bekämpften Simonie und Priesterehe.",
   "h": "Kauf von Ämtern.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "lrzr96",
@@ -793,7 +854,9 @@
   ],
   "e": "73–71 v. Chr. kämpften seine Anhänger gegen römische Heere. Der Aufstand wurde von Crassus niedergeschlagen.",
   "h": "73–71 v. Chr.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "4zuj8q",
@@ -813,7 +876,9 @@
   ],
   "e": "Die Verschwörer wollten die Republik retten. Stattdessen folgten neue Bürgerkriege und der Aufstieg des Augustus.",
   "h": "Die Iden des März.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1diwnor",
@@ -831,9 +896,11 @@
    "Sie schufen später die Buchstabenschrift.",
    "Sie übernahmen die Keilschrift erst später."
   ],
-  "e": "Die Schrift entstand in Mesopotamien, zunächst für Verwaltung und Handel. Geschrieben wurde in Tontafeln.",
+  "e": "Die Schrift entstand in Mesopotamien, zunächst für Verwaltung und Handel. Geschrieben wurde mit einem Griffel auf Tontafeln.",
   "h": "Mesopotamien.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "g2isio",
@@ -853,7 +920,9 @@
   ],
   "e": "Der König Hammurapi ließ rund 280 Rechtssätze in eine Stele meißeln. Bekannt ist der Grundsatz „Auge um Auge“.",
   "h": "Babylon.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1z07q59",
@@ -873,7 +942,9 @@
   ],
   "e": "Der Stein trägt denselben Text in drei Schriften, darunter Griechisch. 1822 gelang Champollion der Durchbruch.",
   "h": "Drei Schriften, ein Text.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "17lh51s",
@@ -894,7 +965,8 @@
   "e": "Die Phönizier schrieben nur Konsonanten, die Griechen fügten Vokale hinzu. Daraus entstanden lateinische und kyrillische Schrift.",
   "h": "Seefahrer aus Tyros.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gbzvz",
@@ -914,7 +986,9 @@
   ],
   "e": "Qin Shihuangdi vereinheitlichte Schrift, Maße und Münzen. Seine Grabanlage ist für die Terrakotta-Armee bekannt.",
   "h": "Terrakotta-Armee.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "jwufr3",
@@ -934,7 +1008,9 @@
   ],
   "e": "Über das Netz von Karawanenwegen wurden Seide, Gewürze und Ideen ausgetauscht. Auch Religionen wie der Buddhismus wanderten.",
   "h": "Netzwerk statt einer Straße.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "hxzh5y",
@@ -954,8 +1030,9 @@
   ],
   "e": "Nach dem Kalinga-Krieg wandte sich Ashoka der Gewaltlosigkeit zu. Er ließ Edikte in Stein meißeln.",
   "h": "Kalinga-Krieg.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "195c1nj",
@@ -975,7 +1052,9 @@
   ],
   "e": "Die Stadt lag auf einer Insel im Texcoco-See, an ihrer Stelle liegt heute Mexiko-Stadt. 1521 eroberte Cortés sie.",
   "h": "Heute Mexiko-Stadt.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "age4dq",
@@ -996,7 +1075,8 @@
   "e": "Siedlungsreste in L'Anse aux Meadows (Neufundland) belegen die Wikingerpräsenz. Das war fast 500 Jahre vor Kolumbus.",
   "h": "Sohn Eriks des Roten.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "e6geqq",
@@ -1016,7 +1096,9 @@
   ],
   "e": "Strebepfeiler leiten den Gewölbeschub nach außen ab, so werden große Fenster möglich. Beispiele sind Chartres und Köln.",
   "h": "Strebepfeiler.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1v60dsr",
@@ -1037,7 +1119,8 @@
   "e": "Sein Hauptwerk ist die „Summa theologiae“. Er prägte die Scholastik.",
   "h": "Doctor angelicus.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qfzdip",
@@ -1058,7 +1141,8 @@
   "e": "Bologna war vor allem für Rechtswissenschaft berühmt. Die „Universitas“ war ursprünglich eine Körperschaft von Lehrenden und Lernenden.",
   "h": "Recht und Italien.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1i1td4r",
@@ -1078,8 +1162,9 @@
   ],
   "e": "Seine Regel bestimmte Gebet, Arbeit und Gehorsam. Sie wurde Grundlage des abendländischen Mönchtums.",
   "h": "Ora et labora.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bs16om",
@@ -1100,7 +1185,8 @@
   "e": "Bonifatius organisierte die Kirche im Frankenreich und wurde 754 in Friesland erschlagen. Er liegt in Fulda begraben.",
   "h": "Aus Wessex.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "7ylwg9",
@@ -1120,7 +1206,9 @@
   ],
   "e": "Temüdschin wurde auf einer Reichsversammlung zum Dschingis Khan ausgerufen. Seine Reiterheere eroberten große Teile Asiens.",
   "h": "Temüdschin.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "v96ilp",
@@ -1140,8 +1228,9 @@
   ],
   "e": "Kublai gründete 1271 die Yuan-Dynastie. Marco Polo soll an seinem Hof gewesen sein.",
   "h": "Gründer der Yuan.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bcd7k4",
@@ -1162,7 +1251,8 @@
   "e": "Mansa Musa soll so viel Gold verteilt haben, dass dessen Wert in Kairo sank. Timbuktu wurde zum Zentrum der Gelehrsamkeit.",
   "h": "Gold, Timbuktu.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "6tqqig",
@@ -1183,7 +1273,8 @@
   "e": "Hus kritisierte kirchliche Missstände. Seine Hinrichtung löste die Hussitenkriege in Böhmen aus.",
   "h": "Aus Böhmen.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "qeyxs7",
@@ -1204,7 +1295,8 @@
   "e": "Dampfmaschine, Textilfabriken und Kohle machten dort ab dem späten 18. Jahrhundert den Anfang.",
   "h": "Insel.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "18tujgn",
@@ -1225,7 +1317,8 @@
   "e": "Ob Luther die Thesen wirklich an die Tür der Schlosskirche schlug, ist umstritten. Gedruckt verbreiteten sie sich rasch.",
   "h": "Wittenberg.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "lkixsb",
@@ -1246,7 +1339,8 @@
   "e": "Wilhelm I. wurde in Versailles zum Kaiser ausgerufen, Bismarck war Reichskanzler.",
   "h": "Eiserner Kanzler.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "sg9ett",
@@ -1266,7 +1360,9 @@
   ],
   "e": "Marx analysierte die kapitalistische Wirtschaft und den Gegensatz von Kapital und Arbeit. Mit Engels verfasste er das Kommunistische Manifest.",
   "h": "Trier.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "13x86xa",
@@ -1286,7 +1382,9 @@
   ],
   "e": "Die Schlacht in Belgien beendete Napoleons „Hundert Tage“. Er wurde nach St. Helena verbannt.",
   "h": "Der „Eiserne Herzog“.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "2w62xe",
@@ -1307,7 +1405,8 @@
   "e": "„Liberté, Égalité, Fraternité“ ist bis heute Wahlspruch Frankreichs. Die Erklärung der Menschen- und Bürgerrechte stammt von 1789.",
   "h": "Auf Französisch.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1p2vue3",
@@ -1327,7 +1426,9 @@
   ],
   "e": "Er machte rund 98 % der Bevölkerung aus, hatte aber die geringsten Rechte. Er trug die Hauptsteuerlast.",
   "h": "Alle anderen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "11vp4zs",
@@ -1347,7 +1448,9 @@
   ],
   "e": "Die Terreur forderte Zehntausende Todesopfer. Robespierre wurde 1794 selbst gestürzt und hingerichtet.",
   "h": "Der „Unbestechliche“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "k04v4k",
@@ -1367,7 +1470,9 @@
   ],
   "e": "Der Code Napoléon garantierte u. a. Gleichheit vor dem Gesetz und Eigentum. Er prägte das Recht in Europa und Lateinamerika.",
   "h": "Napoleon.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ojojvp",
@@ -1388,7 +1493,8 @@
   "e": "Napoleon wollte Großbritannien wirtschaftlich schwächen. Das Embargo schadete aber auch dem Kontinent und trug zum Russlandfeldzug bei.",
   "h": "Embargo.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "pt8zi8",
@@ -1409,7 +1515,8 @@
   "e": "Metternich strebte ein Gleichgewicht der Mächte und die Wiederherstellung der alten Ordnung an. Die Zeit nach 1815 wird „Vormärz“ genannt.",
   "h": "Gleichgewicht der Mächte.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "11q55ye",
@@ -1429,7 +1536,9 @@
   ],
   "e": "Der Zollverein förderte die wirtschaftliche Einheit unter Preußens Führung. Österreich gehörte nicht dazu.",
   "h": "Einheit durch Handel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "135xbcy",
@@ -1449,8 +1558,9 @@
   ],
   "e": "Die großdeutsche Lösung hätte Österreich einbezogen. 1871 setzte sich die kleindeutsche durch.",
   "h": "Ohne den Habsburgerstaat.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "agu9cg",
@@ -1471,7 +1581,8 @@
   "e": "Bismarck kürzte den Bericht über ein Gespräch in Bad Ems und verschärfte so den Ton. Frankreich erklärte den Krieg.",
   "h": "Bad Ems.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "wxp7jc",
@@ -1487,12 +1598,13 @@
    "",
    "Gegen sie richteten sich die Sozialistengesetze.",
    "Sie waren zeitweise Bismarcks Verbündete.",
-   "Sie wurden erst später eingeschränkt."
+   "Sie trafen vor allem die Sozialistengesetze, nicht der Kulturkampf."
   ],
   "e": "Bismarck sah die Zentrumspartei als Reichsfeind. Der Konflikt wurde in den 1880ern entschärft.",
   "h": "Zentrum und Papst.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xtciyf",
@@ -1513,7 +1625,8 @@
   "e": "Die Sozialgesetze sollten die Arbeiter an den Staat binden und die Sozialdemokratie schwächen. Sie sind Vorbild für Sozialstaaten.",
   "h": "Zuerst Gesundheit.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bkmffs",
@@ -1533,7 +1646,9 @@
   ],
   "e": "Man einigte sich auf Regeln für Kolonialerwerb, Afrikaner wurden nicht gefragt. Der Kongo wurde Privatbesitz Leopolds II.",
   "h": "Bismarck lud ein.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "uznejs",
@@ -1551,9 +1666,11 @@
    "Landwirtschaft war nicht der zentrale Antrieb.",
    "Sie nahm zu."
   ],
-  "e": "Die Industrien brauchten Rohstoffe und Märkte, dazu kamen Prestige und Strategie. Die Kolonien waren oft nur Vorwand für Macht.",
+  "e": "Die Industrien brauchten Rohstoffe und Absatzmärkte. Hinzu kamen Prestige, strategische Interessen und ein rassistisch begründetes Sendungsbewusstsein.",
   "h": "Industrie braucht Märkte.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "q691p7",
@@ -1574,7 +1691,8 @@
   "e": "China hatte den Opiumhandel verboten. Im Frieden von Nanking 1842 musste es Hongkong abtreten.",
   "h": "Hongkong.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jkbeph",
@@ -1595,7 +1713,8 @@
   "e": "1868 kam der Tenno wieder an die Macht. Japan industrialisierte sich rasch nach westlichem Vorbild.",
   "h": "1868.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ec4cdz",
@@ -1615,8 +1734,9 @@
   ],
   "e": "Die „Schwarzen Schiffe“ beendeten die Abschottung unter dem Shogunat. Die ungleichen Verträge lösten Reformen aus.",
   "h": "US-Marine.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "c6nb16",
@@ -1637,7 +1757,8 @@
   "e": "Sie besagte, die USA seien zur Ausdehnung über den Kontinent bestimmt. Die Folgen für die indigene Bevölkerung waren verheerend.",
   "h": "Vorherbestimmung.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "3mv11x",
@@ -1658,7 +1779,8 @@
   "e": "Die USA wandten sich gegen neue europäische Kolonien in der westlichen Hemisphäre. Später wurde sie als Anspruch auf Vormacht gelesen.",
   "h": "Präsident Monroe richtete sich gegen neue Kolonien.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "2epwvq",
@@ -1678,7 +1800,9 @@
   ],
   "e": "Die Südstaaten traten aus der Union aus, als Lincoln gewählt wurde. Der Krieg endete 1865 mit dem Sieg der Union.",
   "h": "Nord gegen Süd.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rxu4b1",
@@ -1699,7 +1823,8 @@
   "e": "Sie erklärte Sklaven in den Rebellenstaaten für frei. Der 13. Zusatzartikel schaffte die Sklaverei 1865 endgültig ab.",
   "h": "Präsident.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "703wzn",
@@ -1719,7 +1844,9 @@
   ],
   "e": "Die Kolonisten hatten keine Abgeordneten im britischen Parlament. Das war ein zentraler Grund für die Amerikanische Revolution.",
   "h": "Boston Tea Party.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "77vue2",
@@ -1739,7 +1866,9 @@
   ],
   "e": "Sie garantieren u. a. Meinungs-, Religions- und Versammlungsfreiheit. Sie traten 1791 in Kraft.",
   "h": "Grundrechte.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1s1je1l",
@@ -1760,7 +1889,8 @@
   "e": "Jefferson wurde später dritter Präsident der USA. Der Text beruft sich auf Naturrechte.",
   "h": "Virginia.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1m2bvkp",
@@ -1781,7 +1911,8 @@
   "e": "Die Revolution führte 1804 zum ersten freien Staat von früher Versklavten. Louverture starb 1803 in französischer Haft.",
   "h": "Aus Saint-Domingue.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "dyw00w",
@@ -1802,7 +1933,8 @@
   "e": "Bolívar strebte ein vereintes Südamerika an. Das Projekt Großkolumbien zerfiel jedoch.",
   "h": "„El Libertador“.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "caih0v",
@@ -1822,7 +1954,9 @@
   ],
   "e": "Im Kommunistischen Manifest steht der Klassenkampf zwischen Bourgeoisie und Proletariat im Zentrum.",
   "h": "Lohnarbeiter.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "36veof",
@@ -1843,7 +1977,8 @@
   "e": "Marx und Engels riefen zur internationalen Solidarität der Arbeiter auf. Der Satz wurde zum Leitspruch der Arbeiterbewegung.",
   "h": "Am Schluss.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "10sortd",
@@ -1863,7 +1998,9 @@
   ],
   "e": "Der Aufstand wurde von preußischem Militär niedergeschlagen. Gerhart Hauptmann und Heinrich Heine verarbeiteten ihn literarisch.",
   "h": "Soziale Frage.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "b9sb96",
@@ -1883,7 +2020,9 @@
   ],
   "e": "Individuen mit besser angepassten Merkmalen haben mehr Nachkommen. Die Vererbungsgesetze kannte Darwin noch nicht.",
   "h": "Survival of the fittest.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "izf3rj",
@@ -1903,7 +2042,9 @@
   ],
   "e": "Koch erhielt 1905 den Nobelpreis für Medizin. Er ist Begründer der modernen Bakteriologie.",
   "h": "Nobelpreis 1905.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "z532eo",
@@ -1923,7 +2064,9 @@
   ],
   "e": "Jenner nutzte Kuhpocken zur Immunisierung. Das Wort Vakzine kommt von „vacca“, lat. Kuh.",
   "h": "Kuhpocken.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ejvz50",
@@ -1932,19 +2075,20 @@
   "a": [
    "Wiedergeburt",
    "Aufklärung",
-   "Erneuerung",
+   "Blütezeit",
    "Entdeckung"
   ],
   "w": [
    "",
-   "Es bedeutet „Erleuchtung“ und bezeichnet eine spätere Epoche.",
-   "Der Begriff besagt mehr, nämlich die Wiedergeburt der Antike.",
-   "Sie bedeutet nicht Entdeckung."
+   "Die Aufklärung ist eine eigene, spätere Epoche im 18. Jahrhundert.",
+   "Eine Blütezeit war sie, wörtlich heißt das Wort aber Wiedergeburt.",
+   "Das Wort bedeutet nicht Entdeckung."
   ],
   "e": "Die Epoche knüpfte an Kunst und Denken der Antike an. Sie begann im 14. Jahrhundert in Italien.",
   "h": "Antike.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1sfs6b4",
@@ -1964,7 +2108,9 @@
   ],
   "e": "Die Bankiersfamilie förderte Künstler wie Botticelli und Michelangelo. Lorenzo de' Medici wird „der Prächtige“ genannt.",
   "h": "Bankiers.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19ifxwb",
@@ -1984,8 +2130,9 @@
   ],
   "e": "Las Casas schrieb über die Verwüstung der Indios. Er löste eine Debatte über Menschenrechte aus.",
   "h": "Bischof von Chiapas.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1d650f7",
@@ -2001,11 +2148,13 @@
    "",
    "Er regierte im 16. Jahrhundert.",
    "Er eroberte Ägypten.",
-   "Er unterlag 1402 den Mongolen."
+   "Er unterlag 1402 Timur bei Ankara."
   ],
   "e": "Mehmed erhielt den Beinamen „der Eroberer“. Die Stadt wurde Istanbul.",
   "h": "Eroberer.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "be3cka",
@@ -2025,7 +2174,9 @@
   ],
   "e": "Ein Entsatzheer unter Jan III. Sobieski besiegte das Heer Kara Mustafas. Danach verloren die Osmanen große Gebiete.",
   "h": "Polnische Reiter.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "lamjdr",
@@ -2046,7 +2197,8 @@
   "e": "Er baute das Heer stark aus und sparte am Hof. Sein Sohn nutzte die Armee für Eroberungen.",
   "h": "Heer.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "150ck3",
@@ -2066,7 +2218,9 @@
   ],
   "e": "Herrscher wie Friedrich II. und Joseph II. verstanden sich als „erste Diener des Staates“. Gewaltenteilung blieb aus.",
   "h": "Friedrich der Große.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wov61g",
@@ -2086,7 +2240,9 @@
   ],
   "e": "Das Bündnissystem verfestigte Blöcke in Europa. 1914 zog es die Mächte in den Krieg.",
   "h": "Gegen den Dreibund.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1007j6e",
@@ -2106,8 +2262,9 @@
   ],
   "e": "Wenige Reiche hatten so viel Gewicht wie viele Arme. Es galt bis 1918.",
   "h": "Steuerklassen.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tnxy7q",
@@ -2127,8 +2284,9 @@
   ],
   "e": "Peter modernisierte Russland nach westlichem Vorbild. Die Stadt liegt an der Newa.",
   "h": "Newa.",
-  "d": 2,
-  "p": 3
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ytdr9u",
@@ -2149,7 +2307,8 @@
   "e": "Nach der Niederlage im Krimkrieg galt Russland als rückständig. Die Befreiung war mit hohen Ablösezahlungen verbunden.",
   "h": "Befreier-Zar.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "18c6k4n",
@@ -2169,7 +2328,9 @@
   ],
   "e": "Eine Linie westlich der Kapverden trennte die Einflussgebiete. Daher spricht man in Brasilien Portugiesisch, im übrigen Südamerika Spanisch.",
   "h": "Papst als Schiedsrichter.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "dr0e5y",
@@ -2189,7 +2350,9 @@
   ],
   "e": "Die Fürsten erhielten das Recht zu eigener Außenpolitik. Das Reich blieb ein lockerer Verband.",
   "h": "Zersplitterung.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1r07zkm",
@@ -2209,7 +2372,9 @@
   ],
   "e": "Zugelassen waren nur Katholiken und Lutheraner. Wer anders glaubte, durfte auswandern.",
   "h": "„Wessen Land ...“",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "317z5f",
@@ -2229,7 +2394,9 @@
   ],
   "e": "Protestantische Adlige warfen kaiserliche Statthalter aus dem Fenster der Prager Burg. Der Konflikt weitete sich zum europäischen Krieg.",
   "h": "Böhmen.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "p6woiy",
@@ -2249,7 +2416,9 @@
   ],
   "e": "Ludwig XIV. regierte als „Sonnenkönig“ von Versailles aus. Ob er den Satz wirklich sagte, ist unsicher.",
   "h": "Sonnenkönig.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bkafi1",
@@ -2269,7 +2438,9 @@
   ],
   "e": "Staaten wollten eine positive Handelsbilanz und viel Edelmetall erzielen. Colbert unter Ludwig XIV. gilt als Vertreter.",
   "h": "Colbert.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "vzb09g",
@@ -2289,8 +2460,9 @@
   ],
   "e": "Elcano führte das letzte Schiff zurück nach Spanien. Nur 18 von rund 240 Männern kamen an.",
   "h": "Magalhães.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "3vvmey",
@@ -2310,8 +2482,9 @@
   ],
   "e": "Portugal sicherte sich damit den Gewürzhandel. Der Weg um Afrika ersetzte die Landwege.",
   "h": "Kalikut.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fh2rbn",
@@ -2332,7 +2505,8 @@
   "e": "Von 1948 bis 1952 flossen rund 13 Milliarden Dollar. Die Hilfe sollte auch den Einfluss des Kommunismus eindämmen.",
   "h": "George Marshall.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1b0y5zd",
@@ -2352,8 +2526,9 @@
   ],
   "e": "Der legale Weg erleichterte die Machtübernahme. Binnen Monaten wurde die Demokratie abgeschafft.",
   "h": "30. Januar 1933.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "qpchm1",
@@ -2373,7 +2548,9 @@
   ],
   "e": "Herschel Grynszpan schoss in Paris. Daraufhin wurden Synagogen angezündet und Zehntausende verhaftet.",
   "h": "Paris.",
-  "d": 3
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "op0xz7",
@@ -2393,8 +2570,9 @@
   ],
   "e": "Frankreich besetzte 1923 das Ruhrgebiet, die Regierung finanzierte den Widerstand mit der Notenpresse. Die Rentenmark beendete die Inflation.",
   "h": "Ein Gebiet an der Ruhr spielte eine Rolle, dazu die Notenpresse.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "vh16c1",
@@ -2415,7 +2593,8 @@
   "e": "Mit dem Aufruf vom 12. November 1918 wurde das Wahlrecht für alle über 20 eingeführt. Bei der Wahl im Januar 1919 durften Frauen erstmals wählen.",
   "h": "Revolutionsregierung.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "11s37at",
@@ -2436,7 +2615,8 @@
   "e": "Die NATO verpflichtet zum Beistand nach Artikel 5. Deutschland trat 1955 bei.",
   "h": "Nordatlantik.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hocq0b",
@@ -2444,9 +2624,9 @@
   "q": "Was löste 1914 den Ersten Weltkrieg aus?",
   "a": [
    "Das Attentat von Sarajevo",
-   "Der deutsche Einmarsch in das neutrale Polen",
-   "Die Oktoberrevolution der Bolschewiki in Russland",
-   "Der Börsencrash an der Wall Street in New York"
+   "Der deutsche Überfall auf Polen",
+   "Die Oktoberrevolution in Russland",
+   "Der Börsencrash in New York"
   ],
   "w": [
    "",
@@ -2457,7 +2637,8 @@
   "e": "Das Attentat am 28. Juni 1914 setzte eine Kette von Bündnisfällen in Gang.",
   "h": "Ein Anschlag auf dem Balkan.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1u0nybw",
@@ -2477,7 +2658,9 @@
   ],
   "e": "Deutschland wollte einen Zweifrontenkrieg durch schnellen Sieg im Westen verhindern. Das scheiterte 1914 an der Marne.",
   "h": "Deutschland wollte einen Zweifrontenkrieg schnell entscheiden.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "3n6v7e",
@@ -2497,8 +2680,9 @@
   ],
   "e": "Bei Verdun gab es rund 700.000 Tote und Verwundete, an der Somme über eine Million. Der Krieg war ein Abnutzungskrieg.",
   "h": "Fort im Osten Frankreichs.",
-  "d": 2,
-  "p": 3
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "105oen7",
@@ -2518,7 +2702,9 @@
   ],
   "e": "Die Versenkung von Handelsschiffen und das Zimmermann-Telegramm trieben die USA in den Krieg. Das Kräftegleichgewicht verschob sich.",
   "h": "Torpedos.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "u94f72",
@@ -2539,7 +2725,8 @@
   "e": "Nach der Oktoberrevolution entstand die Sowjetunion. Die Zarenfamilie wurde 1918 ermordet.",
   "h": "Wladimir Iljitsch.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "19aa3v4",
@@ -2560,7 +2747,8 @@
   "e": "Russland musste große Gebiete abtreten. Nach der deutschen Niederlage im November 1918 wurde der Vertrag annulliert.",
   "h": "Ostfront.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "13q0b5t",
@@ -2581,7 +2769,8 @@
   "e": "Der Matrosenaufstand weitete sich auf das Reich aus. Am 9. November wurde die Abdankung Wilhelms II. verkündet, die Republik ausgerufen.",
   "h": "Hafenstadt.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mnr3tt",
@@ -2602,7 +2791,8 @@
   "e": "Der „Kriegsschuldartikel“ wurde in Deutschland als Schmach empfunden. Er belastete die Weimarer Republik.",
   "h": "Schuldartikel.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1f8k4c5",
@@ -2618,12 +2808,13 @@
    "",
    "Das behauptete die Legende nicht.",
    "Das behauptete sie nicht.",
-   "Der Krieg begann mit dem Aufmarsch aller Beteiligten."
+   "Das behauptete sie nicht; sie zielte auf angeblichen Verrat im Inneren."
   ],
   "e": "Die Legende belastete die Demokratie und war falsch. Die Oberste Heeresleitung hatte 1918 selbst den Waffenstillstand gefordert.",
   "h": "Hindenburg.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ypblz5",
@@ -2644,7 +2835,8 @@
   "e": "Der Senat lehnte den Versailler Vertrag ab. Der Völkerbund blieb dadurch geschwächt.",
   "h": "14 Punkte.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "12qvw7d",
@@ -2664,8 +2856,9 @@
   ],
   "e": "Der Artikel 48 wurde ab 1930 für Präsidialkabinette genutzt. Das untergrub das Parlament.",
   "h": "Notstand.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "rigr6t",
@@ -2685,7 +2878,9 @@
   ],
   "e": "Staatliche Investitionen und Sozialgesetze sollten die Arbeitslosigkeit senken. Die Börse war 1929 abgestürzt.",
   "h": "Neu verteilen.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xvf2sg",
@@ -2706,7 +2901,8 @@
   "e": "Damit war die Gewaltenteilung außer Kraft gesetzt. Nur die SPD stimmte dagegen.",
   "h": "Das Parlament gab seine wichtigste Aufgabe ab.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rz8caz",
@@ -2726,7 +2922,9 @@
   ],
   "e": "Dadurch konnten Gegner ohne Rechtsgrundlage verhaftet werden. Sie blieb bis 1945 gültig.",
   "h": "Die Verordnung schränkte Freiheiten der Bürger massiv ein.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "99zaty",
@@ -2746,8 +2944,9 @@
   ],
   "e": "Das Reichsbürgergesetz und das Blutschutzgesetz machten Juden zu Menschen zweiter Klasse. Sie waren eine Stufe auf dem Weg zum Holocaust.",
   "h": "Rassegesetze.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "oy1knp",
@@ -2768,7 +2967,8 @@
   "e": "Großbritannien und Frankreich gaben nach, um Krieg zu vermeiden (Appeasement). Hitler besetzte 1939 die ganze Tschechoslowakei.",
   "h": "Chamberlain.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ft51l7",
@@ -2789,7 +2989,8 @@
   "e": "Der Nichtangriffspakt enthielt geheime Zusatzprotokolle über die Aufteilung Polens. Er wurde im August 1939 geschlossen.",
   "h": "Molotow und Ribbentrop.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "14sjsml",
@@ -2809,8 +3010,9 @@
   ],
   "e": "Der Name geht auf Friedrich Barbarossa zurück. Der Krieg im Osten wurde als Vernichtungskrieg geführt.",
   "h": "Staufer.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "b7derz",
@@ -2830,8 +3032,9 @@
   ],
   "e": "Die Rote Armee ging danach in die Offensive. Rund 90.000 deutsche Soldaten gerieten in Gefangenschaft.",
   "h": "Wolga.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "m0wcg6",
@@ -2852,7 +3055,8 @@
   "e": "Japan griff am 7. Dezember 1941 an. Deutschland erklärte den USA wenige Tage später den Krieg.",
   "h": "Hawaii.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "dg99tl",
@@ -2872,8 +3076,9 @@
   ],
   "e": "Der D-Day am 6. Juni 1944 eröffnete die Westfront. Es war die größte amphibische Operation der Geschichte.",
   "h": "D-Day.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "bdht7c",
@@ -2893,29 +3098,31 @@
   ],
   "e": "Unter Leitung von Robert Oppenheimer entstanden die Bomben in Los Alamos. Sie wurden 1945 auf Hiroshima und Nagasaki abgeworfen.",
   "h": "Los Alamos.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "5jgo1m",
   "s": "20. Jahrhundert & Gegenwart",
   "q": "Wofür wurden die Hauptkriegsverbrecher in den Nürnberger Prozessen angeklagt?",
   "a": [
-   "Verbrechen gegen Frieden und Menschlichkeit",
-   "Nur für Verbrechen gegen alliierte Besatzungstruppen",
-   "Nur für Wirtschaftsdelikte und Bereicherung im Amt",
-   "Nur für Hochverrat und Eidbruch gegenüber dem Reich"
+   "Krieg und Menschheitsverbrechen",
+   "Taten gegen Besatzungstruppen",
+   "Bereicherung im Amt",
+   "Hochverrat am Deutschen Reich"
   ],
   "w": [
    "",
-   "Das war nicht Gegenstand der Anklage.",
-   "Sie waren nur ein Teil der Verfahren.",
-   "Es ging um Taten gegen andere Völker und Menschen."
+   "Taten gegen Besatzungstruppen waren nicht der Kern der Anklage.",
+   "Bereicherung war kein Anklagepunkt.",
+   "Hochverrat gegenüber dem Reich war kein Anklagepunkt."
   ],
   "e": "Die Prozesse 1945/46 gaben dem Völkerstrafrecht Impulse. Zwölf Angeklagte erhielten das Todesurteil. Die Anklagepunkte waren Verschwörung, Verbrechen gegen den Frieden, Kriegsverbrechen und Verbrechen gegen die Menschlichkeit.",
   "h": "Völkerstrafrecht.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "6e6u8n",
@@ -2936,7 +3143,8 @@
   "e": "Auf der Krim legten sie die Aufteilung Deutschlands und die Nachkriegsordnung fest. Frankreich bekam eine Besatzungszone.",
   "h": "Krim.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "gnat9d",
@@ -2952,11 +3160,13 @@
    "",
    "Er prägte die Truman-Doktrin.",
    "Er war Sowjetführer und nicht Urheber des Begriffs.",
-   "Er prägte das westdeutsche Politikbild."
+   "Er war ab 1949 Bundeskanzler, der Begriff stammt nicht von ihm."
   ],
   "e": "Churchill hielt die Rede in Fulton (USA). Der Begriff wurde Symbol des Kalten Krieges.",
   "h": "Fulton.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1r4b7ae",
@@ -2977,7 +3187,8 @@
   "e": "Die USA wollten Länder wie Griechenland und die Türkei unterstützen. Das war der Beginn der Containment-Politik.",
   "h": "Containment.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1uqz8rn",
@@ -2998,7 +3209,8 @@
   "e": "Flugzeuge, die „Rosinenbomber“, brachten Lebensmittel und Kohle. Die Sowjetunion gab die Blockade auf.",
   "h": "Rosinenbomber.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "uej19z",
@@ -3019,7 +3231,8 @@
   "e": "Die Währungsreform legte die Grundlage für das Wirtschaftswunder. Der Anlass für die Blockade war der Streit um die Währung.",
   "h": "Die Währungsreform war Anlass für die Berlin-Blockade.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1q0nrd2",
@@ -3039,7 +3252,9 @@
   ],
   "e": "Erhard setzte auf Soziale Marktwirtschaft und folgte 1963 Adenauer als Kanzler.",
   "h": "Zigarre.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "etl1xo",
@@ -3059,7 +3274,9 @@
   ],
   "e": "Adenauer und de Gaulle vereinbarten enge Zusammenarbeit. Daraus entstanden Jugendwerk und Konsultationen.",
   "h": "Adenauer und de Gaulle.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15hl1a",
@@ -3079,7 +3296,9 @@
   ],
   "e": "Brandt kniete 1970 in Warschau und erhielt 1971 den Friedensnobelpreis.",
   "h": "Kniefall.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ltf596",
@@ -3100,7 +3319,8 @@
   "e": "Aus Streiks von Bauarbeitern wurde eine Massenbewegung. Sowjetische Panzer schlugen ihn nieder.",
   "h": "Arbeiter.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fc0dq7",
@@ -3121,7 +3341,8 @@
   "e": "Bis dahin waren rund 2,7 Millionen Menschen geflohen. Die Mauer stand bis 1989.",
   "h": "Millionen Menschen hatten die DDR bis dahin verlassen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "19jx6y4",
@@ -3141,7 +3362,9 @@
   ],
   "e": "Die Stasi führte Akten über Millionen Menschen und nutzte Inoffizielle Mitarbeiter. Nach 1989 wurden die Akten zugänglich.",
   "h": "Spitzel.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cv7bbm",
@@ -3162,7 +3385,8 @@
   "e": "Der Rat für gegenseitige Wirtschaftshilfe wurde 1949 gegründet. Er sollte die Planwirtschaften verzahnen.",
   "h": "Moskau.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "7b5i4a",
@@ -3183,7 +3407,8 @@
   "e": "Schabowski verkündete, Reisen seien „sofort“ möglich. Tausende strömten an die Grenzübergänge.",
   "h": "Zettel.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "tuuu4a",
@@ -3204,7 +3429,8 @@
   "e": "Ausgangspunkt waren Friedensgebete in der Nikolaikirche. Der Ruf „Wir sind das Volk“ wurde zum Symbol.",
   "h": "Nikolaikirche.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "17wsx9n",
@@ -3213,19 +3439,20 @@
   "a": [
    "Beitritt nach Artikel 23 GG",
    "Neue Verfassung nach Artikel 146",
-   "Fusion durch einen Staatsvertrag",
+   "Gründung eines neuen Staates",
    "Volksentscheid"
   ],
   "w": [
    "",
    "Dies wäre der Weg einer neuen Verfassung gewesen.",
-   "Der Staatsvertrag regelte nur die Währungsunion.",
+   "Es entstand kein neuer Staat, die DDR trat der Bundesrepublik bei.",
    "Es gab keinen Volksentscheid."
   ],
   "e": "Am 3. Oktober 1990 traten die Länder der DDR bei. Das Grundgesetz gilt seither für ganz Deutschland.",
   "h": "Alter Artikel.",
   "d": 3,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1brwlar",
@@ -3246,7 +3473,8 @@
   "e": "Die vier Siegermächte und beide deutsche Staaten bestätigten die Grenzen. Er ersetzte einen Friedensvertrag.",
   "h": "Zwei deutsche Staaten, vier Mächte.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "vki7zq",
@@ -3266,8 +3494,9 @@
   ],
   "e": "Glasnost bedeutet Offenheit, Perestroika Umbau. Die Reformen beschleunigten den Zerfall des Ostblocks.",
   "h": "Offenheit und Umbau.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xak3ow",
@@ -3288,7 +3517,8 @@
   "e": "Die Erklärung wurde 1948 beschlossen. Sie ist rechtlich nicht bindend, hat aber Verfassungen beeinflusst.",
   "h": "First Lady.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "evrstu",
@@ -3308,7 +3538,9 @@
   ],
   "e": "Sie sollten die Weltwirtschaft nach dem Krieg stabilisieren. Das System fester Wechselkurse endete 1973.",
   "h": "Dollar.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1r9efr3",
@@ -3328,7 +3560,9 @@
   ],
   "e": "Nach dem Jom-Kippur-Krieg drosselte die OPEC die Fördermenge. In Deutschland gab es autofreie Sonntage.",
   "h": "Jom-Kippur-Krieg.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "dztjj3",
@@ -3349,7 +3583,8 @@
   "e": "Jerusalem sollte unter internationale Verwaltung kommen. Die arabische Seite lehnte den Plan ab.",
   "h": "Resolution 181.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ihnb5l",
@@ -3369,7 +3604,9 @@
   ],
   "e": "Sadat und Begin erhielten den Friedensnobelpreis. Ägypten erkannte Israel als erster arabischer Staat an.",
   "h": "Sadat und Begin.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kmvuk2",
@@ -3389,7 +3626,9 @@
   ],
   "e": "Großbritannien, Frankreich und Israel griffen Ägypten an. Die USA und die UdSSR erzwangen den Rückzug.",
   "h": "Ägyptens Präsident übernahm eine wichtige Wasserstraße.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "18ysydq",
@@ -3409,7 +3648,9 @@
   ],
   "e": "Der Schah floh, es entstand die Islamische Republik. Die Botschaftsbesetzung belastete das Verhältnis zu den USA.",
   "h": "Ajatollah.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1sj2l6y",
@@ -3430,7 +3671,8 @@
   "e": "Mandela war 27 Jahre in Haft. Er und de Klerk erhielten 1993 den Friedensnobelpreis.",
   "h": "Robben Island.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1d3kxtt",
@@ -3450,7 +3692,9 @@
   ],
   "e": "Alexander Dubček wollte einen „Sozialismus mit menschlichem Antlitz“. Die Sowjetunion griff militärisch ein.",
   "h": "August 1968.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ww6tx4",
@@ -3470,7 +3714,9 @@
   ],
   "e": "Die Bewegung begann 1980 in der Danziger Werft. Wałęsa erhielt 1983 den Friedensnobelpreis.",
   "h": "Danzig.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "8rahsv",
@@ -3485,13 +3731,14 @@
   "w": [
    "",
    "Die NATO war nicht Beteiligte.",
-   "Er wurde 1990 geschlossen.",
+   "Einen Friedensvertrag ersetzte erst 1990 der Zwei-plus-Vier-Vertrag.",
    "Die Schlussakte war vor allem politisch, kein Handelsvertrag."
   ],
-  "e": "Sie war nicht rechtlich bindend. Dissidenten beriefen sich später auf die Menschenrechte. Ost und West vereinbarten darin Grundsätze zu Grenzen, Menschenrechten und Zusammenarbeit.",
+  "e": "Ost und West vereinbarten darin Grundsätze zu Grenzen, Menschenrechten und Zusammenarbeit. Sie war rechtlich nicht bindend, doch Dissidenten beriefen sich später auf sie.",
   "h": "Helsinki.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pqjj87",
@@ -3512,7 +3759,9 @@
   "e": "Reagan und Gorbatschow unterzeichneten den Vertrag. Er endete 2019 nach dem Rückzug der USA.",
   "h": "Reagan und Gorbatschow.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "22i35k",
@@ -3530,10 +3779,11 @@
    "Sie verübten Anschläge, entführten aber nicht Schleyer.",
    "Er wurde erst später aktiv."
   ],
-  "e": "Der „Deutsche Herbst“ endete mit den Selbstmorden der Gefangenen in Stammheim. Die Entführung der „Landshut“ wurde beendet.",
+  "e": "Der „Deutsche Herbst“ endete mit der Befreiung der entführten Lufthansa-Maschine „Landshut“ in Mogadischu, den Selbstmorden der RAF-Häftlinge in Stammheim und der Ermordung Schleyers.",
   "h": "Baader-Meinhof.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o9cubo",
@@ -3553,8 +3803,9 @@
   ],
   "e": "Ein Polizist erschoss Ohnesorg bei einer Demonstration gegen den Schah. Es folgten Proteste in der Bundesrepublik.",
   "h": "Schah-Besuch.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1iyvhoq",
@@ -3574,7 +3825,9 @@
   ],
   "e": "Schoa bedeutet „Katastrophe“. Rund sechs Millionen Juden wurden ermordet.",
   "h": "Katastrophe.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "7lnxtr",
@@ -3594,9 +3847,10 @@
   ],
   "e": "Die Bombe verletzte Hitler nur leicht. Der Umsturzversuch scheiterte.",
   "h": "Wolfsschanze.",
-  "d": 2,
+  "d": 1,
   "lenOk": true,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "e56ipu",
@@ -3616,8 +3870,9 @@
   ],
   "e": "Die Anschläge töteten rund 3000 Menschen. Daraufhin begann der Krieg in Afghanistan.",
   "h": "Bin Laden.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "7u3n10",
@@ -3637,7 +3892,9 @@
   ],
   "e": "Es teilte Bosnien in zwei Teilgebiete. Er wurde auf einem US-Militärstützpunkt verhandelt.",
   "h": "Ohio.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "103rwvv",
@@ -3657,7 +3914,9 @@
   ],
   "e": "Das Abkommen sah eine Teilautonomie für die Palästinenser vor. Rabin wurde 1995 ermordet.",
   "h": "Händedruck.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "j2hly1",
@@ -3678,7 +3937,8 @@
   "e": "Die Kriege in Kroatien, Bosnien und im Kosovo forderten viele Opfer. Er bestand aus sechs Teilrepubliken.",
   "h": "Balkan.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1egp4mb",
@@ -3698,7 +3958,9 @@
   ],
   "e": "Gegründet 1961 in Belgrad, u. a. mit Tito, Nehru und Nasser. Sie wurde Stimme der Dritten Welt.",
   "h": "Dritter Weg.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "stdudk",
@@ -3718,7 +3980,9 @@
   ],
   "e": "Der Norden kam unter sowjetischen, der Süden unter amerikanischen Einfluss. Der Koreakrieg 1950–53 verfestigte die Teilung.",
   "h": "38.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1euwf5m",
@@ -3739,7 +4003,8 @@
   "e": "Die Kommunisten siegten im Bürgerkrieg. Das Ausrufen geschah am Tor des Himmlischen Friedens.",
   "h": "Peking.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "u47jqf",
@@ -3759,7 +4024,9 @@
   ],
   "e": "Die forcierte Industrialisierung führte zu Millionen Hungertoten. Der Anspruch scheiterte.",
   "h": "Stahl im Hinterhof.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1c5yppe",
@@ -3779,8 +4046,9 @@
   ],
   "e": "Apartheid bedeutet „Getrenntheit“ auf Afrikaans. Sie wurde 1948 gesetzlich eingeführt.",
   "h": "Afrikaans.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "20. Jahrhundert & Gegenwart",
@@ -3801,7 +4069,8 @@
   "h": "Ein Angriff auf das östliche Nachbarland.",
   "d": 1,
   "id": "n6f7ee83",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "20. Jahrhundert & Gegenwart",
@@ -3822,7 +4091,8 @@
   "h": "Im Frühling.",
   "d": 1,
   "id": "n3bcae38",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "20. Jahrhundert & Gegenwart",
@@ -3843,7 +4113,8 @@
   "h": "Auf Hebräisch heißt er Schoa.",
   "d": 1,
   "id": "n1afc2eb",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "20. Jahrhundert & Gegenwart",
@@ -3864,7 +4135,8 @@
   "h": "Heute ein Feiertag im Herbst.",
   "d": 1,
   "id": "nb731eb2",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Neuzeit (1450–1914)",
@@ -3885,7 +4157,8 @@
   "h": "Gutenberg.",
   "d": 1,
   "id": "n59aac55",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Antike & Mittelalter",
@@ -3906,6 +4179,7 @@
   "h": "Griechisch: Herrschaft des Volkes.",
   "d": 1,
   "id": "n214b8f7",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  }
 ]
