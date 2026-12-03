@@ -17,7 +17,10 @@
   ],
   "e": "Afrikanische Elefantenbullen werden bis zu etwa 6 Tonnen schwer. Die Giraffe ist das höchste Landtier.",
   "h": "Es hat einen Rüssel und große Ohren.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "168moj7",
@@ -37,7 +40,9 @@
   ],
   "e": "Der Gepard beschleunigt auf bis zu etwa 100 km/h, hält das aber nur wenige Sekunden durch.",
   "h": "Eine gefleckte Großkatze Afrikas.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "102jhaw",
@@ -58,7 +63,8 @@
   "e": "Zwei Kiemenherzen pumpen Blut durch die Kiemen, ein Körperherz versorgt den Rest.",
   "h": "Zwei plus eins.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1s6tuod",
@@ -78,7 +84,10 @@
   ],
   "e": "Blauwale werden bis etwa 30 m lang und über 100 t schwer, größer als jedes bekannte Tier.",
   "h": "Es lebt im Meer und ist ein Säugetier.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "b810ss",
@@ -98,7 +107,9 @@
   ],
   "e": "Spinnentiere haben acht Beine und zwei Körperabschnitte; Insekten haben sechs Beine und drei Abschnitte.",
   "h": "Vier Paare.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pc4fsv",
@@ -118,7 +129,9 @@
   ],
   "e": "Allesfresser (Omnivoren) wie Wildschwein, Bär oder Mensch nutzen beide Nahrungsquellen.",
   "h": "Lateinisch „omnis“ = alles.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "u1lh1n",
@@ -138,7 +151,9 @@
   ],
   "e": "Schmetterlinge durchlaufen eine vollständige Verwandlung: Ei, Raupe, Puppe, Falter.",
   "h": "Griechisch für „Umgestaltung“.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ahhqda",
@@ -158,7 +173,9 @@
   ],
   "e": "Kaiserpinguine brüten bei bis zu etwa minus 40 °C; die Männchen halten das Ei auf den Füßen warm.",
   "h": "Er lebt am Südpol.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tamzv6",
@@ -179,7 +196,8 @@
   "e": "Riesenschildkröten gehören zu den langlebigsten Wirbeltieren; einzelne Tiere wurden deutlich über 150 Jahre alt.",
   "h": "Mehr als ein Jahrhundert.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fxb15f",
@@ -189,17 +207,20 @@
    "Giraffe",
    "Afrikanischer Elefant",
    "Strauß",
-   "Giraffengazelle"
+   "Elch"
   ],
   "w": [
    "",
    "Der Elefant ist schwerer, aber niedriger (Schulterhöhe etwa 3,5 m).",
    "Der Strauß ist der höchste Vogel, aber unter 3 m hoch.",
-   "Die Giraffengazelle (Gerenuk) ist nur etwa 1 m hoch."
+   "Der Elch erreicht nur etwa 2,3 m Schulterhöhe."
   ],
   "e": "Giraffen erreichen bis etwa 5,5 m Höhe. Ihr langer Hals hat dennoch nur sieben Halswirbel.",
   "h": "Langer Hals, Flecken.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1t3ikx",
@@ -220,7 +241,8 @@
   "e": "Wiederkäuer haben Pansen, Netzmagen, Blättermagen und Labmagen und würgen Futter zum erneuten Kauen hoch.",
   "h": "Pansen und Labmagen gehören dazu.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "esdw2h",
@@ -240,7 +262,9 @@
   ],
   "e": "Amphibien leben als Larve im Wasser (Kiemen) und als erwachsenes Tier meist an Land (Lunge, Haut).",
   "h": "Die Kaulquappe gehört dazu.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mek31f",
@@ -260,7 +284,9 @@
   ],
   "e": "Insekten haben drei Körperabschnitte (Kopf, Brust, Hinterleib) und drei Beinpaare an der Brust.",
   "h": "Drei Paare.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "mprc6c",
@@ -280,7 +306,10 @@
   ],
   "e": "Der Walhai wird meist bis etwa 12 m lang, einzelne Tiere deutlich mehr. Er filtert Plankton aus dem Wasser.",
   "h": "Ein harmloser Planktonfresser.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rq501a",
@@ -300,7 +329,9 @@
   ],
   "e": "Kaulquappen atmen mit Kiemen und entwickeln sich durch Metamorphose zum Frosch.",
   "h": "Rundlicher Kopf, Ruderschwanz.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ae8rzt",
@@ -321,7 +352,8 @@
   "e": "Fledermäuse sind die einzigen Säugetiere, die aktiv fliegen; sie säugen ihre Jungen.",
   "h": "Sie bringen lebende Junge zur Welt.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "neozl7",
@@ -341,7 +373,9 @@
   ],
   "e": "Sie senden Ultraschallrufe aus und berechnen aus dem Echo Entfernung und Lage der Beute.",
   "h": "Schall kommt zurück.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1swtj0k",
@@ -361,7 +395,10 @@
   ],
   "e": "Straußeneier wiegen bis etwa 1,5 kg, das entspricht rund 25 Hühnereiern.",
   "h": "Größter lebender Vogel.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1yye7g0",
@@ -381,7 +418,10 @@
   ],
   "e": "Die Tragzeit des Elefanten beträgt rund 22 Monate.",
   "h": "Fast zwei Jahre.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "9g5fad",
@@ -401,7 +441,9 @@
   ],
   "e": "Koalas, Kängurus und Wombats gehören zu den Beuteltieren; die Jungen reifen im Beutel.",
   "h": "Lebt in Australien und frisst Blätter.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "v1z7tc",
@@ -421,7 +463,9 @@
   ],
   "e": "Beim Winterschlaf sinken Körpertemperatur und Herzschlag stark ab; auch Murmeltiere und Siebenschläfer schlafen so.",
   "h": "Stachelkleid.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "607725",
@@ -442,7 +486,8 @@
   "e": "Kolibris schlagen ihre Flügel in Achterbewegung und können in der Luft stehen und rückwärts fliegen.",
   "h": "Schwirrflug.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "6hthgf",
@@ -458,11 +503,13 @@
    "",
    "Zwei Königinnen vertragen sich im Stock nicht.",
    "Fünf wären im normalen Volk zu viele.",
-   "Zehn Königinnen gibt es nur bei Weiselzellen kurz vor dem Schwärmen."
+   "Vor dem Schwärmen werden zwar mehrere Weiselzellen angelegt, im Volk bleibt aber nur eine Königin."
   ],
   "e": "Nur eine Königin legt Eier, bis zu rund 2000 am Tag; Arbeiterinnen sind unfruchtbare Weibchen.",
   "h": "Nur ein Tier legt im Stock die Eier.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1q33b0b",
@@ -483,7 +530,8 @@
   "e": "Die Kreuzotter hat ein Zickzackband auf dem Rücken; ihr Biss ist selten, aber giftig.",
   "h": "Zickzackband.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ciagmw",
@@ -503,7 +551,9 @@
   ],
   "e": "Wanderfalken erreichen im Sturzflug über 300 km/h.",
   "h": "Er jagt Tauben und Stare.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kmnm3n",
@@ -523,7 +573,9 @@
   ],
   "e": "Eukalyptusblätter sind giftig und nährstoffarm, deshalb schlafen Koalas bis zu 20 Stunden täglich.",
   "h": "Duftender Baum Australiens.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "16e8ej9",
@@ -543,7 +595,9 @@
   ],
   "e": "Obwohl Pandas zu den Bären (Raubtieren) zählen, bestehen ihre Mahlzeiten zu rund 99 % aus Bambus.",
   "h": "Chinesische Gebirge.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qrmcf3",
@@ -563,7 +617,9 @@
   ],
   "e": "Kiemen nehmen den im Wasser gelösten Sauerstoff auf.",
   "h": "Seitlich am Kopf.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "myr6ku",
@@ -583,7 +639,9 @@
   ],
   "e": "Drohnen schlüpfen aus unbefruchteten Eiern und paaren sich mit jungen Königinnen.",
   "h": "Sie hat keinen Stachel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n70m50",
@@ -603,8 +661,9 @@
   ],
   "e": "Schimpansen und Bonobos teilen etwa 98 bis 99 % ihrer DNA mit dem Menschen.",
   "h": "Menschenaffe Afrikas.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "14ucvw",
@@ -625,7 +684,8 @@
   "e": "Delfine atmen mit Lungen an der Luft, gebären lebende Junge und säugen sie.",
   "h": "Atmet über ein Blasloch.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "i7cge8",
@@ -640,12 +700,14 @@
   "w": [
    "",
    "Parasiten leben auf Kosten eines lebenden Wirts.",
-   "Filtrierer siebten Kleinstlebewesen aus dem Wasser.",
+   "Filtrierer sieben Kleinstlebewesen aus dem Wasser.",
    "Weidegänger fressen Pflanzen."
   ],
   "e": "Geier, Hyänen und Aaskäfer beseitigen Kadaver und halten so Ökosysteme sauber.",
   "h": "Geier gehören dazu.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1m1sswx",
@@ -666,7 +728,8 @@
   "e": "Stachelhäuter haben eine fünfstrahlige Symmetrie, ein Kalkskelett und ein Wassergefäßsystem.",
   "h": "Seeigel sind verwandt.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "18n3ayj",
@@ -687,7 +750,8 @@
   "e": "Nesseltiere besitzen Nesselzellen, mit denen sie Beute fangen und sich verteidigen.",
   "h": "Nesselzellen.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "6p1nv8",
@@ -705,10 +769,12 @@
    "Rauchschwalben ziehen bis Südafrika.",
    "Kraniche ziehen nur bis Südeuropa und Nordafrika."
   ],
-  "e": "Die Küstenseeschwalbe pendelt zwischen Arktis und Antarktis und legt bis etwa 50.000 km im Jahr zurück.",
+  "e": "Die Küstenseeschwalbe pendelt zwischen Arktis und Antarktis. Mit Sendern markierte Vögel legten im Jahr rund 70.000 bis 90.000 km zurück.",
   "h": "Polarvogel mit rotem Schnabel.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pvj9by",
@@ -728,7 +794,9 @@
   ],
   "e": "Der Kuckuck ist ein Brutparasit; Wirtsvögel wie Teichrohrsänger ziehen den Jungvogel auf.",
   "h": "Der Vogel ist ein Brutparasit.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hvsio0",
@@ -749,7 +817,8 @@
   "e": "Haie und Rochen gehören zu den Knorpelfischen; das leichte Skelett spart Gewicht.",
   "h": "Weich, biegsam.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1oxj9dj",
@@ -770,7 +839,8 @@
   "e": "Chitin ist ein stabiles Polysaccharid, das auch bei Spinnen, Krebsen und Pilzen vorkommt.",
   "h": "Ähnelt Plastik.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "g46a4k",
@@ -791,7 +861,9 @@
   "e": "Über eine Million Streifengnus folgen jährlich den Regenfällen zwischen Serengeti und Masai Mara.",
   "h": "Streifen am Hals.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hged7m",
@@ -811,7 +883,9 @@
   ],
   "e": "Das Weibchen legt Eier in die Bruttasche des Männchens, das sie ausbrütet und Junge „gebiert“.",
   "h": "Papa ist schwanger.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1y9dlos",
@@ -832,7 +906,8 @@
   "e": "Europäische Aale ziehen zum Laichen in die Sargassosee im Atlantik; ihre Larven treiben mit dem Golfstrom zurück.",
   "h": "Westatlantik.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "slj783",
@@ -852,7 +927,9 @@
   ],
   "e": "Weibliche Anopheles-Mücken übertragen die Malaria-Erreger (Plasmodien) beim Blutsaugen.",
   "h": "Weibchen saugen Blut.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "97vng7",
@@ -873,7 +950,8 @@
   "e": "Die Zunge schnellt in Bruchteilen von Sekunden vor und haftet mit Schleim an Insekten.",
   "h": "Klebrig und schnell.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "16e2pj6",
@@ -893,8 +971,9 @@
   ],
   "e": "Ameisensäure (Methansäure) wurde zuerst aus Ameisen gewonnen und trägt ihren Namen daher.",
   "h": "Im Namen steckt das Tier.",
-  "d": 2,
-  "p": 3
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "5rlhbh",
@@ -914,7 +993,9 @@
   ],
   "e": "Eisbären jagen auf dem Meereis Robben und besitzen durchsichtige Haare mit schwarzer Haut.",
   "h": "Weißes Fell.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1q84t39",
@@ -934,7 +1015,9 @@
   ],
   "e": "Das Fett dient als Energiespeicher in Hungerzeiten; der Höcker erschlafft, wenn es verbraucht ist.",
   "h": "Energiereserve.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ais2t0",
@@ -955,7 +1038,8 @@
   "e": "Haushunde stammen vom Wolf ab; die Domestikation begann vor mindestens etwa 15.000 Jahren.",
   "h": "Heult nachts.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "plm99z",
@@ -976,7 +1060,8 @@
   "e": "Das Bankivahuhn aus Südostasien ist die Hauptstammform; auch andere Dschungelhühner haben Erbgut beigesteuert.",
   "h": "Dschungelhuhn.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1l0gtu",
@@ -997,7 +1082,8 @@
   "e": "Der flugunfähige Dodo starb im 17. Jahrhundert aus, nachdem Seefahrer Ratten und Schweine mitbrachten.",
   "h": "Indischer Ozean.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "hmn74q",
@@ -1018,7 +1104,8 @@
   "e": "Barten sind Hornplatten, in denen Krill und Plankton hängen bleiben; Blauwal und Buckelwal besitzen sie.",
   "h": "Sieb im Maul.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "6s48a6",
@@ -1038,7 +1125,9 @@
   ],
   "e": "Nagezähne nutzen sich ab und wachsen nach; vorne hartes Email, hinten weiches Dentin schärfen sie.",
   "h": "Vorne im Maul.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zc6bkt",
@@ -1058,8 +1147,9 @@
   ],
   "e": "Fast alle Säugetiere haben sieben Halswirbel, von der Maus bis zur Giraffe; bei Giraffen sind sie nur stark verlängert.",
   "h": "Wie beim Menschen.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mbmaru",
@@ -1079,7 +1169,9 @@
   ],
   "e": "Schwebfliegen mit Wespenzeichnung schützen sich durch Mimikry, weil Fressfeinde Wespen meiden.",
   "h": "Gelb-schwarz gestreift.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15fkw10",
@@ -1099,7 +1191,9 @@
   ],
   "e": "Der Tanzwinkel zur Senkrechten zeigt die Richtung zur Sonne, die Tanzdauer die Entfernung; Karl von Frisch erhielt dafür 1973 den Nobelpreis.",
   "h": "Karl von Frisch.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "6f5hw5",
@@ -1119,7 +1213,9 @@
   ],
   "e": "Entenküken verlassen kurz nach dem Schlüpfen das Nest und laufen der Mutter hinterher.",
   "h": "Laufen früh.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "epg0uf",
@@ -1140,7 +1236,8 @@
   "e": "Fliegen sind Zweiflügler; die Hinterflügel sind zu Schwingkölbchen umgebildet, die beim Flug stabilisieren.",
   "h": "Die Fliegen tragen ihre Flügelzahl sogar im Namen ihrer Ordnung.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "mt5bs0",
@@ -1160,7 +1257,9 @@
   ],
   "e": "Zu den Wirbellosen zählen Insekten, Weichtiere, Würmer und Krebse, etwa 95 % aller Tierarten.",
   "h": "Kein Skelett.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1grodjt",
@@ -1181,7 +1280,8 @@
   "e": "Ein Joey kommt etwa 1 g schwer zur Welt und klettert selbst in den Beutel der Mutter.",
   "h": "Beutelbewohner.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "b04b3p",
@@ -1202,7 +1302,8 @@
   "e": "Aus Kohlendioxid (CO₂) und Wasser bauen Pflanzen mit Lichtenergie Traubenzucker auf und setzen Sauerstoff frei.",
   "h": "Es entsteht auch beim Atmen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "jp0o5t",
@@ -1222,7 +1323,9 @@
   ],
   "e": "Chlorophyll absorbiert rotes und blaues Licht; im Herbst wird es abgebaut, dann treten gelbe und rote Farbstoffe hervor.",
   "h": "Griechisch „chloros“ = grün.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "fwkj2o",
@@ -1243,7 +1346,8 @@
   "e": "Ein Ökosystem besteht aus Biozönose und Biotop, die über Stoff- und Energieflüsse verbunden sind, z. B. See oder Wald.",
   "h": "Biotop und Biozönose gehören zusammen.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1h46u3m",
@@ -1263,7 +1367,10 @@
   ],
   "e": "Der Amazonas-Regenwald erstreckt sich über etwa 5,5 Mio. km² und neun Staaten, vor allem Brasilien.",
   "h": "Südamerika.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "ejrzth",
@@ -1284,7 +1391,8 @@
   "e": "Die Rinde der Korkeiche wird alle neun bis zwölf Jahre geschält; der Baum überlebt das.",
   "h": "Mittelmeerraum, Portugal.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "yksntv",
@@ -1305,7 +1413,8 @@
   "e": "Die Rote Liste der IUCN stuft Arten von „nicht gefährdet“ bis „ausgestorben“ ein.",
   "h": "Warnfarbe.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "cqu97r",
@@ -1326,7 +1435,8 @@
   "e": "Rund 71 % der Erdoberfläche sind Wasser, überwiegend Ozeane.",
   "h": "Etwa drei Viertel.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "11hruxx",
@@ -1346,7 +1456,9 @@
   ],
   "e": "Die Samen des Kakaobaums werden fermentiert, getrocknet, geröstet und gemahlen.",
   "h": "Heißt Theobroma, „Speise der Götter“.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gvig4d",
@@ -1366,8 +1478,9 @@
   ],
   "e": "Biodiversität umfasst Artenvielfalt, genetische Vielfalt und die Vielfalt der Ökosysteme.",
   "h": "Das Wort setzt sich aus „bios“ (Leben) und „diversitas“ zusammen.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "oncsmt",
@@ -1387,7 +1500,9 @@
   ],
   "e": "Venusfliegenfalle und Sonnentau gewinnen so Stickstoff, den nährstoffarme Moore nicht liefern.",
   "h": "Fleisch fressende Pflanzen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "3jsods",
@@ -1407,7 +1522,9 @@
   ],
   "e": "Schließzellen regulieren die Spaltöffnungen und damit Gasaustausch und Wasserabgabe.",
   "h": "Unterseite des Blattes.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "u6fb33",
@@ -1428,7 +1545,8 @@
   "e": "Aus 6 CO₂ und 6 H₂O entstehen Glukose (Traubenzucker) und 6 O₂.",
   "h": "Süß.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1d4mwjl",
@@ -1448,7 +1566,9 @@
   ],
   "e": "Chloroplasten enthalten Chlorophyll und besitzen innen gestapelte Membranen (Thylakoide).",
   "h": "Grüne Organellen.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "j0cvs9",
@@ -1468,7 +1588,9 @@
   ],
   "e": "Der Pilz liefert Wasser und Mineralstoffe, der Baum Zucker; etwa 90 % der Landpflanzen haben solche Partner.",
   "h": "Myko = Pilz, rhiza = Wurzel.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "131lud8",
@@ -1488,7 +1610,9 @@
   ],
   "e": "Der Pilz schützt die Alge, die Alge liefert durch Fotosynthese Zucker; Flechten sind Pioniere auf Fels.",
   "h": "Zwei Partner.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "196jb8q",
@@ -1508,7 +1632,9 @@
   ],
   "e": "Die Europäische Lärche ist ein sommergrüner Nadelbaum und färbt sich im Herbst goldgelb.",
   "h": "Goldene Nadeln im Oktober.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "brk1bc",
@@ -1528,7 +1654,9 @@
   ],
   "e": "Eicheln sind Nussfrüchte im Fruchtbecher (Cupula) und Nahrung für Eichelhäher und Wildschweine.",
   "h": "Fruchtbecher.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1f162q8",
@@ -1548,7 +1676,10 @@
   ],
   "e": "Trockene Luft besteht zu etwa 78 % aus Stickstoff, 21 % Sauerstoff und knapp 1 % Argon.",
   "h": "Mehr als drei Viertel.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cxfvnd",
@@ -1569,7 +1700,8 @@
   "e": "Kohle, Öl und Gas bestehen aus Kohlenstoff, der bei der Verbrennung zu CO₂ oxidiert.",
   "h": "Eine Kohlenstoffverbindung.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "da4awu",
@@ -1590,7 +1722,8 @@
   "e": "Grüne Pflanzen und Algen sind Produzenten; sie stehen am Anfang jeder Nahrungskette.",
   "h": "Sie stellen her.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "wqfn17",
@@ -1611,7 +1744,8 @@
   "e": "Pilze, Bakterien und Regenwürmer machen aus Laub und Kadavern wieder Mineralstoffe für Pflanzen.",
   "h": "Zersetzer.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qdz6lv",
@@ -1631,7 +1765,9 @@
   ],
   "e": "Nach der Zehn-Prozent-Regel steht jeder Stufe nur etwa ein Zehntel der Energie zur Verfügung; deshalb sind Nahrungsketten kurz.",
   "h": "Zehntel.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "cqkiaq",
@@ -1651,7 +1787,9 @@
   ],
   "e": "Neophyten gelangten nach der Entdeckung Amerikas (1492) durch den Menschen in neue Gebiete, z. B. Riesen-Bärenklau.",
   "h": "Neu eingewandert.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "wu428i",
@@ -1672,7 +1810,8 @@
   "e": "Der Saft des Riesen-Bärenklaus löst mit Licht Verbrennungen (Fotodermatitis) aus; er stammt aus dem Kaukasus.",
   "h": "Bis zu 3 m hoch.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ec6ax",
@@ -1693,7 +1832,8 @@
   "e": "Moore binden etwa doppelt so viel Kohlenstoff wie alle Wälder; entwässert, setzen sie ihn als CO₂ frei.",
   "h": "Torf besteht aus Pflanzenresten.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "u0wdlw",
@@ -1714,7 +1854,8 @@
   "e": "Pollen gelangen durch Insekten, Wind oder Wasser zur Narbe; erst danach wächst der Pollenschlauch.",
   "h": "Honigbienen tun es.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1knm9il",
@@ -1734,7 +1875,9 @@
   ],
   "e": "Windblütler wie Hasel, Birke und Gräser bilden viel leichten Pollen und haben unscheinbare Blüten.",
   "h": "Blüht schon im Februar.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "9dgr3r",
@@ -1754,7 +1897,9 @@
   ],
   "e": "Ahornfrüchte haben Flügel und schrauben im Wind; man nennt sie Schraubenflieger.",
   "h": "Propeller.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ipyljq",
@@ -1775,7 +1920,8 @@
   "e": "Kartoffelknollen sind verdickte Sprossteile; die „Augen“ sind Knospen, aus denen neue Triebe wachsen.",
   "h": "Spross, nicht Wurzel.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dioeja",
@@ -1795,7 +1941,9 @@
   ],
   "e": "Botanische Beeren haben fleischige Wände mit mehreren Samen; auch Banane und Weintraube sind Beeren.",
   "h": "Fleischig mit vielen Samen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15hbm1s",
@@ -1816,7 +1964,8 @@
   "e": "Das rote Fleisch ist verdickter Blütenboden; die eigentlichen Früchte sind die Nüsschen darauf.",
   "h": "Echte Früchte.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "545iqa",
@@ -1838,7 +1987,9 @@
   "h": "Stand 2022.",
   "d": 3,
   "src": "Thünen-Institut, BWI 2022: thuenen.de/media/institute/wo/Waldmonitoring/THG/Dokumente/BWI-2022_Broschuere_bf-neu.pdf",
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "jug6z7",
@@ -1858,7 +2009,9 @@
   ],
   "e": "Deutschland hat etwa 11,5 Mio. Hektar Wald, rund 33 % der Fläche.",
   "h": "Eine von drei Flächen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "wl0y8w",
@@ -1878,7 +2031,9 @@
   ],
   "e": "Mangroven vertragen Salz und Gezeiten, schützen Küsten und dienen Fischen als Kinderstube.",
   "h": "Stelzwurzeln.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1irt2zr",
@@ -1899,7 +2054,8 @@
   "e": "Bei Hitzestress stoßen Korallen ihre Algen ab und werden weiß; die Riffe können absterben.",
   "h": "Hitze.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1b6f840",
@@ -1919,7 +2075,9 @@
   ],
   "e": "Die Ozonschicht in etwa 15 bis 35 km Höhe filtert den größten Teil der schädlichen UV-B- und UV-C-Strahlung.",
   "h": "Etwa 20 bis 30 km hoch.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zbq0ve",
@@ -1940,7 +2098,8 @@
   "e": "Fluorchlorkohlenwasserstoffe aus Spraydosen und Kühlgeräten wurden 1987 durch das Montrealer Protokoll verboten.",
   "h": "Früher in Spraydosen.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "z7865a",
@@ -1960,8 +2119,9 @@
   ],
   "e": "Phosphat und Nitrat fördern Algenblüten; beim Abbau verbraucht sich Sauerstoff und Fische sterben.",
   "h": "Gut genährt.",
-  "d": 3,
-  "p": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1g5emfn",
@@ -1981,7 +2141,9 @@
   ],
   "e": "Schwefeldioxid aus Kohlekraftwerken bildet in der Luft Schwefelsäure und schädigte Wälder (Waldsterben).",
   "h": "Aus Kohlekraftwerken.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1uehruv",
@@ -2001,7 +2163,9 @@
   ],
   "e": "Die Nische umfasst Nahrung, Temperatur, Lichtbedarf und Rolle im Ökosystem; nach dem Konkurrenzausschlussprinzip teilen zwei Arten sie nicht dauerhaft.",
   "h": "Funktion statt Ort.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "10y5zb",
@@ -2021,7 +2185,9 @@
   ],
   "e": "Biozönose plus Biotop ergeben das Ökosystem.",
   "h": "Lebensgemeinschaft.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1obowqs",
@@ -2041,7 +2207,9 @@
   ],
   "e": "Fortpflanzungsfähige Individuen einer Art im selben Raum bilden eine Population.",
   "h": "Gleiche Art, gleicher Ort.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tmmh7f",
@@ -2062,7 +2230,8 @@
   "e": "In der Tundra taut der Boden nur oberflächlich; es wachsen Moose, Flechten und Zwergsträucher.",
   "h": "Nördlich des Polarkreises.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15i7hjz",
@@ -2082,8 +2251,10 @@
   ],
   "e": "Die Taiga, der boreale Nadelwald, bildet einen Gürtel über Kanada, Skandinavien und Sibirien.",
   "h": "Nadelwald des Nordens.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "86z1nn",
@@ -2103,8 +2274,9 @@
   ],
   "e": "Der Clownfisch ist durch Schleim vor den Nesselzellen geschützt und vertreibt Fressfeinde der Anemone.",
   "h": "Nesselnde Wirte.",
-  "d": 2,
-  "p": 3
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "lzoefc",
@@ -2124,7 +2296,9 @@
   ],
   "e": "Misteln entziehen dem Wirtsbaum Wasser und Mineralstoffe, betreiben aber selbst Fotosynthese.",
   "h": "Kugeln in Baumkronen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "y5wysd",
@@ -2145,7 +2319,8 @@
   "e": "Viele Orchideen und Bromelien im Regenwald sind Epiphyten, die Licht in den Baumkronen suchen.",
   "h": "Epi = auf.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "yx5gpx",
@@ -2165,7 +2340,9 @@
   ],
   "e": "Kakteen sind Sukkulenten; ihre Dornen sind umgewandelte Blätter und verringern die Verdunstung.",
   "h": "Wüste.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "jgtcyp",
@@ -2185,7 +2362,9 @@
   ],
   "e": "Der Samen quillt durch Wasseraufnahme auf, die Samenschale platzt und die Wurzel tritt aus.",
   "h": "Quellen.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "17qfuss",
@@ -2205,7 +2384,9 @@
   ],
   "e": "Moose haben nur Rhizoide, die sie festhalten; Wasser nehmen sie über die ganze Oberfläche auf.",
   "h": "Rhizoide.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "13v8b9k",
@@ -2225,7 +2406,9 @@
   ],
   "e": "Farne bilden Sporen auf den Blattunterseiten; daraus wächst ein winziger Vorkeim.",
   "h": "Unterseite der Wedel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "197wfih",
@@ -2245,8 +2428,9 @@
   ],
   "e": "Bei Nacktsamern liegen die Samen frei auf den Zapfenschuppen; Fichte, Kiefer und Tanne gehören dazu.",
   "h": "Samen offen.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jfx01b",
@@ -2266,7 +2450,9 @@
   ],
   "e": "Pro Jahr wächst ein Ring; breite Ringe zeigen gute Wachstumsjahre, schmale Dürre.",
   "h": "Eine Zählung im Querschnitt.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1od47ll",
@@ -2286,8 +2472,9 @@
   ],
   "e": "Chlorophyll absorbiert vor allem Rot und Blau; Grün wird reflektiert, deshalb sehen Blätter grün aus.",
   "h": "Blätter zeigen sie.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "10ggynw",
@@ -2307,8 +2494,9 @@
   ],
   "e": "Mikroskopische Algen und Cyanobakterien im Meer produzieren schätzungsweise 50 bis 80 % des Sauerstoffs.",
   "h": "Mikroalgen.",
-  "d": 3,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "13pqo4h",
@@ -2328,7 +2516,9 @@
   ],
   "e": "Durch die Transpiration entsteht ein Sog, der Wasser aus den Wurzeln nach oben zieht.",
   "h": "Schwitzen der Pflanze.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ermw39",
@@ -2342,14 +2532,15 @@
   ],
   "w": [
    "",
-   "Der Nationalpark Harz entstand 1994.",
+   "Die Harzer Nationalparks entstanden erst 1990 und 1994.",
    "Die Eifel wurde 2004 Nationalpark.",
-   "Die Sächsische Schweiz wurde 1990 gegründet."
+   "Die Sächsische Schweiz wurde 1990 Nationalpark."
   ],
   "e": "Der Nationalpark Bayerischer Wald wurde 1970 gegründet und gilt als erster Nationalpark Deutschlands.",
   "h": "Gegründet 1970.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "j4rucx",
@@ -2369,7 +2560,9 @@
   ],
   "e": "Humus entsteht aus abgestorbenen Pflanzen, Tieren und Mikroorganismen und macht Böden fruchtbar.",
   "h": "Dunkel und krümelig.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "11bh7j6",
@@ -2389,7 +2582,9 @@
   ],
   "e": "Regenwürmer ziehen Laub hinab und hinterlassen nährstoffreichen Kot; ihre Gänge belüften den Boden.",
   "h": "Gänge im Erdreich.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "8l3lnq",
@@ -2409,7 +2604,9 @@
   ],
   "e": "Erbsen, Bohnen und Klee leben mit Rhizobien zusammen und verbessern den Boden.",
   "h": "Erbsen und Bohnen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "impc87",
@@ -2430,7 +2627,9 @@
   "e": "Der Küstenmammutbaum „Hyperion“ in Kalifornien misst über 115 m.",
   "h": "Redwood.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "11ujdwu",
@@ -2450,7 +2649,9 @@
   ],
   "e": "Zuckerrüben enthalten etwa 17 % Saccharose und gedeihen auch im gemäßigten Klima.",
   "h": "Wurzelknolle.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "b2o7p1",
@@ -2470,7 +2671,9 @@
   ],
   "e": "Staubblätter bestehen aus Staubfaden und Staubbeutel; im Beutel reift der Pollen.",
   "h": "Männlicher Teil.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "s": "Tiere",
@@ -2491,7 +2694,9 @@
   "h": "Klein, aber tödlich durch Krankheitserreger.",
   "d": 1,
   "id": "n4fd95cb",
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "s": "Tiere",
@@ -2512,7 +2717,8 @@
   "h": "Die Eltern sind meist in der Nähe.",
   "d": 2,
   "id": "n37cc890",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Pflanzen & Ökologie",
@@ -2533,7 +2739,9 @@
   "h": "Er wird mit Champignons verwechselt.",
   "d": 2,
   "id": "nf3b69e9",
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "s": "Pflanzen & Ökologie",
@@ -2554,7 +2762,8 @@
   "h": "Ohne sie gäbe es viel weniger Obst.",
   "d": 1,
   "id": "nb9a1850",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Pflanzen & Ökologie",
@@ -2575,7 +2784,9 @@
   "h": "Wo Tiere und Pflanzen leben.",
   "d": 1,
   "p": 1,
-  "id": "n6bdcca4"
+  "id": "n6bdcca4",
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "s": "Pflanzen & Ökologie",
@@ -2596,7 +2807,8 @@
   "h": "Sie kommt von woanders.",
   "d": 1,
   "p": 1,
-  "id": "n24f320e"
+  "id": "n24f320e",
+  "rv": "2026-12-03"
  },
  {
   "s": "Tiere",
@@ -2617,7 +2829,8 @@
   "h": "Abstand geben.",
   "d": 1,
   "p": 1,
-  "id": "nb27c860"
+  "id": "nb27c860",
+  "rv": "2026-12-03"
  },
  {
   "s": "Tiere",
@@ -2637,7 +2850,9 @@
   "e": "Fast alle Säugetiere bringen lebende Junge zur Welt und säugen sie; Vögel legen Eier. Ausnahme: Schnabeltier und Ameisenigel legen Eier.",
   "h": "Der Name verrät viel.",
   "d": 1,
-  "id": "na6bad85"
+  "id": "na6bad85",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Pflanzen & Ökologie",
@@ -2658,7 +2873,8 @@
   "h": "Verwechslungsgefahr.",
   "d": 1,
   "p": 1,
-  "id": "ncab1adf"
+  "id": "ncab1adf",
+  "rv": "2026-12-03"
  },
  {
   "s": "Pflanzen & Ökologie",
@@ -2678,7 +2894,9 @@
   "e": "Fast alle Teile der Eibe sind stark giftig, außer dem roten Fruchtfleisch (der Samen darin ist giftig). Auch Oleander, Goldregen und Fingerhut sind giftig.",
   "h": "Ein immergrüner Nadelbaum.",
   "d": 2,
-  "id": "n85dd2a6"
+  "id": "n85dd2a6",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Tiere",
@@ -2699,6 +2917,8 @@
   "h": "Mehrere Rollen zugleich.",
   "d": 1,
   "p": 1,
-  "id": "n99cf09f"
+  "id": "n99cf09f",
+  "zOk": true,
+  "rv": "2026-12-03"
  }
 ]
