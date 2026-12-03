@@ -18,7 +18,8 @@
   "e": "Statt eisenhaltigem Hämoglobin nutzen Oktopusse kupferhaltiges Hämocyanin. Mit Sauerstoff beladen färbt es das Blut blau.",
   "h": "Das Metall im Blutfarbstoff ist Kupfer, nicht Eisen.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awb4956f",
@@ -39,7 +40,8 @@
   "e": "Wombats setzen würfelförmige Köttel ab, geformt durch unterschiedlich elastische Darmabschnitte. Sie markieren damit ihr Revier, und Würfel rollen nicht weg.",
   "h": "Würfel rollen nicht weg.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw6fd2aa",
@@ -59,8 +61,9 @@
   ],
   "e": "Koalas haben Hautleisten an den Fingern, die selbst unter dem Mikroskop menschlichen Fingerabdrücken ähneln. Das entstand unabhängig, wohl zum Greifen von Eukalyptuszweigen.",
   "h": "Ein Beuteltier aus Australien.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awa85e9c",
@@ -81,7 +84,8 @@
   "e": "Bei der Mission FOTON-M3 überlebten ausgetrocknete Bärtierchen zehn Tage im offenen Weltraum; einige pflanzten sich danach fort.",
   "h": "Winzige, achtbeinige Tierchen aus Moospolstern.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awbd9d60",
@@ -102,7 +106,8 @@
   "e": "Carotinoide aus Algen und Kleinkrebsen färben die Federn. Ohne diese Nahrung verblassen Flamingos, deshalb bekommen sie im Zoo Zusatzfutter.",
   "h": "Du bist, was du isst.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw27ca5a",
@@ -123,7 +128,8 @@
   "e": "Die Leber kann ihr Volumen nach Teilentfernung in Wochen bis Monaten weitgehend wiederherstellen. Deshalb sind Lebendspenden eines Leberteils möglich.",
   "h": "Schon die griechische Prometheus-Sage spielt darauf an.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw4074a5",
@@ -143,8 +149,9 @@
   ],
   "e": "Bei etwa 70 Schlägen pro Minute sind es rund 100.000 am Tag und etwa 2,5 bis 3 Milliarden in einem Leben.",
   "h": "70 mal 60 mal 24.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awfca478",
@@ -165,7 +172,8 @@
   "e": "Neben zwei großen Facettenaugen sitzen auf dem Scheitel drei kleine Punktaugen (Ocellen), die vor allem Helligkeit wahrnehmen.",
   "h": "Zwei große plus drei kleine.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awc39104",
@@ -186,7 +194,8 @@
   "e": "Bei Stress oder Verletzung kann sie sich in einen Polypen zurückverwandeln und den Lebenszyklus neu beginnen. Fressfeinde und Krankheiten töten sie trotzdem.",
   "h": "Benjamin Button lässt grüßen.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awb5f317",
@@ -207,7 +216,8 @@
   "e": "Eulen haben 14 Halswirbel (Menschen 7) und besondere Blutgefäße, die das Abklemmen beim Drehen verhindern. Ihre Augen sind starr, deshalb dreht sich der Kopf.",
   "h": "Mehr als eine halbe, weniger als eine ganze Drehung.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw33a3ec",
@@ -228,7 +238,8 @@
   "e": "Manche Bambusarten wachsen unter guten Bedingungen bis zu etwa einem Meter am Tag. Bambus ist botanisch ein Gras.",
   "h": "Botanisch ein Gras, beliebt bei Pandas.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awb7391b",
@@ -248,8 +259,9 @@
   ],
   "e": "Der Name ist bewusst ironisch gewählt, ein Scherzwort, kein medizinischer Fachbegriff.",
   "h": "Ausgerechnet ein sehr langes Wort.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw7f4265",
@@ -270,7 +282,8 @@
   "e": "Botanisch ist die Banane eine Beere, ebenso Tomate und Gurke. Erdbeere und Himbeere sind dagegen keine echten Beeren.",
   "h": "Die Tomate gehört in dieselbe Gruppe.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awd5307e",
@@ -291,7 +304,8 @@
   "e": "Die Erdnuss ist mit Erbsen und Bohnen verwandt. Ihre Früchte reifen unter der Erde, daher der Name.",
   "h": "Verwandt mit Erbse und Bohne.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awc6ea3d",
@@ -312,7 +326,8 @@
   "e": "Ausgewachsene Elefanten haben stets mindestens einen Fuß am Boden, auch im schnellen Gang. Für einen Sprung sind sie zu schwer gebaut.",
   "h": "Das schwerste Landtier.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw4b625a",
@@ -333,7 +348,8 @@
   "e": "Kleopatra starb 30 v. Chr. Die Cheops-Pyramide entstand um 2560 v. Chr., die Mondlandung war 1969. Abstand rund 2.500 gegen rund 2.000 Jahre.",
   "h": "Rechne die Jahre einfach nach.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awcbab0a",
@@ -353,8 +369,9 @@
   ],
   "e": "In Oxford wurde schon ab etwa 1096 gelehrt. Tenochtitlan, die Hauptstadt der Azteken, entstand um 1325.",
   "h": "Lehre in Oxford gab es schon im 11. Jahrhundert.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw4bfca3",
@@ -375,7 +392,8 @@
   "e": "Nach britischem Beschuss kapitulierte Sansibar am 27. August 1896 nach etwa 38 bis 45 Minuten.",
   "h": "Kürzer als ein Fußballspiel.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw70b66c",
@@ -396,7 +414,8 @@
   "e": "Die Angabe „5 Fuß 2“ bezog sich auf französische Zoll, die länger waren als englische. Seine Größe lag im damaligen Durchschnitt. Britische Karikaturen prägten das Bild vom kleinen Napoleon.",
   "h": "Die Maßeinheit war das Problem.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awf191fe",
@@ -417,7 +436,8 @@
   "e": "Das Bild entstand im 19. Jahrhundert, unter anderem durch Kostüme für Wagners „Ring des Nibelungen“ 1876. Hörner wären im Kampf eher hinderlich gewesen.",
   "h": "Eine Opernbühne war beteiligt.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw4d311e",
@@ -438,7 +458,8 @@
   "e": "Nach dem Tod von Chaim Weizmann bot Israel ihm das weitgehend repräsentative Amt an. Einstein lehnte ab, er fühle sich dafür ungeeignet.",
   "h": "Ein junger Staat im Nahen Osten.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awbe491f",
@@ -458,8 +479,9 @@
   ],
   "e": "Alexander Bain patentierte 1843 ein Verfahren zur elektrischen Bildübertragung. Das Telefon folgte 1876.",
   "h": "Schon in den 1840ern wurden Bilder elektrisch übertragen.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw236fbe",
@@ -480,7 +502,8 @@
   "e": "Auf der Wrangelinsel im Nordpolarmeer überlebte eine kleine Population bis vor rund 4.000 Jahren, also bis in die Zeit der ägyptischen Pyramiden.",
   "h": "Eine abgelegene Insel im Nordpolarmeer.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw83cfe1",
@@ -500,8 +523,9 @@
   ],
   "e": "Es gab Wettbewerbe in Architektur, Literatur, Musik, Malerei und Bildhauerei, jeweils mit Sportbezug.",
   "h": "Pierre de Coubertin wollte Körper und Geist ehren.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awd315f3",
@@ -522,7 +546,9 @@
   "e": "Die letzte Hinrichtung fand 1977 in Marseille statt, im selben Jahr kam „Star Wars“ ins Kino. 1981 schaffte Frankreich die Todesstrafe ab.",
   "h": "Im Jahr des ersten „Star Wars“-Films.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw52be39",
@@ -543,7 +569,8 @@
   "e": "Eiffels Büro entwarf das tragende Eisengerüst, an dem die Kupferhaut der Freiheitsstatue (1886) hängt.",
   "h": "Ein Geschenk Frankreichs an die USA.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw9c3b4d",
@@ -564,7 +591,8 @@
   "e": "Die Genehmigung galt ursprünglich nur für 20 Jahre. Der Turm blieb vor allem, weil er sich als Antenne für Funk und Telegrafie bewährte.",
   "h": "Die Technik rettete ihn.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awf45c4b",
@@ -585,7 +613,8 @@
   "e": "Joseph Nicéphore Niépce belichtete den Blick aus seinem Fenster vermutlich viele Stunden, manche Schätzungen nennen Tage. Deshalb scheint die Sonne auf beide Hausseiten.",
   "h": "Die Sonne wanderte währenddessen über den Himmel.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awa2b85d",
@@ -606,7 +635,8 @@
   "e": "Der dänische König Harald Blauzahn einte im 10. Jahrhundert Dänemark und Norwegen. Bluetooth sollte Geräte vereinen. Das Logo kombiniert seine Initialen in Runen.",
   "h": "Ein dänischer König.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw6b0b7c",
@@ -627,7 +657,8 @@
   "e": "SOS wurde gewählt, weil drei kurze, drei lange, drei kurze Signale unverwechselbar und leicht zu senden sind. Die bekannten Langformen sind nachträgliche Erklärungen.",
   "h": "Es geht um den Klang, nicht um Wörter.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw10287b",
@@ -648,7 +679,8 @@
   "e": "Im Kartenspiel Piquet hieß „être capot“: keinen Stich gemacht haben, also verloren. Daraus wurde im Deutschen „kaputt“.",
   "h": "Es ging ums Verlieren beim Spiel.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awba21c4",
@@ -668,8 +700,9 @@
   ],
   "e": "Der Punkt auf i und j heißt Tittel (englisch „tittle“). Daher auch „bis aufs i-Tüpfelchen“.",
   "h": "Klingt ein wenig albern.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw2cb9a9",
@@ -690,7 +723,8 @@
   "e": "Montag kommt von „Mond-Tag“, nach dem lateinischen „dies Lunae“. Im Französischen heißt er „lundi“.",
   "h": "Sonntag ist der Tag der Sonne.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw6006f5",
@@ -711,7 +745,8 @@
   "e": "Das Wort kommt vom Griechischen für dreizehn. Manche Hotels lassen deshalb das 13. Stockwerk oder Zimmer 13 aus.",
   "h": "Steckt das griechische Wort für dreizehn drin.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw2bf721",
@@ -732,7 +767,8 @@
   "e": "„Brunch“ verbindet Breakfast und Lunch, „Denglisch“ Deutsch und Englisch. Wie in einem Koffer werden zwei Wörter zusammengepackt.",
   "h": "Breakfast plus Lunch.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw6d0121",
@@ -753,7 +789,8 @@
   "e": "Ein Zwiebelfisch ist ein einzelner Buchstabe in falscher Schriftart oder -größe. Bekannt ist der Begriff auch durch Bastian Sicks Sprachkolumne.",
   "h": "Mit Zwiebeln und Fischen hat es nichts zu tun.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw1aa7b0",
@@ -774,7 +811,8 @@
   "e": "Im Buch der Richter erkannten die Gileaditer ihre Feinde daran, dass sie „Schibbolet“ nicht richtig aussprechen konnten. Heute: ein Merkmal, das Zugehörigkeit verrät.",
   "h": "Aus dem Buch der Richter.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awc1785d",
@@ -795,7 +833,8 @@
   "e": "Man kennt oft den Anfangsbuchstaben oder die Silbenzahl, aber nicht das ganze Wort. Es kommt bei allen Menschen vor, mit dem Alter etwas häufiger.",
   "h": "Fast wörtlich übersetzt aus dem Englischen.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw5e3896",
@@ -816,7 +855,8 @@
   "e": "Eine Markenagentur erfand „Wi-Fi“ als eingängigen Namen, angelehnt an „Hi-Fi“. Die Langform „Wireless Fidelity“ kam erst später auf.",
   "h": "Klingt bewusst wie Hi-Fi.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw6e59c8",
@@ -837,7 +877,8 @@
   "e": "Eine Drehung um sich selbst dauert rund 243 Erdtage, ein Umlauf um die Sonne nur rund 225. Außerdem dreht sie sich entgegengesetzt zu den meisten Planeten.",
   "h": "Sie dreht sich extrem langsam.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw4da2e2",
@@ -857,8 +898,9 @@
   ],
   "e": "Eine mittelgroße Haufenwolke enthält geschätzt rund 500 Tonnen Wassertröpfchen. Sie schwebt, weil die winzigen Tropfen von Aufwinden getragen werden und sehr langsam fallen.",
   "h": "Denk an das Wasser in einem großen Volumen.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awc6d2b4",
@@ -879,7 +921,8 @@
   "e": "Ohne Atmosphäre gibt es keinen Wind und kein Wetter. Nur winzige Meteoriteneinschläge verändern die Oberfläche, sehr langsam über Millionen Jahre.",
   "h": "Auf dem Mond fehlt das Wetter.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw8faaa7",
@@ -900,7 +943,8 @@
   "e": "Bei etwa 0,01 °C und 611 Pascal stehen Eis, Wasser und Dampf im Gleichgewicht. Bei so niedrigem Druck kann Wasser gleichzeitig kochen und gefrieren.",
   "h": "Drei Aggregatzustände auf einmal.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw635c6d",
@@ -921,7 +965,8 @@
   "e": "Mundgeblasene Scheiben waren ungleichmäßig dick. Glaser setzten die dickere Seite meist unten ein. Dass Glas fließt, ist ein Mythos.",
   "h": "Ein verbreiteter Mythos steckt in den Antworten.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw13c111",
@@ -941,8 +986,9 @@
   ],
   "e": "Der geringe Wassergehalt entzieht Mikroben Wasser, dazu kommen Säure und Stoffe wie Wasserstoffperoxid. In ägyptischen Gräbern fand man jahrtausendealten, noch essbaren Honig.",
   "h": "Mikroben verdursten darin.",
-  "d": 2,
-  "p": 3
+  "d": 1,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awcbd14c",
@@ -963,7 +1009,8 @@
   "e": "Ein winziger Teil des natürlichen Kaliums ist das radioaktive Isotop Kalium-40. Die Dosis ist völlig harmlos; unser Körper enthält selbst Kalium-40.",
   "h": "Ein Mineralstoff ist schuld.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awe22da4",
@@ -983,8 +1030,9 @@
   ],
   "e": "Die Sonne enthält rund 99,86 % der Masse. Fast der gesamte Rest entfällt auf Jupiter und Saturn.",
   "h": "Fast alles.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw19b5ba",
@@ -1005,7 +1053,8 @@
   "e": "Die ISS umrundet die Erde in etwa 90 Minuten, also rund 16-mal am Tag, jedes Mal mit Sonnenauf- und -untergang.",
   "h": "Eine Erdumrundung dauert rund anderthalb Stunden.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw827be2",
@@ -1026,7 +1075,8 @@
   "e": "Saturns mittlere Dichte liegt bei etwa 0,69 g/cm³. Er würde, bildlich gesprochen, in einer riesigen Badewanne schwimmen.",
   "h": "Der Ringplanet.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw150d38",
@@ -1047,7 +1097,8 @@
   "e": "Stahl dehnt sich bei Wärme aus. An heißen Tagen wächst der Turm um bis zu etwa 15 cm.",
   "h": "Wärme dehnt Metall aus.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw16e985",
@@ -1061,14 +1112,15 @@
   ],
   "w": [
    "",
-   "300 °C wären kälter als ein Backofen auf Höchststufe.",
+   "300 °C erreicht schon fast ein Backofen auf Höchststufe.",
    "3.000 °C sind zu wenig.",
    "Das wäre heißer als die Sonnenkorona."
   ],
   "e": "Ein Blitzkanal erreicht kurzzeitig rund 30.000 °C, etwa fünfmal so heiß wie die Sonnenoberfläche. Die schlagartige Ausdehnung der Luft erzeugt den Donner.",
   "h": "Fünfmal so heiß wie die Sonnenoberfläche.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "awc97ed7",
@@ -1089,7 +1141,8 @@
   "e": "Der Mond ist im Mittel rund 384.000 km entfernt; Licht legt rund 300.000 km pro Sekunde zurück.",
   "h": "384.000 durch 300.000.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "aw93e4c5",
@@ -1109,7 +1162,8 @@
   ],
   "e": "Der Sonnendurchmesser ist etwa 109-mal so groß wie der der Erde. Das Volumen wächst mit der dritten Potenz: 109³ ≈ 1,3 Millionen.",
   "h": "109 hoch drei.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  }
 ]
