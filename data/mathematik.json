@@ -17,7 +17,9 @@
   ],
   "e": "Weil 5 = 10 : 2 ist, gilt zum Beispiel 46 · 5 = 460 : 2 = 230.",
   "h": "Fünf ist die Hälfte von zehn.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "78cfuc",
@@ -37,7 +39,9 @@
   ],
   "e": "Mal 11 heißt mal 10 plus mal 1: 450 + 45 = 495. Die Mittelziffer ist die Quersumme der beiden Ziffern.",
   "h": "Die Mitte ist die Summe der beiden Ziffern.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "cn9h23",
@@ -57,7 +61,9 @@
   ],
   "e": "Bei 65² rechnet man 6 · 7 = 42 und hängt 25 an: 4.225. Das folgt aus (10n + 5)² = 100n(n + 1) + 25.",
   "h": "Zehnerziffer mal ihre nächste Zahl.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "djhdnw",
@@ -77,7 +83,9 @@
   ],
   "e": "15 % = 10 % + 5 %, und 5 % ist die Hälfte von 10 %. Bei 80 € sind das 8 € + 4 € = 12 €.",
   "h": "Zerlege 15 in 10 und 5.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1coyany",
@@ -97,7 +105,9 @@
   ],
   "e": "Nach Gauß bildet man 50 Paare (1 + 100, 2 + 99, …) mit je 101: 50 · 101 = 5.050.",
   "h": "Paare aus kleinster und größter Zahl.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ag8cpg",
@@ -117,7 +127,9 @@
   ],
   "e": "Die Gaußsche Summenformel: für n = 10 gilt 10 · 11 / 2 = 55.",
   "h": "Gauß als Schüler.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "6m6f7n",
@@ -137,7 +149,9 @@
   ],
   "e": "25 = 100 : 4, also 36 · 25 = 3.600 : 4 = 900.",
   "h": "25 Cent sind ein Viertel Euro.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ogw051",
@@ -157,7 +171,9 @@
   ],
   "e": "9 = 10 − 1, daher 9 · 14 = 140 − 14 = 126.",
   "h": "Neun ist eins weniger als zehn.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "6rvyl0",
@@ -177,7 +193,9 @@
   ],
   "e": "99 = 100 − 1, also 99 · 7 = 700 − 7 = 693.",
   "h": "Hundert minus eins.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "qafraa",
@@ -197,7 +215,9 @@
   ],
   "e": "100 ist durch 4 teilbar, daher entscheiden nur die letzten zwei Stellen: 316 ist teilbar, da 16 : 4 = 4.",
   "h": "Hunderter fallen heraus.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ydy4pr",
@@ -217,7 +237,9 @@
   ],
   "e": "6 = 2 · 3, daher müssen beide Teilbarkeiten erfüllt sein: 84 ist gerade, Quersumme 12, also durch 6 teilbar.",
   "h": "6 = 2 · 3.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fw38zu",
@@ -237,7 +259,9 @@
   ],
   "e": "Man bildet abwechselnd Plus und Minus der Ziffern: 918 273 → 9 − 1 + 8 − 2 + 7 − 3 = 18, nicht teilbar; 121 → 1 − 2 + 1 = 0, teilbar.",
   "h": "Wechselnde Vorzeichen.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "d8e72x",
@@ -257,7 +281,9 @@
   ],
   "e": "Nach a · (b + c) = a · b + a · c kann man schwierige Faktoren aufspalten: 17 · 6 = 60 + 42 = 102.",
   "h": "Verteilen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1d45pqm",
@@ -277,7 +303,9 @@
   ],
   "e": "Man rundet beide Faktoren sinnvoll: 400 · 50 = 20.000; exakt sind es 20.696.",
   "h": "Auf glatte Zahlen runden.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1620fwm",
@@ -297,7 +325,9 @@
   ],
   "e": "Da 10 ≡ 1 mod 9, gilt: 23 hat Quersumme 5 und lässt Rest 5. Darauf beruht die Neunerprobe.",
   "h": "Neunerprobe.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "wy2sqs",
@@ -317,7 +347,9 @@
   ],
   "e": "2¹⁰ = 1.024 ist die Grundlage von „Kilo“ in der Informatik (1 KiB = 1.024 Byte).",
   "h": "Kibibyte.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1k6eoi8",
@@ -337,7 +369,9 @@
   ],
   "e": "24 · 60 · 60 = 86.400.",
   "h": "Stunden · Minuten · Sekunden.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1yghuky",
@@ -357,7 +391,9 @@
   ],
   "e": "7 · 24 · 60 = 10.080.",
   "h": "Ein Tag hat 1.440 Minuten.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "csl2j8",
@@ -377,7 +413,9 @@
   ],
   "e": "1 km/h = 1.000 m : 3.600 s = 1/3,6 m/s; 36 km/h entsprechen 10 m/s.",
   "h": "1.000 m in 3.600 s.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1snogbo",
@@ -397,7 +435,9 @@
   ],
   "e": "1/7 = 0,142857142857…; die Periode hat sechs Stellen. 2/7, 3/7 usw. nutzen dieselben Ziffern.",
   "h": "Sechs Stellen wiederholen sich.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1huxt2k",
@@ -417,7 +457,9 @@
   ],
   "e": "p % von g = g · p / 100 ist symmetrisch: 4 % von 75 = 75 % von 4 = 3.",
   "h": "Faktoren sind vertauschbar.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "a6uht6",
@@ -437,7 +479,9 @@
   ],
   "e": "Die Summe der ersten n ungeraden Zahlen ist n²: hier 10² = 100.",
   "h": "Quadratzahl.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "xktpm5",
@@ -457,7 +501,9 @@
   ],
   "e": "Mal 0,5 heißt halbieren: 80 · 0,5 = 40.",
   "h": "Teil von etwas.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1i8n3po",
@@ -477,7 +523,9 @@
   ],
   "e": "Teilen durch 0,5 heißt verdoppeln: 5 : 0,5 = 10.",
   "h": "Wie viele halbe passen hinein?",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "lrfnxd",
@@ -497,7 +545,9 @@
   ],
   "e": "x : 5 = 2x : 10, also 340 : 5 = 680 : 10 = 68.",
   "h": "Ein Fünftel = zwei Zehntel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vwvo2c",
@@ -517,7 +567,9 @@
   ],
   "e": "Ein Gros sind 12 Dutzend: 12 · 12 = 144.",
   "h": "Dutzend mal Dutzend.",
-  "d": 1
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "2wdef0",
@@ -537,7 +589,9 @@
   ],
   "e": "Brüche werden multipliziert: 1/4 · 1/4 = 1/16.",
   "h": "Zähler mal Zähler, Nenner mal Nenner.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "19r3rbb",
@@ -557,7 +611,9 @@
   ],
   "e": "Die Endziffern von 7ⁿ wiederholen sich im Takt 7, 9, 3, 1. Da 20 durch 4 teilbar ist, ist es die 1.",
   "h": "Vierer-Rhythmus.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "2oziwy",
@@ -577,7 +633,9 @@
   ],
   "e": "1/8 = 0,125 = 12,5 %. Viele Merkwerte folgen daraus: 3/8 = 37,5 %.",
   "h": "Halbe von 25 %.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tsdi1i",
@@ -597,7 +655,9 @@
   ],
   "e": "37,5 % = 3 · 12,5 % = 3 · 1/8 = 3/8.",
   "h": "Dreimal ein Achtel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1brin",
@@ -617,7 +677,9 @@
   ],
   "e": "(20 − 1)(20 + 1) = 20² − 1² = 399.",
   "h": "Zahlen um 20 herum.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "knmq9a",
@@ -637,7 +699,9 @@
   ],
   "e": "(100 + 1)² = 10.000 + 200 + 1 = 10.201.",
   "h": "Hundert plus eins.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gf2uxk",
@@ -657,7 +721,9 @@
   ],
   "e": "125 = 1.000 : 8, deshalb gilt 125 · 8 = 1.000. Nützlich: 48 · 125 = 6.000.",
   "h": "Ein Achtel von tausend.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1g3oaaf",
@@ -677,7 +743,9 @@
   ],
   "e": "Daraus entsteht ein Trick: 16 · 25 = 8 · 50 = 4 · 100 = 400.",
   "h": "2 · ½ = 1.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o6f03c",
@@ -697,7 +765,9 @@
   ],
   "e": "Die Ziffern 5, 6 und 7, 8 stehen aufsteigend in 56 = 7 · 8.",
   "h": "Vier aufeinanderfolgende Ziffern.",
-  "d": 1
+  "d": 1,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "nbqpjm",
@@ -717,7 +787,9 @@
   ],
   "e": "9 · 7 = 63 → 6 + 3 = 9. Die Quersumme eines Vielfachen von 9 ist durch 9 teilbar.",
   "h": "Neunerprobe.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "14ec199",
@@ -737,7 +809,9 @@
   ],
   "e": "Eine Milliarde ist 10⁹ = 1.000.000.000.",
   "h": "Million hat 6.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hy6fky",
@@ -757,7 +831,9 @@
   ],
   "e": "Bei gleichmäßig verteilten Werten liegt der Mittelwert in der Mitte: (18 + … + 22) / 5 = 20.",
   "h": "Symmetrie um die Mitte.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1t8bay3",
@@ -777,7 +853,9 @@
   ],
   "e": "Die Hälfte nehmen heißt mal 1/2: 1/3 · 1/2 = 1/6.",
   "h": "Zähler mal Zähler, Nenner mal Nenner.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fbq8ft",
@@ -797,7 +875,9 @@
   ],
   "e": "(10a + b) − (10b + a) = 9 · (a − b). Deshalb ist das Ergebnis stets ein Vielfaches von 9.",
   "h": "Rechne (10a + b) − (10b + a) aus.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "9ybyrj",
@@ -818,7 +898,8 @@
   "e": "Verdopplungszeit ≈ 72 : Zinssatz = 72 : 7 ≈ 10,3 Jahre (exakt 10,24).",
   "h": "72 durch Zinssatz.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "smyahk",
@@ -839,7 +920,9 @@
   "e": "100 € : 1,03¹⁰ ≈ 74,4 €. Inflation wirkt wie ein umgekehrter Zinseszins.",
   "h": "Zinseszins rückwärts.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lq5m2a",
@@ -855,12 +938,13 @@
    "",
    "Das wäre einfache Verzinsung: 10.000 + 20 · 500.",
    "Das ergäbe sich bei nur etwa 4 % Zinseszins.",
-   "Das wäre 10.000 · 1,06²⁰ oder mehr, also ein höherer Zins."
+   "Das ergäbe sich erst bei etwa 5,6 % Zins pro Jahr."
   ],
   "e": "10.000 · 1,05²⁰ ≈ 26.533 €. Der Zinseszins bringt über 6.500 € mehr als einfache Zinsen.",
   "h": "Zinsen auf Zinsen.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "3zng2r",
@@ -881,7 +965,8 @@
   "e": "10 % = 8, 5 % = 4, zusammen 12.",
   "h": "10 % plus 5 %.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "l0sofz",
@@ -902,7 +987,8 @@
   "e": "25 % = ein Viertel: 120 € − 30 € = 90 €.",
   "h": "Ein Viertel abziehen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1re2qkf",
@@ -918,12 +1004,13 @@
    "",
    "Die Prozente beziehen sich auf unterschiedliche Grundwerte.",
    "Der Endwert 0,96 liegt unter 1, also darunter.",
-   "Die Steigerung wird nur teilweise aufgehoben, aber nicht ignoriert."
+   "Die Senkung um 20 % wirkt auf 120 €, nicht auf 100 €; es bleiben 96 €."
   ],
   "e": "1,2 · 0,8 = 0,96: 100 € → 120 € → 96 €.",
   "h": "Grundwert ändert sich.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tyebz7",
@@ -944,7 +1031,8 @@
   "e": "Änderung : Ausgangswert = 10 : 50 = 20 %.",
   "h": "Bezug ist der Anfangswert.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qbubni",
@@ -965,7 +1053,8 @@
   "e": "Brutto = Netto · 1,19 = 119 €.",
   "h": "Mal 1,19.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1iz1stk",
@@ -986,7 +1075,8 @@
   "e": "Netto = Brutto : 1,19 = 100 €. Die 19 % beziehen sich auf den Nettopreis.",
   "h": "Teilen, nicht abziehen.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wi7nxe",
@@ -1007,7 +1097,8 @@
   "e": "30 : 120 = 0,25 = 25 %.",
   "h": "Ein Viertel.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pznv7y",
@@ -1028,7 +1119,8 @@
   "e": "Absolute Änderung: 1 Prozentpunkt; relative Änderung: 1/4 = 25 %.",
   "h": "Prozentpunkte versus Prozent.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "6qcl11",
@@ -1049,7 +1141,8 @@
   "e": "0,9 · 0,9 = 0,81, also 19 % Nachlass.",
   "h": "Faktoren multiplizieren.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ueuja9",
@@ -1069,8 +1162,9 @@
   ],
   "e": "1.000 · 1,05² = 1.102,50 €.",
   "h": "Zweimal mal 1,05.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mfo8ky",
@@ -1091,7 +1185,8 @@
   "e": "4 % von 2.500 € = 25 € · 4 = 100 €.",
   "h": "1 % mal 4.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qqireu",
@@ -1112,7 +1207,8 @@
   "e": "W = G · p / 100: 8 % von 250 = 250 · 8 / 100 = 20.",
   "h": "Prozent heißt „pro hundert“.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "17j8sas",
@@ -1133,7 +1229,8 @@
   "e": "Lateinisch „pro centum“, also „pro hundert“. 1 % = 1/100.",
   "h": "Latein: centum.",
   "d": 1,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1szm2aa",
@@ -1154,7 +1251,8 @@
   "e": "1 ‰ = 1/1.000 = 0,1 %, also 5 ‰ = 0,5 %.",
   "h": "Promille = pro Tausend.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "vqedpi",
@@ -1175,7 +1273,8 @@
   "e": "Preis nach Rabatt = Preis · (1 − 0,30) = Preis · 0,7.",
   "h": "100 % − 30 %.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "c333g7",
@@ -1196,7 +1295,8 @@
   "e": "Wachstumsfaktor = 1 + p/100 = 1,08.",
   "h": "100 % + 8 %.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bs4qen",
@@ -1217,7 +1317,8 @@
   "e": "Aus 100 € werden 50 €; um auf 100 € zu kommen, muss man verdoppeln, also +100 %.",
   "h": "Anderer Grundwert.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "17d0j26",
@@ -1238,7 +1339,8 @@
   "e": "100 € → 125 €; 25 € von 125 € sind 20 %.",
   "h": "Neuer Grundwert ist 125.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zxuqkr",
@@ -1259,7 +1361,8 @@
   "e": "19 : 119 ≈ 0,16. In einem Bruttopreis von 119 € stecken 19 € Steuer.",
   "h": "Auf den Bruttopreis bezogen.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "pq4urd",
@@ -1280,7 +1383,8 @@
   "e": "Skonto ist ein Abzug, wenn man innerhalb einer Frist zahlt: 1.000 € abzüglich 2 % = 980 €.",
   "h": "Belohnung für schnelles Zahlen.",
   "d": 1,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "p7c7tr",
@@ -1301,7 +1405,8 @@
   "e": "Jedes Jahr wird mit dem Faktor 1 + p/100 multipliziert, daher der Exponent n.",
   "h": "Potenz statt Produkt.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1safypd",
@@ -1322,7 +1427,8 @@
   "e": "Beim Zinseszins wächst der Zinsbetrag jedes Jahr, weil die bisherigen Zinsen mitverzinst werden.",
   "h": "Zinsen auf Zinsen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vfok77",
@@ -1343,7 +1449,8 @@
   "e": "Der effektive Jahreszins enthält auch Gebühren und Nebenkosten und macht Kredite vergleichbar.",
   "h": "Alle Kosten zusammen.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "sictoz",
@@ -1364,7 +1471,8 @@
   "e": "Bei 6 % verdoppelt sich ein Betrag in etwa 72 : 6 = 12 Jahren.",
   "h": "Geteilt, nicht mal.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "eid9wj",
@@ -1385,7 +1493,8 @@
   "e": "100 → 50 → 75: ein Verlust von 25 %.",
   "h": "Faktoren 0,5 und 1,5.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "megwm3",
@@ -1405,8 +1514,9 @@
   ],
   "e": "1 Prozentpunkt von 6 % entspricht 1/6 ≈ 16,7 % relativer Änderung.",
   "h": "Bezug: alter Wert.",
-  "d": 3,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "px0dq5",
@@ -1426,8 +1536,9 @@
   ],
   "e": "Preis je Einheit = 1 : 1,5 ≈ 0,667, also etwa 33 % weniger.",
   "h": "Kehrwert von 1,5.",
-  "d": 3,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "3rb6fh",
@@ -1447,8 +1558,9 @@
   ],
   "e": "Man spart 1 von 3 Artikeln = 1/3 ≈ 33,3 %.",
   "h": "Ein Artikel gratis.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "bv52p2",
@@ -1468,8 +1580,9 @@
   ],
   "e": "Der Bezugswert ist der Vergleichswert B: 100 von 200 = 50 %.",
   "h": "Bezugswert beachten.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "uzx6vp",
@@ -1490,7 +1603,8 @@
   "e": "Brutto = Netto + Mehrwertsteuer; bei 19 % gilt Brutto = Netto · 1,19.",
   "h": "Brutto = mit Steuer.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1iexzse",
@@ -1511,7 +1625,8 @@
   "e": "1,01¹² ≈ 1,1268, also etwa 12,68 % effektiv.",
   "h": "Zwölfmal mal 1,01.",
   "d": 3,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "7hxm5x",
@@ -1533,7 +1648,8 @@
   "h": "Geld heute ist mehr wert als Geld später.",
   "d": 2,
   "hintOk": true,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1y2d49p",
@@ -1554,7 +1670,8 @@
   "e": "√1,10 ≈ 1,0488, also etwa 4,9 % pro Jahr.",
   "h": "Quadratwurzel.",
   "d": 3,
-  "p": 1
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "hwovhs",
@@ -1575,7 +1692,8 @@
   "e": "Prozent = Dezimalzahl · 100: 0,07 = 7 %.",
   "h": "Komma zwei Stellen nach rechts.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rtandf",
@@ -1596,7 +1714,8 @@
   "e": "Jahreszinsen 120 €; drei Monate sind ein Viertel davon: 30 €.",
   "h": "Ein Quartal.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "hwuyz2",
@@ -1617,7 +1736,8 @@
   "e": "Man erweitert auf Hundertstel: 3/20 = 15/100 = 15 %.",
   "h": "Erweitern auf 100.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n0pwbc",
@@ -1637,7 +1757,9 @@
   ],
   "e": "Hauptnenner 8: 6/8 + 1/8 = 7/8.",
   "h": "Auf Achtel erweitern.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "dz6113",
@@ -1657,7 +1779,9 @@
   ],
   "e": "Ein Drittel von 90 ist 30, zwei Drittel sind 60.",
   "h": "Erst durch 3.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "v9sj2b",
@@ -1677,7 +1801,9 @@
   ],
   "e": "Erst 5 abziehen: 3x = 15, dann durch 3: x = 5.",
   "h": "Äquivalenzumformung.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "b1sevv",
@@ -1697,7 +1823,9 @@
   ],
   "e": "Eine Quadratgleichung hat hier zwei Lösungen ±√49 = ±7.",
   "h": "Plus und Minus.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "idd23",
@@ -1717,7 +1845,9 @@
   ],
   "e": "Dezimal: 5/8 = 0,625 und 3/5 = 0,6.",
   "h": "Auf Dezimalzahlen umstellen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cns3ok",
@@ -1737,7 +1867,9 @@
   ],
   "e": "Beispiel: (3 + 4)² = 49 = 9 + 24 + 16.",
   "h": "Mischterm mit Faktor 2.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vrd5e0",
@@ -1757,7 +1889,9 @@
   ],
   "e": "Man vertauscht Zähler und Nenner; Bruch mal Kehrwert ist 1.",
   "h": "Zähler und Nenner tauschen.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "16f0iqo",
@@ -1777,7 +1911,9 @@
   ],
   "e": "0,125 = 125/1000 = 1/8.",
   "h": "Ein Achtel.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xwq0yp",
@@ -1797,7 +1933,9 @@
   ],
   "e": "aⁿ · aᵐ = aⁿ⁺ᵐ, also 2³ · 2⁴ = 8 · 16 = 128.",
   "h": "Exponenten addieren.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lpcz07",
@@ -1817,7 +1955,9 @@
   ],
   "e": "Durch 2 teilen: x − 3 = 5, also x = 8.",
   "h": "Zuerst durch 2 teilen.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "enruyr",
@@ -1833,11 +1973,13 @@
    "",
    "Minus mal Minus ergibt Plus.",
    "Das wäre die Summe (−3) + (−4).",
-   "Das wäre (−3) − (−4) bzw. eine Summe, kein Produkt."
+   "7 wäre 3 + 4; bei einem Produkt wird aber multipliziert."
   ],
   "e": "Zwei negative Faktoren ergeben ein positives Produkt.",
   "h": "Minus mal Minus.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "wisuwd",
@@ -1857,7 +1999,9 @@
   ],
   "e": "a⁻ⁿ = 1/aⁿ, also 10⁻² = 1/100 = 0,01.",
   "h": "Kehrwert.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1oklpte",
@@ -1877,7 +2021,9 @@
   ],
   "e": "12 · 12 = 144.",
   "h": "Quadratzahl.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "fawauf",
@@ -1897,7 +2043,9 @@
   ],
   "e": "Punkt vor Strich: 3 · 4 = 12, dann 2 + 12 = 14.",
   "h": "Punkt vor Strich.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "xo9urf",
@@ -1917,7 +2065,9 @@
   ],
   "e": "Antiproportional: 3 · 12 = 36 Arbeitertage, 36 : 6 = 6.",
   "h": "Mehr Leute, weniger Zeit.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "pdrgyp",
@@ -1937,7 +2087,9 @@
   ],
   "e": "(a + b)(a − b) = a² − ab + ab − b² = a² − b²; z. B. 7 · 5 = 6² − 1² = 35.",
   "h": "Mischterme verschwinden.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ikfi78",
@@ -1957,7 +2109,9 @@
   ],
   "e": "Die zweite binomische Formel: (5 − 2)² = 9 = 25 − 20 + 4.",
   "h": "Minus im Mischterm.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "124ftog",
@@ -1977,7 +2131,9 @@
   ],
   "e": "Für x² − 5x + 6 = 0 ergibt sich x = (5 ± 1) / 2, also 3 und 2.",
   "h": "Minus b plus-minus Wurzel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "l3zlqw",
@@ -1997,7 +2153,9 @@
   ],
   "e": "x² + 1 = 0 hat D = −4 und keine reelle Lösung.",
   "h": "Wurzel aus Negativem.",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "18b7ync",
@@ -2017,7 +2175,9 @@
   ],
   "e": "x² − 5x + 6 = 0 hat die Lösungen 2 und 3: Summe 5 = −p, Produkt 6 = q.",
   "h": "Summe: Vorzeichen drehen.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "4n98a7",
@@ -2037,7 +2197,9 @@
   ],
   "e": "Nur gleiche Bruchteile kann man addieren: 1/4 + 1/6 = 3/12 + 2/12 = 5/12.",
   "h": "Gleiche Bruchteile.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "lvitpe",
@@ -2057,7 +2219,9 @@
   ],
   "e": "a/b : c/d = a/b · d/c, z. B. 1/2 : 1/4 = 1/2 · 4 = 2.",
   "h": "Teilen durch ein Halb ergibt das Doppelte.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "146xamx",
@@ -2077,7 +2241,9 @@
   ],
   "e": "Hauptnenner 6: 3/6 + 2/6 = 5/6.",
   "h": "Sechstel.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "lfunir",
@@ -2097,7 +2263,9 @@
   ],
   "e": "Der ggT von 18 und 24 ist 6: 18/24 = 3/4.",
   "h": "ggT bestimmen.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "mumike",
@@ -2117,7 +2285,9 @@
   ],
   "e": "a³ · a⁴ = a·a·a·a·a·a·a = a⁷.",
   "h": "Exponenten addieren.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1x3rmvs",
@@ -2137,7 +2307,9 @@
   ],
   "e": "(aⁿ)ᵐ = a^(n·m): 3 · 4 = 12.",
   "h": "Exponenten multiplizieren.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "fuhmea",
@@ -2157,7 +2329,9 @@
   ],
   "e": "Aus aⁿ : aⁿ = 1 und aⁿ⁻ⁿ = a⁰ folgt a⁰ = 1.",
   "h": "Aus Quotientenregel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zyxbxr",
@@ -2177,7 +2351,9 @@
   ],
   "e": "a^(1/n) = ⁿ√a; z. B. 9^(1/2) = 3.",
   "h": "Exponent als Bruch.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "8qe0n3",
@@ -2197,7 +2373,9 @@
   ],
   "e": "√((−3)²) = √9 = 3 = |−3|. Die Wurzel ist nie negativ.",
   "h": "Betrag.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "166e4le",
@@ -2217,7 +2395,9 @@
   ],
   "e": "√(9 + 16) = 5, aber √9 + √16 = 3 + 4 = 7. Wurzeln sind nicht additiv.",
   "h": "Gegenbeispiel mit 9 und 16.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "rdyn4b",
@@ -2237,7 +2417,9 @@
   ],
   "e": "Bei y = 3x − 2 steigt die Gerade um 3 je Schritt und schneidet die y-Achse bei −2.",
   "h": "m wie Meter Höhenunterschied.",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "jw2y4r",
@@ -2257,7 +2439,9 @@
   ],
   "e": "y = 2x ist senkrecht zu y = −x/2, denn 2 · (−1/2) = −1.",
   "h": "Negativer Kehrwert.",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "wyboio",
@@ -2277,7 +2461,9 @@
   ],
   "e": "x + y = 10 und x − y = 2 addiert ergibt 2x = 12, also x = 6, y = 4.",
   "h": "Variablen wegfallen lassen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "kbojft",
@@ -2297,7 +2483,9 @@
   ],
   "e": "Beim Multiplizieren oder Teilen mit einer negativen Zahl dreht sich das Zeichen: x > −3.",
   "h": "Zeichen dreht sich.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xi91bk",
@@ -2317,7 +2505,9 @@
   ],
   "e": "Dividend : Divisor = Quotient.",
   "h": "Wird geteilt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vpuwbf",
@@ -2337,7 +2527,9 @@
   ],
   "e": "Dritte binomische Formel rückwärts: x² − 3² = (x + 3)(x − 3).",
   "h": "Quadrat minus Quadrat.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15jspfd",
@@ -2357,7 +2549,9 @@
   ],
   "e": "Ausmultiplizieren: x² + 3x + 2x + 6.",
   "h": "Jeder mit jedem.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "vivac4",
@@ -2377,7 +2571,9 @@
   ],
   "e": "Satz vom Nullprodukt: a · b = 0 genau dann, wenn a = 0 oder b = 0. Daher (x − 2)(x + 5) = 0 gibt x = 2 oder x = −5.",
   "h": "Was ergibt 0 mal 5?",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "136eh4j",
@@ -2397,7 +2593,9 @@
   ],
   "e": "Quadrate reeller Zahlen sind nie negativ; erst in den komplexen Zahlen gibt es ±2i.",
   "h": "Quadrate sind nicht negativ.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "30782g",
@@ -2417,7 +2615,9 @@
   ],
   "e": "Doppelt so viele Arbeiter brauchen halb so lange: Arbeiter · Zeit = konstant.",
   "h": "Rechne Arbeiter mal Tage.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "iw1d4g",
@@ -2437,7 +2637,9 @@
   ],
   "e": "In jedem ebenen Dreieck gilt α + β + γ = 180°.",
   "h": "Gestreckter Winkel.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1e4ba1d",
@@ -2457,7 +2659,9 @@
   ],
   "e": "Ein Viereck besteht aus zwei Dreiecken: 2 · 180° = 360°.",
   "h": "Zwei Dreiecke.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "78rc4p",
@@ -2477,7 +2681,9 @@
   ],
   "e": "U = 2 · π · r = 2 · 3,14 · 5 ≈ 31,4 cm.",
   "h": "Zwei π r.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "n1l1y",
@@ -2497,7 +2703,9 @@
   ],
   "e": "A = π · r² = 3,14 · 25 ≈ 78,5 cm².",
   "h": "π mal Radius zum Quadrat.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gpdj9y",
@@ -2517,7 +2725,9 @@
   ],
   "e": "3² + 4² = 25, √25 = 5. Das ist das kleinste pythagoreische Tripel.",
   "h": "Quadrate addieren.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "shsfrb",
@@ -2537,7 +2747,9 @@
   ],
   "e": "5² + 12² = 169 = 13².",
   "h": "Quadratsumme 169.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ckylh5",
@@ -2557,7 +2769,9 @@
   ],
   "e": "V = a³ = 3 · 3 · 3 = 27 cm³.",
   "h": "Kante hoch drei.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "py4bvh",
@@ -2577,7 +2791,9 @@
   ],
   "e": "A = ½ · g · h = ½ · 10 · 6 = 30 cm².",
   "h": "Halbes Rechteck.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "2zbdhn",
@@ -2597,7 +2813,9 @@
   ],
   "e": "Grundfläche (π r²) mal Höhe.",
   "h": "Kreisfläche mal Höhe.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "dpfhum",
@@ -2617,7 +2835,9 @@
   ],
   "e": "V = 4/3 · π · r³; für r = 3 ergibt sich 36π ≈ 113 cm³.",
   "h": "Vier Drittel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19pza8d",
@@ -2637,7 +2857,9 @@
   ],
   "e": "1 m = 100 cm, also 1 m² = 100 · 100 cm² = 10.000 cm².",
   "h": "Quadriert umrechnen.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "i5mfkx",
@@ -2657,7 +2879,9 @@
   ],
   "e": "1 dm³ = 1 Liter. Daher gilt auch 1 m³ = 1.000 Liter.",
   "h": "Kubikdezimeter.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1hthb4v",
@@ -2677,7 +2901,9 @@
   ],
   "e": "Liegt C auf dem Halbkreis über AB, so ist der Winkel bei C stets 90°.",
   "h": "Ein Dreieck, dessen eine Seite der Durchmesser eines Kreises ist.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "17cpj82",
@@ -2697,7 +2923,9 @@
   ],
   "e": "π = Umfang : Durchmesser ≈ 3,14159. π ist irrational.",
   "h": "Umfang durch Durchmesser.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "15w8914",
@@ -2717,7 +2945,9 @@
   ],
   "e": "U = 2 · (a + b) = 26 cm; A = a · b = 40 cm².",
   "h": "Länge zählt zweimal.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "10pwun5",
@@ -2737,7 +2967,9 @@
   ],
   "e": "Nebenwinkel liegen an einer Geraden und ergänzen sich zu 180°.",
   "h": "Gerade Linie.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "sh0qvq",
@@ -2757,7 +2989,9 @@
   ],
   "e": "Schneiden sich zwei Geraden, sind gegenüberliegende Winkel gleich.",
   "h": "Gegenüber.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "fmxp81",
@@ -2777,7 +3011,9 @@
   ],
   "e": "Allgemein (n − 2) · 180°: Für n = 5 ergibt sich 3 · 180° = 540°.",
   "h": "Drei Dreiecke.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1k807w1",
@@ -2797,7 +3033,9 @@
   ],
   "e": "Dreiecksungleichung: Die Summe zweier Seiten muss stets größer als die dritte sein.",
   "h": "Zwei kurze müssen die lange übertreffen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "9cbiqn",
@@ -2817,7 +3055,9 @@
   ],
   "e": "Der Schwerpunkt teilt jede Seitenhalbierende im Verhältnis 2 : 1.",
   "h": "Balancepunkt.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "pvo2rj",
@@ -2837,7 +3077,9 @@
   ],
   "e": "Der Punkt ist von allen drei Ecken gleich weit entfernt und Mittelpunkt des Umkreises.",
   "h": "Gleich weit von den Ecken.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "5xo4qg",
@@ -2857,7 +3099,9 @@
   ],
   "e": "Das Mittel der parallelen Seiten mal die Höhe, z. B. (6 + 4) / 2 · 3 = 15.",
   "h": "Mittellinie mal Höhe.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "h3yaas",
@@ -2877,7 +3121,9 @@
   ],
   "e": "A = g · h; ein Parallelogramm hat dieselbe Fläche wie das Rechteck mit g und h.",
   "h": "Senkrechte Höhe.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "13loen9",
@@ -2897,7 +3143,9 @@
   ],
   "e": "Die Diagonalen teilen die Raute in vier rechtwinklige Dreiecke: A = e · f / 2.",
   "h": "Halbes Diagonalenrechteck.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1k53n9",
@@ -2913,11 +3161,13 @@
    "",
    "Das ist die Fläche des Kreissektors.",
    "Das wäre der Bogen eines Halbkreises, aber nur bei α = 360°.",
-   "Das ist die Fläche eines Sektors."
+   "Das wäre die doppelte Fläche eines Kreissektors."
   ],
   "e": "Der Bogen ist der Anteil α/360° des Umfangs 2πr: 90° bei r = 4 ergibt 2π ≈ 6,28.",
   "h": "Anteil des Umfangs.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jki6kh",
@@ -2937,7 +3187,9 @@
   ],
   "e": "Eine Pyramide fasst ein Drittel des Prismas mit gleicher Grundfläche und Höhe.",
   "h": "Ein Drittel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1c39upu",
@@ -2957,7 +3209,9 @@
   ],
   "e": "Ein Kegel fasst ein Drittel des Zylinders mit gleichem r und h.",
   "h": "Ein Drittel Zylinder.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lz41la",
@@ -2977,7 +3231,9 @@
   ],
   "e": "Sechs Quadrate mit je a²: Bei a = 2 cm sind es 24 cm².",
   "h": "Sechs Seiten.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gy10vy",
@@ -2997,7 +3253,9 @@
   ],
   "e": "Würfel: 8 − 12 + 6 = 2. Das gilt für alle konvexen Polyeder.",
   "h": "Kanten mit Minus.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "83efg0",
@@ -3017,7 +3275,9 @@
   ],
   "e": "Tetraeder, Würfel, Oktaeder, Dodekaeder und Ikosaeder.",
   "h": "Weniger als sechs.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dnoq8y",
@@ -3037,7 +3297,9 @@
   ],
   "e": "Nach Pythagoras: d = √(a² + a²) = a · √2 ≈ 1,414 · a.",
   "h": "Pythagoras.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1av8wsa",
@@ -3057,7 +3319,9 @@
   ],
   "e": "Zweimal Pythagoras: d = √(a² + a² + a²) = a · √3.",
   "h": "Dreimal a².",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "19uq87j",
@@ -3077,7 +3341,9 @@
   ],
   "e": "Die Höhe halbiert die Grundseite: h = √(a² − (a/2)²) = a/2 · √3 ≈ 0,866 · a.",
   "h": "Pythagoras mit halber Seite.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "vmptwj",
@@ -3097,7 +3363,9 @@
   ],
   "e": "Beim Skalieren um k wächst die Fläche um k²: 2² = 4.",
   "h": "Faktor zum Quadrat.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "tu4raw",
@@ -3117,7 +3385,9 @@
   ],
   "e": "Beim Skalieren um k wächst das Volumen um k³: 2³ = 8.",
   "h": "Faktor hoch drei.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "142apku",
@@ -3137,7 +3407,9 @@
   ],
   "e": "π ist per Definition Umfang : Durchmesser, daher U = π · d.",
   "h": "Definition von π.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1u9iuzr",
@@ -3157,7 +3429,9 @@
   ],
   "e": "Die längste Sehne ist der Durchmesser.",
   "h": "Wie bei Bogen und Pfeil.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a7irpe",
@@ -3177,7 +3451,9 @@
   ],
   "e": "Tangente und Berührradius stehen senkrecht aufeinander.",
   "h": "Senkrecht.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "o9j354",
@@ -3197,7 +3473,9 @@
   ],
   "e": "Umfangswinkelsatz: Der Thaleskreis ist der Spezialfall 180° → 90°.",
   "h": "Verdoppeln.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "kr2ogy",
@@ -3217,7 +3495,9 @@
   ],
   "e": "Drei Winkel legen nur die Form fest (Ähnlichkeit), nicht die Größe.",
   "h": "Größe fehlt.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "gdkg21",
@@ -3237,7 +3517,9 @@
   ],
   "e": "Ein Dreieck vom Nordpol zu zwei Punkten auf dem Äquator hat zwei rechte Winkel am Äquator und damit mehr als 180°.",
   "h": "Gekrümmte Fläche.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "ppdyvk",
@@ -3257,7 +3539,9 @@
   ],
   "e": "Spitz < 90° < stumpf < 180° < überstumpf < 360°.",
   "h": "Größer als ein rechter.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nd0iyt",
@@ -3277,7 +3561,9 @@
   ],
   "e": "1 ha = 100 m · 100 m = 10.000 m².",
   "h": "Quadrat von hundert Metern.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "wm7fyw",
@@ -3297,7 +3583,9 @@
   ],
   "e": "Eine Stunde entspricht 30°, vier Stunden also 120°.",
   "h": "360° geteilt durch 12.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "y9pptm",
@@ -3317,7 +3605,9 @@
   ],
   "e": "Zwei Mittellinien und zwei Diagonalen.",
   "h": "Mittellinien und Diagonalen.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15fzaqm",
@@ -3337,7 +3627,9 @@
   ],
   "e": "Winkelsumme (6 − 2) · 180° = 720°; geteilt durch 6 ergibt 120°.",
   "h": "Summe durch Anzahl.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "10ptq93",
@@ -3357,7 +3649,9 @@
   ],
   "e": "Von 1.000 Menschen ist 1 krank, dazu kommen etwa 10 gesunde Falsch-Positive. Also ist nur etwa jeder Elfte mit positivem Test wirklich krank (9 %). Der Fehler heißt Basisratenvernachlässigung.",
   "h": "Wie viele Gesunde gibt es im Vergleich?",
-  "d": 3
+  "d": 3,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "a41yzi",
@@ -3377,7 +3671,9 @@
   ],
   "e": "Korrelation ist keine Kausalität. Ein dritter Faktor (Confounder) treibt beide Größen.",
   "h": "Ein dritter Faktor.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1uqgmtn",
@@ -3397,7 +3693,9 @@
   ],
   "e": "Würfe sind unabhängig. Der Glaube, nun sei „Zahl fällig“, ist der Spielerfehlschluss.",
   "h": "Die Münze hat kein Gedächtnis.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1oxfx06",
@@ -3417,7 +3715,9 @@
   ],
   "e": "Extremleistungen enthalten oft viel Glück: Nach einer Rekordsaison folgt im Schnitt eine schwächere, ohne dass sich das Können geändert hat.",
   "h": "Glück wiederholt sich nicht.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "bxbs81",
@@ -3437,7 +3737,9 @@
   ],
   "e": "Posterior ∝ Prior · Likelihood: Die Ausgangswahrscheinlichkeit wird mit der Aussagekraft der neuen Daten verrechnet.",
   "h": "Vorwissen mal Evidenz.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "70kw7n",
@@ -3457,7 +3759,9 @@
   ],
   "e": "Wer im Fan-Forum antwortet, ist schon Fan; die Stichprobe spiegelt nicht die Bevölkerung wider.",
   "h": "Wer antwortet überhaupt?",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "m7zp7m",
@@ -3477,7 +3781,9 @@
   ],
   "e": "Bekannt ist der Fall der Uni Berkeley 1973: Insgesamt wurden Frauen seltener zugelassen, in den meisten Fächern jedoch nicht.",
   "h": "Gruppen zusammenwerfen.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "6i4clw",
@@ -3497,7 +3803,9 @@
   ],
   "e": "Der p-Wert misst die Unverträglichkeit der Daten mit der Nullhypothese, nicht deren Wahrscheinlichkeit.",
   "h": "Der Wert setzt voraus, dass es keinen Effekt gibt.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "24dnnq",
@@ -3517,7 +3825,9 @@
   ],
   "e": "Der Anteil der Köpfe bei 10.000 Münzwürfen liegt sehr nahe bei 50 %, die absolute Differenz kann aber wachsen.",
   "h": "Es geht darum, was bei sehr häufigem Würfeln passiert.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a0hff7",
@@ -3537,7 +3847,9 @@
   ],
   "e": "6 von 36 Kombinationen (1+6, 2+5, 3+4 und umgekehrt): die häufigste Summe.",
   "h": "Sechs von 36.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1yblh46",
@@ -3557,7 +3869,9 @@
   ],
   "e": "Gegenereignis: 25/36 keine Sechs, also 1 − 25/36 = 11/36.",
   "h": "Gegenereignis berechnen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "18uc16a",
@@ -3577,7 +3891,9 @@
   ],
   "e": "(2 + 4 + 6 + 8) : 4 = 5. Bei gleichen Abständen liegt der Mittelwert mittig.",
   "h": "Summe durch Anzahl.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "180xh13",
@@ -3597,7 +3913,9 @@
   ],
   "e": "Der Median ist der mittlere Wert der sortierten Reihe und unempfindlich gegen Ausreißer.",
   "h": "Wert in der Mitte.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pwivzk",
@@ -3617,7 +3935,9 @@
   ],
   "e": "C(49, 6) = 13.983.816, daher die Chance von etwa 1 : 14 Millionen auf sechs Richtige.",
   "h": "Binomialkoeffizient.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "gmiddp",
@@ -3637,7 +3957,9 @@
   ],
   "e": "Es zählen alle Paare: Bei 23 Personen gibt es 253 Paare; die Chance beträgt etwa 50,7 %.",
   "h": "Paare zählen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "p86v5o",
@@ -3657,7 +3979,9 @@
   ],
   "e": "Die erste Wahl hat 1/3; mit 2/3 liegt das Auto hinter einer der anderen Türen, und der Moderator zeigt dir die falsche.",
   "h": "Die erste Wahl bleibt bei 1/3.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "110j9i4",
@@ -3677,7 +4001,9 @@
   ],
   "e": "1/2 · 1/2 = 1/4; es gibt die vier gleich wahrscheinlichen Ausgänge KK, KZ, ZK, ZZ.",
   "h": "Zwei unabhängige Würfe.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1k8fs83",
@@ -3697,7 +4023,9 @@
   ],
   "e": "(1 + 2 + 3 + 4 + 5 + 6) : 6 = 3,5; der Wert kann nie gewürfelt werden.",
   "h": "Mitte von 1 und 6.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "yvi2f3",
@@ -3717,7 +4045,9 @@
   ],
   "e": "Eine kleine Standardabweichung bedeutet, dass die Werte nah beieinander liegen.",
   "h": "Kleiner Wert: alle liegen dicht beieinander.",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ko4ymz",
@@ -3731,13 +4061,15 @@
   ],
   "w": [
    "",
-   "Das ist der Median, nicht der Modus.",
+   "5 kommt nur einmal vor; der Median ist hier übrigens ebenfalls 3.",
    "Das ist der Mittelwert.",
    "Das ist nur ein einzelner, seltener Wert."
   ],
   "e": "Der Modus ist der häufigste Wert; die 3 kommt dreimal vor.",
   "h": "Häufigkeit zählen.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rbbq0j",
@@ -3757,7 +4089,9 @@
   ],
   "e": "4 Asse unter 32 Karten: 4/32 = 1/8.",
   "h": "Vier von 32.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "n0wib2",
@@ -3777,7 +4111,9 @@
   ],
   "e": "3/5 · 2/4 = 6/20 = 3/10.",
   "h": "Beim zweiten Zug eine rote weniger.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fzobol",
@@ -3797,7 +4133,9 @@
   ],
   "e": "Einkommen sind typisch rechtsschief: Wenige sehr hohe Einkommen heben den Mittelwert über den Median.",
   "h": "Ausreißer ziehen am Mittelwert.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ckt8ut",
@@ -3817,7 +4155,9 @@
   ],
   "e": "6 · 6 = 36 gleich wahrscheinliche Paare.",
   "h": "Mal, nicht plus.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "chp3gc",
@@ -3837,7 +4177,9 @@
   ],
   "e": "P(A) = günstige Ergebnisse : mögliche Ergebnisse, z. B. beim fairen Würfel 1/6 je Seite.",
   "h": "Denk an einen fairen Würfel.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "148q5qv",
@@ -3857,7 +4199,9 @@
   ],
   "e": "P(Ā) = 1 − P(A); Beispiel: keine Sechs = 1 − 1/6 = 5/6.",
   "h": "Alles zusammen ist 1.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "indxna",
@@ -3877,7 +4221,9 @@
   ],
   "e": "Zweimal Sechs: 1/6 · 1/6 = 1/36.",
   "h": "Mal bei „und“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19xlo0j",
@@ -3897,7 +4243,9 @@
   ],
   "e": "Würfel: 2 oder 5 = 1/6 + 1/6 = 1/3.",
   "h": "Plus bei „oder“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1koedcd",
@@ -3917,7 +4265,9 @@
   ],
   "e": "C(5, 3) = 5! : (3! · 2!) = 10.",
   "h": "Binomialkoeffizient.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1iqh7f",
@@ -3937,7 +4287,9 @@
   ],
   "e": "4! = 4 · 3 · 2 · 1 = 24.",
   "h": "Fakultät.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "cufbrd",
@@ -3957,7 +4309,9 @@
   ],
   "e": "Man fixiert eine Person und ordnet die übrigen: (5 − 1)! = 24.",
   "h": "Eine Person festhalten.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1q6mpgp",
@@ -3977,7 +4331,10 @@
   ],
   "e": "Für 3, 5, 9, 14 beträgt die Spannweite 14 − 3 = 11.",
   "h": "Von klein bis groß.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "imn5s9",
@@ -3997,7 +4354,9 @@
   ],
   "e": "Der Interquartilsabstand enthält die mittleren 50 % der Daten und ist robust gegen Ausreißer.",
   "h": "Mittlere Hälfte.",
-  "d": 2
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1t05a5d",
@@ -4017,7 +4376,9 @@
   ],
   "e": "Die 68-95-99,7-Regel: 1σ, 2σ und 3σ umfassen etwa 68 %, 95 % und 99,7 %.",
   "h": "68-95-99,7.",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1i4bj9o",
@@ -4037,7 +4398,9 @@
   ],
   "e": "Der Zufallsfehler sinkt mit 1/√n; systematische Verzerrungen bleiben aber bestehen.",
   "h": "Mehr Daten.",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "yca93o",
@@ -4057,7 +4420,9 @@
   ],
   "e": "Der Fehler sinkt mit 1/√n: Vierfache Stichprobe = halber Fehler.",
   "h": "Wurzelgesetz.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1t6k312",
@@ -4077,7 +4442,9 @@
   ],
   "e": "Der Überlieferung nach schlug Wald vor, Panzerung dort anzubringen, wo zurückgekehrte Flugzeuge keine Treffer hatten, weil abgeschossene dort getroffen wurden.",
   "h": "Die Gefallenen fehlen.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n317q1",
@@ -4097,7 +4464,9 @@
   ],
   "e": "Erwartungswert = 1/4 · 8 € = 2 €; ein fairer Einsatz entspricht dem Erwartungswert.",
   "h": "Gewinn mal Wahrscheinlichkeit.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "r1600t",
@@ -4117,7 +4486,9 @@
   ],
   "e": "Steigt X, sinkt Y exakt linear; r liegt immer zwischen −1 und +1.",
   "h": "Vorzeichen zeigt die Richtung.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dku317",
@@ -4137,7 +4508,9 @@
   ],
   "e": "Ein falsch-positives Ergebnis: Man sieht einen Effekt, den es nicht gibt.",
   "h": "Falscher Alarm.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "qi005n",
@@ -4157,7 +4530,9 @@
   ],
   "e": "1 − (5/6)³ = 91/216 ≈ 0,42.",
   "h": "Gegenereignis hoch drei.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "qkyqr7",
@@ -4177,7 +4552,9 @@
   ],
   "e": "1-2-3-4-5-6 ist so wahrscheinlich wie jede andere Kombination; nur die Gewinnsumme wäre geteilt, wenn viele so tippen.",
   "h": "Die Kugeln haben kein Gedächtnis.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "4t7rob",
@@ -4197,7 +4574,9 @@
   ],
   "e": "2⁴ = 16 verschiedene Folgen aus Kopf und Zahl.",
   "h": "Zwei hoch vier.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "exgo4g",
@@ -4218,7 +4597,8 @@
   "e": "Φ = (1 + √5) / 2 ≈ 1,618; der Quotient aufeinanderfolgender Fibonacci-Zahlen nähert sich ihm.",
   "h": "(1 + √5) / 2.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qjvm59",
@@ -4239,7 +4619,8 @@
   "e": "51 = 3 · 17 (Quersumme 6 ist durch 3 teilbar).",
   "h": "Quersumme prüfen.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1msuwd1",
@@ -4259,8 +4640,9 @@
   ],
   "e": "Vielfache von 4: 4, 8, 12; von 6: 6, 12. Das erste gemeinsame ist 12.",
   "h": "Das erste, das in beiden Reihen vorkommt.",
-  "d": 2,
-  "p": 3
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jb8g1s",
@@ -4281,7 +4663,9 @@
   "e": "Teiler von 12: 1, 2, 3, 4, 6, 12; von 18: 1, 2, 3, 6, 9, 18. Größter gemeinsamer: 6.",
   "h": "Größter gemeinsamer Teiler.",
   "d": 1,
-  "p": 3
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "io8r6j",
@@ -4302,7 +4686,8 @@
   "e": "Jedes Glied ist das Doppelte des vorigen: 16 · 2 = 32.",
   "h": "Verdoppeln.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1sh5ajm",
@@ -4323,7 +4708,8 @@
   "e": "Fibonacci-Folge: 5 + 8 = 13.",
   "h": "Summe der letzten zwei.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "13y71m6",
@@ -4337,14 +4723,15 @@
   ],
   "w": [
    "",
-   "Das wäre +5 wie zuvor, die Abstände steigen aber um 2.",
+   "30 wäre nur +5; die Abstände wachsen aber um 2 (3, 5, 7, 9, 11).",
    "Das passt zu keiner einfachen Regel.",
    "Das wäre 7², aber 6² fehlt."
   ],
   "e": "Quadratzahlen: 6² = 36; die Differenzen sind 3, 5, 7, 9, 11.",
   "h": "Quadratzahlen.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1quq0gi",
@@ -4364,8 +4751,9 @@
   ],
   "e": "XL = 40 (50 − 10), II = 2.",
   "h": "Kleiner Wert vor größerem wird abgezogen.",
-  "d": 2,
-  "p": 3
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "8ci91s",
@@ -4386,7 +4774,8 @@
   "e": "1·8 + 0·4 + 1·2 + 0·1 = 10.",
   "h": "Achter, Vierer, Zweier, Einer.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "evfh4i",
@@ -4407,7 +4796,8 @@
   "e": "13 = 8 + 4 + 1, also 1101.",
   "h": "8 + 4 + 1.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "11gizuv",
@@ -4428,7 +4818,8 @@
   "e": "729 hat die Quersumme 18, ist also durch 9 teilbar (729 = 9 · 81).",
   "h": "Addiere die Ziffern.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "7vsyj2",
@@ -4449,7 +4840,8 @@
   "e": "Im Deutschen 10¹²; im Englischen heißt 10¹² „trillion“, ein „billion“ ist dort 10⁹.",
   "h": "Million, Milliarde, Billion.",
   "d": 1,
-  "p": 3
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1axzuqu",
@@ -4470,7 +4862,8 @@
   "e": "Ein Tag vor dem Ende ist die Hälfte erreicht, da sich die Fläche verdoppelt.",
   "h": "Rückwärts denken.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "5kfyca",
@@ -4491,7 +4884,8 @@
   "e": "Eine Maschine braucht 5 Minuten für ein Teil; 100 Maschinen schaffen 100 Teile parallel in 5 Minuten.",
   "h": "Pro Maschine rechnen.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "13pikf8",
@@ -4505,14 +4899,15 @@
   ],
   "w": [
    "",
-   "Die Aussage lässt sich umkehren, folgt aber nicht daraus.",
-   "Die Aussage lässt sich umkehren, folgt aber nicht daraus.",
+   "Das wäre eine unzulässige Umkehrung der Aussage.",
+   "Das wäre eine unzulässige Umkehrung der Aussage.",
    "Der klassische Syllogismus erlaubt diesen Schluss."
   ],
   "e": "Syllogismus: Aus „alle A sind B“ und „alle B sind C“ folgt „alle A sind C“.",
   "h": "Kette von Aussagen.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ab0vg5",
@@ -4533,7 +4928,8 @@
   "e": "Es gibt keine Zahl x mit 0 · x = 5, daher ist die Division nicht erklärt.",
   "h": "Probe durch Multiplikation.",
   "d": 1,
-  "p": 3
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "5z6lkx",
@@ -4553,8 +4949,9 @@
   ],
   "e": "0 = 2 · 0, daher ist 0 gerade.",
   "h": "Durch 2 teilbar.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "10k7wbc",
@@ -4575,7 +4972,8 @@
   "e": "Jede andere gerade Zahl ist durch 2 teilbar und hat damit mindestens drei Teiler.",
   "h": "Die kleinste Primzahl.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "18vxa10",
@@ -4597,7 +4995,8 @@
   "h": "Wie viele Teiler hat eine Primzahl?",
   "d": 2,
   "hintOk": true,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rnmd2t",
@@ -4617,8 +5016,9 @@
   ],
   "e": "2, 3, 5, 7, 11, …, 97: insgesamt 25.",
   "h": "Ein Viertel.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "woh84i",
@@ -4639,7 +5039,8 @@
   "e": "Euklid bewies um 300 v. Chr.: Zu jeder endlichen Menge von Primzahlen gibt es eine weitere.",
   "h": "Kein Ende.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pyd4yn",
@@ -4660,7 +5061,9 @@
   "e": "Christian Goldbach formulierte sie 1742 in einem Brief an Euler; für große Zahlen ist sie per Computer getestet, aber unbewiesen.",
   "h": "Brief an Euler.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "yjqqoy",
@@ -4681,7 +5084,8 @@
   "e": "Start 6: 6 → 3 → 10 → 5 → 16 → 8 → 4 → 2 → 1. Ob jede Startzahl bei 1 landet, ist offen.",
   "h": "3n + 1.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1dhg8yz",
@@ -4702,7 +5106,8 @@
   "e": "Wiles präsentierte den Beweis 1993, die vollständige Fassung erschien 1995.",
   "h": "Britischer Mathematiker in Princeton.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pkbr81",
@@ -4722,8 +5127,9 @@
   ],
   "e": "e ≈ 2,71828 ist die Basis des natürlichen Logarithmus.",
   "h": "Zwischen 2 und 3.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xz8127",
@@ -4744,7 +5150,8 @@
   "e": "√2 lässt sich nicht als Bruch zweier ganzer Zahlen schreiben.",
   "h": "Kein Bruch.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rnezz8",
@@ -4765,7 +5172,8 @@
   "e": "Das Stellenwertsystem mit Null entstand in Indien; Brahmagupta beschrieb 628 Rechenregeln für die Null.",
   "h": "Indisch-arabische Ziffern.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "i1ydhe",
@@ -4785,8 +5193,9 @@
   ],
   "e": "F = 15: 15 · 16 + 15 = 255, der größte Wert eines Bytes.",
   "h": "15 · 16 + 15.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qrbo6t",
@@ -4807,7 +5216,8 @@
   "e": "49 = 40 + 9 = XL + IX = XLIX.",
   "h": "XL + IX.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "135hvbw",
@@ -4828,7 +5238,8 @@
   "e": "Kontraposition: „Wenn es regnet, ist die Straße nass“ ⇒ „Ist die Straße trocken, regnet es nicht“.",
   "h": "Beides verneinen und tauschen.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "5f7u1e",
@@ -4849,7 +5260,8 @@
   "e": "Wenn es regnet, ist die Straße nass; die Straße ist nass, also hat es geregnet – falsch, sie kann auch gereinigt worden sein.",
   "h": "Der zweite Teil eines Wenn-dann-Satzes wird als wahr angenommen.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jjl656",
@@ -4870,7 +5282,8 @@
   "e": "Der Sohn meines Vaters ohne Geschwister bin ich; ich bin der Vater des Mannes auf dem Foto.",
   "h": "Sohn meines Vaters ist …",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "fb5zpl",
@@ -4891,7 +5304,8 @@
   "e": "„Alle bis auf 9“ bedeutet: 9 leben.",
   "h": "Wortlaut genau lesen.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "z76zfp",
@@ -4912,7 +5326,8 @@
   "e": "Jeder Monat hat mindestens 28 Tage.",
   "h": "Mindestens, nicht genau.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "z6sstf",
@@ -4933,7 +5348,8 @@
   "e": "6 · 5 / 2 = 15; allgemein n(n − 1)/2.",
   "h": "Jeder mit jedem.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bdeh2g",
@@ -4954,7 +5370,8 @@
   "e": "Die entfernten Felder sind beide z. B. weiß; übrig sind 30 weiße und 32 schwarze, jeder Stein braucht eins von jeder Farbe.",
   "h": "Färbung.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "c12qsy",
@@ -4975,7 +5392,8 @@
   "e": "Schubfachprinzip: Bei 3 Socken und 2 Farben haben mindestens zwei dieselbe Farbe.",
   "h": "Zwei Farben, also …",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wwjuop",
@@ -4996,7 +5414,8 @@
   "e": "Gast n zieht in Zimmer n + 1; Zimmer 1 wird frei. Das Beispiel zeigt Eigenschaften unendlicher Mengen.",
   "h": "Unendlich plus eins ist immer noch unendlich.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "h645ci",
@@ -5016,8 +5435,9 @@
   ],
   "e": "Cantor bewies 1891 mit dem Diagonalargument, dass die reellen Zahlen nicht abzählbar sind.",
   "h": "Mengenlehre.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "v6sng2",
@@ -5038,7 +5458,8 @@
   "e": "Die nächste vollkommene Zahl nach 6 ist 28 = 1 + 2 + 4 + 7 + 14.",
   "h": "6 und 28.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1045fx8",
@@ -5059,7 +5480,8 @@
   "e": "1, 2, 3, 4, 6, 9, 12, 18, 36. Bei Quadratzahlen ist die Teileranzahl ungerade.",
   "h": "Teilerpaare plus Mitte.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "v2wdqh",
@@ -5080,7 +5502,8 @@
   "e": "kgV(1…10) = 2³ · 3² · 5 · 7 = 2.520.",
   "h": "Höchste Primpotenzen.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "q8qo5d",
@@ -5101,7 +5524,8 @@
   "e": "Die Summe 1 + … + 9 = 45 verteilt sich auf drei Zeilen: 45 : 3 = 15.",
   "h": "Gesamtsumme durch drei.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "lwecsc",
@@ -5122,7 +5546,8 @@
   "e": "Dreieckszahl Tₙ = n(n + 1)/2; 10 Kegel lassen sich als Dreieck mit vier Reihen aufstellen.",
   "h": "Bowling-Pins.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1akclyp",
@@ -5142,7 +5567,8 @@
   ],
   "e": "55 : 34 ≈ 1,6176; mit steigenden Gliedern nähert sich der Quotient immer mehr 1,618.",
   "h": "Verhältnis nebeneinanderliegender Zahlen.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  }
 ]
