@@ -1567,3 +1567,9 @@ body.ldr #opts .ans.bad { background: linear-gradient(180deg, #6e2a3f, #4a2230);
 .lsegs i.safe { box-shadow: inset 0 0 0 1.5px #5cc8f5; }
 body.ldr .ladder li.safe { color: #7fd0f5; }
 body.ldr .lend-medal.zero { background: radial-gradient(circle at 30% 25%, #6f8aa0, #2b4357 70%); }
+
+/* 3.40: Wissensleiter etwas heller */
+body.ldr { --bg: #1a2633; --card: #24384b; --line: #36536b; --soft: #2a4257; --mute: #b6c8d6; background: radial-gradient(120% 70% at 50% -8%, #1f82bd 0%, #1f4a68 45%, #1a2633 100%); }
+body.ldr .nextbar { background: linear-gradient(to bottom, transparent, #1a2633 40%); }
+body.ldr #opts .ans { background: linear-gradient(180deg, #2c5374, #22405a); border-color: #3e6a8c; }
+body.ldr .ljok { border-color: #3e6a8c; background: rgba(255,255,255,.09); }

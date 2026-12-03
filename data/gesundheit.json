@@ -17,9 +17,10 @@
   ],
   "e": "Der Takt liegt bei 100–120 Kompressionen pro Minute, etwa im Rhythmus von „Stayin’ Alive“ (ERC/GRC 2025).",
   "h": "Etwa zwei Drücker pro Sekunde.",
-  "d": 1,
+  "d": 2,
   "p": 1,
-  "m": "Im Takt von „Stayin’ Alive“ (Bee Gees) drücken, das passt mit etwa 100 Schlägen pro Minute."
+  "m": "Im Takt von „Stayin’ Alive“ (Bee Gees) drücken, das passt mit etwa 100 Schlägen pro Minute.",
+  "rv": "2026-12-03"
  },
  {
   "id": "3e7oil",
@@ -39,9 +40,10 @@
   ],
   "e": "F = Face (hängender Mundwinkel), A = Arms (Armschwäche), S = Speech (Sprachstörung), T = Time: sofort 112 rufen.",
   "h": "Es geht um eine Körperregion, die man nach vorn hält.",
-  "d": 1,
+  "d": 2,
   "p": 1,
-  "m": "FAST: Face (Gesicht), Arms (Arme), Speech (Sprache), Time (Zeit = sofort 112)."
+  "m": "FAST: Face (Gesicht), Arms (Arme), Speech (Sprache), Time (Zeit = sofort 112).",
+  "rv": "2026-12-03"
  },
  {
   "id": "q4w3xm",
@@ -61,8 +63,9 @@
   ],
   "e": "Die Seitenlage hält bei einer bewusstlosen Person mit normaler Atmung die Atemwege frei, die Atmung wird weiter kontrolliert.",
   "h": "Die Atmung funktioniert noch.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "4pqeam",
@@ -83,7 +86,8 @@
   "e": "Die 112 erreicht in allen EU-Staaten Rettungsdienst und Feuerwehr und ist kostenlos.",
   "h": "Drei Ziffern, zweimal die Eins.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "12296fl",
@@ -103,9 +107,10 @@
   ],
   "e": "Direkter Druck, am besten mit einem Druckverband, stoppt die meisten Blutungen. Dazu 112 wählen. Hochhalten oder Abdrücken an anderer Stelle empfehlen die aktuellen Leitlinien nicht mehr.",
   "h": "Die Hand ist das erste Werkzeug.",
-  "d": 2,
+  "d": 1,
   "src": "ERC-Leitlinien 2025, Erste Hilfe: cprguidelines.eu/assets/guidelines/ERC-Guidelines-2025-First-Aid-public-comments-1.pdf",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "fzuvhb",
@@ -125,8 +130,9 @@
   ],
   "e": "Das Verhältnis 30:2 gilt für Erwachsene. Wer sich die Beatmung nicht zutraut, drückt ohne Unterbrechung weiter.",
   "h": "Etwa eine halbe Minute Drücken vorweg.",
-  "d": 1,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "2qhgga",
@@ -147,7 +153,8 @@
   "e": "Kühlen mit fließendem Wasser (ca. 20 °C) für etwa 10–20 Minuten lindert Schmerz und begrenzt den Schaden.",
   "h": "Je schneller, desto besser, aber ohne Eis.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ijg65x",
@@ -168,7 +175,8 @@
   "e": "Ein AED analysiert den Herzrhythmus selbst und gibt einen Schock nur bei einem schockbaren Rhythmus wie Kammerflimmern frei. Er ist für Laien gemacht: einfach einschalten und den Ansagen folgen.",
   "h": "Das Gerät gibt die Anweisungen.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "16oqplq",
@@ -189,7 +197,8 @@
   "e": "Frauen haben öfter „untypische“ Zeichen wie Übelkeit, Rücken- oder Oberbauchschmerz. Bei Verdacht gilt: sofort 112.",
   "h": "Die Beschwerden sitzen nicht nur in der Brust.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "5cx43m",
@@ -209,7 +218,9 @@
   ],
   "e": "Empfohlen sind mindestens 5 cm, aber nicht mehr als 6 cm, mit vollständiger Entlastung nach jedem Druck.",
   "h": "Etwa die Breite einer Handfläche, aber nicht mehr.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19h5dc9",
@@ -231,7 +242,8 @@
   "h": "Mitte der Brust, nicht links.",
   "d": 2,
   "p": 1,
-  "m": "Hände in die Mitte der Brust, auf die untere Hälfte des Brustbeins."
+  "m": "Hände in die Mitte der Brust, auf die untere Hälfte des Brustbeins.",
+  "rv": "2026-12-03"
  },
  {
   "id": "1fd0rna",
@@ -252,7 +264,8 @@
   "e": "Bei unwirksamem Husten: bis zu fünf Rückenschläge, danach bis zu fünf Oberbauchkompressionen im Wechsel, bei Bewusstlosigkeit Wiederbelebung.",
   "h": "Der Rücken kommt vor dem Bauch.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "18e6r0t",
@@ -272,7 +285,9 @@
   ],
   "e": "Bei Säuglingen werden Rückenschläge und Brustkorbkompressionen eingesetzt, Oberbauchkompressionen können Organe verletzen.",
   "h": "Ein Griff, der für Erwachsene gedacht ist.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mdbazq",
@@ -292,7 +307,9 @@
   ],
   "e": "Der Autoinjektor wird in die äußere Oberschenkelmuskulatur gegeben, auch durch die Kleidung, und es wird 112 gerufen.",
   "h": "Der große Muskel am Bein.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "bmty39",
@@ -312,7 +329,9 @@
   ],
   "e": "Der Fremdkörper wirkt wie ein Pfropfen und wird mit Polstern seitlich fixiert und verbunden, der Rettungsdienst entfernt ihn.",
   "h": "Der Fremdkörper hält die Wunde zu.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1w1uoby",
@@ -332,13 +351,15 @@
   ],
   "e": "Abbinden ist nur die letzte Option bei lebensbedrohlicher Extremitätenblutung. Zeitpunkt notieren, nur der Rettungsdienst löst es.",
   "h": "Nur wenn alles andere nicht reicht.",
-  "d": 3,
-  "src": "ERC-Leitlinien 2025, Erste Hilfe: cprguidelines.eu/assets/guidelines/ERC-Guidelines-2025-First-Aid-public-comments-1.pdf"
+  "d": 2,
+  "src": "ERC-Leitlinien 2025, Erste Hilfe: cprguidelines.eu/assets/guidelines/ERC-Guidelines-2025-First-Aid-public-comments-1.pdf",
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "bsmdwh",
   "s": "Erste Hilfe",
-  "q": "Was hilft bei einer Ohnmacht einer ansprechbaren Person?",
+  "q": "Was hilft, wenn jemandem schwarz vor Augen wird und er umzukippen droht?",
   "a": [
    "Beine hochlagern",
    "Mit Wasser ins Gesicht spritzen",
@@ -353,7 +374,9 @@
   ],
   "e": "Hochgelagerte Beine bringen Blut zum Gehirn zurück. Bleibt die Person bewusstlos oder atmet nicht normal, folgt Seitenlage oder Wiederbelebung.",
   "h": "Das Blut soll zum Kopf zurück.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1garym6",
@@ -374,7 +397,8 @@
   "e": "Der Kopf wird nach vorn geneigt, damit das Blut abfließt, und die Nase etwa zehn Minuten zugehalten.",
   "h": "Das Blut soll nicht in den Rachen laufen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1784gz0",
@@ -394,7 +418,9 @@
   ],
   "e": "Der Zahn darf nicht austrocknen und wird nur an der Krone angefasst. Je schneller er eingesetzt wird, desto besser sind die Chancen.",
   "h": "Feuchtigkeit ist wichtig.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "guzb4f",
@@ -414,7 +440,9 @@
   ],
   "e": "Man bleibt bei der Person und schützt sie vor Verletzungen. Danach Seitenlage, bei Erstanfall oder langem Anfall 112.",
   "h": "Verletzungen verhindern, nichts erzwingen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "gchibq",
@@ -434,8 +462,9 @@
   ],
   "e": "Bei Unterzucker helfen schnell verfügbare Kohlenhydrate. Bewusstlosen gibt man nichts zu essen oder zu trinken.",
   "h": "Der Körper braucht Zucker.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "14algpb",
@@ -455,8 +484,9 @@
   ],
   "e": "Beim Schlaganfall sterben pro Minute viele Nervenzellen ab. Deshalb sofort 112 wählen, die Uhrzeit des Beginns merken.",
   "h": "Bei einem Schlaganfall zählt jede Minute.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ol0qk4",
@@ -476,8 +506,9 @@
   ],
   "e": "Ein Hitzschlag ist ein Notfall: kühlen, 112 rufen, Bewusstlose in die stabile Seitenlage.",
   "h": "Die Körpertemperatur muss sinken.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ss1h4c",
@@ -497,7 +528,9 @@
   ],
   "e": "Unterkühlte werden behutsam behandelt, vor Wärmeverlust geschützt und nicht aufgerubbelt, sonst droht Kreislaufversagen. Dazu 112.",
   "h": "Behutsamkeit ist wichtig.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ff9dzc",
@@ -517,8 +550,9 @@
   ],
   "e": "Die Zecke wird nicht gequetscht, danach desinfiziert man die Stelle und beobachtet sie in den Folgewochen.",
   "h": "Schnell und vorsichtig, ohne Hausmittel.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "4oaqo1",
@@ -538,7 +572,9 @@
   ],
   "e": "Bei Verätzungen wird lange mit Wasser gespült und anschließend ein Arzt aufgesucht.",
   "h": "Das Auge muss dabei offen bleiben.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "14f4eb3",
@@ -558,7 +594,9 @@
   ],
   "e": "Die verletzte Stelle wird in der vorgefundenen Lage mit Polstern stabilisiert und der Rettungsdienst gerufen.",
   "h": "Nicht bewegen.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1d7cnad",
@@ -578,7 +616,9 @@
   ],
   "e": "PECH hilft bei Prellungen, Zerrungen und Verstauchungen. Bei starken Schmerzen oder Fehlstellung ist ein Arzt nötig.",
   "h": "Vier Anfangsbuchstaben.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ixfs24",
@@ -599,7 +639,8 @@
   "e": "Erbrechen auslösen kann zusätzlich schaden. Besser Giftinformationszentrum oder 112 anrufen.",
   "h": "Einfach geht nicht immer.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "14ey1mo",
@@ -619,8 +660,9 @@
   ],
   "e": "Eigenschutz geht vor: Sicherung ausschalten oder Stecker ziehen, dann Erste Hilfe leisten und 112 rufen.",
   "h": "Erst sich selbst schützen.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vb8v0x",
@@ -641,7 +683,8 @@
   "e": "Warnweste, Warnblinker und Warndreieck sichern die Stelle. Danach Notruf, Erste Hilfe und Betreuung.",
   "h": "Nur wer sicher ist, kann helfen.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "7sd5n",
@@ -661,8 +704,10 @@
   ],
   "e": "Bei Bewusstlosigkeit muss der Helm ab: Atemkontrolle, Überstrecken des Kopfes und stabile Seitenlage sind mit Helm nicht möglich. Möglichst zu zweit, einer stabilisiert Kopf und Hals. Wer ansprechbar ist und über Nackenschmerzen klagt, behält ihn auf.",
   "h": "Es geht um Atemkontrolle.",
-  "d": 3,
-  "src": "ADAC, Erste Hilfe bei Motorradunfällen: adac.de/rund-ums-fahrzeug/zweirad/motorrad-roller/motorrad-fahren/erste-hilfe-bei-motorradunfaellen/"
+  "d": 2,
+  "src": "ADAC, Erste Hilfe bei Motorradunfällen: adac.de/rund-ums-fahrzeug/zweirad/motorrad-roller/motorrad-fahren/erste-hilfe-bei-motorradunfaellen/",
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "9hjylx",
@@ -682,8 +727,9 @@
   ],
   "e": "Wo ist es passiert? Was ist passiert? Wie viele Betroffene? Welche Verletzungen? Warten auf Rückfragen.",
   "h": "Die Leitstelle beendet das Gespräch.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nexarz",
@@ -703,7 +749,9 @@
   ],
   "e": "Jede Person ist verpflichtet, bei Unglücksfällen zu helfen, soweit dies zumutbar ist und sie sich nicht selbst gefährdet.",
   "h": "Niemand muss sich selbst in Gefahr bringen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "bxglvm",
@@ -724,7 +772,8 @@
   "e": "Schnappatmung ist keine normale Atmung. Die Person wird wiederbelebt: Notruf und Druckmassage.",
   "h": "Kein normales Atmen.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ikqv8",
@@ -744,7 +793,9 @@
   ],
   "e": "Die Pads werden auf den freien Oberkörper geklebt, die Zeichnungen auf den Pads zeigen die Stelle. Dabei niemand berühren.",
   "h": "Schräg über das Herz.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "g6fgi5",
@@ -764,8 +815,9 @@
   ],
   "e": "Die Wiederbelebung läuft ohne Unterbrechung weiter. Bei mehreren Helfern wechselt man sich etwa alle zwei Minuten ab.",
   "h": "Nicht aufgeben.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "yrf6ce",
@@ -785,7 +837,9 @@
   ],
   "e": "Der Oberkörper wird hochgelagert, so wird das Herz entlastet und die Atmung erleichtert. Dazu 112 und Ruhe vermitteln.",
   "h": "Aufrecht oder halb sitzend.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "11z4t6k",
@@ -805,7 +859,9 @@
   ],
   "e": "Der Kutschersitz mit abgestützten Armen und die Lippenbremse erleichtern das Atmen. Das Notfallspray wird nach ärztlichem Plan angewendet.",
   "h": "Atemhilfsmuskeln einsetzen.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1c1p5k4",
@@ -826,7 +882,8 @@
   "e": "Die 116 117 ist bundesweit für nicht lebensbedrohliche Beschwerden außerhalb der Sprechzeiten gedacht.",
   "h": "Sieben Ziffern.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "um4mj3",
@@ -846,7 +903,9 @@
   ],
   "e": "Man bleibt am Telefon, bis die Leitstelle das Gespräch beendet, sie gibt auch Anleitungen zur Wiederbelebung.",
   "h": "Erst auflegen, wenn es erlaubt ist.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "140o33g",
@@ -866,7 +925,9 @@
   ],
   "e": "Außer bei Lebensgefahr oder Atemstillstand wird die Person nicht bewegt. Man beruhigt sie und wartet auf den Rettungsdienst.",
   "h": "Ruhig halten.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15fjq3b",
@@ -886,7 +947,9 @@
   ],
   "e": "Verklebte Kleidung bleibt, die Kühlung erfolgt trotzdem. Danach steriler Verband und Hilfe holen, bei großen Flächen 112.",
   "h": "Nicht abreißen.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rycqv8",
@@ -906,7 +969,9 @@
   ],
   "e": "Die Flammen werden erstickt oder gelöscht, danach wird die Brandwunde gekühlt und der Notruf abgesetzt.",
   "h": "Sauerstoff entziehen.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1p6he05",
@@ -926,8 +991,9 @@
   ],
   "e": "Die Batterie kann innerhalb von Stunden schwer verätzen. Sofort Notruf oder Klinik, nicht erbrechen lassen.",
   "h": "Gefährlicher als gedacht.",
-  "d": 3,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "w4ojl2",
@@ -948,7 +1014,8 @@
   "e": "Kohlenmonoxid bindet an Hämoglobin und verdrängt Sauerstoff. Bei Verdacht: Raum verlassen, lüften, 112 anrufen.",
   "h": "Man bemerkt das Gas mit den Sinnen nicht.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "rnowuf",
@@ -968,7 +1035,9 @@
   ],
   "e": "Nach Überstrecken des Kopfes beobachtet man Brustkorb, hört und fühlt Luft für maximal 10 Sekunden.",
   "h": "Drei Sinne helfen, höchstens zehn Sekunden lang.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1faa71b",
@@ -988,7 +1057,9 @@
   ],
   "e": "Die Atemkontrolle dauert höchstens 10 Sekunden. Bei Zweifel gilt: Wiederbelebung beginnen.",
   "h": "Kürzer als eine halbe Minute.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ujy7fz",
@@ -1008,8 +1079,9 @@
   ],
   "e": "Auch reine Herzdruckmassage rettet Leben. Wichtig ist, überhaupt anzufangen und den Notruf abzusetzen.",
   "h": "Nichts tun ist der größte Fehler.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1djob6p",
@@ -1029,7 +1101,9 @@
   ],
   "e": "Im Mund- und Rachenraum kann die Schwellung die Atemwege verlegen. Eis lutschen, kühlen und 112 rufen.",
   "h": "Atemweg in Gefahr.",
-  "d": 3
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "g3osyt",
@@ -1050,7 +1124,8 @@
   "e": "Praxiswerte ab 140/90 mmHg gelten als Hypertonie, bei Selbstmessung zu Hause liegt die Grenze bei 135/85 mmHg.",
   "h": "Zwei Zahlen, die erste beginnt mit 14.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "mndsct",
@@ -1070,8 +1145,9 @@
   ],
   "e": "Bei Grippe oder Erkältung helfen Antibiotika nicht. Unnötiger Einsatz fördert Resistenzen.",
   "h": "Penicillin wirkt gegen eine bestimmte Erregergruppe.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "c3umuz",
@@ -1091,7 +1167,9 @@
   ],
   "e": "HbA1c ist der Langzeitzucker: Zucker lagert sich an roten Blutkörperchen an, deren Lebensdauer rund 120 Tage beträgt.",
   "h": "Ein Wert mit Langzeitgedächtnis.",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vyej6l",
@@ -1111,7 +1189,9 @@
   ],
   "e": "0 negativ trägt weder A- noch B-Antigene noch den Rhesusfaktor und wird deshalb von fast allen vertragen.",
   "h": "Die Blutgruppe ohne Merkmale.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1i7c056",
@@ -1131,8 +1211,9 @@
   ],
   "e": "Laut RKI und BZgA sind 20–30 Sekunden einzuplanen. Dabei alle Flächen einseifen, auch Daumen und Fingerspitzen.",
   "h": "Etwa zweimal „Happy Birthday“.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cp68g",
@@ -1153,12 +1234,13 @@
   "e": "Zwischen 37,5 und 38,0 °C spricht man von erhöhter Temperatur, ab 38,0 °C von Fieber.",
   "h": "Eine Zahl mit 38.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "19l3kzg",
   "s": "Körper & Medizin",
-  "q": "Welche Erkrankung überträgt die Zecke in Deutschland als Bakterium?",
+  "q": "Welche bakterielle Erkrankung übertragen Zecken in Deutschland?",
   "a": [
    "Borreliose",
    "Malaria",
@@ -1173,7 +1255,9 @@
   ],
   "e": "Gegen Borreliose gibt es keine Impfung, FSME ist dagegen eine Virusinfektion mit Impfstoff.",
   "h": "Die Wanderröte ist ein typisches Zeichen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gqvzlr",
@@ -1193,7 +1277,9 @@
   ],
   "e": "LDL lagert sich in Gefäßwänden ab und fördert Arteriosklerose, HDL gilt als „gutes“ Cholesterin.",
   "h": "L steht für „Low“.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1loldco",
@@ -1213,7 +1299,9 @@
   ],
   "e": "Tetanus-Auffrischungen sollten alle 10 Jahre erfolgen, bei verschmutzten Wunden kann früher aufgefrischt werden.",
   "h": "Ein Jahrzehnt.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "yozma5",
@@ -1234,7 +1322,8 @@
   "e": "Leitlinien raten zu Bewegung und Alltagsaktivität, das beschleunigt die Genesung.",
   "h": "Bewegung ist die beste Medizin.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "lz7q5c",
@@ -1255,7 +1344,9 @@
   "e": "Insulin wird in den Betazellen der Langerhans-Inseln der Bauchspeicheldrüse gebildet und senkt den Blutzucker.",
   "h": "Auch Pankreas genannt.",
   "d": 1,
-  "lenOk": true
+  "lenOk": true,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "g4ejcs",
@@ -1275,7 +1366,9 @@
   ],
   "e": "Typ 1 ist eine Autoimmunerkrankung mit absolutem Insulinmangel. Typ 2 ist die häufigere Form.",
   "h": "Autoimmun.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1k0lvnv",
@@ -1295,7 +1388,9 @@
   ],
   "e": "Thrombozyten lagern sich an Gefäßverletzungen an und verschließen die Wunde.",
   "h": "Kleine Pflaster im Blut.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "167kog8",
@@ -1315,7 +1410,9 @@
   ],
   "e": "Rund 300 Millionen Alveolen bilden eine große Austauschfläche für Sauerstoff und Kohlendioxid. Der Fachbegriff für die Lungenbläschen ist Alveolen.",
   "h": "Winzige Bläschen am Ende der Bronchien.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15vfy8q",
@@ -1335,7 +1432,9 @@
   ],
   "e": "Das Herz besteht aus rechtem und linkem Vorhof sowie rechter und linker Kammer.",
   "h": "Vier Hohlräume.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "496l3h",
@@ -1355,8 +1454,9 @@
   ],
   "e": "Ein Blutgerinnsel verschließt ein Herzkranzgefäß, Herzmuskelgewebe stirbt ab.",
   "h": "Ein Gefäß wird verstopft.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "xe1kli",
@@ -1376,7 +1476,9 @@
   ],
   "e": "Etwa vier von fünf Schlaganfällen entstehen durch einen Gefäßverschluss (ischämisch).",
   "h": "Sauerstoffmangel im Hirngewebe.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1p3w6hc",
@@ -1396,8 +1498,9 @@
   ],
   "e": "Herz-Kreislauf-Erkrankungen führen die globale Todesursachenstatistik der WHO an.",
   "h": "Herzinfarkt und Schlaganfall gehören zu dieser Gruppe.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jhfuqg",
@@ -1418,7 +1521,8 @@
   "e": "Röntgen erhielt dafür 1901 den ersten Nobelpreis für Physik. Im Deutschen heißen sie nach ihm Röntgenstrahlen.",
   "h": "Unbekannte Strahlung, daher ein Buchstabe.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a3bqd",
@@ -1439,7 +1543,8 @@
   "e": "Semmelweis führte Mitte des 19. Jahrhunderts das Händewaschen mit Chlorkalk in der Geburtshilfe ein.",
   "h": "Wiener Arzt.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "aabaum",
@@ -1460,7 +1565,8 @@
   "e": "Der Eid geht auf Hippokrates zurück und ist Vorbild für ärztliche Gelöbnisse wie die Deklaration von Genf.",
   "h": "Antike.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "iclah8",
@@ -1480,7 +1586,9 @@
   ],
   "e": "Das griechische Wort „hepar“ bedeutet Leber. Hepatitis A, B und C sind Virusinfektionen.",
   "h": "Griechisch hepar.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "151fyhx",
@@ -1500,7 +1608,9 @@
   ],
   "e": "Bei Myopie ist der Augapfel zu lang, Bilder entstehen vor der Netzhaut.",
   "h": "Das Auge ist zu lang.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "7yf4qw",
@@ -1520,7 +1630,9 @@
   ],
   "e": "Der Mensch hat etwa 6 Millionen Zapfen für Farbe und etwa 120 Millionen Stäbchen.",
   "h": "Spitze Form.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "vsiqf1",
@@ -1541,7 +1653,8 @@
   "e": "Der Steigbügel ist etwa 3 mm lang und überträgt Schall ans Innenohr.",
   "h": "Im Ohr.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "129lilt",
@@ -1562,7 +1675,8 @@
   "e": "Der Femur macht rund ein Viertel der Körpergröße aus.",
   "h": "Im Bein.",
   "d": 1,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "7tye1p",
@@ -1582,7 +1696,9 @@
   ],
   "e": "Der Dünndarm ist etwa 3–5 m lang und hat durch Zotten eine riesige Oberfläche.",
   "h": "Lange Röhre vor dem Dickdarm.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19ggp4e",
@@ -1602,7 +1718,9 @@
   ],
   "e": "Der pH-Wert im Magen liegt bei etwa 1–2. Eine Schleimschicht schützt die Magenwand.",
   "h": "Chlor und Wasserstoff.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ncu926",
@@ -1623,7 +1741,8 @@
   "e": "Zahnschmelz besteht zu rund 96 % aus Mineralien, hauptsächlich Hydroxylapatit.",
   "h": "Außen am Zahn.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "u0s2r0",
@@ -1644,7 +1763,8 @@
   "e": "Adrenalin wird im Nebennierenmark ausgeschüttet und aktiviert den Körper bei Stress.",
   "h": "Sitzt auf der Niere.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wl2o35",
@@ -1664,7 +1784,9 @@
   ],
   "e": "Die Schilddrüse braucht Jod zur Hormonbildung und vergrößert sich bei Mangel.",
   "h": "Hals.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "a3uzg8",
@@ -1684,8 +1806,9 @@
   ],
   "e": "Melatonin wird bei Dunkelheit vermehrt ausgeschüttet und fördert die Müdigkeit.",
   "h": "Dunkelheit.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qprleg",
@@ -1705,7 +1828,9 @@
   ],
   "e": "Die Fehlsteuerung der Immunabwehr führt zum Organversagen. Laienbegriff: Blutvergiftung.",
   "h": "Notfall.",
-  "d": 3
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "48j3wl",
@@ -1725,7 +1850,9 @@
   ],
   "e": "Bei Masern beträgt sie etwa 8–10 Tage bis zum Beginn von Fieber.",
   "h": "Zeit des Brütens.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ki8zdb",
@@ -1745,7 +1872,9 @@
   ],
   "e": "Eine Epidemie ist regional begrenzt, eine Pandemie weltweit.",
   "h": "Das Wort pan = alle.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "94x39f",
@@ -1765,7 +1894,9 @@
   ],
   "e": "Das RKI ist als Bundesinstitut für Krankheitsüberwachung und -prävention zuständig.",
   "h": "Sitz in Berlin.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "cqofm1",
@@ -1786,7 +1917,8 @@
   "e": "Der Erreger sind Plasmodien. Weibliche Anophelesmücken übertragen sie.",
   "h": "Weibliche Mücke.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1d24wgz",
@@ -1807,7 +1939,8 @@
   "e": "Impfstoffe enthalten abgeschwächte oder inaktivierte Erreger oder Bruchstücke, die eine Immunantwort auslösen.",
   "h": "Die Abwehr wird vorbereitet, bevor der echte Erreger kommt.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "o0e5o3",
@@ -1827,7 +1960,9 @@
   ],
   "e": "Die WHO empfiehlt zweimal jährlich die Zusammensetzung, die auf aktuelle Virusstämme abgestimmt wird.",
   "h": "Mutation.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15o9ohi",
@@ -1847,7 +1982,9 @@
   ],
   "e": "HPV-Viren verursachen die meisten Fälle von Gebärmutterhalskrebs. Die STIKO empfiehlt die Impfung für Mädchen und Jungen im Alter von 9–14 Jahren.",
   "h": "Papillomviren.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "7hj09l",
@@ -1867,7 +2004,9 @@
   ],
   "e": "Wirksam behandelte HIV-Infektion mit Viruslast unter der Nachweisgrenze überträgt HIV sexuell nicht.",
   "h": "Therapie als Schutz.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zscvto",
@@ -1887,7 +2026,9 @@
   ],
   "e": "HIV wird über Blut, Sperma, Vaginalsekret und Muttermilch übertragen.",
   "h": "Körperflüssigkeiten.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "no62wr",
@@ -1908,7 +2049,8 @@
   "e": "Nach den Windpocken bleibt das Virus in Nervenzellen und kann später als Gürtelrose zurückkehren.",
   "h": "Ein Herpesvirus, das lebenslang im Körper bleibt.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "g5ikeq",
@@ -1928,7 +2070,9 @@
   ],
   "e": "Beim Grauen Star trübt sich die Linse, Behandlung ist der Linsentausch.",
   "h": "Farbe der Wolken.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o6ml3a",
@@ -1948,7 +2092,9 @@
   ],
   "e": "Alzheimer macht etwa 60 % der Demenzerkrankungen aus.",
   "h": "Benannt nach einem deutschen Arzt.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gdqrjd",
@@ -1968,8 +2114,9 @@
   ],
   "e": "Bei Parkinson sterben dopaminbildende Nervenzellen in der Substantia nigra ab.",
   "h": "Botenstoff im Gehirn.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "2peg3s",
@@ -1990,7 +2137,8 @@
   "e": "Rauchen ist die mit Abstand häufigste Ursache von Lungenkrebs, auch Passivrauchen erhöht das Risiko.",
   "h": "Zigaretten.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1q93b9h",
@@ -2010,8 +2158,9 @@
   ],
   "e": "Ab 35 Jahren übernehmen die Krankenkassen alle zwei Jahre die Untersuchung.",
   "h": "Zwei Jahre.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "lzhb47",
@@ -2031,7 +2180,9 @@
   ],
   "e": "Ein BMI von 18,5–24,9 gilt nach WHO als Normalgewicht.",
   "h": "Gewicht und Größe, wobei die Größe besonders zählt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1iqgr0l",
@@ -2051,7 +2202,9 @@
   ],
   "e": "BMI 25–29,9 gilt als Übergewicht, ab 30 als Adipositas.",
   "h": "Rundzahl.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "95s7lx",
@@ -2071,7 +2224,9 @@
   ],
   "e": "Pollen oder Nüsse lösen beim Allergiker eine Abwehrreaktion aus, in schweren Fällen einen Schock.",
   "h": "Zu viel Abwehr.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1yxxj1t",
@@ -2091,8 +2246,9 @@
   ],
   "e": "Placebos dienen als Vergleich in Studien, weil Erwartung allein schon Beschwerden lindern kann.",
   "h": "Lateinisch: ich werde gefallen.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n0upor",
@@ -2112,7 +2268,9 @@
   ],
   "e": "Diese Verblindung vermeidet Erwartungseffekte und Verzerrungen.",
   "h": "Niemand weiß es.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ce1aem",
@@ -2132,8 +2290,9 @@
   ],
   "e": "Bei RCTs werden Teilnehmende zufällig auf Gruppen verteilt.",
   "h": "Zufall.",
-  "d": 3,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1crxfsi",
@@ -2153,7 +2312,9 @@
   ],
   "e": "Elektroden auf der Haut zeichnen Spannungsänderungen des Herzmuskels auf.",
   "h": "Elektro.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "cxiuwq",
@@ -2174,7 +2335,8 @@
   "e": "Die MRT erzeugt Bilder ohne ionisierende Strahlung.",
   "h": "Nicht Röntgen.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "144lqk3",
@@ -2194,7 +2356,9 @@
   ],
   "e": "Etwa 7–8 % des Körpergewichts sind Blut.",
   "h": "Etwa ein halber Eimer.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "6l3xgf",
@@ -2215,7 +2379,8 @@
   "e": "Die Spende dauert wenige Minuten, der Körper ersetzt das Volumen innerhalb von Tagen.",
   "h": "Ein halber Liter.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "126uukz",
@@ -2235,7 +2400,9 @@
   ],
   "e": "Der systolische Wert wird beim Auswurf des Blutes gemessen.",
   "h": "Erste Zahl.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "jyf3n6",
@@ -2255,7 +2422,9 @@
   ],
   "e": "Das Zwerchfell trennt Brust- und Bauchraum.",
   "h": "Ein Muskel unter der Lunge.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kpm0rk",
@@ -2275,7 +2444,9 @@
   ],
   "e": "Billionen Bakterien unterstützen Verdauung und Immunsystem.",
   "h": "Winzige Mitbewohner.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "51uz9n",
@@ -2295,7 +2466,9 @@
   ],
   "e": "Antikörper werden von B-Zellen gebildet und erkennen spezifische Antigene.",
   "h": "Y-förmig.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "7nvew0",
@@ -2315,7 +2488,9 @@
   ],
   "e": "Die Leber ist das zentrale Stoffwechselorgan und kann sich teilweise regenerieren.",
   "h": "Größte Drüse.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "8f635w",
@@ -2335,7 +2510,9 @@
   ],
   "e": "Fett hat etwa 9 kcal pro Gramm, Kohlenhydrate und Eiweiß etwa 4, Alkohol etwa 7.",
   "h": "Mehr als doppelt so viel wie Kohlenhydrate.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "vjfx04",
@@ -2355,7 +2532,9 @@
   ],
   "e": "In Mitteleuropa reicht die Sonne im Winter dafür oft nicht aus, ein Teil kommt über die Nahrung.",
   "h": "Das „Sonnenvitamin“.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "161an5w",
@@ -2375,7 +2554,9 @@
   ],
   "e": "Fachgesellschaften empfehlen 7–9 Stunden. Dauerhaft weniger erhöht unter anderem das Risiko für Herz-Kreislauf-Erkrankungen.",
   "h": "Etwa ein Drittel des Tages.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qr8j7w",
@@ -2395,7 +2576,9 @@
   ],
   "e": "Bei LSF 30 gelangt etwa ein Dreißigstel der Strahlung durch, bei LSF 50 etwa ein Fünfzigstel (98 %). Wichtig ist dick genug aufzutragen.",
   "h": "Ein Dreißigstel kommt durch.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "rb5fpw",
@@ -2416,7 +2599,8 @@
   "e": "Das Risiko steigt mit der Menge, die WHO sieht keine völlig sichere Alkoholmenge für die Gesundheit.",
   "h": "Die WHO ist bei Alkohol sehr streng.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "4ynqtp",
@@ -2437,7 +2621,8 @@
   "e": "Unter 5 % brächte nach der WHO zusätzlichen gesundheitlichen Nutzen. Freie Zucker sind etwa in Softdrinks und Süßigkeiten.",
   "h": "Etwa jede zehnte Kalorie.",
   "d": 3,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "jr835b",
@@ -2457,7 +2642,9 @@
   ],
   "e": "Ab UV-Index 3 empfiehlt die WHO Schutz durch Schatten, Kleidung, Hut und Sonnencreme, auch bei Wolken ist die Strahlung hoch.",
   "h": "Die Skala geht bis 11 und höher.",
-  "d": 2
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "t7ezdk",
@@ -2477,8 +2664,9 @@
   ],
   "e": "Das Verbrauchsdatum bei leicht verderblichen Lebensmitteln wie Hackfleisch ist dagegen verbindlich.",
   "h": "M wie Mindest.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "jrxtkq",
@@ -2499,7 +2687,8 @@
   "e": "Mindestens 70 °C im Kern für mindestens zwei Minuten, das Fleisch soll durchgängig weißlich sein.",
   "h": "Die Zahl liegt unter 80.",
   "d": 3,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1x278x3",
@@ -2519,7 +2708,9 @@
   ],
   "e": "„5 am Tag“: drei Portionen Gemüse und zwei Portionen Obst.",
   "h": "Eine Zahl, die an die Finger einer Hand erinnert.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1c7pdvc",
@@ -2539,7 +2730,9 @@
   ],
   "e": "Der Gesamtwasserbedarf liegt bei etwa 2,5–3 Litern, davon kommen rund 1,5 Liter aus Getränken, der Rest aus fester Nahrung.",
   "h": "Anderthalb.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "b3ul1b",
@@ -2560,7 +2753,8 @@
   "e": "Alternativ 75–150 Minuten intensive Aktivität, dazu zweimal Muskelkräftigung.",
   "h": "Zweieinhalb bis fünf Stunden.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o8l7p1",
@@ -2580,7 +2774,9 @@
   ],
   "e": "Die Aktivität soll überwiegend mittelintensiv bis intensiv sein.",
   "h": "Eine Stunde.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "177poda",
@@ -2601,7 +2797,8 @@
   "e": "Weniger als 5 g Salz entsprechen etwa einem Teelöffel. Zu viel Salz erhöht den Blutdruck.",
   "h": "Ein Teelöffel.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1l8fclr",
@@ -2621,7 +2818,9 @@
   ],
   "e": "Vollkorn, Gemüse und Hülsenfrüchte liefern Ballaststoffe, die Verdauung und Sättigung fördern.",
   "h": "Mehr als 20.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "hyskwf",
@@ -2642,7 +2841,8 @@
   "e": "Skorbut plagte früher Seeleute, die lange keine frischen Früchte aßen.",
   "h": "Seeleute.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "11v7hs5",
@@ -2662,8 +2862,9 @@
   ],
   "e": "B12 kommt fast nur in tierischen Lebensmitteln vor, die DGE empfiehlt Präparate bei veganer Ernährung.",
   "h": "Bakterien und tierische Produkte.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1h177ia",
@@ -2683,8 +2884,9 @@
   ],
   "e": "Vitamin A wird für die Sehpigmente der Netzhaut gebraucht.",
   "h": "Karotte.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ij91ll",
@@ -2704,7 +2906,9 @@
   ],
   "e": "Jodiertes Speisesalz und Seefisch sind wichtige Quellen.",
   "h": "Hals.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "8d0jin",
@@ -2724,7 +2928,9 @@
   ],
   "e": "Eisenmangel kann zu Blutarmut führen. Vitamin C verbessert die Aufnahme.",
   "h": "Metall.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1c1e381",
@@ -2744,7 +2950,9 @@
   ],
   "e": "Calcium steckt in Milchprodukten, grünem Gemüse und Mineralwasser.",
   "h": "Milch.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "oltpgz",
@@ -2764,7 +2972,9 @@
   ],
   "e": "Auch Leinöl und Walnüsse liefern pflanzliche Omega-3-Fettsäuren.",
   "h": "Aus dem Meer.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1m5m9s",
@@ -2784,7 +2994,9 @@
   ],
   "e": "Pflanzliche Öle liefern ungesättigte Fettsäuren, sie senken das LDL.",
   "h": "Aus der Olive.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "9m8sxp",
@@ -2804,7 +3016,9 @@
   ],
   "e": "Die WHO will industrielle Transfette weltweit eliminieren, sie erhöhen das LDL und senken das HDL.",
   "h": "Gehärtet.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "su7jqj",
@@ -2824,7 +3038,9 @@
   ],
   "e": "Vollkornmehl enthält Schale und Keimling und damit mehr Ballaststoffe, Vitamine und Mineralstoffe als Weißmehl.",
   "h": "Das ganze Korn.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cut346",
@@ -2844,7 +3060,9 @@
   ],
   "e": "Der Körper nutzt 20 verschiedene Aminosäuren, 9 sind essenziell.",
   "h": "Amino.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a0a2zi",
@@ -2864,7 +3082,9 @@
   ],
   "e": "Essenziell sind etwa Lysin und Tryptophan, neun Aminosäuren müssen mit der Nahrung zugeführt werden.",
   "h": "Lebensnotwendig.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "11ysars",
@@ -2884,7 +3104,9 @@
   ],
   "e": "Der Grundumsatz deckt etwa Atmung, Herzschlag und Körpertemperatur und macht rund zwei Drittel des Tagesbedarfs aus.",
   "h": "Nichts tun.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "pfaoic",
@@ -2905,7 +3127,8 @@
   "e": "1 kcal entspricht etwa 4,184 kJ.",
   "h": "Etwas mehr als das Vierfache.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ioi79k",
@@ -2925,7 +3148,9 @@
   ],
   "e": "Folsäure wird ab Kinderwunsch und in den ersten Schwangerschaftswochen empfohlen, weil sie das Risiko für Neuralrohrdefekte senkt.",
   "h": "Neuralrohr.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "noux3y",
@@ -2946,7 +3171,8 @@
   "e": "Es gibt keine sichere Alkoholmenge, Alkohol kann das fetale Alkoholsyndrom auslösen.",
   "h": "Nichts.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "5q46ki",
@@ -2967,7 +3193,8 @@
   "e": "Honig kann Sporen von Clostridium botulinum enthalten, die im Säuglingsdarm auswachsen können.",
   "h": "Ein Bakterium, dessen Sporen im Säuglingsdarm auskeimen können.",
   "d": 3,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1d1fpoc",
@@ -2987,7 +3214,9 @@
   ],
   "e": "Rohe Eier können Salmonellen enthalten, empfindliche Menschen sollten sie durcherhitzen.",
   "h": "Bakterium.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "8zraw0",
@@ -3008,7 +3237,8 @@
   "e": "Empfohlen sind etwa 4–7 °C.",
   "h": "Einstellig.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fk33ge",
@@ -3028,7 +3258,9 @@
   ],
   "e": "Bei −18 °C bleiben Lebensmittel monatelang haltbar.",
   "h": "Deutlich unter dem Gefrierpunkt.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "19zi18p",
@@ -3049,7 +3281,8 @@
   "e": "Reis sollte nach dem Kochen rasch gekühlt werden, Sporen können sonst auswachsen und Giftstoffe bilden.",
   "h": "Sporen.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1oedt7r",
@@ -3069,8 +3302,9 @@
   ],
   "e": "Schimmel kann Giftstoffe (Mykotoxine) bilden, das BfR rät zum Wegwerfen des ganzen Brotes.",
   "h": "Nicht retten.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1caycus",
@@ -3090,7 +3324,9 @@
   ],
   "e": "Nikotin wirkt im Gehirn und macht abhängig.",
   "h": "Name der Pflanze.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fgji8w",
@@ -3110,8 +3346,9 @@
   ],
   "e": "Feste Zeiten, Dunkelheit und eine kühle Umgebung gehören zur Schlafhygiene.",
   "h": "Rhythmus.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "iedpvy",
@@ -3131,8 +3368,9 @@
   ],
   "e": "REM steht für „Rapid Eye Movement“, die Augen bewegen sich schnell unter den Lidern.",
   "h": "Augen.",
-  "d": 2,
-  "p": 3
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "bpy30l",
@@ -3152,7 +3390,9 @@
   ],
   "e": "Ein Zyklus dauert etwa 90 Minuten, pro Nacht sind es vier bis sechs.",
   "h": "Anderthalb Stunden.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "12a5429",
@@ -3173,7 +3413,8 @@
   "e": "Zweimal täglich zwei Minuten mit fluoridhaltiger Zahnpasta, dazu die Zahnzwischenräume reinigen.",
   "h": "Morgens und abends.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "13bvldj",
@@ -3193,8 +3434,9 @@
   ],
   "e": "Bakterien im Zahnbelag setzen aus Zucker Säuren frei, die den Schmelz demineralisieren.",
   "h": "Denk an Süßigkeiten und Zahnbelag.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "4o1zn0",
@@ -3214,13 +3456,14 @@
   ],
   "e": "Bei hohem Sonnenstand ist der Weg durch die Atmosphäre kurz, die Strahlung am stärksten.",
   "h": "Sonnenhöchststand.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "14jmcyu",
   "s": "Ernährung & Lebensstil",
-  "q": "Wofür steht UVA-Strahlung vorrangig?",
+  "q": "Wofür ist UVA-Strahlung vor allem verantwortlich?",
   "a": [
    "Tiefe Hautschichten und Hautalterung",
    "Sonnenbrand der oberen Hautschicht",
@@ -3236,7 +3479,8 @@
   "e": "UVA dringt tiefer in die Haut und fördert Hautalterung.",
   "h": "A wie Alterung.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "6oa6ty",
@@ -3257,7 +3501,8 @@
   "e": "Dauerhafter Lärm um 85 dB(A) schädigt die Haarzellen im Innenohr.",
   "h": "Lärmschutz.",
   "d": 3,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1sp7u58",
@@ -3277,7 +3522,9 @@
   ],
   "e": "Cortisol wird in der Nebennierenrinde gebildet, dauerhaft erhöht belastet es den Körper.",
   "h": "C.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "153fxyu",
@@ -3297,8 +3544,9 @@
   ],
   "e": "Nach WHO sollte man lange Sitzphasen unterbrechen, schon kurze Bewegung bringt Nutzen.",
   "h": "Pausen.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o6f21w",
@@ -3318,7 +3566,9 @@
   ],
   "e": "Mindestens zweimal pro Woche sollen alle großen Muskelgruppen trainiert werden.",
   "h": "Zwei.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "f180od",
@@ -3338,7 +3588,9 @@
   ],
   "e": "Die mediterrane Ernährung mit Olivenöl, Gemüse, Hülsenfrüchten und Fisch senkt das Risiko für Herz-Kreislauf-Erkrankungen.",
   "h": "Südeuropa.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fqxj02",
@@ -3358,7 +3610,9 @@
   ],
   "e": "Vegan bedeutet Verzicht auf Fleisch, Fisch, Milch, Eier und Honig.",
   "h": "Strenger als vegetarisch.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "7qyv32",
@@ -3378,7 +3632,9 @@
   ],
   "e": "Ohne Laktase wird Milchzucker nicht gespalten und gelangt in den Dickdarm, es kommt zu Blähungen.",
   "h": "Milchzucker.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "bygcw3",
@@ -3398,7 +3654,9 @@
   ],
   "e": "Auslöser ist das Klebereiweiß Gluten, enthalten in Weizen, Roggen, Gerste und Dinkel.",
   "h": "Gluten.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "64xk1y",
@@ -3419,7 +3677,8 @@
   "e": "In der EU müssen 14 Stoffe wie Gluten, Milch, Eier und Nüsse hervorgehoben werden.",
   "h": "Vierzehn.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lazs8s",
@@ -3439,7 +3698,9 @@
   ],
   "e": "Der Nutri-Score bewertet die Nährwertqualität von A (grün) bis E (rot), die Angabe ist in Deutschland freiwillig.",
   "h": "Ampel.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1aah0wf",
@@ -3459,7 +3720,9 @@
   ],
   "e": "Die Vitamine A, D, E und K sind fettlöslich und werden besser mit Fett aufgenommen.",
   "h": "ADEK.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "12ct59a",
@@ -3480,7 +3743,8 @@
   "e": "Vitamin K ist für die Bildung von Gerinnungsfaktoren in der Leber nötig.",
   "h": "K.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "xkagwq",
@@ -3500,7 +3764,9 @@
   ],
   "e": "Kurzes Garen in wenig Wasser oder Dampf schont hitze- und wasserempfindliche Vitamine.",
   "h": "Schonend.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "185uucv",
@@ -3520,7 +3786,9 @@
   ],
   "e": "Tiefkühlgemüse wird meist erntefrisch schockgefrostet und kann so viele Vitamine bewahren.",
   "h": "Gefroren.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "jbvzjd",
@@ -3540,7 +3808,9 @@
   ],
   "e": "Die IARC stuft verarbeitetes Fleisch seit 2015 in Gruppe 1 ein, also als krebserregend für den Menschen.",
   "h": "Wurst.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "nk7nnp",
@@ -3560,7 +3830,9 @@
   ],
   "e": "Nach Crash-Diäten sinkt der Energiebedarf, das Gewicht steigt danach schnell wieder an.",
   "h": "Rauf und runter.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "iu89oo",
@@ -3580,7 +3852,9 @@
   ],
   "e": "Der glykämische Index vergleicht den Blutzuckeranstieg nach dem Essen mit Traubenzucker (100).",
   "h": "Zucker.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "16rf22r",
@@ -3600,7 +3874,9 @@
   ],
   "e": "Sonnenbrillen sollten das CE-Zeichen und UV-400-Schutz tragen, so wird UV-Strahlung bis 400 nm gefiltert.",
   "h": "UV.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "s": "Körper & Medizin",
@@ -3621,7 +3897,8 @@
   "h": "Zeit ist hier Herzmuskel.",
   "d": 1,
   "id": "n5497626",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Körper & Medizin",
@@ -3642,7 +3919,8 @@
   "h": "Lebensstil statt Pillen.",
   "d": 1,
   "id": "n61d504f",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Ernährung & Lebensstil",
@@ -3663,7 +3941,8 @@
   "h": "Sonne meiden.",
   "d": 1,
   "id": "nabe66ea",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Erste Hilfe",
@@ -3685,13 +3964,14 @@
   "d": 1,
   "id": "na425f3f",
   "p": 1,
-  "m": "Prüfen – Rufen – Drücken."
+  "m": "Prüfen – Rufen – Drücken.",
+  "rv": "2026-12-03"
  },
  {
   "s": "Körper & Medizin",
   "q": "Wann sollte man mit Fieber bei Erwachsenen ärztlichen Rat suchen?",
   "a": [
-   "Über 39 °C länger als drei Tage",
+   "Bei über 39 °C oder mehr als drei Tagen",
    "Schon ab 37,2 °C",
    "Nur wenn das Fieber nachts auftritt",
    "Nie, Fieber geht immer von selbst weg"
@@ -3706,7 +3986,8 @@
   "h": "Höhe und Dauer zählen.",
   "d": 2,
   "p": 1,
-  "id": "n853c27a"
+  "id": "n853c27a",
+  "rv": "2026-12-03"
  },
  {
   "s": "Körper & Medizin",
@@ -3725,9 +4006,10 @@
   ],
   "e": "„Sehr häufig“ heißt mehr als 1 von 10, „häufig“ 1 bis 10 von 100, „gelegentlich“ 1 bis 10 von 1.000, „selten“ 1 bis 10 von 10.000.",
   "h": "Seltener als man denkt.",
-  "d": 2,
-  "p": 1,
-  "id": "n5a7c34f"
+  "d": 3,
+  "p": 2,
+  "id": "n5a7c34f",
+  "rv": "2026-12-03"
  },
  {
   "s": "Körper & Medizin",
@@ -3748,7 +4030,8 @@
   "h": "Ärztliche Anweisung befolgen.",
   "d": 1,
   "p": 1,
-  "id": "na9f74b7"
+  "id": "na9f74b7",
+  "rv": "2026-12-03"
  },
  {
   "s": "Körper & Medizin",
@@ -3769,7 +4052,8 @@
   "h": "Mindestens zwei Wochen lang.",
   "d": 1,
   "p": 1,
-  "id": "n611b1ee"
+  "id": "n611b1ee",
+  "rv": "2026-12-03"
  },
  {
   "s": "Ernährung & Lebensstil",
@@ -3790,7 +4074,8 @@
   "h": "Was beim Verbrennen entsteht.",
   "d": 1,
   "p": 1,
-  "id": "nf61c9fc"
+  "id": "nf61c9fc",
+  "rv": "2026-12-03"
  },
  {
   "s": "Ernährung & Lebensstil",
@@ -3811,7 +4096,8 @@
   "h": "Vorbeugung.",
   "d": 1,
   "p": 1,
-  "id": "n6cf4363"
+  "id": "n6cf4363",
+  "rv": "2026-12-03"
  },
  {
   "s": "Erste Hilfe",
@@ -3832,6 +4118,7 @@
   "h": "Profis fragen.",
   "d": 1,
   "p": 1,
-  "id": "nfbb09eb"
+  "id": "nfbb09eb",
+  "rv": "2026-12-03"
  }
 ]

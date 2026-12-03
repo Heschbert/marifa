@@ -64,6 +64,34 @@ Keine `id` angeben, die vergibt das Skript.
 9. **Gesundheit und Recht:** nur nach aktuellen Leitlinien bzw. Gesetzen, mit Quelle; keine Behandlungsanweisungen über Erste Hilfe hinaus.
 10. **Mischung der Schwierigkeit:** etwa 30 % leicht, 45 % mittel, 25 % schwer.
 
+## Bewertung: Schwierigkeit `d` und Relevanz `p` (einheitlicher Maßstab, seit 12/2026)
+
+Die Schwierigkeit misst, **wie viele Erwachsene in Deutschland die Antwort wissen**, nicht wie wichtig sie ist.
+
+| `d` | Bedeutung | Beispiele |
+|---|---|---|
+| 1 leicht | Wissen die meisten Erwachsenen sofort oder können es leicht herleiten. Schulwissen bis etwa Klasse 7, Alltag. | Notruf 112 · Insulin aus der Bauchspeicheldrüse · Mauerfall 1989 |
+| 2 mittel | Gute Allgemeinbildung, man muss kurz nachdenken oder sich erinnern. | Verhältnis 30:2 bei der Wiederbelebung · Funktion der Thrombozyten |
+| 3 schwer | Detailwissen: genaue Zahlen, Fachbegriffe, Jahreszahlen, die nur Interessierte kennen. | 14 kennzeichnungspflichtige Allergene · HbA1c |
+
+Die Relevanz misst, **wie wichtig das Wissen für ein Grundverständnis der Welt ist** (unabhängig von der Schwierigkeit).
+
+| `p` | Bedeutung | Beispiele |
+|---|---|---|
+| 1 Kernwissen | Sollte jede und jeder wissen: sicherheitsrelevant, Grundlage für Verständnis, Bürger- und Alltagswissen. | Wiederbelebung · Antibiotika nur gegen Bakterien · Gewaltenteilung |
+| 2 Allgemeinbildung | Gehört zu guter Allgemeinbildung, ist aber nicht unverzichtbar. | Zapfen und Stäbchen · Mediterrane Ernährung |
+| 3 Randwissen | Kurios, speziell oder nur für Interessierte. | Kleinster Knochen · Bacillus cereus im Reis |
+
+Lernen bevorzugt `p = 1`, die Wissensleiter steigt mit `d`. Beides wird bei jeder inhaltlichen Prüfung neu vergeben.
+
+## Inhaltliche Prüfung (Ablauf)
+
+1. Jede Frage einer Rubrik wird gelesen: Ist die erste Antwort eindeutig richtig, sind die falschen eindeutig falsch, passen Erklärung `e` und Begründungen `w`?
+2. Zeitabhängiges (Rekorde, Ämter, Zahlen, Gesetze) wird mit einer Quelle geprüft und mit „(Stand JJJJ)“ versehen oder zeitlos formuliert.
+3. `d` und `p` werden nach dem Maßstab oben neu vergeben.
+4. Das Ergebnis wird mit `node tools/review-apply.mjs pruefung.json` eingespielt. Jede geprüfte Frage bekommt `"rv": "JJJJ-MM-TT"`.
+5. `node tools/audit.mjs` zeigt den Stand (geprüft, mit Quelle) und Auffälligkeiten (zeitabhängig ohne Stand, Dubletten, Antwort steckt in anderer Antwort). Die Prüfung „Erklärung passt nicht“ ist grob und meldet viele Fehlalarme.
+
 ## Themen und Unterbereiche (exakt so schreiben)
 
 - **Mathematik**: Kopfrechnen · Prozent & Zinsen · Algebra & Brüche · Geometrie · Wahrscheinlichkeit & Statistik · Logik & Zahlen
