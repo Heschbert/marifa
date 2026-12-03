@@ -17,7 +17,9 @@
   ],
   "e": "Die Mafia-Saga nach Mario Puzos Roman gewann den Oscar als bester Film der Verleihung 1973.",
   "h": "Italo-amerikanischer Regisseur.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "cjwq3a",
@@ -37,7 +39,10 @@
   ],
   "e": "Der südkoreanische Film von Bong Joon-ho gewann vier Oscars, darunter den für die beste Regie.",
   "h": "Aus Südkorea.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "cueh7e",
@@ -57,7 +62,9 @@
   ],
   "e": "Der Film zeigt eine Klassengesellschaft mit Arbeitern in der Unterwelt und gilt als Meilenstein der Science-Fiction.",
   "h": "Stadt der Zukunft.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ozkjru",
@@ -77,7 +84,9 @@
   ],
   "e": "Die Filmfestspiele von Cannes finden jedes Jahr im Mai an der Côte d’Azur statt.",
   "h": "Südfrankreich.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wmyd8l",
@@ -97,7 +106,9 @@
   ],
   "e": "Spielberg drehte „E.T.“ 1982 und „Jurassic Park“ 1993.",
   "h": "Auch „Der weiße Hai“.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "fiznt2",
@@ -117,8 +128,9 @@
   ],
   "e": "Die goldene Statuette heißt seit 1999 „Lola“. Der Name erinnert an berühmte Lola-Figuren des deutschen Films, etwa aus „Der blaue Engel“ und „Lola rennt“.",
   "h": "Ein Frauenname.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qfd15t",
@@ -139,7 +151,8 @@
   "e": "Welles war bei seinem Debüt 25 Jahre alt. Der Film gilt in vielen Umfragen als einer der besten aller Zeiten.",
   "h": "Ein Debüt mit 25.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "gdlk50",
@@ -159,7 +172,9 @@
   ],
   "e": "Der Begriff kommt von „cliff“ (Klippe): Die Spannung hält den Zuschauer „am Abgrund“. Die Geschichte bricht an offener Stelle ab.",
   "h": "Zuschauer will mehr.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "6dk8ub",
@@ -179,7 +194,9 @@
   ],
   "e": "Der dritte Teil der Trilogie gewann alle elf Nominierungen, ein Rekord, den vorher „Ben Hur“ und „Titanic“ erreicht hatten.",
   "h": "Fantasy-Trilogie.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "b7q3rp",
@@ -199,7 +216,9 @@
   ],
   "e": "Kate Winslet spielte Rose. James Cameron führte Regie.",
   "h": "Zusammen mit Kate Winslet.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ukxlwy",
@@ -219,7 +238,9 @@
   ],
   "e": "Der Film gewann die Goldene Palme in Cannes 1994.",
   "h": "Episodenfilm.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "jnwlwj",
@@ -239,7 +260,10 @@
   ],
   "e": "Nolan gewann für „Oppenheimer“ 2024 den Regie-Oscar.",
   "h": "Auch „The Dark Knight“.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "xh76jz",
@@ -259,7 +283,9 @@
   ],
   "e": "George Lucas’ Film erschien im Mai 1977 und begründete ein Franchise.",
   "h": "Es war in der zweiten Hälfte der 1970er.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "5ckbzh",
@@ -279,7 +305,9 @@
   ],
   "e": "Der Film spielt auf einem U-Boot im Zweiten Weltkrieg und wurde sechsmal für den Oscar nominiert.",
   "h": "Ein U-Boot.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1w491rq",
@@ -300,7 +328,9 @@
   "e": "Der Film erzählt von der Überwachung durch die Stasi in der DDR.",
   "h": "Stasi-Drama.",
   "d": 3,
-  "lenOk": true
+  "lenOk": true,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1590s71",
@@ -320,7 +350,10 @@
   ],
   "e": "Die Verfilmung von Remarques Roman gewann vier Oscars. Regie führte Edward Berger.",
   "h": "Remarque.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "aq1kul",
@@ -341,7 +374,8 @@
   "e": "Hepburn gewann 1934, 1968, 1969 und 1982. Kein anderer Mensch hat vier Schauspiel-Oscars.",
   "h": "Vier Mal zwischen 1934 und 1982.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wbebrk",
@@ -361,7 +395,9 @@
   ],
   "e": "Der Begriff kommt aus dem Französischen und bezeichnet Kriminalfilme der 1940er und 1950er mit Schatten, Zynismus und Antihelden.",
   "h": "Französisch für „schwarz“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15l7ex",
@@ -382,7 +418,8 @@
   "e": "Auguste und Louis Lumière zeigten am 28. Dezember 1895 im Grand Café den Cinématographe.",
   "h": "Ein französisches Geschwisterpaar.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "bb51hy",
@@ -403,7 +440,8 @@
   "e": "Die Rakete in das Auge des Mondes ist eine der bekanntesten Szenen der Filmgeschichte.",
   "h": "Trickfilmpionier.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "n7entw",
@@ -423,7 +461,9 @@
   ],
   "e": "Chaplin trug Schnurrbart, Melone, Stock und zu große Schuhe.",
   "h": "Melone und Stock.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kw5s6f",
@@ -443,7 +483,9 @@
   ],
   "e": "Robert De Niro spielt den Taxifahrer Travis Bickle.",
   "h": "De Niro am Steuer.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "129ns50",
@@ -463,7 +505,9 @@
   ],
   "e": "Die Duschszene mit Janet Leigh gilt als eine der bekanntesten der Filmgeschichte.",
   "h": "Master of Suspense.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "7ee3ue",
@@ -483,7 +527,9 @@
   ],
   "e": "Tolkiens Roman erschien 1954 und 1955. Peter Jackson verfilmte ihn 2001 bis 2003.",
   "h": "Oxford-Professor.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "uwqz72",
@@ -503,7 +549,9 @@
   ],
   "e": "„Der weiße Hai“ spielte als erster Film mehr als 100 Millionen Dollar in den USA ein.",
   "h": "Ein Hai vor Amity Island.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "4yh8i5",
@@ -523,7 +571,9 @@
   ],
   "e": "Der Schnitt bringt Szenen in Reihenfolge, Rhythmus und Tempo. Er gilt oft als „zweite Regie“.",
   "h": "Schere und Rhythmus.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "c43ons",
@@ -543,7 +593,9 @@
   ],
   "e": "Der MacGuffin ist Anlass der Handlung, etwa ein Koffer oder Dokument. Für die Figuren zählt er, für die Zuschauer kaum.",
   "h": "Das Ding, das alle wollen.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "19e2gl3",
@@ -564,7 +616,8 @@
   "e": "Seit dem Tonfilm gelten 24 Bilder pro Sekunde als Standard.",
   "h": "Zweimal zwölf.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xb4l0q",
@@ -585,7 +638,8 @@
   "e": "Der Löwe heißt Leo und brüllt vor MGM-Filmen seit den 1920er Jahren.",
   "h": "Löwe Leo.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "5btbgv",
@@ -605,7 +659,9 @@
   ],
   "e": "Der Name verbindet Bombay (heute Mumbai) und Hollywood.",
   "h": "Früher Bombay.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "12g33f9",
@@ -625,8 +681,10 @@
   ],
   "e": "Der Film war ein riesiger Erfolg und begründete Disneys Aufstieg.",
   "h": "Ein Märchen der Brüder Grimm.",
-  "d": 2,
-  "lenOk": true
+  "d": 1,
+  "lenOk": true,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "3x91qg",
@@ -647,7 +705,8 @@
   "e": "Pixar arbeitete bei „Toy Story“ mit Disney zusammen.",
   "h": "Lampe im Logo.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kyozkk",
@@ -668,7 +727,8 @@
   "e": "Der Film gewann 2003 den Oscar als bester Animationsfilm.",
   "h": "Studio Ghibli.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cbr375",
@@ -688,7 +748,9 @@
   ],
   "e": "Der Schotte Connery spielte Bond bis 1971 in sechs Filmen der offiziellen Reihe, 1983 noch einmal außerhalb davon.",
   "h": "Ein Schotte.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "djimyy",
@@ -708,7 +770,9 @@
   ],
   "e": "Fleming veröffentlichte 1953 „Casino Royale“.",
   "h": "Ehemaliger Geheimdienstler.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "b6dfyf",
@@ -728,7 +792,10 @@
   ],
   "e": "Phoenix gewann den Oscar bei der 92. Verleihung im Februar 2020.",
   "h": "Hauptrolle.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "8chzm6",
@@ -744,12 +811,13 @@
    "",
    "Campion gewann 2022 den Regie-Oscar.",
    "Coppola wurde 2004 nominiert, gewann aber nicht.",
-   "Gerwig wurde bisher nicht für die Regie nominiert."
+   "Gerwig war 2018 für „Lady Bird“ nominiert, gewann aber nicht."
   ],
   "e": "Bigelow gewann für „Tödliches Kommando“ (The Hurt Locker).",
   "h": "Irak-Kriegsfilm.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1uf4eoa",
@@ -769,7 +837,9 @@
   ],
   "e": "Brando lehnte den Oscar ab und schickte eine Vertreterin.",
   "h": "Der Pate persönlich.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "jmohs",
@@ -790,7 +860,8 @@
   "e": "Der César wird seit 1976 verliehen.",
   "h": "Name eines Bildhauers.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1h6ne1p",
@@ -810,7 +881,9 @@
   ],
   "e": "Regie führten die Wachowskis. Die Hauptrolle spielte Keanu Reeves.",
   "h": "Rote oder blaue Pille.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1yjwdab",
@@ -830,7 +903,9 @@
   ],
   "e": "Der Film mit Franka Potente wurde international erfolgreich.",
   "h": "Läuft durch Berlin.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zaqv7x",
@@ -850,7 +925,9 @@
   ],
   "e": "„Iron Man“ mit Robert Downey Jr. kam im Mai 2008 in die Kinos.",
   "h": "Mann im Anzug.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "44b0bt",
@@ -870,7 +947,9 @@
   ],
   "e": "Ein Director’s Cut zeigt den Film so, wie der Regisseur ihn vorgesehen hat.",
   "h": "Wunschfassung.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "a66es9",
@@ -891,7 +970,8 @@
   "e": "Uraufführung 1824 in Wien. Die Melodie ist die Hymne der Europäischen Union.",
   "h": "Chorsinfonie.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "cuxz0r",
@@ -911,7 +991,9 @@
   ],
   "e": "Mozart kam 1756 in Salzburg zur Welt und starb 1791 in Wien.",
   "h": "Stadt der Festspiele.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1v4ymat",
@@ -931,7 +1013,9 @@
   ],
   "e": "Das Album blieb über 900 Wochen in den US-Charts und zählt zu den meistverkauften aller Zeiten.",
   "h": "Prisma auf dem Cover.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "n7qug5",
@@ -951,7 +1035,9 @@
   ],
   "e": "52 weiße und 36 schwarze Tasten, zusammen sieben Oktaven und eine kleine Terz.",
   "h": "Sieben Oktaven und mehr.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "127ukcb",
@@ -971,7 +1057,9 @@
   ],
   "e": "Er entstand Ende des 19. Jahrhunderts in den Hafenvierteln von Buenos Aires und Montevideo.",
   "h": "Hafenviertel am Río de la Plata.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1i402s",
@@ -991,7 +1079,9 @@
   ],
   "e": "Das Klavier heißt eigentlich „Pianoforte“: leise und laut. Die Abkürzung für forte ist f.",
   "h": "Gegenteil von piano.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tm2uy8",
@@ -1011,7 +1101,9 @@
   ],
   "e": "Uraufführung 1791, gut zwei Monate vor Mozarts Tod.",
   "h": "Königin der Nacht.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ktry6n",
@@ -1032,7 +1124,8 @@
   "e": "Die Scala wurde 1778 eröffnet.",
   "h": "Italiens Opernhaus Nummer eins.",
   "d": 2,
-  "p": 3
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "vrkwe8",
@@ -1050,10 +1143,11 @@
    "Janáček schrieb „Jenůfa“.",
    "Liszt schrieb „Les Préludes“."
   ],
-  "e": "Die „Moldau“ ist Teil des Zyklus „Mein Vaterland“ (Má vlast) von 1874.",
+  "e": "„Die Moldau“ (1874) ist Teil des sechsteiligen Zyklus „Mein Vaterland“ (Má vlast).",
   "h": "Tschechischer Fluss.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1or2sb8",
@@ -1074,7 +1168,8 @@
   "e": "Bach kam 1685 in Eisenach in Thüringen zur Welt und starb 1750 in Leipzig.",
   "h": "Wartburg-Stadt.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fnzl6z",
@@ -1090,12 +1185,13 @@
    "",
    "Acht Töne hat die Dur-Tonleiter, nicht acht Halbtöne.",
    "Zehn Halbtöne ergeben eine kleine Septime.",
-   "Vierzehn Halbtöne ergeben eine None."
+   "Vierzehn Halbtöne ergeben eine große None."
   ],
   "e": "Die Oktave umfasst zwölf Halbtöne: sieben weiße und fünf schwarze Tasten.",
   "h": "Zähle auf dem Klavier alle Tasten bis zur nächsten gleichnamigen.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qsynlo",
@@ -1115,7 +1211,9 @@
   ],
   "e": "Die Querflöte gehört zu den Holzblasinstrumenten, obwohl sie heute meist aus Metall besteht.",
   "h": "Name verrät Material der Vergangenheit.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "l9ukwn",
@@ -1135,7 +1233,9 @@
   ],
   "e": "Carmen wurde 1875 in Paris uraufgeführt und spielt in Sevilla.",
   "h": "Franzose.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "4waesq",
@@ -1155,7 +1255,9 @@
   ],
   "e": "Wagner ließ das Festspielhaus auf dem Grünen Hügel bauen. Die ersten Festspiele fanden 1876 statt.",
   "h": "Oberfranken.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "cy5x6u",
@@ -1175,7 +1277,9 @@
   ],
   "e": "Der Walzer von 1867 gilt als inoffizielle Hymne Österreichs.",
   "h": "Walzerkönig.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cytj1q",
@@ -1195,7 +1299,9 @@
   ],
   "e": "Das Neujahrskonzert findet seit 1941 im Goldenen Saal des Musikvereins statt.",
   "h": "Goldener Saal.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1e7hsd1",
@@ -1216,7 +1322,8 @@
   "e": "„Messiah“ wurde 1742 in Dublin uraufgeführt. Bei dem Halleluja-Chor stehen Zuhörer traditionell auf.",
   "h": "Englisch: Messiah.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rysdc7",
@@ -1236,7 +1343,9 @@
   ],
   "e": "Von „Thriller“ wurden weltweit über 70 Millionen Exemplare verkauft.",
   "h": "Gruselvideo.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "3z2yv",
@@ -1256,7 +1365,10 @@
   ],
   "e": "Franklin sang „Respect“ (1967) und starb 2018.",
   "h": "„Respect“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1222ug2",
@@ -1276,7 +1388,10 @@
   ],
   "e": "Dylan war der erste Musiker, der den Preis erhielt, für „neue poetische Ausdrucksformen“.",
   "h": "Ein Songwriter.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wt8phk",
@@ -1296,7 +1411,9 @@
   ],
   "e": "Woodstock fand im August 1969 auf einer Farm bei Bethel statt. Etwa 400.000 Besucher kamen.",
   "h": "Drei Tage Frieden und Musik.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tkeuvw",
@@ -1317,7 +1434,8 @@
   "e": "Das Festival findet seit 1990 im Dorf Wacken im Kreis Steinburg statt.",
   "h": "Im hohen Norden.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lnu8e8",
@@ -1337,7 +1455,9 @@
   ],
   "e": "Der ESC 2010 fand in Oslo statt. Lena trat 2011 erneut an.",
   "h": "Oslo 2010.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "l23dgi",
@@ -1357,7 +1477,9 @@
   ],
   "e": "ABBA wurde nach dem ESC-Sieg weltbekannt.",
   "h": "Vier Anfangsbuchstaben.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o6t3kj",
@@ -1377,7 +1499,9 @@
   ],
   "e": "DJ Kool Herc legte 1973 bei einer Party in der Bronx die ersten Breakbeats auf.",
   "h": "DJ Kool Herc.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1059zkr",
@@ -1397,7 +1521,9 @@
   ],
   "e": "Notenlinien werden von unten nach oben gezählt. Hilfslinien erweitern den Tonraum.",
   "h": "Eine Hand voll.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "avy09l",
@@ -1418,7 +1544,8 @@
   "e": "Der Violinschlüssel ist ein G-Schlüssel und legt das g′ auf die zweite Linie fest.",
   "h": "Auch G-Schlüssel.",
   "d": 1,
-  "p": 3
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ppaqlx",
@@ -1438,7 +1565,9 @@
   ],
   "e": "Adagio kommt aus dem Italienischen und bedeutet „gemächlich“.",
   "h": "Gegenteil von Allegro.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1szdplc",
@@ -1458,7 +1587,9 @@
   ],
   "e": "Die Töne c bis h entsprechen den weißen Tasten des Klaviers.",
   "h": "Nur weiße Tasten.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xdhsst",
@@ -1478,8 +1609,9 @@
   ],
   "e": "Pentatonische Tonleitern kommen in vielen Kulturen vor, etwa in Blues und Volksmusik.",
   "h": "Von griech. „penta“.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "aixhos",
@@ -1499,7 +1631,9 @@
   ],
   "e": "In New Orleans verschmolzen Blues, Ragtime und Marschmusik. Louis Armstrong wurde dort geboren.",
   "h": "Mississippi-Mündung.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "quiqiz",
@@ -1520,7 +1654,8 @@
   "e": "„Kind of Blue“ gilt als Meilenstein des modalen Jazz.",
   "h": "Blaue Stimmung.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ata0xo",
@@ -1541,7 +1676,8 @@
   "e": "Der Boléro besteht aus einem Thema, das sich steigert und mit dem Orchester wächst.",
   "h": "Franzose.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1duc1il",
@@ -1561,7 +1697,9 @@
   ],
   "e": "Tschaikowski schrieb das Ballett 1875/76. Es folgten „Dornröschen“ und „Der Nussknacker“.",
   "h": "Russischer Romantiker.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "pyx4x9",
@@ -1581,7 +1719,9 @@
   ],
   "e": "Der Walzer hat drei Schläge pro Takt: eins, zwei, drei.",
   "h": "Drei Schläge.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "qqze4",
@@ -1601,7 +1741,9 @@
   ],
   "e": "Schiller schrieb das Gedicht 1785. Beethoven verwendete einen Teil davon im Schlusssatz.",
   "h": "Dichter von „Die Räuber“.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qfhfxr",
@@ -1621,7 +1763,9 @@
   ],
   "e": "Das Riff handelt von einem Brand im Casino von Montreux am Genfer See.",
   "h": "Berühmtes Gitarrenriff.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "eea7mk",
@@ -1641,7 +1785,9 @@
   ],
   "e": "Haydn komponierte die Melodie 1797 als Kaiserhymne. August Heinrich Hoffmann von Fallersleben schrieb 1841 den Text.",
   "h": "Österreichischer Klassiker.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "fovubi",
@@ -1661,7 +1807,9 @@
   ],
   "e": "Die Beatles gründeten sich um 1960 in Liverpool und spielten in Hamburg.",
   "h": "Hafenstadt.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bd12cd",
@@ -1681,7 +1829,9 @@
   ],
   "e": "Der Song des Albums „A Night at the Opera“ dauert knapp sechs Minuten.",
   "h": "Freddie Mercury.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Musik",
@@ -1702,11 +1852,12 @@
   "h": "Spätestens beim zweiten Mal singt das Publikum mit.",
   "d": 1,
   "id": "n1975098",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Musik",
-  "q": "Welche Musikrichtung entstand in den 1970ern auf Jamaika und wurde durch Bob Marley weltbekannt?",
+  "q": "Welche Musikrichtung aus Jamaika wurde durch Bob Marley weltbekannt?",
   "a": [
    "Reggae",
    "Salsa",
@@ -1722,7 +1873,9 @@
   "e": "Reggae entwickelte sich Ende der 1960er aus Ska und Rocksteady; Bob Marley machte ihn in den 1970ern international bekannt.",
   "h": "„One Love“.",
   "d": 1,
-  "id": "na6086a9"
+  "id": "na6086a9",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Film",
@@ -1743,7 +1896,8 @@
   "h": "Es geht um das Alter.",
   "d": 1,
   "id": "na0472b7",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Musik",
@@ -1763,7 +1917,9 @@
   "e": "Die Streicher bilden das größte Register im Sinfonieorchester.",
   "h": "Mit dem Bogen gespielt.",
   "d": 1,
-  "id": "nf393fd7"
+  "id": "nf393fd7",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Musik",
@@ -1783,7 +1939,9 @@
   "e": "Dur und Moll unterscheiden sich in der Terz: große Terz (Dur) wirkt meist hell, kleine Terz (Moll) eher traurig – ein kulturell geprägter Eindruck.",
   "h": "Es geht um die Stimmung.",
   "d": 2,
-  "id": "n7104d6e"
+  "id": "n7104d6e",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Musik",
@@ -1803,7 +1961,9 @@
   "e": "Elvis Presley wurde ab Mitte der 1950er weltberühmt und ist einer der meistverkauften Solokünstler.",
   "h": "Graceland.",
   "d": 1,
-  "id": "n288c8e9"
+  "id": "n288c8e9",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Musik",
@@ -1823,7 +1983,9 @@
   "e": "Das Cover mit den vier Bandmitgliedern auf dem Zebrastreifen in London ist eines der bekanntesten der Popgeschichte.",
   "h": "Zebrastreifen in London.",
   "d": 1,
-  "id": "nb881adf"
+  "id": "nb881adf",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Film",
@@ -1843,7 +2005,9 @@
   "e": "Ein Spoiler „verdirbt“ (englisch to spoil) die Spannung, indem er etwa das Ende verrät.",
   "h": "Englisch „to spoil“.",
   "d": 1,
-  "id": "nf5194f1"
+  "id": "nf5194f1",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Film",
@@ -1863,7 +2027,9 @@
   "e": "Das Drehbuch legt Handlung, Szenen und Dialoge fest. Danach planen Regie und Produktion den Dreh.",
   "h": "Englisch „screenplay“.",
   "d": 1,
-  "id": "n64a8484"
+  "id": "n64a8484",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Film",
@@ -1883,7 +2049,9 @@
   "e": "Video-on-Demand: Gegen eine monatliche Gebühr kann man Inhalte jederzeit abrufen, statt an einen Sendeplan gebunden zu sein.",
   "h": "Jederzeit abrufbar.",
   "d": 1,
-  "id": "n36e7570"
+  "id": "n36e7570",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Musik",
@@ -1903,6 +2071,8 @@
   "e": "Die Benediktinerin Hildegard von Bingen (1098–1179) schrieb geistliche Gesänge und Schriften über Medizin und Natur.",
   "h": "12. Jahrhundert, Kloster am Rhein.",
   "d": 2,
-  "id": "nec30f15"
+  "id": "nec30f15",
+  "p": 2,
+  "rv": "2026-12-03"
  }
 ]
