@@ -20,7 +20,8 @@
   "d": 2,
   "p": 1,
   "m": "Im Takt von „Stayin’ Alive“ (Bee Gees) drücken, das passt mit etwa 100 Schlägen pro Minute.",
-  "rv": "2026-12-03"
+  "rv": "2026-12-03",
+  "zOk": true
  },
  {
   "id": "3e7oil",
@@ -1059,7 +1060,8 @@
   "h": "Kürzer als eine halbe Minute.",
   "d": 2,
   "p": 2,
-  "rv": "2026-12-03"
+  "rv": "2026-12-03",
+  "zOk": true
  },
  {
   "id": "1ujy7fz",
@@ -1500,7 +1502,8 @@
   "h": "Herzinfarkt und Schlaganfall gehören zu dieser Gruppe.",
   "d": 1,
   "p": 1,
-  "rv": "2026-12-03"
+  "rv": "2026-12-03",
+  "zOk": true
  },
  {
   "id": "1jhfuqg",
@@ -1676,7 +1679,8 @@
   "h": "Im Bein.",
   "d": 1,
   "p": 3,
-  "rv": "2026-12-03"
+  "rv": "2026-12-03",
+  "zOk": true
  },
  {
   "id": "7tye1p",
@@ -1698,7 +1702,8 @@
   "h": "Lange Röhre vor dem Dickdarm.",
   "d": 2,
   "p": 2,
-  "rv": "2026-12-03"
+  "rv": "2026-12-03",
+  "zOk": true
  },
  {
   "id": "19ggp4e",
@@ -2512,7 +2517,8 @@
   "h": "Mehr als doppelt so viel wie Kohlenhydrate.",
   "d": 1,
   "p": 1,
-  "rv": "2026-12-03"
+  "rv": "2026-12-03",
+  "zOk": true
  },
  {
   "id": "vjfx04",
@@ -2622,7 +2628,8 @@
   "h": "Etwa jede zehnte Kalorie.",
   "d": 3,
   "p": 2,
-  "rv": "2026-12-03"
+  "rv": "2026-12-03",
+  "zOk": true
  },
  {
   "id": "jr835b",
@@ -2798,7 +2805,8 @@
   "h": "Ein Teelöffel.",
   "d": 2,
   "p": 1,
-  "rv": "2026-12-03"
+  "rv": "2026-12-03",
+  "zOk": true
  },
  {
   "id": "1l8fclr",
@@ -3238,7 +3246,8 @@
   "h": "Einstellig.",
   "d": 2,
   "p": 1,
-  "rv": "2026-12-03"
+  "rv": "2026-12-03",
+  "zOk": true
  },
  {
   "id": "1fk33ge",
@@ -3810,7 +3819,8 @@
   "h": "Wurst.",
   "d": 2,
   "p": 2,
-  "rv": "2026-12-03"
+  "rv": "2026-12-03",
+  "zOk": true
  },
  {
   "id": "nk7nnp",
@@ -4075,7 +4085,8 @@
   "d": 1,
   "p": 1,
   "id": "nf61c9fc",
-  "rv": "2026-12-03"
+  "rv": "2026-12-03",
+  "zOk": true
  },
  {
   "s": "Ernährung & Lebensstil",
