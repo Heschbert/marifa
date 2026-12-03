@@ -18,7 +18,9 @@
   "e": "Pew zählte 2020 rund 2,3 Milliarden Christen (28,8 %), danach Muslime (25,6 %) und Hindus (14,9 %).",
   "h": "Auf die Zahl der Anhänger kommt es an, nicht auf die Verbreitung in einzelnen Ländern.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xwxdkj",
@@ -39,7 +41,8 @@
   "e": "Der Koran hat 114 Suren und gilt Muslimen als dem Propheten Mohammed durch den Erzengel Gabriel offenbart.",
   "h": "Das Wort bedeutet „Rezitation“.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1y53d1z",
@@ -60,7 +63,8 @@
   "e": "Die fünf Säulen sind Schahada, Salat, Zakat, Sawm und Hadsch.",
   "h": "So viele wie Finger an einer Hand.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "154cqzf",
@@ -81,7 +85,8 @@
   "e": "Siddhartha Gautama lebte nach der Überlieferung vor rund 2.500 Jahren im Norden Indiens und wird „der Buddha“ (Erwachte) genannt.",
   "h": "Sein Ehrentitel bedeutet „der Erwachte“.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1a2nvi5",
@@ -101,7 +106,9 @@
   ],
   "e": "Chanukka dauert acht Tage und erinnert an die Wiedereinweihung des Tempels in Jerusalem; man zündet Kerzen am Leuchter an.",
   "h": "Acht Tage lang wird ein Leuchter angezündet.",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1lijzsh",
@@ -122,7 +129,8 @@
   "e": "In Jerusalem liegen Tempelberg, Grabeskirche und Felsendom; alle drei Religionen verbinden damit heilige Stätten.",
   "h": "Klagemauer, Grabeskirche und Felsendom liegen dort.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "dapan8",
@@ -143,7 +151,8 @@
   "e": "Im Ramadan, dem neunten Monat des Mondkalenders, wird von der Morgendämmerung bis zum Sonnenuntergang gefastet.",
   "h": "Der neunte Monat des islamischen Mondjahres.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1i0j3km",
@@ -163,7 +172,9 @@
   ],
   "e": "Die Tora umfasst Genesis, Exodus, Levitikus, Numeri und Deuteronomium und steht am Anfang der Hebräischen Bibel.",
   "h": "Das Wort bedeutet „Weisung“ oder „Lehre“.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "roqfb8",
@@ -183,7 +194,9 @@
   ],
   "e": "Das Fest des Fastenbrechens beginnt am 1. Schawwal und heißt im Deutschen oft Zuckerfest.",
   "h": "Es wird auch Zuckerfest genannt.",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "zyoth8",
@@ -204,7 +217,8 @@
   "e": "Id al-Adha erinnert an Ibrahims Bereitschaft zum Opfer und beendet die Hadsch.",
   "h": "Es fällt in den letzten Monat des islamischen Jahres.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vk2ea7",
@@ -224,7 +238,9 @@
   ],
   "e": "Die Auswanderung von Mekka nach Medina im Jahr 622 n. Chr. ist das Jahr 1 des islamischen Kalenders.",
   "h": "Das Jahr liegt im frühen 7. Jahrhundert.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "9vqp4l",
@@ -245,7 +261,8 @@
   "e": "Die Hadsch ist eine der fünf Säulen und für Gläubige einmal im Leben Pflicht, wenn sie dazu in der Lage sind.",
   "h": "Eine der fünf Säulen, einmal im Leben.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "p78ky2",
@@ -265,8 +282,9 @@
   ],
   "e": "Schiiten sehen Ali, Mohammeds Cousin und Schwiegersohn, und seine Nachkommen als rechtmäßige Nachfolger; Sunniten akzeptierten Abu Bakr als Kalifen.",
   "h": "Es ging um die Führung der Gemeinde nach 632.",
-  "d": 3,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "mir5lc",
@@ -287,7 +305,8 @@
   "e": "Al-Fatiha („Die Eröffnende“) hat sieben Verse und wird in jedem Pflichtgebet gesprochen.",
   "h": "Der Name bedeutet „Die Eröffnende“.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "17xvwke",
@@ -308,7 +327,8 @@
   "e": "Der Koran ist in 114 Suren gegliedert, geordnet grob nach absteigender Länge.",
   "h": "Eine Zahl knapp über 100.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "gjkuec",
@@ -329,7 +349,8 @@
   "e": "Sie handeln von Leiden (Dukkha), seiner Ursache, seinem Ende und dem Weg dorthin.",
   "h": "Buddha begann mit der Frage nach dem Leid.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "13u7vha",
@@ -349,8 +370,9 @@
   ],
   "e": "Rechte Ansicht, Absicht, Rede, Handlung, Lebensunterhalt, Anstrengung, Achtsamkeit und Sammlung.",
   "h": "Die Zahl steckt im Namen.",
-  "d": 1,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fhztcf",
@@ -370,7 +392,9 @@
   ],
   "e": "Der Dalai Lama gilt als Wiedergeburt seiner Vorgänger; seit 1642 war er auch weltliches Oberhaupt Tibets.",
   "h": "Ein Titel mit mongolischem Wortteil für „Ozean“.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "11jrs7f",
@@ -391,7 +415,8 @@
   "e": "Nach dem zehnten Guru, Gobind Singh, gilt das Buch selbst als ewiger Guru.",
   "h": "Das Buch wird selbst als ewiger Lehrer verehrt.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "6drsws",
@@ -411,7 +436,9 @@
   ],
   "e": "Guru Nanak (1469–1539) lehrte im Punjab einen einzigen Gott; ihm folgten neun weitere Gurus.",
   "h": "Der erste von zehn Gurus.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "oq93vv",
@@ -431,8 +458,9 @@
   ],
   "e": "Der Goldene Tempel (Harmandir Sahib) liegt in Amritsar im Punjab.",
   "h": "Sein Dach ist mit Blattgold belegt.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "19h2x0d",
@@ -453,7 +481,8 @@
   "e": "Brahma gilt als Schöpfer, Vishnu als Erhalter und Shiva als Zerstörer und Erneuerer.",
   "h": "Schöpfer, Erhalter, Zerstörer.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "rf6ai",
@@ -473,7 +502,9 @@
   ],
   "e": "Die Veden entstanden in Sanskrit, der Rigveda ist der älteste Teil.",
   "h": "Der Name bedeutet „Wissen“.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n641jo",
@@ -493,8 +524,9 @@
   ],
   "e": "Karma bedeutet „Tat“ und beschreibt, wie Handlungen zu Folgen führen, auch in künftigen Leben.",
   "h": "Wörtlich „Tat“.",
-  "d": 3,
-  "p": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ak8mkb",
@@ -514,7 +546,9 @@
   ],
   "e": "Diwali wird im Herbst gefeiert; Lichter symbolisieren den Sieg des Lichts über die Dunkelheit.",
   "h": "Kleine Öllampen werden entzündet.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kruh90",
@@ -534,8 +568,9 @@
   ],
   "e": "Der Ganges gilt als Göttin Ganga; Varanasi ist die heilige Stadt an seinem Ufer.",
   "h": "Fließt an Varanasi vorbei.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "q46q09",
@@ -556,7 +591,8 @@
   "e": "Ahimsa (Gewaltlosigkeit) ist zentral; strenge Dschainas ernähren sich vegetarisch und achten selbst auf Kleinstlebewesen.",
   "h": "Das Sanskritwort heißt Ahimsa.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "14fjs61",
@@ -577,7 +613,8 @@
   "e": "Shintō („Weg der Kami“) kennt keinen Gründer und keine feste Lehre; Heiligtümer erkennt man am Torii.",
   "h": "Der Name bedeutet „Weg der Götter“.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jwb4wu",
@@ -598,7 +635,8 @@
   "e": "Das Daodejing wird Laozi zugeschrieben und hat 81 kurze Kapitel; zentral ist das Dao, der „Weg“.",
   "h": "Der Titel enthält den „Weg“.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "12zkygw",
@@ -619,7 +657,8 @@
   "e": "Parsen sind Nachkommen persischer Zoroastrier, die nach Gujarat und später Bombay kamen.",
   "h": "Der Name erinnert an Persien.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1iy5ook",
@@ -639,8 +678,9 @@
   ],
   "e": "Zarathustra verkündete Ahura Mazda als obersten Gott; die heilige Schrift ist die Avesta.",
   "h": "Bei Nietzsche sprach er ebenfalls.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "k65riv",
@@ -661,7 +701,8 @@
   "e": "Der Schabbat beginnt Freitagabend bei Sonnenuntergang und endet Samstagabend.",
   "h": "Er beginnt am Vorabend.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "lzve6f",
@@ -681,7 +722,10 @@
   ],
   "e": "Jom Kippur („Versöhnungstag“) folgt zehn Tage nach Rosch Haschana.",
   "h": "Der Name bedeutet „Tag der Sühne“.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xx0ej3",
@@ -702,7 +746,8 @@
   "e": "Tanach steht für Tora, Newiim (Propheten) und Ketuwim (Schriften).",
   "h": "Das Wort ist ein Akronym aus drei Teilen.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1iizuh9",
@@ -723,7 +768,8 @@
   "e": "Mit 13 Jahren werden Jungen religiös mündig und lesen erstmals aus der Tora.",
   "h": "Eine Zahl, die als Unglückszahl gilt.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "aefghh",
@@ -744,7 +790,8 @@
   "e": "Der Bahai-Glaube wurde von Bahaullah (1817–1892) begründet; ihr Weltzentrum liegt in Haifa.",
   "h": "Gründer: Bahaullah.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ihbyql",
@@ -764,7 +811,10 @@
   ],
   "e": "Rund 94 % aller Hindus leben in Indien (Pew 2020).",
   "h": "Auch das bevölkerungsreichste Land.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1djkg15",
@@ -784,7 +834,10 @@
   ],
   "e": "Indonesien hat mit über 200 Millionen die größte muslimische Bevölkerung (Stand 2020).",
   "h": "Ein Inselstaat in Südostasien.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "11f80xt",
@@ -804,7 +857,9 @@
   ],
   "e": "Die würfelförmige Kaaba in der Heiligen Moschee ist die Gebetsrichtung (Qibla) aller Muslime.",
   "h": "Ein schwarzer, würfelförmiger Bau.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "135zfkn",
@@ -824,8 +879,9 @@
   ],
   "e": "Der Muezzin ruft den Adhan fünfmal täglich zu den Gebetszeiten.",
   "h": "Von der Moschee aus gerufen.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "qmpwlf",
@@ -846,7 +902,8 @@
   "e": "Ostern fällt auf den ersten Sonntag nach dem ersten Frühlingsvollmond (frühestens 22. März, spätestens 25. April).",
   "h": "Das Fest mit dem beweglichen Datum im Frühjahr.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "u2jmz1",
@@ -867,7 +924,8 @@
   "e": "Pfingsten fällt auf den 50. Tag nach Ostern (griechisch „pentekoste“, der Fünfzigste).",
   "h": "Der Name stammt von „fünfzig“.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "zg3585",
@@ -888,7 +946,8 @@
   "e": "Das Neue Testament hat 27 Bücher in allen großen Kirchen; die evangelische Bibel zählt insgesamt 66, die katholische 73.",
   "h": "Eine Zahl zwischen 20 und 30.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "j58ist",
@@ -908,7 +967,9 @@
   ],
   "e": "Nach Genesis 6–9 rettete Noah seine Familie und je ein Tierpaar vor der Sintflut.",
   "h": "Danach erschien ein Regenbogen.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "vty2wp",
@@ -928,7 +989,9 @@
   ],
   "e": "Die Evangelisten sind Matthäus, Markus, Lukas und Johannes; Paulus schrieb Briefe an Gemeinden.",
   "h": "Er schrieb Briefe, kein Evangelium.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ehyvoh",
@@ -948,7 +1011,9 @@
   ],
   "e": "Vom lateinischen „adventus“; gemeint ist die Ankunft Christi, der Advent umfasst vier Sonntage vor Weihnachten.",
   "h": "Ein lateinisches Wort aus „kommen“.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "hov9i4",
@@ -968,7 +1033,9 @@
   ],
   "e": "Die Fastenzeit dauert 40 Tage bis Ostern, Sonntage werden nicht mitgezählt.",
   "h": "Der Tag nach dem Fasching.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "k8pubd",
@@ -988,7 +1055,9 @@
   ],
   "e": "Luthers Neues Testament erschien 1522 (Wartburg), die ganze Bibel 1534.",
   "h": "Er lebte in Wittenberg.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "85s48p",
@@ -1008,7 +1077,9 @@
   ],
   "e": "Beim Sederabend wird die Befreiung aus der Sklaverei erzählt; man isst Mazzen statt Gesäuertem.",
   "h": "Brot ohne Sauerteig spielt eine Rolle.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ui0kjj",
@@ -1029,7 +1100,8 @@
   "e": "Himmelfahrt ist stets ein Donnerstag, der 40. Tag der Osterzeit (Ostersonntag mitgezählt).",
   "h": "Eine Zahl, die in der Bibel häufig vorkommt.",
   "d": 2,
-  "p": 3
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1pwv051",
@@ -1049,7 +1121,9 @@
   ],
   "e": "Genesis (1. Mose) erzählt von Schöpfung, Sündenfall, Sintflut und den Erzvätern.",
   "h": "Der Name bedeutet „Ursprung“.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1sy8nhm",
@@ -1069,7 +1143,9 @@
   ],
   "e": "Die Offenbarung (Apokalypse) schließt das Neue Testament ab.",
   "h": "Das Buch enthält die sieben Siegel.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "d4d6q3",
@@ -1090,7 +1166,8 @@
   "e": "Der Psalter umfasst 150 Lieder und Gebete, traditionell König David zugeschrieben.",
   "h": "Eine runde Zahl über hundert.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "13yfbpe",
@@ -1110,7 +1187,9 @@
   ],
   "e": "Mose empfing am Berg Sinai die Zehn Gebote (2. Mose 19–20).",
   "h": "Er teilte das Rote Meer.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1d1he5l",
@@ -1130,8 +1209,9 @@
   ],
   "e": "Der Dekalog steht in 2. Mose 20 und 5. Mose 5; „Deka“ ist griechisch für zehn.",
   "h": "„Deka“ steckt im Namen.",
-  "d": 2,
-  "p": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cjqpzg",
@@ -1151,7 +1231,9 @@
   ],
   "e": "David besiegte Goliat mit einer Steinschleuder (1. Samuel 17) und wurde später König.",
   "h": "Ein junger Hirte.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1v5l8lg",
@@ -1171,7 +1253,9 @@
   ],
   "e": "Die Bergpredigt steht in Matthäus 5–7 und enthält das Vaterunser.",
   "h": "Ort: ein Berg.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "l652qn",
@@ -1192,7 +1276,8 @@
   "e": "Das Vaterunser steht in Matthäus 6 und Lukas 11.",
   "h": "Beginnt mit einer Anrede an Gott.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n8po49",
@@ -1213,7 +1298,8 @@
   "e": "Der 25. Dezember ist seit dem 4. Jahrhundert in Rom als Geburtsfest belegt; orthodoxe Kirchen nach dem Julianischen Kalender feiern am 7. Januar.",
   "h": "Eine Krippe gehört dazu.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "7t2osh",
@@ -1233,7 +1319,9 @@
   ],
   "e": "Das Dreikönigsfest (Epiphanias) erinnert an die Weisen aus dem Morgenland.",
   "h": "Auch Dreikönigstag genannt.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "170qc11",
@@ -1253,7 +1341,9 @@
   ],
   "e": "Am Gründonnerstag gedenkt man des letzten Mahls Jesu mit den Jüngern.",
   "h": "Der Donnerstag vor Ostern.",
-  "d": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fypi8l",
@@ -1273,7 +1363,9 @@
   ],
   "e": "Am 31. Oktober 1517 soll Luther seine 95 Thesen gegen den Ablasshandel in Wittenberg veröffentlicht haben.",
   "h": "Der Tag vor Allerheiligen.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "vyh32n",
@@ -1294,7 +1386,8 @@
   "e": "Luther kritisierte den Verkauf von Ablassbriefen, mit denen unter anderem der Bau des Petersdoms mitfinanziert wurde.",
   "h": "Es ging um Geld für Sündenvergebung.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "xry64l",
@@ -1315,7 +1408,8 @@
   "e": "Hieronymus arbeitete ab 382 im Auftrag von Papst Damasus; die Vulgata blieb jahrhundertelang Standardbibel.",
   "h": "Er lebte zuletzt in Bethlehem.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ljbk9g",
@@ -1336,7 +1430,8 @@
   "e": "Die Septuaginta („Siebzig“) entstand ab dem 3. Jahrhundert v. Chr. in Alexandria.",
   "h": "Der Name nennt eine Zahl.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rk7oek",
@@ -1356,7 +1451,9 @@
   ],
   "e": "Die Zwölf entsprechen den zwölf Stämmen Israels.",
   "h": "Eine Dutzendzahl.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "rirfdd",
@@ -1376,7 +1473,9 @@
   ],
   "e": "Judas verriet Jesus laut den Evangelien für dreißig Silberstücke.",
   "h": "Dreißig Silberstücke.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "dl2n3z",
@@ -1396,7 +1495,9 @@
   ],
   "e": "Katholiken sehen in Petrus den ersten Bischof von Rom; der Petersdom steht über seinem Grab.",
   "h": "Der „Fels“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nlsfc8",
@@ -1416,8 +1517,10 @@
   ],
   "e": "Dreizehn Briefe tragen Paulus’ Namen; sieben gelten als unumstritten echt.",
   "h": "Früher hieß er Saulus.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "oomd1r",
@@ -1438,7 +1541,8 @@
   "e": "Fronleichnam ist am Donnerstag nach dem Dreifaltigkeitssonntag, 60 Tage nach Ostern.",
   "h": "Ein Donnerstag im Frühsommer.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "drpzmi",
@@ -1459,7 +1563,8 @@
   "e": "Nikolaus war Bischof von Myra im heutigen Süden der Türkei, Todestag 6. Dezember (4. Jahrhundert).",
   "h": "Sein Ort liegt heute in der Türkei.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "khlgs2",
@@ -1479,7 +1584,9 @@
   ],
   "e": "Die Fastenzeit dauert 40 Tage (ohne Sonntage); die Karwoche bildet ihren Abschluss.",
   "h": "Vorbereitung auf Ostern.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jt8j8t",
@@ -1499,7 +1606,9 @@
   ],
   "e": "Nach Genesis 2 formte Gott Adam aus Erde („adama“) und gab ihm Eva als Gefährtin.",
   "h": "Sein Name bedeutet „Mensch“ oder „Erde“.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "nnx3ig",
@@ -1519,7 +1628,9 @@
   ],
   "e": "Kain und Abel waren die ersten Söhne Adams und Evas (1. Mose 4).",
   "h": "Der erste Brudermord der Bibel.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "lwelq6",
@@ -1540,7 +1651,8 @@
   "e": "Die Schlange steht in 1. Mose 3 für die Versuchung im Garten Eden.",
   "h": "Kriecht am Boden.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "147rb67",
@@ -1560,7 +1672,9 @@
   ],
   "e": "Die Opferung Isaaks (1. Mose 22) endete mit der Bereitstellung eines Widders; Muslime beziehen die Erzählung auf Ismail.",
   "h": "Er gilt für Juden, Christen und Muslime als Stammvater.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "4m7487",
@@ -1580,7 +1694,9 @@
   ],
   "e": "Matthäus und Lukas nennen Bethlehem in Judäa als Geburtsort.",
   "h": "Die Stadt Davids.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1uynljx",
@@ -1600,7 +1716,9 @@
   ],
   "e": "Der Jordan mündet ins Tote Meer.",
   "h": "Er mündet ins Tote Meer.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "2qaq1",
@@ -1620,7 +1738,9 @@
   ],
   "e": "Allerheiligen ist am 1. November, Allerseelen am 2. November.",
   "h": "Der Tag nach Halloween.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "183x4xy",
@@ -1641,7 +1761,8 @@
   "e": "Die Eucharistiefeier (Messe) erinnert an das letzte Mahl Jesu mit Brot und Wein.",
   "h": "Ihr Name bedeutet „Danksagung“.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "s": "Weltreligionen",
@@ -1662,7 +1783,8 @@
   "h": "Alle drei sind monotheistisch.",
   "d": 1,
   "p": 1,
-  "id": "n079c45e"
+  "id": "n079c45e",
+  "rv": "2026-12-03"
  },
  {
   "s": "Weltreligionen",
@@ -1683,7 +1805,8 @@
   "h": "Griechisch „mono“.",
   "d": 1,
   "p": 1,
-  "id": "n4a4343d"
+  "id": "n4a4343d",
+  "rv": "2026-12-03"
  },
  {
   "s": "Weltreligionen",
@@ -1704,7 +1827,8 @@
   "h": "Ein Zustand, kein Ort.",
   "d": 2,
   "p": 1,
-  "id": "n756fb87"
+  "id": "n756fb87",
+  "rv": "2026-12-03"
  },
  {
   "s": "Weltreligionen",
@@ -1725,7 +1849,8 @@
   "h": "Es geht um Regeln für Essen.",
   "d": 1,
   "p": 1,
-  "id": "nc9318a8"
+  "id": "nc9318a8",
+  "rv": "2026-12-03"
  },
  {
   "s": "Weltreligionen",
@@ -1746,7 +1871,8 @@
   "h": "Das Gegenteil heißt haram.",
   "d": 1,
   "p": 1,
-  "id": "nc6cc583"
+  "id": "nc6cc583",
+  "rv": "2026-12-03"
  },
  {
   "s": "Weltreligionen",
@@ -1767,7 +1893,9 @@
   "h": "Etwa neun von zehn Muslimen.",
   "d": 1,
   "p": 1,
-  "id": "nda0151f"
+  "id": "nda0151f",
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "s": "Weltreligionen",
@@ -1787,7 +1915,9 @@
   "e": "Das Kastensystem teilte Menschen nach Geburt in Gruppen mit festen Rollen ein. Diskriminierung nach Kaste ist in Indiens Verfassung verboten, wirkt aber im Alltag teils fort.",
   "h": "Man wird hineingeboren.",
   "d": 2,
-  "id": "nc2cd438"
+  "id": "nc2cd438",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Weltreligionen",
@@ -1808,7 +1938,8 @@
   "h": "Griechisch für „Versammlung“.",
   "d": 1,
   "p": 1,
-  "id": "n850da8b"
+  "id": "n850da8b",
+  "rv": "2026-12-03"
  },
  {
   "s": "Weltreligionen",
@@ -1828,7 +1959,9 @@
   "e": "Buddhistische Mönche und Nonnen leben nach Ordensregeln: ehelos, ohne Privatbesitz, oft von Almosen.",
   "h": "Verzicht ist zentral.",
   "d": 2,
-  "id": "n97a0137"
+  "id": "n97a0137",
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "s": "Bibel & Feste",
@@ -1849,7 +1982,8 @@
   "h": "Es geht um Nächstenliebe.",
   "d": 1,
   "p": 1,
-  "id": "n8e2f7f4"
+  "id": "n8e2f7f4",
+  "rv": "2026-12-03"
  },
  {
   "s": "Bibel & Feste",
@@ -1870,7 +2004,8 @@
   "h": "Gilt in fast allen Kulturen.",
   "d": 1,
   "p": 1,
-  "id": "n62a45b3"
+  "id": "n62a45b3",
+  "rv": "2026-12-03"
  },
  {
   "s": "Bibel & Feste",
@@ -1891,7 +2026,8 @@
   "h": "Es geht um Rom.",
   "d": 1,
   "p": 1,
-  "id": "nb101a40"
+  "id": "nb101a40",
+  "rv": "2026-12-03"
  },
  {
   "s": "Bibel & Feste",
@@ -1912,7 +2048,8 @@
   "h": "Zwei Tage vor Ostersonntag.",
   "d": 1,
   "p": 1,
-  "id": "n9f6f211"
+  "id": "n9f6f211",
+  "rv": "2026-12-03"
  },
  {
   "s": "Bibel & Feste",
@@ -1932,7 +2069,9 @@
   "e": "Martin von Tours teilte der Legende nach als Soldat seinen Mantel mit einem frierenden Bettler. Daran erinnern Laternenumzüge.",
   "h": "Laternen und ein Pferd.",
   "d": 1,
-  "id": "n67d06f0"
+  "id": "n67d06f0",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Bibel & Feste",
@@ -1952,7 +2091,9 @@
   "e": "Jugendliche bekräftigen mit etwa 14 Jahren ihre Taufe. Das katholische Gegenstück ist die Firmung.",
   "h": "Lateinisch „confirmatio“ = Bestärkung.",
   "d": 1,
-  "id": "n29d67d3"
+  "id": "n29d67d3",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Weltreligionen",
@@ -1972,7 +2113,9 @@
   "e": "Das islamische Mondjahr ist etwa 11 Tage kürzer als das Sonnenjahr. Deshalb beginnt der Ramadan jedes Jahr früher.",
   "h": "Etwa 354 Tage pro Jahr.",
   "d": 2,
-  "id": "n628cc5e"
+  "id": "n628cc5e",
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Weltreligionen",
@@ -1989,10 +2132,11 @@
    "Das ist eher Pantheismus oder Naturreligion.",
    "Atheismus ist keine buddhistische Schule."
   ],
-  "e": "Atheisten glauben nicht an Götter. Agnostiker halten die Frage nach Gott für nicht entscheidbar. In Deutschland gehört inzwischen fast die Hälfte keiner Religionsgemeinschaft an.",
+  "e": "Atheisten glauben nicht an Götter. Agnostiker halten die Frage nach Gott für nicht entscheidbar. In Deutschland gehört fast die Hälfte keiner Religionsgemeinschaft an (Stand 2024).",
   "h": "Griechisch „a“ = ohne.",
   "d": 1,
   "p": 1,
-  "id": "nff6bb03"
+  "id": "nff6bb03",
+  "rv": "2026-12-03"
  }
 ]
