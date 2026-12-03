@@ -18,7 +18,8 @@
   "e": "Kant (1785, „Grundlegung zur Metaphysik der Sitten“) prüft Handlungsregeln auf ihre Verallgemeinerbarkeit.",
   "h": "Stell dir vor, jeder täte es.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1s02rt5",
@@ -39,7 +40,8 @@
   "e": "„Sapere aude!“ aus dem Aufsatz „Was ist Aufklärung?“ meint den Ausgang aus selbstverschuldeter Unmündigkeit.",
   "h": "Lateinisch: „Sapere aude“.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "8mjw2g",
@@ -60,7 +62,8 @@
   "e": "Sokrates (469–399 v. Chr.) kannte sich selbst als Nichtwissenden; überliefert ist das durch Platons „Apologie“.",
   "h": "Er wurde 399 v. Chr. in Athen zum Tod verurteilt.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "4not95",
@@ -80,7 +83,9 @@
   ],
   "e": "Epiktet, Seneca und Marc Aurel lehren Gelassenheit gegenüber dem, was nicht beeinflussbar ist.",
   "h": "Die Schule ist nach einer Säulenhalle benannt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "17nt6ah",
@@ -100,7 +105,9 @@
   ],
   "e": "Das Werk erschien 1883 bis 1885 und enthält die Figur des Übermenschen.",
   "h": "Der Autor schrieb auch „Jenseits von Gut und Böse“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "grzxm8",
@@ -121,7 +128,8 @@
   "e": "Das „cogito, ergo sum“ steht in Descartes’ „Discours de la méthode“ (1637) und ist die Gewissheit, an der man nicht zweifeln kann.",
   "h": "Der Autor war Franzose und Rationalist.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vtme7g",
@@ -142,7 +150,8 @@
   "e": "Hobbes begründet den Staat durch einen Vertrag, der den „Krieg aller gegen alle“ im Naturzustand beendet.",
   "h": "Der Autor war Engländer des 17. Jahrhunderts.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cw35rp",
@@ -162,7 +171,10 @@
   ],
   "e": "Vertreter sind Jeremy Bentham und John Stuart Mill; entscheidend sind die Folgen einer Handlung.",
   "h": "Stichwort: Nutzen.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "18v0589",
@@ -182,7 +194,9 @@
   ],
   "e": "Aristoteles (384–322 v. Chr.) war Schüler Platons und erzog ab 343 v. Chr. den jungen Alexander.",
   "h": "Er gründete das Lykeion.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jaz2jg",
@@ -202,7 +216,9 @@
   ],
   "e": "Vertreter: Locke, Berkeley, Hume. Der Geist gleicht bei Locke einem unbeschriebenen Blatt (tabula rasa).",
   "h": "Stichwort: Erfahrung.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nlcbdc",
@@ -223,7 +239,8 @@
   "e": "Kant fragt darin, was wir a priori erkennen können, und begründet den Kritizismus.",
   "h": "Er lebte in Königsberg.",
   "d": 1,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "15g1k56",
@@ -243,8 +260,9 @@
   ],
   "e": "Das Manifest endet mit dem Aufruf „Proletarier aller Länder, vereinigt euch!“.",
   "h": "Ein Zweiergespann aus Trier und Barmen.",
-  "d": 1,
-  "p": 3
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "11ah8ow",
@@ -264,7 +282,9 @@
   ],
   "e": "Der Mensch ist ohne festgelegte Natur und muss sich durch Handeln selbst entwerfen, so Sartre (1946).",
   "h": "Er wählte den Weg der Freiheit.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "l0xkzq",
@@ -285,7 +305,8 @@
   "e": "Das Absurde entsteht aus dem Gegensatz zwischen Sinnsuche und schweigender Welt; man müsse sich Sisyphos „als glücklichen Menschen vorstellen“.",
   "h": "Der Autor erhielt 1957 den Literaturnobelpreis.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1oltga8",
@@ -306,7 +327,8 @@
   "e": "Heidegger fragt nach dem Sinn von Sein und analysiert dazu das menschliche „Dasein“.",
   "h": "Titel mit zwei Grundbegriffen.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qfsvei",
@@ -326,7 +348,9 @@
   ],
   "e": "Rousseau beginnt mit „Der Mensch wird frei geboren, und überall liegt er in Ketten“ und stellt den Gemeinwillen (volonté générale) ins Zentrum.",
   "h": "Er stammte aus Genf.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "sk4if8",
@@ -346,7 +370,9 @@
   ],
   "e": "Nach Locke gibt es keine angeborenen Ideen; alles Wissen stammt aus Erfahrung.",
   "h": "Lateinischer Ausdruck.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nmcphs",
@@ -367,7 +393,8 @@
   "e": "Heraklit sah im ständigen Wandel das Grundprinzip; das Wort „panta rhei“ ist eine spätere Zusammenfassung.",
   "h": "Er heißt „der Dunkle“.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1w4khuo",
@@ -388,7 +415,8 @@
   "e": "Thales (um 600 v. Chr.) gilt als erster Philosoph der westlichen Tradition.",
   "h": "Stichwort: Meer.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1b7qd2t",
@@ -409,7 +437,8 @@
   "e": "Leukipp und Demokrit lehrten unteilbare Teilchen (atomos) und leeren Raum.",
   "h": "„Atomos“ heißt „unteilbar“.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "kbhnz",
@@ -429,7 +458,9 @@
   ],
   "e": "Epikur unterscheidet natürliche und notwendige Bedürfnisse und strebt nach Freiheit von Schmerz und Unruhe.",
   "h": "Es meint Ruhe der Seele.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "3trnrj",
@@ -450,7 +481,8 @@
   "e": "Diogenes lebte der Überlieferung nach in einem Fass und verachtete Besitz und Konventionen.",
   "h": "Das Wort „zynisch“ hat hier seinen Ursprung.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "yblqnl",
@@ -471,7 +503,8 @@
   "e": "Skeptiker wie Pyrrhon von Elis enthalten sich des Urteils, um zur Seelenruhe zu gelangen.",
   "h": "Griechisch für „Zurückhaltung“.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "2e7vb0",
@@ -491,7 +524,9 @@
   ],
   "e": "Machiavelli (verfasst 1513, gedruckt 1532) beschreibt, wie ein Herrscher Macht gewinnt und erhält, auch mit List und Härte.",
   "h": "Ein Florentiner Staatsmann.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o3ic9s",
@@ -512,7 +547,8 @@
   "e": "Das Wort bedeutet „Nicht-Ort“ und beschreibt eine erfundene ideale Insel.",
   "h": "Ein englischer Lordkanzler unter Heinrich VIII.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "vf3rga",
@@ -533,7 +569,8 @@
   "e": "„Deus sive Natura“; Spinoza (1632–1677) entwickelt seine Ethik nach geometrischer Methode.",
   "h": "Spinoza war ein Pantheist.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "qi173p",
@@ -553,7 +590,9 @@
   ],
   "e": "Leibniz begründet dies mit Gottes Güte; Voltaire verspottete es in „Candide“.",
   "h": "Er entwickelte auch die Infinitesimalrechnung.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "17lkft4",
@@ -574,7 +613,8 @@
   "e": "Apollinisch steht für Maß und Form, dionysisch für Rausch und Auflösung; beide prägen die griechische Tragödie.",
   "h": "Zwei Götter der Antike.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "56lpwb",
@@ -595,7 +635,8 @@
   "e": "Der Däne Kierkegaard (1813–1855) betonte die Freiheit und Angst des Einzelnen („Der Begriff Angst“).",
   "h": "Ein Philosoph aus Kopenhagen.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ig5pn2",
@@ -615,7 +656,9 @@
   ],
   "e": "Arendt beschrieb Eichmann als Funktionär, der Böses durch Gedankenlosigkeit tat („Eichmann in Jerusalem“).",
   "h": "Der Eichmann-Prozess fand 1961 in Jerusalem statt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ytin50",
@@ -636,7 +679,8 @@
   "e": "Habermas (Werk 1981) betont Verständigung im herrschaftsfreien Diskurs als Grundlage der Gesellschaft.",
   "h": "Er lehrte in Frankfurt.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1nb2az5",
@@ -657,7 +701,8 @@
   "e": "Beispiel: „Alle Schwäne sind weiß“ wird durch einen schwarzen Schwan widerlegt („Logik der Forschung“, 1934).",
   "h": "Es geht um Widerlegung.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1k8f062",
@@ -678,7 +723,8 @@
   "e": "Wissenschaft verläuft in Phasen der Normalwissenschaft, die von Umbrüchen unterbrochen werden, etwa vom ptolemäischen zum kopernikanischen Weltbild.",
   "h": "Das Wort „Paradigma“ wurde hier populär.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1yq4v3t",
@@ -698,7 +744,9 @@
   ],
   "e": "Rawls („Eine Theorie der Gerechtigkeit“) fragt: Welche Regeln würden wir wählen, wenn wir unsere eigene Stellung nicht kennen?",
   "h": "Gerechtigkeit als Fairness.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "8zckmg",
@@ -718,7 +766,9 @@
   ],
   "e": "Der Satz steht in „Das andere Geschlecht“ (1949) und gilt als Grundlage des modernen Feminismus.",
   "h": "Sie war Sartres Lebensgefährtin.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ekl3hr",
@@ -739,7 +789,8 @@
   "e": "Gott sei das, worüber hinaus nichts Größeres gedacht werden kann, und müsse darum auch existieren (Proslogion, 1078).",
   "h": "Es folgt allein aus dem Begriff.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cifjj2",
@@ -759,7 +810,9 @@
   ],
   "e": "Descartes unterschied „res cogitans“ (Geist) und „res extensa“ (Materie); wie beide wechselwirken, blieb Streitfrage.",
   "h": "Zwei Substanzen.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fhjckm",
@@ -780,7 +833,8 @@
   "e": "Der Begriff stammt aus dem 17. Jahrhundert und geht auf das griechische „on“ (das Seiende) zurück.",
   "h": "Wortteil „onto“.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "agczwt",
@@ -800,7 +854,9 @@
   ],
   "e": "Die zentrale Frage lautet: Was können wir wissen und wie sicher?",
   "h": "Das griechische „episteme“ steht am Anfang des Fachbegriffs.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "128u1g4",
@@ -820,7 +876,9 @@
   ],
   "e": "Baumgarten prägte den Begriff 1750 als „Wissenschaft der sinnlichen Erkenntnis“.",
   "h": "Auch Kunsttheorie gehört dazu.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "r3bohz",
@@ -840,7 +898,9 @@
   ],
   "e": "Kant nennt Erkenntnis a priori, wenn sie nicht aus Erfahrung stammt, etwa mathematische Wahrheiten.",
   "h": "Lateinisch: „vom Früheren her“.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "l3yihz",
@@ -860,7 +920,9 @@
   ],
   "e": "Aristoteles’ Beispiel: Alle Menschen sind sterblich; Sokrates ist ein Mensch; also ist Sokrates sterblich.",
   "h": "Ein klassisches Schema von Aristoteles.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "t7qkju",
@@ -880,7 +942,9 @@
   ],
   "e": "Aus vielen weißen Schwänen wird „alle Schwäne sind weiß“; das kann ein Gegenbeispiel widerlegen.",
   "h": "Viele Beobachtungen führen zu etwas Größerem.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ne5feb",
@@ -901,7 +965,8 @@
   "e": "Darf man eine Weiche stellen und einen Menschen opfern, um fünf zu retten? Foot und später Thomson diskutierten diese Frage.",
   "h": "Ein Straßenbahnwagen rollt auf Menschen zu.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mn7vxw",
@@ -921,7 +986,9 @@
   ],
   "e": "Pascal rechnet: Wenn Gott existiert, ist der Gewinn unendlich; wenn nicht, ist der Verlust gering.",
   "h": "Eine Entscheidung unter Unsicherheit.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "lnbv00",
@@ -942,7 +1009,8 @@
   "e": "Der Satz beschließt Wittgensteins „Logisch-philosophische Abhandlung“.",
   "h": "Der letzte Satz des Buchs.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1f1t3ci",
@@ -963,7 +1031,8 @@
   "e": "Protagoras (5. Jh. v. Chr.) war Sophist und vertrat damit einen Relativismus.",
   "h": "Ein Sophist.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "sdbsvl",
@@ -984,7 +1053,8 @@
   "e": "Die Gefangenen sehen nur Schatten; wer ins Licht tritt, erkennt die Ideen (Politeia, Buch VII).",
   "h": "Ein Gleichnis über Bildung.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ijang1",
@@ -1004,7 +1074,9 @@
   ],
   "e": "Dieses „Schadensprinzip“ (harm principle) begrenzt staatliche Eingriffe in die Freiheit des Einzelnen.",
   "h": "Mill fragt, wann der Staat eingreifen darf.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "kadtbs",
@@ -1024,7 +1096,9 @@
   ],
   "e": "Konfuzius (551–479 v. Chr.) lehrte Tugenden wie Ren (Menschlichkeit) und Li (Ritus).",
   "h": "Ein chinesischer Denker.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "c34s60",
@@ -1044,7 +1118,9 @@
   ],
   "e": "Das Dao steht für das ursprüngliche Prinzip hinter allem; das Wu Wei, das Nicht-Eingreifen, ist wichtig.",
   "h": "Ein chinesisches Grundbuch.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1bddwo1",
@@ -1065,7 +1141,8 @@
   "e": "Jonas fordert Verantwortung für künftige Generationen und warnt vor den Folgen der Technik.",
   "h": "Zukunftsethik.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "cn6buw",
@@ -1085,7 +1162,9 @@
   ],
   "e": "Gropius eröffnete das Staatliche Bauhaus 1919 in Weimar; 1925 zog es nach Dessau.",
   "h": "Er leitete die Schule als erster Direktor.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1vx97do",
@@ -1105,7 +1184,9 @@
   ],
   "e": "Grass erhielt 1999 den Literaturnobelpreis; der Roman erschien 1959 und spielt in Danzig.",
   "h": "Der Held heißt Oskar Matzerath.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "y3zyc1",
@@ -1125,7 +1206,9 @@
   ],
   "e": "Van Gogh malte sie 1889 in der Heilanstalt von Saint-Rémy; das Bild hängt im MoMA in New York.",
   "h": "Ein Niederländer.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1mpgg1x",
@@ -1145,7 +1228,9 @@
   ],
   "e": "Die Neunte (1824) enthält mit der „Ode an die Freude“ einen Schlusschor mit Solisten.",
   "h": "Weniger als ein Dutzend.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "10fhfn",
@@ -1165,7 +1250,9 @@
   ],
   "e": "Der Bau begann 1882, Gaudí übernahm 1883 die Leitung; er ist noch nicht ganz vollendet.",
   "h": "Ein katalanischer Architekt.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "81613f",
@@ -1185,7 +1272,9 @@
   ],
   "e": "In der Erzählung von 1915 wacht Gregor Samsa als Käfer auf.",
   "h": "Ein Prager Autor.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wq4eel",
@@ -1205,7 +1294,9 @@
   ],
   "e": "Die vier Violinkonzerte stammen aus dem frühen 18. Jahrhundert (veröffentlicht 1725).",
   "h": "Ein Venezianer.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "froiqt",
@@ -1226,7 +1317,8 @@
   "e": "Picasso malte 1907 „Les Demoiselles d’Avignon“, ein Schlüsselwerk des Kubismus.",
   "h": "Ein Spanier.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1el8kk7",
@@ -1246,7 +1338,9 @@
   ],
   "e": "Leonardo da Vinci begann sie um 1503. Seit 1797 hängt sie, mit Unterbrechungen, im Louvre in Paris.",
   "h": "Ein Museum in Paris.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1e55ktg",
@@ -1266,7 +1360,9 @@
   ],
   "e": "Der Roman erschien 1924 und spielt in einem Lungensanatorium in Davos; Mann erhielt 1929 den Literaturnobelpreis.",
   "h": "Ein Sanatorium in den Bergen.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "dtg3aq",
@@ -1286,7 +1382,9 @@
   ],
   "e": "„Die Räuber“ (1781) ist ein Sturm-und-Drang-Drama, „Wilhelm Tell“ (1804) gehört zur Klassik.",
   "h": "Er lebte in Weimar und Jena.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ulgwkp",
@@ -1306,7 +1404,9 @@
   ],
   "e": "Der Bau begann 1248 und wurde erst 1880 vollendet; typisch sind Spitzbögen und Strebewerk.",
   "h": "Spitzbogen.",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "19566e5",
@@ -1326,7 +1426,9 @@
   ],
   "e": "Die Klaviersonate Nr. 14 cis-Moll entstand um 1801; den Beinamen gab ihr später Ludwig Rellstab.",
   "h": "Ein Komponist aus Bonn.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "ewrzje",
@@ -1346,7 +1448,9 @@
   ],
   "e": "Der Briefroman löste eine Werther-Mode aus und gilt als Hauptwerk des Sturm und Drang.",
   "h": "Ein Briefroman.",
-  "d": 1
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1n47itb",
@@ -1367,7 +1471,9 @@
   "e": "Das Stück (1779) spielt zur Zeit der Kreuzzüge in Jerusalem; Judentum, Christentum und Islam stehen gleichwertig nebeneinander.",
   "h": "Ein Vater kann sich nicht zwischen seinen Söhnen entscheiden.",
   "d": 2,
-  "hintOk": true
+  "hintOk": true,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1sdbsm3",
@@ -1388,7 +1494,8 @@
   "e": "Büchner (1813–1837) schrieb außerdem „Dantons Tod“ und „Lenz“; der Georg-Büchner-Preis ist nach ihm benannt.",
   "h": "Starb mit 23 Jahren.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xgpgdf",
@@ -1409,7 +1516,8 @@
   "e": "Der Roman erschien 1894/95; der Titel wurde zur Chiffre für ein Frauenschicksal des Realismus.",
   "h": "Ein Roman des Realismus.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1fdswly",
@@ -1429,7 +1537,9 @@
   ],
   "e": "Der Roman erschien 1901; für ihn erhielt Mann 1929 den Nobelpreis.",
   "h": "Familie und Niedergang.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1d2kbvw",
@@ -1449,7 +1559,9 @@
   ],
   "e": "Der Roman wurde 1933 von den Nationalsozialisten verbrannt; Held ist Paul Bäumer.",
   "h": "Die Westfront.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "x4nakn",
@@ -1469,7 +1581,9 @@
   ],
   "e": "Hesse erhielt 1946 den Literaturnobelpreis; der Roman spielt im alten Indien.",
   "h": "Ein Roman über Selbstfindung.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1j1lnt7",
@@ -1489,7 +1603,9 @@
   ],
   "e": "Der Roman erzählt von Jean-Baptiste Grenouille im Frankreich des 18. Jahrhunderts.",
   "h": "Ein Mörder mit besonderem Geruchssinn.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1szscoq",
@@ -1509,7 +1625,9 @@
   ],
   "e": "Hamlet (um 1600) spielt in Dänemark; der Monolog gehört zu den berühmtesten der Weltliteratur.",
   "h": "Prinz von Dänemark.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "r7nz39",
@@ -1529,7 +1647,9 @@
   ],
   "e": "Verona ist Heimat der verfeindeten Familien Montague und Capulet; Romeo wird nach Mantua verbannt.",
   "h": "Ein Ort in Norditalien.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "18bjjjt",
@@ -1549,7 +1669,9 @@
   ],
   "e": "Inferno, Purgatorio, Paradiso: Dante wird zuerst von Vergil, dann von Beatrice geführt (um 1320).",
   "h": "Drei Jenseitsreiche.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "13o7ms1",
@@ -1569,7 +1691,9 @@
   ],
   "e": "Der Roman erschien 1605 und 1615 und gilt als erster moderner Roman.",
   "h": "Der Ritter von der traurigen Gestalt.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1g7r2ky",
@@ -1589,7 +1713,9 @@
   ],
   "e": "Die Odyssee erzählt von Odysseus’ Irrfahrten nach dem Fall Trojas; die Ilias handelt vom Krieg selbst.",
   "h": "Trojanischer Krieg und danach.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "y3hz42",
@@ -1609,7 +1735,9 @@
   ],
   "e": "Der Roman erschien 1865 bis 1869 und spielt zur Zeit der napoleonischen Kriege.",
   "h": "Ein russischer Roman.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "dx619x",
@@ -1629,8 +1757,9 @@
   ],
   "e": "Der Student Rodion Raskolnikow tötet eine Pfandleiherin und leidet unter Schuld (1866).",
   "h": "Ein Student in Sankt Petersburg.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jm4ml",
@@ -1651,7 +1780,8 @@
   "e": "Der Roman erschien 1949 und prägte Begriffe wie „Big Brother“.",
   "h": "Ein Überwachungsstaat.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1tpd844",
@@ -1671,8 +1801,9 @@
   ],
   "e": "Der Roman (1967) erzählt die Geschichte der Familie Buendía im fiktiven Macondo; García Márquez erhielt 1982 den Nobelpreis.",
   "h": "Wunderbares im Alltag.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kty3pq",
@@ -1693,7 +1824,8 @@
   "e": "Der Tag wird als „Bloomsday“ nach Leopold Bloom gefeiert; der Roman erschien 1922.",
   "h": "Ein Sommertag, an dem Fans heute in Dublin „Bloomsday“ feiern.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "12m44aa",
@@ -1713,7 +1845,9 @@
   ],
   "e": "Der Romanzyklus (1913–1927) beginnt mit dem Geschmack einer Madeleine, die Kindheitserinnerungen weckt.",
   "h": "Ein Zyklus über Erinnerung.",
-  "d": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "wq8w2o",
@@ -1733,8 +1867,9 @@
   ],
   "e": "Der erste Band erschien 1812, der zweite 1815; später kamen weitere Auflagen mit insgesamt über 200 Märchen.",
   "h": "Napoleonische Zeit.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "lefxso",
@@ -1755,7 +1890,8 @@
   "e": "Die Erzählung gehört zur Schwarzen Romantik; Freud nutzte sie für den Begriff des „Unheimlichen“.",
   "h": "Ein Gruselerzähler der Romantik.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "exohj2",
@@ -1775,7 +1911,9 @@
   ],
   "e": "Das Gedicht beginnt „Ich weiß nicht, was soll es bedeuten“ und wurde von Friedrich Silcher vertont.",
   "h": "Ein Dichter aus Düsseldorf.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "khcbff",
@@ -1795,7 +1933,9 @@
   ],
   "e": "„Der Schrei“ gilt als Ikone des Expressionismus, Munch schuf mehrere Fassungen.",
   "h": "Ein Norweger.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cirx7p",
@@ -1816,7 +1956,8 @@
   "e": "Michelangelo malte die Decke 1508 bis 1512, darunter „Die Erschaffung Adams“.",
   "h": "Ein Bildhauer.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "9n06hl",
@@ -1836,7 +1977,9 @@
   ],
   "e": "„Die Nachtwache“ (1642) ist ein Gruppenporträt einer Schützengilde.",
   "h": "Ein Gruppenporträt.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "bivobv",
@@ -1856,7 +1999,9 @@
   ],
   "e": "Das Bild (um 1665) hängt im Mauritshuis in Den Haag; Vermeer lebte in Delft.",
   "h": "Ein Maler aus Delft.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1def2ca",
@@ -1876,8 +2021,9 @@
   ],
   "e": "Das Werk von 1931 gilt als Ikone des Surrealismus.",
   "h": "Ein Katalane.",
-  "d": 2,
-  "p": 3
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ynubt1",
@@ -1897,7 +2043,9 @@
   ],
   "e": "Im Spanischen Bürgerkrieg zerstörte die deutsche Legion Condor die Stadt am 26. April 1937.",
   "h": "Spanischer Bürgerkrieg.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "13e226u",
@@ -1917,7 +2065,9 @@
   ],
   "e": "Klimt (1862–1918) arbeitete mit Blattgold; das Bild (1908) hängt im Belvedere in Wien.",
   "h": "Wiener Secession.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1kiuq61",
@@ -1937,7 +2087,9 @@
   ],
   "e": "Ein Kritiker nannte die Ausstellung von 1874 spöttisch „impressionistisch“; der Name blieb.",
   "h": "Ein Hafenbild von Le Havre.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "27u217",
@@ -1957,7 +2109,9 @@
   ],
   "e": "Warhol war der führende Vertreter der Pop-Art und prägte die Factory in New York (1962).",
   "h": "Pop-Art.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1b95gt",
@@ -1978,7 +2132,8 @@
   "e": "Dürer (1471–1528) war Maler, Kupferstecher und Theoretiker der Renaissance.",
   "h": "Ein Künstler der Renaissance.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cq98qh",
@@ -1998,7 +2153,9 @@
   ],
   "e": "Friedrich (1774–1840) ist der Hauptmeister der deutschen Romantik; das Bild entstand um 1818.",
   "h": "Rückenfigur.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "gmo64n",
@@ -2018,7 +2175,9 @@
   ],
   "e": "Das Werk (um 1485) hängt in den Uffizien in Florenz.",
   "h": "Ein Gemälde in den Uffizien.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "y6ejff",
@@ -2038,7 +2197,9 @@
   ],
   "e": "Duchamp signierte das Urinal mit „R. Mutt“ und erklärte es zum Kunstwerk; es wurde zum Schlüsselwerk der Konzeptkunst.",
   "h": "Ein Alltagsgegenstand.",
-  "d": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "2f6tr0",
@@ -2059,7 +2220,8 @@
   "e": "Kandinsky gilt als einer der Begründer der abstrakten Malerei.",
   "h": "Ein Tier und eine Farbe.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "11by9bv",
@@ -2080,7 +2242,8 @@
   "e": "Beuys (1921–1986) prägte den „erweiterten Kunstbegriff“ und die „soziale Plastik“.",
   "h": "Hut und Filz.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "11d06v7",
@@ -2100,7 +2263,9 @@
   ],
   "e": "Der Turm wurde 1889 zur Weltausstellung eröffnet und ist rund 330 m hoch.",
   "h": "Ein Ingenieur.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "170ctpc",
@@ -2120,7 +2285,9 @@
   ],
   "e": "Romanik (etwa 1000 bis 1250) baut mit Rundbogen, dicken Wänden und kleinen Fenstern.",
   "h": "Rund.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "pho1of",
@@ -2140,7 +2307,9 @@
   ],
   "e": "Der Bau begann 1869; Ludwig II. wurde 1886 entmündigt.",
   "h": "Der „Märchenkönig“.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "lrfqcw",
@@ -2161,7 +2330,8 @@
   "e": "Das Gebäude mit Titanverkleidung gilt als Hauptwerk des Dekonstruktivismus.",
   "h": "Ein Kanadier.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "fev9iq",
@@ -2181,7 +2351,9 @@
   ],
   "e": "Das Werk (1722 und 1742) besteht aus Präludien und Fugen in allen 24 Dur- und Molltonarten.",
   "h": "Ein Thomaskantor.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ggb917",
@@ -2202,7 +2374,8 @@
   "e": "Das Köchelverzeichnis (KV, 1862) ordnet Mozarts Werke zeitlich, etwa KV 525 für „Eine kleine Nachtmusik“.",
   "h": "Die Abkürzung KV.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "f0gix5",
@@ -2223,7 +2396,8 @@
   "e": "Schubert begann sie 1822 und ließ sie unvollendet; sie wurde erst 1865 uraufgeführt.",
   "h": "Ein Beiname.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jg3pnu",
@@ -2243,7 +2417,9 @@
   ],
   "e": "Der Ring besteht aus vier Opern („Das Rheingold“, „Die Walküre“, „Siegfried“, „Götterdämmerung“) und wurde 1876 in Bayreuth uraufgeführt.",
   "h": "Vier Abende.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "2b9lv0",
@@ -2263,7 +2439,9 @@
   ],
   "e": "Die Oper (1853) basiert auf Dumas’ „Die Kameliendame“; Verdi schrieb außerdem „Aida“ und „Rigoletto“.",
   "h": "Ein italienischer Komponist des 19. Jahrhunderts, bekannt auch für „Aida“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "xv5s7n",
@@ -2284,7 +2462,8 @@
   "e": "Die wilden Rhythmen und die Choreografie von Nijinsky provozierten bei der Premiere Tumulte.",
   "h": "Ein Frühlingsritual.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "r45lqm",
@@ -2305,7 +2484,8 @@
   "e": "Der Boléro (1928) wiederholt ein Thema und steigert sich durch Instrumentierung bis zum Schluss.",
   "h": "Ein Tanzrhythmus.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1enwgba",
@@ -2325,7 +2505,9 @@
   ],
   "e": "Das Stück verbindet Jazz und klassisches Orchester; Gershwin schrieb auch „Porgy and Bess“.",
   "h": "Ein Amerikaner.",
-  "d": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "y70kkt",
@@ -2345,8 +2527,9 @@
   ],
   "e": "Barock (etwa 1600–1750) kennt den Generalbass, der Cembalo und Cello kombiniert; Hauptmeister sind Bach, Händel, Vivaldi.",
   "h": "Basso continuo.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1jeqko1",
@@ -2366,7 +2549,9 @@
   ],
   "e": "Die Saiten sind in Quinten g, d’, a’, e’’ gestimmt.",
   "h": "Quinten.",
-  "d": 1
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1cx695t",
@@ -2386,7 +2571,9 @@
   ],
   "e": "Das erste Buch erschien 1945; Lindgren erhielt 1958 den Hans-Christian-Andersen-Preis.",
   "h": "Eine Schwedin.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "euzl0t",
@@ -2406,7 +2593,9 @@
   ],
   "e": "„Momo“ erschien 1973, „Die unendliche Geschichte“ 1979.",
   "h": "Ein Münchner Autor.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1gs5a36",
@@ -2427,7 +2616,8 @@
   "e": "Brechts „episches Theater“ will Illusionen zerstören, damit das Publikum nachdenkt.",
   "h": "V-Effekt.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1e978nl",
@@ -2447,8 +2637,9 @@
   ],
   "e": "Das Stück von Bertolt Brecht enthält die „Moritat von Mackie Messer“.",
   "h": "Der Autor war Brecht.",
-  "d": 2,
-  "p": 3
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1idshqg",
@@ -2469,7 +2660,8 @@
   "e": "Brahms wählte Bibeltexte in Luthers Übersetzung und nicht die lateinische Totenmesse (Uraufführung 1868).",
   "h": "Deutsche Bibeltexte.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "ip6s1r",
@@ -2490,7 +2682,8 @@
   "e": "Clara Wieck (1819–1896) zählte zu den bedeutendsten Pianistinnen ihrer Zeit.",
   "h": "Tochter von Friedrich Wieck.",
   "d": 2,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "xb32qt",
@@ -2510,7 +2703,9 @@
   ],
   "e": "Rodin (1840–1917) schuf „Der Denker“ ursprünglich für das „Höllentor“.",
   "h": "Ein französischer Bildhauer.",
-  "d": 3
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zbo5ax",
@@ -2530,7 +2725,9 @@
   ],
   "e": "Die Uffizien zeigen Renaissance-Werke von Botticelli, Leonardo, Raffael und Michelangelo.",
   "h": "Stadt der Medici.",
-  "d": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "c7wcg9",
@@ -2550,7 +2747,9 @@
   ],
   "e": "Ungarisch ist mit Finnisch und Estnisch verwandt, aber nicht mit den Nachbarsprachen.",
   "h": "Verwandt mit Finnisch.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1rfxnha",
@@ -2571,7 +2770,8 @@
   "e": "„Die Sonne bewegt sich scheinbar um die Erde.“ Für „offenbar“ passt „anscheinend“.",
   "h": "Es ist nicht wirklich so.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "zdb2yz",
@@ -2591,9 +2791,10 @@
   ],
   "e": "„Das Buch, das ich lese“ lässt sich mit „welches“ ersetzen; „Ich hoffe, dass du kommst“ nicht.",
   "h": "Ersetze das Wort.",
-  "d": 2,
+  "d": 1,
   "p": 1,
-  "m": "Kann man „dieses“, „jenes“ oder „welches“ einsetzen, schreibt man „das“, sonst „dass“."
+  "m": "Kann man „dieses“, „jenes“ oder „welches“ einsetzen, schreibt man „das“, sonst „dass“.",
+  "rv": "2026-12-03"
  },
  {
   "id": "p92m0e",
@@ -2614,7 +2815,8 @@
   "e": "Standard: „wegen des Wetters“; der Dativ („wegen dem Wetter“) gilt als umgangssprachlich.",
   "h": "Des Wetters.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1da6qmd",
@@ -2634,9 +2836,10 @@
   ],
   "e": "Das Wort kommt aus dem Griechischen (rhythmós); Merkhilfe: zwei „h“ und ein „y“.",
   "h": "Zwei „h“.",
-  "d": 2,
+  "d": 1,
   "p": 1,
-  "m": "Rhythmus hat zwei h: eins nach dem R, eins nach dem t."
+  "m": "Rhythmus hat zwei h: eins nach dem R, eins nach dem t.",
+  "rv": "2026-12-03"
  },
  {
   "id": "bju2sx",
@@ -2658,7 +2861,8 @@
   "h": "Ihr seid.",
   "d": 1,
   "p": 1,
-  "m": "„seit“ mit t wie Zeit, „seid“ mit d wie „ihr seid da“."
+  "m": "„seit“ mit t wie Zeit, „seid“ mit d wie „ihr seid da“.",
+  "rv": "2026-12-03"
  },
  {
   "id": "1c6n4o1",
@@ -2678,7 +2882,9 @@
   ],
   "e": "Beispiele: „Anna“, „Otto“, „Reliefpfeiler“.",
   "h": "Denk an „Anna“ oder „Otto“.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "2v15i6",
@@ -2698,7 +2904,9 @@
   ],
   "e": "Englisch ist in rund 55 bis 60 Staaten Amtssprache, mehr als jede andere Sprache.",
   "h": "Knapp ein Drittel der Staaten.",
-  "d": 2
+  "d": 3,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1wwefs7",
@@ -2719,7 +2927,8 @@
   "e": "Nominativ, Genitiv, Dativ, Akkusativ.",
   "h": "Nominativ bis Akkusativ.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "hsfsqq",
@@ -2741,7 +2950,8 @@
   "h": "Dativ.",
   "d": 1,
   "p": 1,
-  "m": "Dativ ist der Wem-Fall: „Ich gebe dem Hund (wem?) einen Knochen.“"
+  "m": "Dativ ist der Wem-Fall: „Ich gebe dem Hund (wem?) einen Knochen.“",
+  "rv": "2026-12-03"
  },
  {
   "id": "1aychs0",
@@ -2763,7 +2973,8 @@
   "h": "Besitz.",
   "d": 1,
   "p": 1,
-  "m": "Genitiv ist der Wessen-Fall: „Das Auto des Vaters (wessen?)“."
+  "m": "Genitiv ist der Wessen-Fall: „Das Auto des Vaters (wessen?)“.",
+  "rv": "2026-12-03"
  },
  {
   "id": "wsk3qc",
@@ -2784,7 +2995,9 @@
   "e": "Wechselpräpositionen: an, auf, hinter, in, neben, über, unter, vor, zwischen. „Wo?“ führt zum Dativ, „wohin?“ zum Akkusativ.",
   "h": "Teste mit „wo?“ und „wohin?“.",
   "d": 2,
-  "hintOk": true
+  "hintOk": true,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1v9mfj8",
@@ -2804,7 +3017,9 @@
   ],
   "e": "Wörter auf „-chen“ und „-lein“ sind Verkleinerungen und immer sächlich: das Mädchen, das Fräulein.",
   "h": "Verkleinerungsform.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "147lccw",
@@ -2825,7 +3040,8 @@
   "e": "Das Grundwort bestimmt das Genus: die Hand + der Schuh = der Handschuh.",
   "h": "Hinten steht der Artikel.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "b5n7sz",
@@ -2845,7 +3061,9 @@
   ],
   "e": "Das Plusquamperfekt (Vorvergangenheit) bildet man mit „hatte/war“ plus Partizip II.",
   "h": "Vorvergangenheit.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "to3udb",
@@ -2866,7 +3084,8 @@
   "e": "„Er sagte, er sei müde.“ Der Konjunktiv II steht für Irreales („Wenn ich Zeit hätte …“).",
   "h": "„sei“ statt „ist“.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "2jsu19",
@@ -2886,7 +3105,9 @@
   ],
   "e": "Das Partizip II dient dem Perfekt („ich bin gegangen“) und dem Passiv („wurde gebaut“).",
   "h": "Mit „ge-“.",
-  "d": 2
+  "d": 2,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "jkkwy2",
@@ -2907,7 +3128,9 @@
   "e": "Nach „heute“, „gestern“, „morgen“ schreibt man Tageszeiten groß: „gestern Nachmittag“, aber „morgen früh“.",
   "h": "Abend ist ein Nomen.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1j482m7",
@@ -2928,7 +3151,8 @@
   "e": "Seit 2006 schreibt man das Verb „leidtun“ zusammen; im Satz bleibt „leid“ klein.",
   "h": "Kein Substantiv.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "cexky1",
@@ -2949,7 +3173,8 @@
   "e": "Substantivierte Adjektive in festen Wendungen werden großgeschrieben: im Allgemeinen, im Folgenden, im Großen und Ganzen.",
   "h": "Beide groß.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1243qq6",
@@ -2970,7 +3195,8 @@
   "e": "Nach kurzem Vokal steht „ss“ (Fluss, Haus), nach langem Vokal oder Diphthong „ß“ (Fuß, Maß, Straße).",
   "h": "Kurzer Vokal.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "mdar3c",
@@ -2991,7 +3217,8 @@
   "e": "Seit 1996 werden bei Zusammensetzungen alle drei Konsonanten geschrieben: Schifffahrt, Stofffetzen.",
   "h": "Drei f.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "j3m8am",
@@ -3011,8 +3238,9 @@
   ],
   "e": "Seit 1996 schreibt man „Quäntchen“, in Anlehnung an „Quantum“.",
   "h": "Verwandt mit Quantum.",
-  "d": 3,
-  "p": 1
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "r6z8te",
@@ -3032,9 +3260,10 @@
   ],
   "e": "Die Schreibung folgt der Stammverwandtschaft mit „Stange“.",
   "h": "Stammverwandt mit Stange.",
-  "d": 3,
-  "p": 1,
-  "m": "Stängel kommt von Stange, deshalb mit ä."
+  "d": 2,
+  "p": 2,
+  "m": "Stängel kommt von Stange, deshalb mit ä.",
+  "rv": "2026-12-03"
  },
  {
   "id": "1re2sd4",
@@ -3054,7 +3283,9 @@
   ],
   "e": "Seit 1996 gilt „Känguru“ ohne „h“ am Ende.",
   "h": "Wie „Gnu“.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "cswq2o",
@@ -3074,7 +3305,9 @@
   ],
   "e": "Das Wort stammt vom französischen „adresse“.",
   "h": "Ein d, zwei s.",
-  "d": 1
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ifuu1w",
@@ -3094,12 +3327,14 @@
   ],
   "e": "Das Land heißt „Ägypten“ (nicht „Egypten“), auch in der Form „Ägyptisch“.",
   "h": "Beginnt mit Umlaut.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "13zlxu5",
   "s": "Sprache & Rechtschreibung",
-  "q": "Wie schreibt man den Genitiv zu „Anna“?",
+  "q": "Welche Schreibung des Genitivs zu „Anna“ ist die Regelform?",
   "a": [
    "Annas Buch",
    "Anna’s Buch",
@@ -3108,15 +3343,16 @@
   ],
   "w": [
    "",
-   "Der Apostroph ist hier falsch (Deppenapostroph).",
+   "Die Regelform ist ohne Apostroph; erlaubt ist er nur ausnahmsweise, um die Grundform eines Namens zu verdeutlichen.",
    "Der Apostroph ist hier falsch.",
    "Das Genitiv-s fehlt."
   ],
-  "e": "Im Deutschen steht beim Genitiv von Eigennamen kein Apostroph; nur bei Namen auf s, ß, x und z: „Hans’ Auto“.",
+  "e": "Beim Genitiv von Eigennamen steht in der Regel kein Apostroph; Pflicht ist er nur bei Namen auf s, ß, x, z und ce: „Hans’ Auto“.",
   "h": "Kein Apostroph.",
   "d": 2,
   "p": 1,
-  "m": "Wie „Peters Auto“: Beim Genitiv von Namen kein Apostroph, also „Annas Buch“."
+  "m": "Wie „Peters Auto“: Beim Genitiv von Namen kein Apostroph, also „Annas Buch“.",
+  "rv": "2026-12-03"
  },
  {
   "id": "luv2ld",
@@ -3137,7 +3373,9 @@
   "e": "Der Rat für deutsche Rechtschreibung nahm den Großbuchstaben ẞ 2017 auf: STRASSE oder STRAẞE.",
   "h": "Ein Zeitpunkt nach 2010.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "z74wv2",
@@ -3158,7 +3396,8 @@
   "e": "Der Rat wurde 2004 gegründet und hat seinen Sitz am Leibniz-Institut für Deutsche Sprache in Mannheim.",
   "h": "Eine Stadt im Rhein-Neckar-Raum.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1e21pi1",
@@ -3179,7 +3418,8 @@
   "e": "26 Grundbuchstaben plus Ä, Ö, Ü und ß ergeben 30.",
   "h": "26 + 4.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "ogathe",
@@ -3199,7 +3439,9 @@
   ],
   "e": "Arabisch ist mit Hebräisch verwandt; beide gehören zu den semitischen Sprachen.",
   "h": "Verwandt mit Hebräisch.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "aqoqqr",
@@ -3219,7 +3461,9 @@
   ],
   "e": "Rumänisch stammt wie Französisch und Spanisch vom Lateinischen ab und ist von slawischen Sprachen umgeben.",
   "h": "Eine romanische Sprachinsel.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "124ey77",
@@ -3239,7 +3483,9 @@
   ],
   "e": "Hangul wurde im 15. Jahrhundert unter König Sejong geschaffen und ist eine Buchstabenschrift.",
   "h": "Eine Schrift aus Korea.",
-  "d": 2
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "13sgt5j",
@@ -3259,7 +3505,10 @@
   ],
   "e": "Deutsch ist mit etwa einem Sechstel bis einem Fünftel der EU-Bevölkerung die häufigste Muttersprache.",
   "h": "Das Land in der Mitte.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1qtx1j6",
@@ -3279,7 +3528,9 @@
   ],
   "e": "Ein „weißer Schimmel“ ist doppelt gemoppelt; der Begriff kommt aus dem Griechischen („Überfluss“).",
   "h": "Mehr Wörter als nötig.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1r5lrty",
@@ -3299,7 +3550,9 @@
   ],
   "e": "Beispiele: „beredtes Schweigen“, „bittersüß“, „alter Knabe“.",
   "h": "Widerspruch.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1f4v0a0",
@@ -3319,7 +3572,9 @@
   ],
   "e": "Beispiel: „Milch macht müde Männer munter“.",
   "h": "Stabreim.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "mzkrgq",
@@ -3339,7 +3594,9 @@
   ],
   "e": "„Kuckuck“, „zischen“ und „platsch“ imitieren Klänge.",
   "h": "Ahmt Klänge nach.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "10j492z",
@@ -3360,7 +3617,8 @@
   "e": "Beispiele: „todmüde“, „ein Meer von Tränen“.",
   "h": "Das Gegenteil: Untertreibung.",
   "d": 2,
-  "p": 1
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "zcjr3q",
@@ -3381,7 +3639,8 @@
   "e": "„Das Leben ist eine Reise.“ Hier fehlt das Vergleichswort, das Bild wird übertragen.",
   "h": "Bild aus anderem Bereich.",
   "d": 1,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1xe8ykw",
@@ -3402,7 +3661,8 @@
   "e": "„Entschlafen“ statt „sterben“, „freisetzen“ statt „entlassen“.",
   "h": "Gut klingend.",
   "d": 2,
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ua4iy6",
@@ -3423,7 +3683,8 @@
   "e": "Beispiel: „Wir wollen frei sein, wir wollen glücklich sein.“",
   "h": "Wiederholung vorn.",
   "d": 3,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "14ql6oy",
@@ -3444,7 +3705,8 @@
   "e": "„Haus“ und „raus“ unterscheiden sich im Phonem /h/ gegenüber /r/.",
   "h": "Laut.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "kne3w3",
@@ -3465,7 +3727,8 @@
   "e": "„Un-glück-lich“ hat drei Morpheme.",
   "h": "Bedeutung.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1h6gqqe",
@@ -3486,7 +3749,8 @@
   "e": "Diphthonge sind Doppellaute: au, ei, eu/äu.",
   "h": "Zwei Vokale.",
   "d": 2,
-  "p": 3
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "1r4wqem",
@@ -3506,7 +3770,9 @@
   ],
   "e": "Beispiel: „Fenster“ kommt von lateinisch „fenestra“ und wirkt längst deutsch.",
   "h": "Angepasst.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "x5a5a7",
@@ -3526,7 +3792,9 @@
   ],
   "e": "Das Wort geht auf „al-dschabr“ zurück, ein Begriff aus dem Buch von al-Chwarizmi (um 820).",
   "h": "Wie „Alkohol“.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "dualm",
@@ -3546,7 +3814,9 @@
   ],
   "e": "In Österreich sagt man „Jänner“ statt „Januar“.",
   "h": "Erster Monat.",
-  "d": 2
+  "d": 1,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "mk20n1",
@@ -3567,7 +3837,8 @@
   "e": "Schwäbisch zählt zum Oberdeutschen und gilt als alemannischer Dialekt im weiteren Sinn.",
   "h": "Wie Baden.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1u73yhr",
@@ -3588,7 +3859,9 @@
   "e": "Das Behindertengleichstellungsgesetz erkannte sie 2002 als eigenständige Sprache an.",
   "h": "21. Jahrhundert.",
   "d": 3,
-  "p": 3
+  "p": 3,
+  "zOk": true,
+  "rv": "2026-12-03"
  },
  {
   "id": "1ti0cl2",
@@ -3608,7 +3881,9 @@
   ],
   "e": "Schätzungen (Ethnologue) liegen bei etwa 7.100 lebenden Sprachen; viele sind bedroht.",
   "h": "Siebentausend.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "id": "cq7me8",
@@ -3628,8 +3903,9 @@
   ],
   "e": "Standard-Mandarin hat vier Töne plus einen neutralen Ton; so kann „ma“ je nach Ton Mutter, Hanf, Pferd oder schimpfen bedeuten.",
   "h": "Vier Töne.",
-  "d": 3,
-  "p": 3
+  "d": 2,
+  "p": 3,
+  "rv": "2026-12-03"
  },
  {
   "id": "1o9k1yr",
@@ -3649,7 +3925,9 @@
   ],
   "e": "Sie ist ein Glückwunsch vor Prüfung oder Auftritt, wohl aus dem Jiddischen („hatzlacha u-bracha“).",
   "h": "Gutes Gelingen.",
-  "d": 2
+  "d": 1,
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "id": "sm15s",
@@ -3669,7 +3947,9 @@
   ],
   "e": "König Pyrrhus von Epirus soll nach dem Sieg bei Asculum (279 v. Chr.) gesagt haben, noch ein solcher Sieg und er sei verloren.",
   "h": "Verluste.",
-  "d": 2
+  "d": 2,
+  "p": 2,
+  "rv": "2026-12-03"
  },
  {
   "s": "Sprache & Rechtschreibung",
@@ -3690,7 +3970,8 @@
   "h": "Wem sagt man etwas?",
   "d": 1,
   "id": "n1e99e35",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Sprache & Rechtschreibung",
@@ -3711,7 +3992,8 @@
   "h": "Wie im Englischen.",
   "d": 1,
   "id": "na7223b4",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Literatur, Kunst & Musik",
@@ -3732,7 +4014,8 @@
   "h": "Weimarer Klassik.",
   "d": 1,
   "id": "n4ee925b",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  },
  {
   "s": "Literatur, Kunst & Musik",
@@ -3753,6 +4036,7 @@
   "h": "Ein Universalgenie der Renaissance.",
   "d": 1,
   "id": "n8633ebc",
-  "p": 1
+  "p": 1,
+  "rv": "2026-12-03"
  }
 ]
