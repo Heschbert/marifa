@@ -4131,5 +4131,305 @@
   "p": 1,
   "id": "nfbb09eb",
   "rv": "2026-12-03"
+ },
+ {
+  "id": "1vq3btr",
+  "s": "Körper & Medizin",
+  "q": "Welches Organ filtert das Blut und bildet den Urin?",
+  "a": [
+   "Die Nieren",
+   "Die Leber",
+   "Die Milz",
+   "Die Bauchspeicheldrüse"
+  ],
+  "w": [
+   "",
+   "Die Leber entgiftet, bildet aber keinen Urin.",
+   "Die Milz baut alte Blutzellen ab.",
+   "Sie bildet Verdauungssäfte und Insulin."
+  ],
+  "e": "Die beiden Nieren filtern täglich rund 1.800 Liter Blut und bilden daraus etwa 1,5 Liter Urin.",
+  "h": "Wir haben zwei davon.",
+  "d": 1,
+  "src": "Gesundheitsinformation.de (IQWiG)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "px0rc3",
+  "s": "Körper & Medizin",
+  "q": "Wie hoch ist der normale Ruhepuls eines Erwachsenen?",
+  "a": [
+   "60–100 Schläge pro Minute",
+   "30–50 Schläge pro Minute",
+   "120–150 Schläge pro Minute",
+   "150–180 Schläge pro Minute"
+  ],
+  "w": [
+   "",
+   "So niedrig ist er meist nur bei Ausdauersportlern.",
+   "Das wäre in Ruhe zu schnell.",
+   "Das erreicht man nur bei starker Belastung."
+  ],
+  "e": "Trainierte haben oft einen niedrigeren Ruhepuls, weil ihr Herz pro Schlag mehr Blut pumpt.",
+  "h": "Etwa einmal pro Sekunde.",
+  "d": 1,
+  "src": "Deutsche Herzstiftung: herzstiftung.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "gk0vcj",
+  "s": "Körper & Medizin",
+  "q": "Was ist eine Thrombose?",
+  "a": [
+   "Ein Blutgerinnsel in einem Blutgefäß",
+   "Eine Entzündung der Lunge",
+   "Ein Riss in einer Arterie",
+   "Eine Muskelverhärtung in der Wade"
+  ],
+  "w": [
+   "",
+   "Das ist eine Lungenentzündung.",
+   "Das wäre eher eine Dissektion.",
+   "Wadenschmerz kann ein Hinweis sein, die Ursache ist aber ein Gerinnsel."
+  ],
+  "e": "Meist bildet sie sich in den Beinvenen, etwa nach langem Sitzen. Löst sich das Gerinnsel, droht eine Lungenembolie.",
+  "h": "Bewegung auf Langstreckenflügen beugt vor.",
+  "d": 2,
+  "src": "Deutsche Gesellschaft für Angiologie: dga-gefaessmedizin.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1so7xkj",
+  "s": "Körper & Medizin",
+  "q": "Welche Form von Diabetes ist am häufigsten?",
+  "a": [
+   "Typ-2-Diabetes",
+   "Typ-1-Diabetes",
+   "Schwangerschaftsdiabetes",
+   "Diabetes insipidus"
+  ],
+  "w": [
+   "",
+   "Typ 1 betrifft nur etwa 5 % der Diabetiker.",
+   "Er tritt nur in der Schwangerschaft auf.",
+   "Das ist eine seltene Hormonstörung."
+  ],
+  "e": "Rund 90 % der Diabetiker haben Typ 2. Übergewicht und Bewegungsmangel erhöhen das Risiko deutlich.",
+  "h": "Sie hängt stark mit dem Lebensstil zusammen.",
+  "d": 2,
+  "src": "Deutsche Diabetes Gesellschaft: ddg.info",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "5mpj0d",
+  "s": "Körper & Medizin",
+  "q": "Welche Aufgabe haben die weißen Blutkörperchen?",
+  "a": [
+   "Sie wehren Krankheitserreger ab",
+   "Sie transportieren Sauerstoff",
+   "Sie lassen das Blut gerinnen",
+   "Sie speichern Zucker"
+  ],
+  "w": [
+   "",
+   "Das tun die roten Blutkörperchen.",
+   "Das tun die Blutplättchen.",
+   "Zucker speichert vor allem die Leber."
+  ],
+  "e": "Leukozyten sind Teil des Immunsystems. Bei Infektionen steigt ihre Zahl im Blut oft an.",
+  "h": "Sie gehören zum Immunsystem.",
+  "d": 1,
+  "src": "Brockhaus: Leukozyten",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "v0q82p",
+  "s": "Körper & Medizin",
+  "q": "Was ist Osteoporose?",
+  "a": [
+   "Knochenschwund mit erhöhter Bruchgefahr",
+   "Eine Entzündung der Gelenke",
+   "Eine Verkrümmung der Wirbelsäule",
+   "Ein Tumor im Knochenmark"
+  ],
+  "w": [
+   "",
+   "Das ist Arthritis.",
+   "Das ist etwa eine Skoliose.",
+   "Osteoporose ist kein Tumor."
+  ],
+  "e": "Die Knochen verlieren Masse und brechen leichter, oft an Hüfte oder Wirbeln. Frauen nach den Wechseljahren sind besonders betroffen.",
+  "h": "Vor allem ältere Frauen sind betroffen.",
+  "d": 2,
+  "src": "Dachverband Osteologie: dv-osteologie.org",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "13j1zxd",
+  "s": "Körper & Medizin",
+  "q": "Wo sitzt das Gleichgewichtsorgan?",
+  "a": [
+   "Im Innenohr",
+   "Im Kleinhirn",
+   "Im Mittelohr",
+   "In der Nase"
+  ],
+  "w": [
+   "",
+   "Das Kleinhirn verarbeitet die Signale, ist aber nicht das Organ.",
+   "Im Mittelohr sitzen die Gehörknöchelchen.",
+   "Die Nase dient dem Riechen und Atmen."
+  ],
+  "e": "Bogengänge mit Flüssigkeit melden Drehungen. Deshalb kann eine Entzündung im Ohr starken Schwindel auslösen.",
+  "h": "Es liegt gleich neben der Hörschnecke.",
+  "d": 2,
+  "src": "Brockhaus: Gleichgewichtsorgan",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "2ywoxy",
+  "s": "Körper & Medizin",
+  "q": "Für welche Impfung müssen Kinder in Kita und Schule seit 2020 einen Nachweis erbringen?",
+  "a": [
+   "Masern",
+   "Grippe",
+   "Corona",
+   "Windpocken"
+  ],
+  "w": [
+   "",
+   "Die Grippeimpfung ist freiwillig.",
+   "Eine solche Pflicht für Kinder gab es nicht.",
+   "Für Windpocken gibt es keine Nachweispflicht."
+  ],
+  "e": "Das Masernschutzgesetz gilt seit März 2020. Masern sind hoch ansteckend und können schwere Folgen wie eine Hirnentzündung haben.",
+  "h": "Die Krankheit ist extrem ansteckend.",
+  "d": 2,
+  "src": "Bundesgesundheitsministerium: masernschutz.de",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "1a1jldc",
+  "s": "Körper & Medizin",
+  "q": "Welches Organ bildet die Gallenflüssigkeit?",
+  "a": [
+   "Die Leber",
+   "Die Gallenblase",
+   "Der Magen",
+   "Die Bauchspeicheldrüse"
+  ],
+  "w": [
+   "",
+   "Die Gallenblase speichert sie nur.",
+   "Der Magen bildet Magensäure.",
+   "Sie bildet Verdauungsenzyme und Insulin."
+  ],
+  "e": "Galle hilft, Fette zu verdauen. Auch ohne Gallenblase fließt sie weiter direkt in den Darm.",
+  "h": "Man kann ohne Gallenblase leben.",
+  "d": 2,
+  "src": "Gesundheitsinformation.de (IQWiG)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1ybgdes",
+  "s": "Körper & Medizin",
+  "q": "Wie lange dauert eine Schwangerschaft ungefähr?",
+  "a": [
+   "Etwa 40 Wochen",
+   "Etwa 30 Wochen",
+   "Etwa 48 Wochen",
+   "Etwa 52 Wochen"
+  ],
+  "w": [
+   "",
+   "Das wäre eine Frühgeburt.",
+   "Das wäre deutlich zu lang.",
+   "Ein Jahr dauert sie nicht."
+  ],
+  "e": "Gerechnet wird ab dem ersten Tag der letzten Periode. Nur wenige Kinder kommen genau am errechneten Termin zur Welt.",
+  "h": "Man spricht von rund neun Monaten.",
+  "d": 1,
+  "src": "familienplanung.de (BIÖG)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1izuemp",
+  "s": "Ernährung & Lebensstil",
+  "q": "Wie schnell baut der Körper Alkohol etwa ab?",
+  "a": [
+   "Rund 0,1 bis 0,2 Promille pro Stunde",
+   "Rund 1 Promille pro Stunde",
+   "Rund 0,5 Promille pro Stunde",
+   "Rund 0,01 Promille pro Stunde"
+  ],
+  "w": [
+   "",
+   "So schnell geht es nicht.",
+   "Auch das ist zu schnell.",
+   "So langsam ist es nicht."
+  ],
+  "e": "Den Abbau leistet fast nur die Leber. Kaffee, Duschen oder Bewegung beschleunigen ihn nicht.",
+  "h": "Wer 1 Promille hat, braucht mehrere Stunden.",
+  "d": 2,
+  "src": "Bundesinstitut für Öffentliche Gesundheit: kenn-dein-limit.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "14jf3o9",
+  "s": "Ernährung & Lebensstil",
+  "q": "Welches pflanzliche Lebensmittel liefert besonders viel Eiweiß?",
+  "a": [
+   "Linsen",
+   "Gurken",
+   "Äpfel",
+   "Reis"
+  ],
+  "w": [
+   "",
+   "Gurken bestehen fast nur aus Wasser.",
+   "Äpfel enthalten kaum Eiweiß.",
+   "Reis enthält deutlich weniger Eiweiß."
+  ],
+  "e": "Hülsenfrüchte wie Linsen, Bohnen und Kichererbsen enthalten getrocknet über 20 % Eiweiß.",
+  "h": "Es ist eine Hülsenfrucht.",
+  "d": 1,
+  "src": "Deutsche Gesellschaft für Ernährung: dge.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "n1golu",
+  "s": "Ernährung & Lebensstil",
+  "q": "Wie viel Koffein gilt für gesunde Erwachsene über den Tag verteilt als unbedenklich?",
+  "a": [
+   "Bis etwa 400 mg",
+   "Bis etwa 50 mg",
+   "Bis etwa 1.500 mg",
+   "Jede Menge ist unbedenklich"
+  ],
+  "w": [
+   "",
+   "Das entspricht nur etwa einer kleinen Tasse.",
+   "Das ist deutlich zu viel.",
+   "Sehr hohe Mengen können gefährlich sein."
+  ],
+  "e": "Das entspricht etwa vier bis fünf Tassen Filterkaffee. Für Schwangere nennt die EFSA höchstens 200 mg am Tag.",
+  "h": "Etwa vier Tassen Kaffee.",
+  "d": 3,
+  "src": "Europäische Behörde für Lebensmittelsicherheit: efsa.europa.eu",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
