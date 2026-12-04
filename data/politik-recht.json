@@ -3856,5 +3856,189 @@
   "p": 2,
   "rv": "2026-12-04",
   "zOk": true
+ },
+ {
+  "id": "1q0kfcf",
+  "s": "Staat & Wahlen",
+  "q": "Wer ist Bundeskanzler (Stand 2026)?",
+  "a": [
+   "Friedrich Merz",
+   "Olaf Scholz",
+   "Lars Klingbeil",
+   "Markus Söder"
+  ],
+  "w": [
+   "",
+   "Scholz war Kanzler von 2021 bis 2025.",
+   "Klingbeil ist Vizekanzler und Finanzminister.",
+   "Söder ist Ministerpräsident von Bayern."
+  ],
+  "e": "Der CDU-Politiker wurde am 6. Mai 2025 im zweiten Wahlgang gewählt. Er führt eine Koalition aus CDU/CSU und SPD.",
+  "h": "Er ist CDU-Vorsitzender.",
+  "d": 1,
+  "src": "Bundesregierung: bundesregierung.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1c6oan9",
+  "s": "Staat & Wahlen",
+  "q": "Wer ist Bundespräsident (Stand 2026)?",
+  "a": [
+   "Frank-Walter Steinmeier",
+   "Joachim Gauck",
+   "Christian Wulff",
+   "Wolfgang Schäuble"
+  ],
+  "w": [
+   "",
+   "Gauck war Bundespräsident von 2012 bis 2017.",
+   "Wulff war es von 2010 bis 2012.",
+   "Schäuble war Bundestagspräsident."
+  ],
+  "e": "Er ist seit 2017 im Amt und wurde 2022 wiedergewählt. Seine zweite Amtszeit endet 2027, eine dritte ist nicht erlaubt.",
+  "h": "Er war zuvor Außenminister.",
+  "d": 1,
+  "src": "Bundespräsidialamt: bundespraesident.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1iro1iq",
+  "s": "Staat & Wahlen",
+  "q": "Welche Parteien bilden die Bundesregierung (Stand 2026)?",
+  "a": [
+   "CDU/CSU und SPD",
+   "SPD, Grüne und FDP",
+   "CDU/CSU und Grüne",
+   "CDU/CSU und FDP"
+  ],
+  "w": [
+   "",
+   "Diese Ampelkoalition zerbrach im November 2024.",
+   "Diese Koalition gibt es im Bund nicht.",
+   "Diese Koalition regierte zuletzt bis 2013."
+  ],
+  "e": "Nach der Bundestagswahl im Februar 2025 einigten sich Union und SPD auf eine Koalition. Man spricht wieder von einer „großen Koalition“, obwohl sie knapper ist als früher.",
+  "h": "Union und Sozialdemokraten.",
+  "d": 1,
+  "src": "Bundesregierung: bundesregierung.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "17oqa94",
+  "s": "EU & Welt",
+  "q": "Wer ist Präsidentin der Europäischen Kommission (Stand 2026)?",
+  "a": [
+   "Ursula von der Leyen",
+   "Roberta Metsola",
+   "Christine Lagarde",
+   "Kaja Kallas"
+  ],
+  "w": [
+   "",
+   "Metsola ist Präsidentin des Europäischen Parlaments.",
+   "Lagarde ist Präsidentin der Europäischen Zentralbank.",
+   "Kallas ist EU-Außenbeauftragte."
+  ],
+  "e": "Die frühere deutsche Verteidigungsministerin leitet die Kommission seit 2019 und wurde 2024 bestätigt.",
+  "h": "Sie war deutsche Verteidigungsministerin.",
+  "d": 1,
+  "src": "Europäische Kommission: commission.europa.eu",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "gcpq09",
+  "s": "EU & Welt",
+  "q": "Wer ist UN-Generalsekretär (Stand 2026)?",
+  "a": [
+   "António Guterres",
+   "Ban Ki-moon",
+   "Kofi Annan",
+   "Jens Stoltenberg"
+  ],
+  "w": [
+   "",
+   "Ban war bis 2016 im Amt.",
+   "Annan war bis 2006 im Amt.",
+   "Stoltenberg war NATO-Generalsekretär."
+  ],
+  "e": "Der frühere portugiesische Regierungschef ist seit 2017 im Amt. Seine zweite Amtszeit endet am 31. Dezember 2026.",
+  "h": "Er war Premierminister Portugals.",
+  "d": 2,
+  "src": "Vereinte Nationen: un.org",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "txmobd",
+  "s": "EU & Welt",
+  "q": "Wer ist US-Präsident (Stand 2026)?",
+  "a": [
+   "Donald Trump",
+   "Joe Biden",
+   "Kamala Harris",
+   "Barack Obama"
+  ],
+  "w": [
+   "",
+   "Biden war Präsident von 2021 bis 2025.",
+   "Harris war Vizepräsidentin und verlor die Wahl 2024.",
+   "Obama war Präsident von 2009 bis 2017."
+  ],
+  "e": "Trump ist der 47. Präsident. Er war bereits von 2017 bis 2021 der 45. Präsident und kehrte im Januar 2025 ins Amt zurück.",
+  "h": "Es ist seine zweite Amtszeit.",
+  "d": 1,
+  "src": "Weißes Haus: whitehouse.gov",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "uau3ju",
+  "s": "Recht im Alltag",
+  "q": "Ab welchem Alter dürfen Jugendliche in Deutschland in der Öffentlichkeit Bier oder Wein kaufen und trinken?",
+  "a": [
+   "Ab 16",
+   "Ab 14",
+   "Ab 18",
+   "Ab 21"
+  ],
+  "w": [
+   "",
+   "Mit 14 nur in Begleitung der Eltern.",
+   "Ab 18 gilt das für Schnaps und andere Spirituosen.",
+   "Diese Grenze gilt etwa in den USA."
+  ],
+  "e": "Spirituosen und spirituosenhaltige Getränke wie Alkopops sind erst ab 18 erlaubt. Mit 14 dürfen Jugendliche nur in Begleitung der Eltern Bier oder Wein trinken.",
+  "h": "Für Schnaps gilt eine höhere Grenze.",
+  "d": 1,
+  "src": "Jugendschutzgesetz § 9",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "xhc5ry",
+  "s": "Recht im Alltag",
+  "q": "Darf man Fotos, auf denen andere Personen klar erkennbar sind, ohne deren Einwilligung veröffentlichen?",
+  "a": [
+   "Grundsätzlich nein, mit Ausnahmen",
+   "Ja, immer",
+   "Nur bei Kindern nicht",
+   "Ja, wenn das Foto im Freien entstand"
+  ],
+  "w": [
+   "",
+   "Das Recht am eigenen Bild schützt Abgebildete.",
+   "Auch Erwachsene sind geschützt.",
+   "Auch im Freien gilt das Recht am eigenen Bild."
+  ],
+  "e": "Ausnahmen gelten etwa für Personen der Zeitgeschichte, Versammlungen oder wenn jemand nur Beiwerk neben einer Landschaft ist.",
+  "h": "Es gibt ein „Recht am eigenen Bild“.",
+  "d": 2,
+  "src": "Kunsturhebergesetz §§ 22, 23",
+  "p": 1,
+  "rv": "2026-12-04"
  }
 ]
