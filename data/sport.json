@@ -2905,5 +2905,214 @@
   "src": "DFB-Fußballregeln: dfb.de",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "eb0b89",
+  "s": "Fußball",
+  "q": "Welche Trophäe erhält der Deutsche Meister der Fußball-Bundesliga?",
+  "a": [
+   "Die Meisterschale",
+   "Einen Henkelpokal",
+   "Einen goldenen Ball",
+   "Einen Lorbeerkranz"
+  ],
+  "w": [
+   "",
+   "Einen Pokal mit Henkeln gibt es etwa im DFB-Pokal.",
+   "Der Goldene Ball ist eine Auszeichnung für einzelne Spieler.",
+   "Lorbeerkränze gab es bei antiken Spielen."
+  ],
+  "e": "Die silberne Schale wird seit 1949 vergeben. Gewinnt ein Team sie, „holt es die Schale“.",
+  "h": "Sie ist flach und rund.",
+  "d": 1,
+  "src": "DFB: Meisterschale",
+  "p": 1,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "oa6qit",
+  "s": "Olympia & mehr",
+  "q": "Welcher Tennisspieler gewann die French Open 14-mal, öfter als jeder andere?",
+  "a": [
+   "Rafael Nadal",
+   "Novak Djokovic",
+   "Roger Federer",
+   "Björn Borg"
+  ],
+  "w": [
+   "",
+   "Djokovic gewann das Turnier dreimal.",
+   "Federer gewann es einmal (2009).",
+   "Borg gewann es sechsmal."
+  ],
+  "e": "Der Spanier gewann zwischen 2005 und 2022. Das Turnier in Paris wird auf Sand gespielt. Er beendete 2024 seine Karriere.",
+  "h": "Ein Spanier, „König des Sandplatzes“.",
+  "d": 1,
+  "src": "Roland-Garros: Siegerliste",
+  "p": 1,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "1p2szkx",
+  "s": "Olympia & mehr",
+  "q": "Wie viele rote Kugeln liegen zu Beginn eines Snooker-Frames auf dem Tisch?",
+  "a": [
+   "15",
+   "10",
+   "12",
+   "21"
+  ],
+  "w": [
+   "",
+   "Es sind mehr.",
+   "Es sind mehr.",
+   "Es sind weniger."
+  ],
+  "e": "Dazu kommen sechs farbige Kugeln und die weiße Spielkugel. Das Maximum-Break beträgt 147 Punkte.",
+  "h": "Sie liegen als Dreieck mit fünf Reihen.",
+  "d": 2,
+  "src": "WPBSA: Rules of Snooker",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "byzyia",
+  "s": "Olympia & mehr",
+  "q": "Wie viele Punkte bringt ein Touchdown?",
+  "a": [
+   "6",
+   "3",
+   "7",
+   "5"
+  ],
+  "w": [
+   "",
+   "3 Punkte gibt ein Field Goal.",
+   "7 erreicht man erst mit dem Extrapunkt danach.",
+   "5 Punkte gibt ein Try im Rugby."
+  ],
+  "e": "Danach darf das Team noch einen Extrapunkt (1) oder eine Two-Point-Conversion (2) versuchen.",
+  "h": "Ein Field Goal zählt halb so viel.",
+  "d": 2,
+  "src": "NFL Rulebook",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "14ncip9",
+  "s": "Olympia & mehr",
+  "q": "Was bedeutet das japanische Wort „Karate“?",
+  "a": [
+   "Leere Hand",
+   "Sanfter Weg",
+   "Weg des Schwertes",
+   "Starke Faust"
+  ],
+  "w": [
+   "",
+   "Das bedeutet „Judo“.",
+   "Das bedeutet „Kendo“.",
+   "Das ist keine Übersetzung."
+  ],
+  "e": "Gekämpft wird ohne Waffen. Karate stammt ursprünglich aus Okinawa.",
+  "h": "Man kämpft ohne Waffen.",
+  "d": 2,
+  "src": "Brockhaus: Karate",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1gqj21i",
+  "s": "Olympia & mehr",
+  "q": "Wodurch verliert man einen Sumo-Kampf sicher?",
+  "a": [
+   "Man verlässt den Ring",
+   "Man geht rückwärts",
+   "Man umklammert den Gegner",
+   "Man wird geohrfeigt"
+  ],
+  "w": [
+   "",
+   "Rückwärtsgehen ist erlaubt, solange man im Ring bleibt.",
+   "Greifen, vor allem am Gürtel, ist erlaubt.",
+   "Schläge mit der flachen Hand sind erlaubt."
+  ],
+  "e": "Verloren hat auch, wer mit einem anderen Körperteil als den Fußsohlen den Boden berührt.",
+  "h": "Der Kampfplatz ist ein Kreis.",
+  "d": 2,
+  "src": "Japan Sumo Association",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1cmvhh2",
+  "s": "Olympia & mehr",
+  "q": "Mit welchen drei Waffen wird im olympischen Fechten gefochten?",
+  "a": [
+   "Florett, Degen, Säbel",
+   "Florett, Rapier, Dolch",
+   "Schwert, Degen, Lanze",
+   "Säbel, Schwert, Rapier"
+  ],
+  "w": [
+   "",
+   "Rapier und Dolch sind keine olympischen Fechtwaffen.",
+   "Schwert und Lanze sind keine olympischen Fechtwaffen.",
+   "Schwert und Rapier sind keine olympischen Fechtwaffen."
+  ],
+  "e": "Die Waffen unterscheiden sich in Trefferfläche und Regeln. Beim Säbel zählen auch Hiebe.",
+  "h": "Eine Waffe zählt auch Hiebe.",
+  "d": 2,
+  "src": "FIE: Regeln",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1lxpr78",
+  "s": "Olympia & mehr",
+  "q": "Woraus besteht ein Eishockey-Puck?",
+  "a": [
+   "Hartgummi",
+   "Holz",
+   "Hohlem Kunststoff",
+   "Leichtmetall"
+  ],
+  "w": [
+   "",
+   "Holz wäre zu leicht und würde splittern.",
+   "Ein hohler Puck würde springen.",
+   "Metall wäre gefährlich."
+  ],
+  "e": "Der Puck ist etwa 2,5 cm dick und wiegt rund 160 Gramm. Vor dem Spiel wird er gekühlt, damit er weniger springt.",
+  "h": "Er wird vor dem Spiel gekühlt.",
+  "d": 2,
+  "src": "IIHF Rulebook",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "fodk8g",
+  "s": "Olympia & mehr",
+  "q": "Was bedeutet ein „K. o.“ für einen Boxer?",
+  "a": [
+   "Er kommt nach einem Niederschlag nicht hoch",
+   "Er gibt den Kampf freiwillig vorzeitig auf",
+   "Er wird wegen Regelverstößen disqualifiziert",
+   "Er verliert einstimmig nach Punkten"
+  ],
+  "w": [
+   "",
+   "Aufgeben ist ein Abbruch, oft „Aufgabe“ genannt.",
+   "Eine Disqualifikation ist kein K. o.",
+   "Das ist ein Punktsieg."
+  ],
+  "e": "K. o. steht für „Knockout“. Der Ringrichter zählt bis zehn.",
+  "h": "Der Ringrichter zählt bis zehn.",
+  "d": 1,
+  "src": "Brockhaus: Boxen",
+  "p": 1,
+  "rv": "2026-12-04"
  }
 ]
