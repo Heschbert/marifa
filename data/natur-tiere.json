@@ -3708,5 +3708,167 @@
   "src": "NABU: nabu.de",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "x38dz1",
+  "s": "Tiere",
+  "q": "Ist das Reh das Weibchen des Hirsches?",
+  "a": [
+   "Nein, es ist eine eigene Art",
+   "Ja, beim Rothirsch",
+   "Ja, bei allen Hirscharten",
+   "Nur das junge Weibchen"
+  ],
+  "w": [
+   "",
+   "Das Weibchen des Rothirschs heißt Hirschkuh oder Alttier.",
+   "Das stimmt für keine Hirschart.",
+   "Junge Rothirsche heißen Kälber."
+  ],
+  "e": "Reh und Rothirsch gehören beide zur Familie der Hirsche, sind aber verschiedene Arten. Das männliche Reh heißt Rehbock, das weibliche Ricke.",
+  "h": "Das männliche Reh heißt Rehbock.",
+  "d": 1,
+  "src": "Deutsche Wildtier Stiftung: Reh",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "tk1mg0",
+  "s": "Tiere",
+  "q": "Was passiert mit dem Geweih eines Rothirschs jedes Jahr?",
+  "a": [
+   "Es wird abgeworfen und wächst neu",
+   "Es bekommt einen neuen Ring",
+   "Es färbt sich im Winter weiß",
+   "Es bleibt ein Leben lang gleich"
+  ],
+  "w": [
+   "",
+   "Ringe zählt man bei Hörnern mancher Hornträger, nicht beim Geweih.",
+   "Das Geweih ändert die Farbe nicht.",
+   "Das gilt für Hörner von Rindern, nicht für Geweihe."
+  ],
+  "e": "Geweihe bestehen aus Knochen und werden im Spätwinter abgeworfen. Das neue wächst unter einer behaarten Haut, dem Bast, nach.",
+  "h": "Man findet sie im Wald.",
+  "d": 1,
+  "src": "Deutsche Wildtier Stiftung: Rothirsch",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "r79ki0",
+  "s": "Tiere",
+  "q": "Wie viele Höcker hat ein Dromedar?",
+  "a": [
+   "Einen",
+   "Zwei",
+   "Drei",
+   "Keinen"
+  ],
+  "w": [
+   "",
+   "Zwei Höcker hat das Trampeltier.",
+   "Drei Höcker hat kein Kamel.",
+   "Alle Altweltkamele haben Höcker."
+  ],
+  "e": "Das Dromedar lebt vor allem in Nordafrika und Arabien, das zweihöckrige Trampeltier in Zentralasien.",
+  "h": "Weniger als das Trampeltier.",
+  "d": 1,
+  "src": "Brockhaus: Kamele",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "yzh0q7",
+  "s": "Tiere",
+  "q": "Wozu bauen Biber Dämme?",
+  "a": [
+   "Damit der Eingang zum Bau unter Wasser liegt",
+   "Um im gestauten Wasser Fische zu fangen",
+   "Um Holz für den Winter zu trocknen",
+   "Um ihre Burg vor Hochwasser zu schützen"
+  ],
+  "w": [
+   "",
+   "Biber fressen keine Fische, sie sind Pflanzenfresser.",
+   "Holz lagern sie im Wasser, nicht trocken.",
+   "Ein Damm staut Wasser auf, er senkt es nicht."
+  ],
+  "e": "Ein höherer Wasserstand schützt den Eingang vor Feinden. Biber sind die größten Nagetiere Europas.",
+  "h": "Es geht um Schutz vor Feinden.",
+  "d": 2,
+  "src": "BUND: Biber",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "sj7zbn",
+  "s": "Tiere",
+  "q": "Welche ist die größte Wildkatze Europas?",
+  "a": [
+   "Eurasischer Luchs",
+   "Europäische Wildkatze",
+   "Iberischer Luchs",
+   "Schneeleopard"
+  ],
+  "w": [
+   "",
+   "Sie ist kaum größer als eine Hauskatze.",
+   "Der Pardelluchs ist kleiner als sein eurasischer Verwandter.",
+   "Der Schneeleopard lebt in Zentralasien."
+  ],
+  "e": "Typisch sind die Pinselohren und der kurze Stummelschwanz. Nach seiner Ausrottung lebt er wieder in Deutschland, etwa im Harz und im Bayerischen Wald.",
+  "h": "Er hat Pinselohren.",
+  "d": 2,
+  "src": "BfN: Luchs",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "1essunh",
+  "s": "Tiere",
+  "q": "Wovon ernährt sich der Maulwurf hauptsächlich?",
+  "a": [
+   "Regenwürmer und Larven",
+   "Wurzeln von Gemüsepflanzen",
+   "Tulpen- und Blumenzwiebeln",
+   "Gräser, Klee und Kräuter"
+  ],
+  "w": [
+   "",
+   "Wurzeln frisst die Wühlmaus, mit der man ihn oft verwechselt.",
+   "Auch das ist eher die Wühlmaus.",
+   "Der Maulwurf ist kein Pflanzenfresser."
+  ],
+  "e": "Maulwürfe sind Insektenfresser und stehen in Deutschland unter Naturschutz.",
+  "h": "Er ist kein Nagetier.",
+  "d": 1,
+  "src": "NABU: Maulwurf",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "v9gaml",
+  "s": "Tiere",
+  "q": "Zu welcher Tiergruppe gehören Skorpione?",
+  "a": [
+   "Spinnentiere",
+   "Insekten",
+   "Krebstiere",
+   "Reptilien"
+  ],
+  "w": [
+   "",
+   "Insekten haben sechs Beine, Skorpione acht.",
+   "Krebstiere leben meist im Wasser.",
+   "Reptilien sind Wirbeltiere."
+  ],
+  "e": "Wie Spinnen haben sie acht Beine. Unter UV-Licht leuchtet ihr Panzer bläulich-grün.",
+  "h": "Zähl die Beine.",
+  "d": 2,
+  "src": "Brockhaus: Skorpione",
+  "p": 1,
+  "rv": "2026-12-04"
  }
 ]
