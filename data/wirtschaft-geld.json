@@ -3712,5 +3712,167 @@
   "p": 1,
   "id": "n01761b6",
   "rv": "2026-12-03"
+ },
+ {
+  "id": "1lcfu25",
+  "s": "Steuern, Verträge & Versicherungen",
+  "q": "Was wird vom Bruttogehalt abgezogen, bevor das Nettogehalt ausgezahlt wird?",
+  "a": [
+   "Steuern und Sozialabgaben",
+   "Nur die Miete",
+   "Nur die Kirchensteuer",
+   "Die Kontoführungsgebühr"
+  ],
+  "w": [
+   "",
+   "Die Miete zahlt man selbst vom Netto.",
+   "Kirchensteuer ist nur ein kleiner Teil und fällt nicht bei allen an.",
+   "Bankgebühren haben damit nichts zu tun."
+  ],
+  "e": "Abgezogen werden Lohnsteuer, gegebenenfalls Soli und Kirchensteuer sowie Beiträge zu Renten-, Kranken-, Pflege- und Arbeitslosenversicherung.",
+  "h": "Der Staat und die Sozialversicherung bekommen ihren Teil.",
+  "d": 1,
+  "src": "Bundesministerium der Finanzen: bmf-steuerrechner.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1022eq5",
+  "s": "Wirtschaft verstehen",
+  "q": "Wie hoch ist der gesetzliche Mindestlohn in Deutschland (Stand 2026)?",
+  "a": [
+   "13,90 € pro Stunde",
+   "12,00 € pro Stunde",
+   "15,00 € pro Stunde",
+   "10,45 € pro Stunde"
+  ],
+  "w": [
+   "",
+   "So hoch war er ab Oktober 2022.",
+   "So hoch ist er nicht.",
+   "So hoch war er im Juli 2022."
+  ],
+  "e": "Die Mindestlohnkommission beschloss 2025 zwei Stufen: 13,90 € ab Januar 2026 und 14,60 € ab Januar 2027.",
+  "h": "2027 steigt er weiter auf 14,60 €.",
+  "d": 2,
+  "src": "Bundesregierung: bundesregierung.de (Mindestlohn)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "i1nusf",
+  "s": "Wirtschaft verstehen",
+  "q": "Was ist ein Monopol?",
+  "a": [
+   "Ein Markt mit nur einem Anbieter",
+   "Ein Markt mit sehr vielen kleinen Anbietern",
+   "Eine Absprache über Preise",
+   "Ein staatlicher Zuschuss"
+  ],
+  "w": [
+   "",
+   "Das ist vollständige Konkurrenz.",
+   "Das ist ein Kartell.",
+   "Das ist eine Subvention."
+  ],
+  "e": "Ohne Konkurrenz kann ein Monopolist höhere Preise verlangen. Deshalb überwachen Kartellbehörden marktbeherrschende Firmen.",
+  "h": "Es gibt keine Konkurrenz.",
+  "d": 1,
+  "src": "Bundeskartellamt: bundeskartellamt.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "f6b7wx",
+  "s": "Steuern, Verträge & Versicherungen",
+  "q": "Auf welches Alter steigt die reguläre Altersgrenze der gesetzlichen Rente schrittweise?",
+  "a": [
+   "67 Jahre",
+   "63 Jahre",
+   "65 Jahre",
+   "70 Jahre"
+  ],
+  "w": [
+   "",
+   "Mit 63 geht es nur nach 45 Beitragsjahren oder mit Abschlägen.",
+   "65 war die alte Grenze.",
+   "Eine Rente mit 70 ist nicht beschlossen."
+  ],
+  "e": "Für Jahrgänge ab 1964 gilt die Regelaltersgrenze von 67 Jahren. Wer früher geht, muss meist Abschläge hinnehmen.",
+  "h": "Sie gilt für Jahrgänge ab 1964.",
+  "d": 2,
+  "src": "Deutsche Rentenversicherung: deutsche-rentenversicherung.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1cstgh0",
+  "s": "Wirtschaft verstehen",
+  "q": "Was bedeutet Kurzarbeit?",
+  "a": [
+   "Weniger Arbeitszeit, Lohnersatz von der Arbeitsagentur",
+   "Ein Teilzeitvertrag, den Beschäftigte selbst beantragen",
+   "Ein Minijob bis zu einer festen Verdienstgrenze",
+   "Eine verkürzte Probezeit für neue Beschäftigte"
+  ],
+  "w": [
+   "",
+   "Kurzarbeit ordnet der Betrieb in einer Krise an.",
+   "Minijobs sind etwas anderes.",
+   "Mit der Probezeit hat sie nichts zu tun."
+  ],
+  "e": "Statt Kündigungen sinkt vorübergehend die Arbeitszeit. Das Kurzarbeitergeld beträgt meist 60 % des ausgefallenen Nettolohns, mit Kindern 67 %.",
+  "h": "Sie soll Kündigungen in Krisen vermeiden.",
+  "d": 2,
+  "src": "Bundesagentur für Arbeit: arbeitsagentur.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "9ebwa2",
+  "s": "Steuern, Verträge & Versicherungen",
+  "q": "Wer zahlt die Beiträge zur gesetzlichen Rentenversicherung bei Angestellten?",
+  "a": [
+   "Arbeitnehmer und Arbeitgeber je zur Hälfte",
+   "Nur der Arbeitnehmer",
+   "Nur der Arbeitgeber",
+   "Allein der Staat aus Steuern"
+  ],
+  "w": [
+   "",
+   "Der Arbeitgeber trägt die Hälfte.",
+   "Der Arbeitnehmer trägt die Hälfte.",
+   "Der Bund gibt zwar Zuschüsse, die Beiträge zahlen aber andere."
+  ],
+  "e": "Der Beitragssatz liegt (Stand 2026) bei 18,6 % des Bruttolohns, je 9,3 % für beide Seiten. Ausnahmen gelten etwa bei Minijobs.",
+  "h": "Es wird geteilt.",
+  "d": 2,
+  "src": "Deutsche Rentenversicherung: deutsche-rentenversicherung.de",
+  "p": 1,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "au1tyg",
+  "s": "Wirtschaft verstehen",
+  "q": "Was bedeutet Tarifautonomie?",
+  "a": [
+   "Gewerkschaften und Arbeitgeber verhandeln Löhne selbst",
+   "Der Staat legt per Gesetz alle Löhne in Branchen fest",
+   "Jeder Beschäftigte verhandelt seinen Lohn ganz allein",
+   "Löhne steigen automatisch im Gleichschritt mit der Inflation"
+  ],
+  "w": [
+   "",
+   "Der Staat setzt nur den Mindestlohn.",
+   "Tarifverträge gelten für viele zugleich.",
+   "Eine automatische Kopplung gibt es nicht."
+  ],
+  "e": "Das Grundgesetz schützt sie in Art. 9 als Teil der Koalitionsfreiheit. Streiks sind ein erlaubtes Druckmittel.",
+  "h": "Sie steht in Art. 9 GG.",
+  "d": 2,
+  "src": "Grundgesetz Art. 9",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
