@@ -3508,5 +3508,376 @@
   "p": 1,
   "id": "nfddffba",
   "rv": "2026-12-03"
+ },
+ {
+  "id": "13qenod",
+  "s": "Staat & Wahlen",
+  "q": "Wer ist das Staatsoberhaupt der Bundesrepublik Deutschland?",
+  "a": [
+   "Der Bundespräsident",
+   "Der Bundeskanzler",
+   "Die Bundestagspräsidentin",
+   "Der Präsident des Bundesrats"
+  ],
+  "w": [
+   "",
+   "Der Kanzler leitet die Regierung, ist aber nicht Staatsoberhaupt.",
+   "Sie leitet den Bundestag.",
+   "Er vertritt den Bundespräsidenten nur bei Verhinderung."
+  ],
+  "e": "Der Bundespräsident vertritt Deutschland nach außen, unterzeichnet Gesetze und ernennt den Kanzler. Die politische Macht liegt aber vor allem bei der Regierung.",
+  "h": "Er wird von der Bundesversammlung gewählt.",
+  "d": 1,
+  "src": "Bundespräsidialamt: bundespraesident.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1afd8ei",
+  "s": "Staat & Wahlen",
+  "q": "Was ist eine Koalition?",
+  "a": [
+   "Ein Regierungsbündnis mehrerer Parteien",
+   "Der Zusammenschluss aller Oppositionsparteien",
+   "Eine Abstimmung des ganzen Volkes",
+   "Ein Streik von Abgeordneten"
+  ],
+  "w": [
+   "",
+   "Die Opposition bildet kein festes Bündnis.",
+   "Das wäre ein Volksentscheid.",
+   "Abgeordnete streiken nicht."
+  ],
+  "e": "Hat keine Partei allein die Mehrheit, schließen sich mehrere zusammen und legen ihre Ziele in einem Koalitionsvertrag fest.",
+  "h": "Dazu gehört meist ein Vertrag.",
+  "d": 1,
+  "src": "Bundeszentrale für politische Bildung: bpb.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "19a8e78",
+  "s": "Staat & Wahlen",
+  "q": "Welche Aufgabe hat die Opposition im Parlament?",
+  "a": [
+   "Die Regierung kontrollieren und kritisieren",
+   "Die Gesetze der Regierung ausführen",
+   "Die Richter am Verfassungsgericht stellen",
+   "Den Bundespräsidenten beraten"
+  ],
+  "w": [
+   "",
+   "Ausführen ist Aufgabe der Verwaltung.",
+   "Richter wählen Bundestag und Bundesrat.",
+   "Das ist nicht ihre Rolle."
+  ],
+  "e": "Die Opposition zeigt Alternativen auf, stellt Anfragen und kann etwa Untersuchungsausschüsse durchsetzen. Sie ist für eine Demokratie unverzichtbar.",
+  "h": "Sie ist nicht an der Regierung beteiligt.",
+  "d": 1,
+  "src": "Deutscher Bundestag: bundestag.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1ft7w7z",
+  "s": "Staat & Wahlen",
+  "q": "Was bedeutet die Immunität von Bundestagsabgeordneten?",
+  "a": [
+   "Strafverfolgung nur mit Erlaubnis des Bundestags",
+   "Sie dürfen nie bestraft werden",
+   "Sie zahlen keine Einkommensteuer",
+   "Sie müssen nicht an Abstimmungen teilnehmen"
+  ],
+  "w": [
+   "",
+   "Der Bundestag kann die Immunität aufheben.",
+   "Sie zahlen Steuern wie andere auch.",
+   "Das hat mit Immunität nichts zu tun."
+  ],
+  "e": "Art. 46 GG soll das Parlament vor politisch motivierter Verfolgung schützen. Der Bundestag hebt die Immunität bei Bedarf auf, was regelmäßig vorkommt.",
+  "h": "Der Schutz lässt sich aufheben.",
+  "d": 2,
+  "src": "Grundgesetz Art. 46",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "7mdlwl",
+  "s": "Staat & Wahlen",
+  "q": "Was garantiert Artikel 3 des Grundgesetzes?",
+  "a": [
+   "Gleichheit vor dem Gesetz",
+   "Freiheit der Religion",
+   "Schutz der Wohnung",
+   "Recht auf Asyl"
+  ],
+  "w": [
+   "",
+   "Das regelt Art. 4.",
+   "Das regelt Art. 13.",
+   "Das regelt Art. 16a."
+  ],
+  "e": "Art. 3 bestimmt auch, dass Männer und Frauen gleichberechtigt sind und niemand etwa wegen Herkunft, Glauben oder Behinderung benachteiligt werden darf.",
+  "h": "Es geht auch um Männer und Frauen.",
+  "d": 2,
+  "src": "Grundgesetz Art. 3",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1di6kpc",
+  "s": "Staat & Wahlen",
+  "q": "Was erlaubt das Petitionsrecht nach Art. 17 GG?",
+  "a": [
+   "Sich mit Bitten an das Parlament zu wenden",
+   "Gesetze per Volksentscheid zu beschließen",
+   "Abgeordnete abzuwählen",
+   "Gegen Urteile Revision einzulegen"
+  ],
+  "w": [
+   "",
+   "Volksentscheide gibt es auf Bundesebene nicht.",
+   "Abgeordnete abwählen kann man nur bei der nächsten Wahl.",
+   "Revision ist ein Rechtsmittel vor Gericht."
+  ],
+  "e": "Jeder, auch ohne deutschen Pass, kann sich mit Bitten oder Beschwerden an Volksvertretungen wenden. Der Bundestag hat dafür einen eigenen Petitionsausschuss.",
+  "h": "Es gibt dafür einen eigenen Ausschuss.",
+  "d": 2,
+  "src": "Grundgesetz Art. 17",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1fxnmbb",
+  "s": "Staat & Wahlen",
+  "q": "Was versteht man unter Lobbyismus?",
+  "a": [
+   "Einflussnahme von Interessengruppen auf Politik",
+   "Die Arbeit der Bundestagsverwaltung",
+   "Das Auszählen von Wahlstimmen",
+   "Den Wechsel eines Abgeordneten in eine andere Partei"
+  ],
+  "w": [
+   "",
+   "Das ist Verwaltungsarbeit.",
+   "Das übernehmen Wahlvorstände.",
+   "Das nennt man Fraktions- oder Parteiwechsel."
+  ],
+  "e": "Verbände, Firmen und Organisationen versuchen, Gesetze in ihrem Sinn zu beeinflussen. Seit 2022 gibt es dafür ein Lobbyregister beim Bundestag.",
+  "h": "Der Begriff kommt von der Vorhalle des Parlaments.",
+  "d": 1,
+  "src": "Deutscher Bundestag: lobbyregister.bundestag.de",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "lvfcjs",
+  "s": "Recht im Alltag",
+  "q": "Was unterscheidet Eigentum von Besitz?",
+  "a": [
+   "Eigentum ist ein Recht, Besitz die tatsächliche Herrschaft",
+   "Beides bedeutet im Recht genau dasselbe",
+   "Besitz gibt es nur bei Grundstücken",
+   "Eigentum geht beim Verleihen auf andere über"
+  ],
+  "w": [
+   "",
+   "Im BGB sind es verschiedene Dinge.",
+   "Besitz gibt es auch bei beweglichen Sachen.",
+   "Wer etwas verleiht, bleibt Eigentümer."
+  ],
+  "e": "Wer eine Wohnung mietet, ist Besitzer, der Vermieter bleibt Eigentümer. Auch ein Dieb ist Besitzer, aber nie Eigentümer.",
+  "h": "Denk an Mieter und Vermieter.",
+  "d": 2,
+  "src": "BGB §§ 854, 903",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1pzdjs0",
+  "s": "Recht im Alltag",
+  "q": "Muss man in Deutschland einen Personalausweis haben?",
+  "a": [
+   "Ja, ab 16 besitzen, aber nicht immer dabeihaben",
+   "Nein, ein Ausweis ist freiwillig",
+   "Ja, und man muss ihn immer bei sich tragen",
+   "Nur, wer ins Ausland reist"
+  ],
+  "w": [
+   "",
+   "Ab 16 besteht eine Ausweispflicht.",
+   "Eine Mitführpflicht gibt es nicht allgemein.",
+   "Auch ohne Reise besteht die Pflicht."
+  ],
+  "e": "Ab 16 Jahren muss man einen Personalausweis oder Reisepass besitzen. Bei einer Kontrolle darf die Polizei die Identität auch anders feststellen.",
+  "h": "Pflicht ist nicht gleich Pflicht.",
+  "d": 2,
+  "src": "Personalausweisgesetz § 1",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "xa9ivn",
+  "s": "Recht im Alltag",
+  "q": "Was unterscheidet Raub von Diebstahl?",
+  "a": [
+   "Beim Raub wird Gewalt oder Drohung eingesetzt",
+   "Raub betrifft nur Bargeld",
+   "Beim Raub wird die Sache später zurückgegeben",
+   "Diebstahl ist immer schwerer bestraft"
+  ],
+  "w": [
+   "",
+   "Raub kann jede bewegliche Sache betreffen.",
+   "Rückgabe macht keinen Raub aus.",
+   "Raub wird deutlich schwerer bestraft."
+  ],
+  "e": "Diebstahl ist die bloße Wegnahme. Kommen Gewalt oder Drohung hinzu, droht beim Raub mindestens ein Jahr Freiheitsstrafe.",
+  "h": "Das Opfer wird bedroht oder angegriffen.",
+  "d": 1,
+  "src": "StGB §§ 242, 249",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "ki62y9",
+  "s": "EU & Welt",
+  "q": "Welche Staatsform hat das Vereinigte Königreich?",
+  "a": [
+   "Parlamentarische Monarchie",
+   "Präsidialrepublik",
+   "Absolute Monarchie",
+   "Bundesrepublik"
+  ],
+  "w": [
+   "",
+   "Es hat keinen gewählten Präsidenten.",
+   "Der König hat kaum politische Macht.",
+   "Es ist kein Bundesstaat wie Deutschland."
+  ],
+  "e": "Staatsoberhaupt ist der Monarch, die Regierung führt der Premierminister, der vom Unterhaus abhängt.",
+  "h": "Es gibt einen König, aber regiert wird anders.",
+  "d": 1,
+  "src": "Brockhaus: Großbritannien und Nordirland",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1ap9aoa",
+  "s": "EU & Welt",
+  "q": "Ist der Europarat ein Organ der EU?",
+  "a": [
+   "Nein, er ist eine eigenständige Organisation",
+   "Ja, er ist das EU-Parlament",
+   "Ja, er ist die Versammlung der Regierungschefs",
+   "Ja, er ist das oberste EU-Gericht"
+  ],
+  "w": [
+   "",
+   "Das EU-Parlament ist ein eigenes Organ.",
+   "Das ist der Europäische Rat.",
+   "Das ist der EuGH."
+  ],
+  "e": "Der Europarat in Straßburg hat 46 Mitgliedstaaten und schützt vor allem Menschenrechte. Auf ihn geht der Europäische Gerichtshof für Menschenrechte zurück.",
+  "h": "Er hat mehr Mitglieder als die EU.",
+  "d": 3,
+  "src": "Europarat: coe.int",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1yae4dp",
+  "s": "EU & Welt",
+  "q": "Welches Land trat 2023 der NATO bei?",
+  "a": [
+   "Finnland",
+   "Schweden",
+   "Österreich",
+   "Irland"
+  ],
+  "w": [
+   "",
+   "Schweden folgte erst 2024.",
+   "Österreich ist neutral.",
+   "Irland ist neutral."
+  ],
+  "e": "Nach dem russischen Angriff auf die Ukraine gaben Finnland und Schweden ihre Bündnisfreiheit auf. Finnland wurde im April 2023 Mitglied.",
+  "h": "Es hat eine lange Grenze zu Russland.",
+  "d": 2,
+  "src": "NATO: nato.int",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "3bsdy7",
+  "s": "EU & Welt",
+  "q": "Was kann der US-Präsident gegen ein Gesetz des Kongresses tun?",
+  "a": [
+   "Ein Veto einlegen",
+   "Den Kongress auflösen",
+   "Es vom Volk abstimmen lassen",
+   "Es dem Senat zur Strafe schicken"
+  ],
+  "w": [
+   "",
+   "Der Kongress kann nicht aufgelöst werden.",
+   "Volksabstimmungen gibt es auf Bundesebene nicht.",
+   "So ein Verfahren gibt es nicht."
+  ],
+  "e": "Der Kongress kann ein Veto mit Zweidrittelmehrheit in beiden Kammern überstimmen.",
+  "h": "Es lässt sich mit zwei Dritteln überstimmen.",
+  "d": 2,
+  "src": "US-Verfassung Art. I",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "zd7orp",
+  "s": "EU & Welt",
+  "q": "Was sind die 17 Nachhaltigkeitsziele (SDGs)?",
+  "a": [
+   "UN-Ziele für eine nachhaltige Entwicklung bis 2030",
+   "EU-Grenzwerte für Autoabgase",
+   "Ziele der NATO zur Aufrüstung",
+   "Regeln der Welthandelsorganisation"
+  ],
+  "w": [
+   "",
+   "Abgasgrenzwerte sind etwas anderes.",
+   "Die NATO beschließt keine solchen Ziele.",
+   "Die WTO hat eigene Handelsregeln."
+  ],
+  "e": "Alle UN-Staaten beschlossen 2015 die Agenda 2030, etwa Armut beenden, Bildung und Klimaschutz. Sie gelten für alle Länder, nicht nur für arme.",
+  "h": "Alle UN-Mitglieder haben sie 2015 beschlossen.",
+  "d": 2,
+  "src": "Vereinte Nationen: un.org (SDGs)",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "h97owq",
+  "s": "EU & Welt",
+  "q": "Wie viele EU-Staaten haben den Euro (Stand 2026)?",
+  "a": [
+   "21",
+   "19",
+   "24",
+   "27"
+  ],
+  "w": [
+   "",
+   "So viele waren es bis 2022, dann kamen Kroatien und Bulgarien hinzu.",
+   "Es sind weniger.",
+   "Nicht alle EU-Länder haben den Euro, etwa Polen und Schweden nicht."
+  ],
+  "e": "Kroatien führte den Euro 2023 ein, Bulgarien am 1. Januar 2026. Dänemark hat eine Ausnahmeregel.",
+  "h": "Bulgarien kam 2026 hinzu.",
+  "d": 3,
+  "src": "Europäische Zentralbank: ecb.europa.eu",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
