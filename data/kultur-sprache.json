@@ -4038,5 +4038,304 @@
   "id": "n8633ebc",
   "p": 1,
   "rv": "2026-12-03"
+ },
+ {
+  "id": "f4m6cy",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Wer schrieb „Der kleine Prinz“?",
+  "a": [
+   "Antoine de Saint-Exupéry",
+   "Jules Gabriel Verne",
+   "Victor-Marie Hugo",
+   "Marguerite Yourcenar"
+  ],
+  "w": [
+   "",
+   "Verne schrieb Abenteuerromane wie „In 80 Tagen um die Welt“.",
+   "Hugo schrieb „Die Elenden“.",
+   "Yourcenar schrieb „Ich zähmte die Wölfin“."
+  ],
+  "e": "Das Buch erschien 1943. Der Autor war Pilot und verschwand 1944 auf einem Aufklärungsflug über dem Mittelmeer.",
+  "h": "Der Autor war selbst Pilot.",
+  "d": 1,
+  "src": "Brockhaus: Saint-Exupéry",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1p04otd",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Wer erfand die Lausbuben „Max und Moritz“?",
+  "a": [
+   "Wilhelm Busch",
+   "Heinrich Hoffmann",
+   "Erich Kästner",
+   "Die Brüder Grimm"
+  ],
+  "w": [
+   "",
+   "Hoffmann schrieb den „Struwwelpeter“.",
+   "Kästner schrieb „Emil und die Detektive“.",
+   "Die Grimms sammelten Märchen."
+  ],
+  "e": "Die Bildergeschichte von 1865 gilt als Vorläufer des Comics. Am Ende werden die beiden zu Schrot gemahlen.",
+  "h": "Er zeichnete und dichtete zugleich.",
+  "d": 1,
+  "src": "Wilhelm-Busch-Gesellschaft: wilhelm-busch.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "124ht18",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Wer erfand den Detektiv Sherlock Holmes?",
+  "a": [
+   "Arthur Conan Doyle",
+   "Agatha Christie",
+   "Edgar Allan Poe",
+   "Charles Dickens"
+  ],
+  "w": [
+   "",
+   "Christie erfand Hercule Poirot und Miss Marple.",
+   "Poe erfand den Detektiv Dupin.",
+   "Dickens schrieb „Oliver Twist“."
+  ],
+  "e": "Holmes trat 1887 erstmals auf. Doyle ließ ihn 1893 sterben und musste ihn auf Druck der Leser wieder auferstehen lassen.",
+  "h": "Der Autor war Arzt.",
+  "d": 1,
+  "src": "Brockhaus: Doyle",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "112hmz1",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Wer schrieb das Drama „Die Physiker“ (1962)?",
+  "a": [
+   "Friedrich Dürrenmatt",
+   "Bertolt Brecht",
+   "Max Frisch",
+   "Gerhart Hauptmann"
+  ],
+  "w": [
+   "",
+   "Brecht schrieb „Leben des Galilei“.",
+   "Frisch schrieb „Biedermann und die Brandstifter“.",
+   "Hauptmann schrieb „Die Weber“."
+  ],
+  "e": "Drei Physiker sitzen in einer Irrenanstalt. Das Stück fragt nach der Verantwortung der Wissenschaft im Atomzeitalter.",
+  "h": "Der Autor war Schweizer und schrieb auch „Der Besuch der alten Dame“.",
+  "d": 2,
+  "src": "Brockhaus: Dürrenmatt",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "mu8tvb",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Welche Epoche der deutschen Literatur umfasst Goethes „Werther“ und Schillers „Die Räuber“?",
+  "a": [
+   "Sturm und Drang",
+   "Romantik",
+   "Barock",
+   "Biedermeier"
+  ],
+  "w": [
+   "",
+   "Die Romantik folgte erst um 1800.",
+   "Der Barock lag im 17. Jahrhundert.",
+   "Das Biedermeier lag zwischen 1815 und 1848."
+  ],
+  "e": "Junge Autoren stellten um 1770 bis 1785 Gefühl und Genie gegen strenge Regeln. Der Name stammt von einem Drama von Klinger.",
+  "h": "Der Name klingt nach Unwetter.",
+  "d": 2,
+  "src": "Brockhaus: Sturm und Drang",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "8nafp4",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Wie viele Zeilen hat ein klassisches Sonett?",
+  "a": [
+   "14",
+   "10",
+   "12",
+   "16"
+  ],
+  "w": [
+   "",
+   "Es sind mehr.",
+   "Es sind zwei mehr.",
+   "Es sind zwei weniger."
+  ],
+  "e": "Es besteht meist aus zwei Vierzeilern und zwei Dreizeilern. Shakespeare schrieb 154 Sonette.",
+  "h": "Zweimal vier und zweimal drei.",
+  "d": 2,
+  "src": "Brockhaus: Sonett",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1wjrz7z",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Woher stammt die Gedichtform Haiku?",
+  "a": [
+   "Aus Japan",
+   "Aus China",
+   "Aus Persien",
+   "Aus Indien"
+  ],
+  "w": [
+   "",
+   "Chinesische Lyrik hat eigene Formen.",
+   "Persien ist für Ghaselen bekannt.",
+   "Indien hat andere Traditionen."
+  ],
+  "e": "Ein Haiku hat drei Zeilen mit 5, 7 und 5 Silben und handelt oft von der Natur. Matsuo Bashō ist der bekannteste Dichter.",
+  "h": "Bashō ist ihr berühmtester Dichter.",
+  "d": 1,
+  "src": "Brockhaus: Haiku",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "12qlf2y",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Wer schuf die Marmorstatue „David“ in Florenz?",
+  "a": [
+   "Michelangelo",
+   "Donatello",
+   "Bernini",
+   "Raffael"
+  ],
+  "w": [
+   "",
+   "Donatello schuf einen David aus Bronze.",
+   "Bernini schuf seinen David in Rom.",
+   "Raffael war vor allem Maler."
+  ],
+  "e": "Michelangelo meißelte die über 5 Meter hohe Figur von 1501 bis 1504 aus einem einzigen Block. Sie steht heute in der Galleria dell'Accademia.",
+  "h": "Er war Maler, Bildhauer und Architekt der Renaissance.",
+  "d": 1,
+  "src": "Galleria dell'Accademia: galleriaaccademiafirenze.it",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1aiwtqd",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Was ist ein Fresko?",
+  "a": [
+   "Malerei auf frischem, feuchtem Putz",
+   "Ein Bild aus bunten Glasstücken",
+   "Ein Holzschnitt für den Druck",
+   "Eine Skulptur aus Bronze"
+  ],
+  "w": [
+   "",
+   "Das ist ein Mosaik oder Glasfenster.",
+   "Ein Holzschnitt ist ein Druckverfahren.",
+   "Bronze wird gegossen, nicht gemalt."
+  ],
+  "e": "Die Farbe zieht in den nassen Kalkputz ein und hält Jahrhunderte. Der Name kommt vom italienischen „fresco“ für frisch.",
+  "h": "Der Name kommt aus dem Italienischen.",
+  "d": 2,
+  "src": "Brockhaus: Freskomalerei",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1fdsnib",
+  "s": "Philosophie & Ideen",
+  "q": "Welcher Philosoph schrieb „Gott ist tot“?",
+  "a": [
+   "Friedrich Nietzsche",
+   "Karl Marx",
+   "Immanuel Kant",
+   "Arthur Schopenhauer"
+  ],
+  "w": [
+   "",
+   "Marx nannte Religion „Opium des Volkes“.",
+   "Kant hielt Gott als Postulat der Vernunft für nötig.",
+   "Schopenhauer war Atheist, der Satz stammt aber nicht von ihm."
+  ],
+  "e": "Der Satz steht in „Die fröhliche Wissenschaft“ (1882). Er beschreibt, dass der Glaube seine Bedeutung als Fundament der Moral verloren hat.",
+  "h": "Er verkündete auch den „Übermenschen“.",
+  "d": 2,
+  "src": "Brockhaus: Nietzsche",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "w2fz9c",
+  "s": "Sprache & Rechtschreibung",
+  "q": "Wie schreibt man das Wort für „und zwar“ richtig?",
+  "a": [
+   "nämlich",
+   "nähmlich",
+   "nämmlich",
+   "nemlich"
+  ],
+  "w": [
+   "",
+   "Ein Dehnungs-h gehört nicht hinein.",
+   "Es steht nur ein m.",
+   "Es wird mit ä geschrieben."
+  ],
+  "e": "Merkspruch: „Wer nämlich mit h schreibt, ist dämlich.“ Das Wort kommt von „Name“, daher das ä.",
+  "h": "Es kommt von „Name“.",
+  "d": 1,
+  "src": "Duden: nämlich",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1kp8eag",
+  "s": "Sprache & Rechtschreibung",
+  "q": "Was ist ein Synonym?",
+  "a": [
+   "Ein Wort mit gleicher oder ähnlicher Bedeutung",
+   "Ein Wort mit gegenteiliger Bedeutung",
+   "Ein Wort, das rückwärts gleich lautet",
+   "Ein Wort aus einer anderen Sprache"
+  ],
+  "w": [
+   "",
+   "Das ist ein Antonym.",
+   "Das ist ein Palindrom.",
+   "Das ist ein Fremdwort."
+  ],
+  "e": "Beispiele sind „Samstag“ und „Sonnabend“ oder „beginnen“ und „anfangen“.",
+  "h": "„Samstag“ und „Sonnabend“ sind ein Beispiel.",
+  "d": 1,
+  "src": "Duden: Synonym",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "q9ho9u",
+  "s": "Sprache & Rechtschreibung",
+  "q": "Was bedeutet „jemandem einen Bären aufbinden“?",
+  "a": [
+   "Jemandem eine Lüge erzählen",
+   "Jemandem eine Last aufbürden",
+   "Jemanden zum Lachen bringen",
+   "Jemandem ein Geschenk machen"
+  ],
+  "w": [
+   "",
+   "Das passt eher zu „jemandem etwas aufhalsen“.",
+   "Damit hat die Wendung nichts zu tun.",
+   "Ein Geschenk ist nicht gemeint."
+  ],
+  "e": "Man bringt jemanden dazu, etwas Unwahres zu glauben. Die Herkunft der Wendung ist nicht sicher geklärt.",
+  "h": "Es geht um etwas Unwahres.",
+  "d": 1,
+  "src": "Duden: Bär (Redewendungen)",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
