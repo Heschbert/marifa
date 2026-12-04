@@ -2920,5 +2920,580 @@
   "id": "n99cf09f",
   "zOk": true,
   "rv": "2026-12-03"
+ },
+ {
+  "id": "ht4psg",
+  "s": "Tiere",
+  "q": "Wer erklärte 1859 die Entstehung der Arten durch natürliche Auslese?",
+  "a": [
+   "Charles Darwin",
+   "Gregor Mendel",
+   "Carl von Linné",
+   "Jean-Baptiste de Lamarck"
+  ],
+  "w": [
+   "",
+   "Mendel entdeckte die Regeln der Vererbung.",
+   "Linné ordnete die Arten und gab ihnen zweiteilige Namen.",
+   "Lamarck glaubte, erworbene Eigenschaften würden vererbt."
+  ],
+  "e": "Darwins Buch „Über die Entstehung der Arten“ erschien 1859. Alfred Russel Wallace war unabhängig zu einem ähnlichen Schluss gekommen.",
+  "h": "Er reiste mit der „Beagle“ zu den Galápagosinseln.",
+  "d": 1,
+  "src": "Brockhaus: Charles Darwin",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "jjhdhy",
+  "s": "Tiere",
+  "q": "Was besagt das Prinzip der natürlichen Selektion?",
+  "a": [
+   "Besser Angepasste haben mehr Nachkommen",
+   "Tiere verändern sich, weil sie es wollen",
+   "Nur die körperlich Stärksten überleben",
+   "Arten bleiben dauerhaft unverändert"
+  ],
+  "w": [
+   "",
+   "Veränderungen entstehen zufällig durch Mutationen, nicht durch Willen.",
+   "„Fitness“ meint Fortpflanzungserfolg, nicht Körperkraft.",
+   "Arten verändern sich über viele Generationen."
+  ],
+  "e": "Erbliche Unterschiede entstehen zufällig. Wer in seiner Umwelt besser zurechtkommt, vermehrt sich stärker, so verändern sich Arten über Generationen.",
+  "h": "Es geht um den Erfolg bei der Fortpflanzung.",
+  "d": 2,
+  "src": "Spektrum Lexikon der Biologie: Selektion",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1uc71tt",
+  "s": "Tiere",
+  "q": "Stammt der Mensch vom Schimpansen ab?",
+  "a": [
+   "Nein, beide haben gemeinsame Vorfahren",
+   "Ja, direkt vom heutigen Schimpansen",
+   "Nein, er stammt vom Gorilla ab",
+   "Ja, über den Orang-Utan"
+  ],
+  "w": [
+   "",
+   "Heutige Schimpansen haben sich ebenfalls weiterentwickelt.",
+   "Auch der Gorilla ist ein Verwandter, kein Vorfahr.",
+   "Der Orang-Utan ist noch entfernter verwandt."
+  ],
+  "e": "Die Linien von Mensch und Schimpanse trennten sich vor etwa 6 bis 7 Millionen Jahren. Seitdem haben sich beide unabhängig entwickelt.",
+  "h": "Auch Schimpansen haben sich in Millionen Jahren weiterentwickelt.",
+  "d": 2,
+  "src": "Max-Planck-Institut für evolutionäre Anthropologie: eva.mpg.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "mxemje",
+  "s": "Tiere",
+  "q": "Welche fünf Klassen von Wirbeltieren unterscheidet man klassisch?",
+  "a": [
+   "Fische, Amphibien, Reptilien, Vögel, Säugetiere",
+   "Fische, Insekten, Reptilien, Vögel, Säugetiere",
+   "Fische, Amphibien, Spinnen, Vögel, Säugetiere",
+   "Fische, Amphibien, Reptilien, Weichtiere, Säugetiere"
+  ],
+  "w": [
+   "",
+   "Insekten haben kein Rückgrat.",
+   "Spinnen sind Gliederfüßer ohne Wirbelsäule.",
+   "Weichtiere wie Schnecken sind wirbellos."
+  ],
+  "e": "Alle fünf Gruppen besitzen eine Wirbelsäule. Die moderne Systematik ordnet etwas anders, etwa Vögel als Teil der Reptilienverwandtschaft.",
+  "h": "Alle haben ein Rückgrat.",
+  "d": 1,
+  "src": "Spektrum Lexikon der Biologie: Wirbeltiere",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1hh0ry3",
+  "s": "Tiere",
+  "q": "Welches Merkmal haben alle Säugetiere gemeinsam?",
+  "a": [
+   "Sie säugen Junge mit Milch",
+   "Sie gebären lebende Junge",
+   "Sie leben nur an Land",
+   "Sie haben immer vier Beine"
+  ],
+  "w": [
+   "",
+   "Schnabeltier und Ameisenigel legen Eier.",
+   "Wale und Delfine leben im Meer.",
+   "Wale haben keine Hinterbeine, Menschen gehen auf zwei."
+  ],
+  "e": "Der Name verrät es: Säugetiere ernähren ihre Jungen mit Milch aus Milchdrüsen. Fast alle haben außerdem Haare.",
+  "h": "Der Name der Gruppe gibt den Hinweis.",
+  "d": 1,
+  "src": "Spektrum Lexikon der Biologie: Säugetiere",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1llwe0c",
+  "s": "Tiere",
+  "q": "Was bedeutet es, dass Reptilien wechselwarm sind?",
+  "a": [
+   "Ihre Temperatur folgt der Umgebung",
+   "Sie wechseln jedes Jahr die Haut",
+   "Sie sind nachts warm, tagsüber kalt",
+   "Sie können ihre Farbe wechseln"
+  ],
+  "w": [
+   "",
+   "Häutung gibt es, sie hat aber nichts mit Temperatur zu tun.",
+   "Ohne Sonne kühlen sie nachts eher ab.",
+   "Farbwechsel können nur manche, etwa Chamäleons."
+  ],
+  "e": "Wechselwarme Tiere erzeugen kaum eigene Wärme. Deshalb sonnen sich Eidechsen morgens, bevor sie aktiv werden.",
+  "h": "Man sieht sie oft beim Sonnenbad.",
+  "d": 2,
+  "src": "Spektrum Lexikon der Biologie: Poikilothermie",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "a9cior",
+  "s": "Tiere",
+  "q": "Wie überstehen Eidechsen und Frösche in Deutschland den Winter?",
+  "a": [
+   "In Winterstarre",
+   "Im Winterschlaf",
+   "In Winterruhe",
+   "Durch Zug nach Süden"
+  ],
+  "w": [
+   "",
+   "Winterschlaf halten gleichwarme Tiere wie Igel, die ihren Körper selbst regeln.",
+   "Winterruhe halten etwa Eichhörnchen und Dachse, die oft aufwachen.",
+   "Über Tausende Kilometer ziehen nur viele Vögel."
+  ],
+  "e": "Bei der Winterstarre sinkt die Körpertemperatur mit der Umgebung. Die Tiere können sich nicht selbst aufwärmen und brauchen frostfreie Verstecke.",
+  "h": "Sie sind wechselwarm.",
+  "d": 2,
+  "src": "NABU: nabu.de (Überwintern von Tieren)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1wpkpey",
+  "s": "Tiere",
+  "q": "Warum ziehen viele Vögel im Herbst nach Süden?",
+  "a": [
+   "Im Winter fehlt ihnen Nahrung",
+   "Frost schadet ihren Federn",
+   "Sie brüten im Süden",
+   "Sie folgen dem Vollmond"
+  ],
+  "w": [
+   "",
+   "Federn isolieren gut, Kälte allein ist nicht das Problem.",
+   "Gebrütet wird meist im Sommer bei uns.",
+   "Der Mond löst den Zug nicht aus."
+  ],
+  "e": "Insektenfresser wie Schwalben finden im Winter keine Nahrung. Körnerfresser wie Spatzen bleiben dagegen meist hier.",
+  "h": "Schwalben fressen Insekten.",
+  "d": 1,
+  "src": "NABU: nabu.de (Vogelzug)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1nmyrjy",
+  "s": "Tiere",
+  "q": "Seit wann leben in Deutschland wieder Wolfsrudel in freier Natur?",
+  "a": [
+   "Seit etwa 2000",
+   "Seit etwa 1950",
+   "Seit etwa 1900",
+   "Seit etwa 1980"
+  ],
+  "w": [
+   "",
+   "1950 gab es in Deutschland keine Rudel.",
+   "Um 1900 war der Wolf hier ausgerottet.",
+   "1980 gab es noch keine Rudel."
+  ],
+  "e": "Im Jahr 2000 wurden in der Lausitz in Sachsen erstmals wieder Welpen geboren. Seitdem breitet sich der Wolf vor allem im Norden und Osten aus.",
+  "h": "Die ersten Welpen kamen in Sachsen zur Welt.",
+  "d": 2,
+  "src": "DBBW: dbb-wolf.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1pjv3ks",
+  "s": "Tiere",
+  "q": "Was sollte man tun, wenn man einem Wolf begegnet?",
+  "a": [
+   "Ruhig bleiben, laut sein, langsam zurückgehen",
+   "Schnell weglaufen und sich verstecken",
+   "Ihn mit Futter ablenken",
+   "Sich hinlegen und tot stellen"
+  ],
+  "w": [
+   "",
+   "Wegrennen kann ein Verfolgen auslösen.",
+   "Füttern gewöhnt Wölfe an Menschen und macht sie gefährlich.",
+   "Tot stellen ist bei Wölfen nicht sinnvoll."
+  ],
+  "e": "Wölfe meiden Menschen meist. Wer stehen bleibt, sich bemerkbar macht und langsam zurückweicht, verhält sich richtig. Wölfe darf man nie füttern.",
+  "h": "Weglaufen ist keine gute Idee.",
+  "d": 2,
+  "src": "DBBW: dbb-wolf.de (Verhalten bei Begegnungen)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1f96l6j",
+  "s": "Tiere",
+  "q": "Was stimmt über Hornissenstiche?",
+  "a": [
+   "Sie sind nicht gefährlicher als Wespenstiche",
+   "Sieben Stiche töten ein Pferd",
+   "Ein Stich ist für Erwachsene oft tödlich",
+   "Hornissen stechen grundsätzlich mehrfach"
+  ],
+  "w": [
+   "",
+   "Das ist ein alter Mythos.",
+   "Gefährlich ist ein Stich nur bei Allergie oder im Mund- und Rachenraum.",
+   "Hornissen sind friedlich und stechen nur zur Verteidigung."
+  ],
+  "e": "Das Gift der Hornisse ist nicht stärker als das der Wespe. Hornissen sind in Deutschland besonders geschützt.",
+  "h": "Die Angst vor ihnen ist größer als die Gefahr.",
+  "d": 2,
+  "src": "NABU: nabu.de (Hornissen)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1oyin7b",
+  "s": "Tiere",
+  "q": "Wie leben die meisten Wildbienenarten in Deutschland?",
+  "a": [
+   "Allein, ohne Staat",
+   "In Völkern mit Königin",
+   "Als Gäste in Ameisennestern",
+   "In Schwärmen ohne Nest"
+  ],
+  "w": [
+   "",
+   "Völker bilden nur Honigbiene und Hummeln.",
+   "Manche Arten sind Kuckucksbienen, aber nicht die meisten.",
+   "Wildbienen bauen Nester für ihre Brut."
+  ],
+  "e": "Von den über 550 Wildbienenarten in Deutschland leben die meisten einzeln: Jedes Weibchen baut ein eigenes Nest, etwa in Erde oder Totholz.",
+  "h": "Hummeln sind eine Ausnahme.",
+  "d": 2,
+  "src": "BfN: bfn.de (Wildbienen)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1lc8jm9",
+  "s": "Tiere",
+  "q": "Was regelt das Washingtoner Artenschutzabkommen (CITES)?",
+  "a": [
+   "Den Handel mit bedrohten Arten",
+   "Die Jagdzeiten in Europa",
+   "Den Walfang in der Arktis",
+   "Die Gründung von Nationalparks"
+  ],
+  "w": [
+   "",
+   "Jagdzeiten regeln die einzelnen Länder.",
+   "Den Walfang regelt die Internationale Walfangkommission.",
+   "Nationalparks gründen die Staaten selbst."
+  ],
+  "e": "Das Abkommen von 1973 kontrolliert den internationalen Handel mit gefährdeten Tieren und Pflanzen, etwa Elfenbein. Auch Souvenirs können verboten sein.",
+  "h": "Es betrifft auch Urlaubssouvenirs.",
+  "d": 2,
+  "src": "BfN: bfn.de (CITES)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "wk0xvy",
+  "s": "Tiere",
+  "q": "Welche heute lebenden Tiere stammen direkt von Dinosauriern ab?",
+  "a": [
+   "Vögel",
+   "Krokodile",
+   "Eidechsen",
+   "Schildkröten"
+  ],
+  "w": [
+   "",
+   "Krokodile sind nahe Verwandte, aber keine Nachfahren.",
+   "Eidechsen sind entfernter verwandt.",
+   "Schildkröten sind eine eigene alte Gruppe."
+  ],
+  "e": "Vögel entwickelten sich aus kleinen, gefiederten Raubdinosauriern. Biologen zählen sie deshalb selbst zu den Dinosauriern.",
+  "h": "Viele Dinosaurier hatten Federn.",
+  "d": 2,
+  "src": "Museum für Naturkunde Berlin: museumfuernaturkunde.berlin",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "32w10y",
+  "s": "Tiere",
+  "q": "Welche Tiergruppe stellt die meisten bekannten Arten?",
+  "a": [
+   "Insekten",
+   "Fische",
+   "Vögel",
+   "Säugetiere"
+  ],
+  "w": [
+   "",
+   "Es gibt rund 35.000 Fischarten.",
+   "Es gibt rund 11.000 Vogelarten.",
+   "Es gibt nur rund 6.500 Säugetierarten."
+  ],
+  "e": "Über eine Million Insektenarten sind beschrieben, allein rund 400.000 Käferarten. Viele weitere sind noch unbekannt.",
+  "h": "Allein die Käfer zählen Hunderttausende Arten.",
+  "d": 1,
+  "src": "Spektrum Lexikon der Biologie: Insekten",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1de8ev2",
+  "s": "Tiere",
+  "q": "Wie viele Arten von Lebewesen sind wissenschaftlich beschrieben, ungefähr?",
+  "a": [
+   "Rund 2 Millionen",
+   "Rund 200.000",
+   "Rund 20 Millionen",
+   "Rund 200 Millionen"
+  ],
+  "w": [
+   "",
+   "Allein die Insekten übertreffen diese Zahl.",
+   "So viele sind bisher nicht beschrieben.",
+   "So viele sind bei Weitem nicht beschrieben."
+  ],
+  "e": "Beschrieben sind rund zwei Millionen Arten. Die tatsächliche Zahl schätzen Forschende auf viele Millionen mehr.",
+  "h": "Es sind deutlich mehr als eine Million.",
+  "d": 3,
+  "src": "Catalogue of Life: catalogueoflife.org",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1e99ryi",
+  "s": "Pflanzen & Ökologie",
+  "q": "Wie nennt man ein Tier an der Spitze der Nahrungskette ohne natürliche Feinde?",
+  "a": [
+   "Spitzenprädator",
+   "Destruent",
+   "Produzent",
+   "Primärkonsument"
+  ],
+  "w": [
+   "",
+   "Destruenten zersetzen tote Biomasse.",
+   "Produzenten sind Pflanzen, die Biomasse aufbauen.",
+   "Primärkonsumenten fressen Pflanzen."
+  ],
+  "e": "Beispiele sind Orca, Löwe und Wolf. Fehlen sie, können sich Pflanzenfresser stark vermehren und Lebensräume verändern.",
+  "h": "Es ist ein Räuber, den niemand frisst.",
+  "d": 2,
+  "src": "Spektrum Lexikon der Biologie: Nahrungskette",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1emuz0d",
+  "s": "Pflanzen & Ökologie",
+  "q": "Mit welchen giftigen Pflanzen wird Bärlauch häufig verwechselt?",
+  "a": [
+   "Maiglöckchen und Herbstzeitlose",
+   "Brennnessel und Löwenzahn",
+   "Sauerampfer und Klee",
+   "Spitzwegerich und Giersch"
+  ],
+  "w": [
+   "",
+   "Brennnessel und Löwenzahn sind essbar und sehen anders aus.",
+   "Sauerampfer und Klee sind nicht gefährlich giftig.",
+   "Spitzwegerich und Giersch sind essbar."
+  ],
+  "e": "Bärlauch riecht nach Knoblauch. Die Geruchsprobe ist aber unsicher, weil die Finger noch vom vorigen Blatt riechen. Vergiftungen mit Herbstzeitlose können tödlich sein.",
+  "h": "Eine der giftigen Pflanzen blüht im Mai mit weißen Glöckchen.",
+  "d": 2,
+  "src": "BfR: bfr.bund.de (Verwechslung Bärlauch)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "8ipd9p",
+  "s": "Pflanzen & Ökologie",
+  "q": "Warum färben sich Blätter im Herbst gelb und rot?",
+  "a": [
+   "Der Baum baut das Chlorophyll ab",
+   "Kälte verfärbt die Zellwände",
+   "Pilze befallen die Blätter",
+   "Die Sonne bleicht sie aus"
+  ],
+  "w": [
+   "",
+   "Kälte färbt keine Zellwände.",
+   "Pilzbefall ist nicht der Grund für die Herbstfärbung.",
+   "Ausbleichen durch Sonne erklärt kein Rot."
+  ],
+  "e": "Der grüne Farbstoff wird abgebaut und seine Bausteine gespeichert. Dann werden gelbe Carotinoide sichtbar, rote Anthocyane bilden manche Bäume neu.",
+  "h": "Der grüne Farbstoff verschwindet.",
+  "d": 2,
+  "src": "Spektrum Lexikon der Biologie: Laubfärbung",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "xgvwv6",
+  "s": "Pflanzen & Ökologie",
+  "q": "Warum werfen Laubbäume im Herbst ihre Blätter ab?",
+  "a": [
+   "Damit sie im Winter nicht austrocknen",
+   "Weil die Blätter erfrieren würden",
+   "Um Platz für Früchte zu schaffen",
+   "Weil Tiere sie sonst fressen würden"
+  ],
+  "w": [
+   "",
+   "Erfrieren ist nicht der Hauptgrund, sondern Wasserverlust.",
+   "Die Früchte reifen schon vorher.",
+   "Fraßschutz ist nicht der Grund."
+  ],
+  "e": "Über die Blätter verdunstet Wasser. Ist der Boden gefroren, könnte der Baum es nicht nachliefern. Nadelbäume verdunsten dank Wachsschicht weniger.",
+  "h": "Gefrorener Boden liefert kein Wasser.",
+  "d": 2,
+  "src": "Spektrum Lexikon der Biologie: Laubfall",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1q1tiuj",
+  "s": "Pflanzen & Ökologie",
+  "q": "Warum sollte man Raupen des Eichenprozessionsspinners nicht berühren?",
+  "a": [
+   "Ihre Brennhaare reizen Haut und Atemwege",
+   "Sie beißen mit giftigen Kiefern",
+   "Sie übertragen Borreliose",
+   "Sie spritzen eine ätzende Säure"
+  ],
+  "w": [
+   "",
+   "Die Raupen beißen keine Menschen.",
+   "Borreliose übertragen Zecken.",
+   "Säure spritzen etwa Waldameisen."
+  ],
+  "e": "Die feinen Haare enthalten das Nesselgift Thaumetopoein. Sie fliegen mit dem Wind und bleiben in alten Nestern jahrelang wirksam.",
+  "h": "Die Gefahr geht von winzigen Härchen aus.",
+  "d": 2,
+  "src": "Umweltbundesamt: umweltbundesamt.de (Eichenprozessionsspinner)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1qfa1p8",
+  "s": "Pflanzen & Ökologie",
+  "q": "Warum gilt die eingeschleppte Beifuß-Ambrosie als Problem?",
+  "a": [
+   "Ihr Pollen löst starke Allergien aus",
+   "Ihre Blätter sind tödlich giftig",
+   "Sie zerstört Hausfundamente",
+   "Sie lockt Stechmücken an"
+  ],
+  "w": [
+   "",
+   "Ihre Blätter sind nicht tödlich giftig.",
+   "Fundamente schädigt etwa der Japanische Staudenknöterich.",
+   "Mücken zieht sie nicht besonders an."
+  ],
+  "e": "Schon wenige Pollen reichen für Heuschnupfen oder Asthma. Sie blüht spät im Jahr und verlängert so die Pollensaison bis in den Herbst.",
+  "h": "Es geht um Heuschnupfen.",
+  "d": 3,
+  "src": "Julius Kühn-Institut: ambrosia.julius-kuehn.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1hjlzck",
+  "s": "Pflanzen & Ökologie",
+  "q": "Sind Pilze Pflanzen?",
+  "a": [
+   "Nein, sie bilden ein eigenes Reich",
+   "Ja, sie sind blütenlose Pflanzen",
+   "Ja, sie gehören zu den Moosen",
+   "Nein, sie sind Bakterien"
+  ],
+  "w": [
+   "",
+   "Pilze betreiben keine Fotosynthese.",
+   "Moose sind grüne Pflanzen.",
+   "Pilze haben einen Zellkern, Bakterien nicht."
+  ],
+  "e": "Pilze ernähren sich von organischem Material und haben Zellwände aus Chitin. Sie sind näher mit Tieren verwandt als mit Pflanzen.",
+  "h": "Sie haben kein Chlorophyll.",
+  "d": 2,
+  "src": "Spektrum Lexikon der Biologie: Pilze",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1yriswj",
+  "s": "Pflanzen & Ökologie",
+  "q": "Was bedroht Eisbären am stärksten?",
+  "a": [
+   "Der Rückgang des Meereises",
+   "Die Jagd durch Wölfe",
+   "Ein Mangel an Süßwasser",
+   "Die Konkurrenz durch Pinguine"
+  ],
+  "w": [
+   "",
+   "Wölfe sind keine Bedrohung für erwachsene Eisbären.",
+   "Süßwasser ist nicht ihr Problem.",
+   "Pinguine leben nur auf der Südhalbkugel."
+  ],
+  "e": "Eisbären jagen Robben vom Meereis aus. Durch die Erwärmung der Arktis schmilzt das Eis früher und bildet sich später.",
+  "h": "Sie jagen vom Eis aus.",
+  "d": 1,
+  "src": "WWF: wwf.de (Eisbär)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1n96z6y",
+  "s": "Pflanzen & Ökologie",
+  "q": "Wie stark ging laut Krefelder Studie (2017) die Biomasse fliegender Insekten in deutschen Schutzgebieten zurück?",
+  "a": [
+   "Um mehr als 75 %",
+   "Um etwa 10 %",
+   "Um etwa 30 %",
+   "Gar nicht"
+  ],
+  "w": [
+   "",
+   "Der Rückgang war viel stärker.",
+   "Der Rückgang war mehr als doppelt so groß.",
+   "Die Studie zeigte einen dramatischen Rückgang."
+  ],
+  "e": "Untersucht wurden 27 Jahre (1989 bis 2016) an 63 Standorten. Die Studie löste die Debatte um das Insektensterben aus.",
+  "h": "Drei Viertel sind verschwunden.",
+  "d": 3,
+  "src": "Hallmann u. a., PLOS ONE 2017",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
