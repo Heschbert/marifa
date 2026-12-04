@@ -4337,5 +4337,212 @@
   "src": "Duden: Bär (Redewendungen)",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "zxkbuf",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Wer schrieb „Emil und die Detektive“ (1929)?",
+  "a": [
+   "Erich Kästner",
+   "Michael Ende",
+   "Otfried Preußler",
+   "Cornelia Funke"
+  ],
+  "w": [
+   "",
+   "Ende schrieb „Momo“.",
+   "Preußler schrieb „Die kleine Hexe“ und „Krabat“.",
+   "Funke schrieb „Tintenherz“."
+  ],
+  "e": "Der Roman spielt in Berlin. Kästner schrieb auch „Das doppelte Lottchen“ und „Das fliegende Klassenzimmer“.",
+  "h": "Er schrieb auch „Das doppelte Lottchen“.",
+  "d": 1,
+  "src": "Brockhaus: Erich Kästner",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "12ihg9w",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Von wem stammt die Ballade „Der Erlkönig“?",
+  "a": [
+   "Johann Wolfgang von Goethe",
+   "Friedrich Schiller",
+   "Heinrich Heine",
+   "Theodor Fontane"
+  ],
+  "w": [
+   "",
+   "Schiller schrieb etwa „Die Bürgschaft“.",
+   "Heine schrieb „Die Lorelei“.",
+   "Fontane schrieb „Herr von Ribbeck auf Ribbeck im Havelland“."
+  ],
+  "e": "„Wer reitet so spät durch Nacht und Wind?“ Ein Vater reitet mit seinem fiebernden Kind, das am Ende tot ist. Schubert vertonte die Ballade.",
+  "h": "Schubert vertonte sie.",
+  "d": 2,
+  "src": "Brockhaus: Erlkönig",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1b29pxa",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Wer schrieb „Moby Dick“?",
+  "a": [
+   "Herman Melville",
+   "Mark Twain",
+   "Jack London",
+   "Ernest Hemingway"
+  ],
+  "w": [
+   "",
+   "Twain schrieb „Tom Sawyer“.",
+   "London schrieb „Ruf der Wildnis“.",
+   "Hemingway schrieb „Der alte Mann und das Meer“."
+  ],
+  "e": "Der Roman von 1851 erzählt von Kapitän Ahab und seiner Jagd auf einen weißen Wal. Er beginnt mit „Nennt mich Ismael“.",
+  "h": "Kapitän Ahab jagt einen weißen Wal.",
+  "d": 2,
+  "src": "Brockhaus: Melville",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1dd7rp0",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Wer schrieb „Alice im Wunderland“?",
+  "a": [
+   "Lewis Carroll",
+   "Roald Dahl",
+   "Charles Dickens",
+   "Oscar Wilde"
+  ],
+  "w": [
+   "",
+   "Dahl schrieb „Matilda“.",
+   "Dickens schrieb „Oliver Twist“.",
+   "Wilde schrieb „Das Bildnis des Dorian Gray“."
+  ],
+  "e": "Der Mathematiker Charles Dodgson schrieb unter diesem Pseudonym. Das Buch erschien 1865.",
+  "h": "Der Autor war Mathematiker.",
+  "d": 1,
+  "src": "Brockhaus: Lewis Carroll",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "edozb0",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Welche Farbe entsteht, wenn man blaue und gelbe Malfarbe mischt?",
+  "a": [
+   "Grün",
+   "Violett",
+   "Orange",
+   "Braun"
+  ],
+  "w": [
+   "",
+   "Violett entsteht aus Blau und Rot.",
+   "Orange entsteht aus Rot und Gelb.",
+   "Braun entsteht eher aus allen drei."
+  ],
+  "e": "Beim Mischen von Farben schluckt jede Farbe einen Teil des Lichts. Übrig bleibt, was beide zurückwerfen.",
+  "h": "Die Farbe von Gras.",
+  "d": 1,
+  "src": "Brockhaus: Farbmischung",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1f1xpbi",
+  "s": "Sprache & Rechtschreibung",
+  "q": "Was ist ein Substantiv?",
+  "a": [
+   "Ein Hauptwort wie „Haus“",
+   "Ein Tuwort wie „laufen“",
+   "Ein Eigenschaftswort wie „schön“",
+   "Ein Bindewort wie „und“"
+  ],
+  "w": [
+   "",
+   "Das ist ein Verb.",
+   "Das ist ein Adjektiv.",
+   "Das ist eine Konjunktion."
+  ],
+  "e": "Substantive werden im Deutschen großgeschrieben und haben einen Artikel.",
+  "h": "Es wird großgeschrieben.",
+  "d": 1,
+  "src": "Duden: Substantiv",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "sr8moz",
+  "s": "Sprache & Rechtschreibung",
+  "q": "Wie lautet der Plural von „Kaktus“?",
+  "a": [
+   "Kakteen",
+   "Kaktusse",
+   "Kakti",
+   "Kaktusen"
+  ],
+  "w": [
+   "",
+   "Diese Form ist umgangssprachlich und laut Duden möglich, aber nicht die übliche.",
+   "Das ist eine falsche lateinische Form.",
+   "Diese Form gibt es nicht."
+  ],
+  "e": "Der Duden nennt „Kakteen“ als Standardform. „Kaktusse“ ist umgangssprachlich ebenfalls verzeichnet.",
+  "h": "Es klingt nach einem See.",
+  "d": 2,
+  "src": "Duden: Kaktus",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "uziiac",
+  "s": "Sprache & Rechtschreibung",
+  "q": "Was bedeutet „Tomaten auf den Augen haben“?",
+  "a": [
+   "Offensichtliches übersehen",
+   "Sehr müde und erschöpft sein",
+   "Vor Wut rot im Gesicht werden",
+   "Ungewöhnlich scharf sehen können"
+  ],
+  "w": [
+   "",
+   "Müdigkeit ist nicht gemeint.",
+   "Wut ist nicht gemeint.",
+   "Es meint das Gegenteil."
+  ],
+  "e": "Die Herkunft ist nicht sicher geklärt. Gemeint ist, dass jemand etwas übersieht, das direkt vor ihm liegt.",
+  "h": "Es geht ums Wahrnehmen.",
+  "d": 1,
+  "src": "Duden: Tomate (Redewendungen)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1jhba5i",
+  "s": "Sprache & Rechtschreibung",
+  "q": "Was bedeutet „den Nagel auf den Kopf treffen“?",
+  "a": [
+   "Genau das Richtige sagen",
+   "Sich beim Hämmern verletzen",
+   "Einen Streit beginnen",
+   "Eine Arbeit schlampig machen"
+  ],
+  "w": [
+   "",
+   "Wörtlich nimmt man die Wendung nicht.",
+   "Streit ist nicht gemeint.",
+   "Es meint das Gegenteil."
+  ],
+  "e": "Wer beim Hämmern den Nagelkopf genau trifft, macht es richtig. Übertragen: den Kern einer Sache erfassen.",
+  "h": "Es ist ein Lob.",
+  "d": 1,
+  "src": "Duden: Nagel (Redewendungen)",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
