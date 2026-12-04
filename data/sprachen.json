@@ -2373,5 +2373,281 @@
   "p": 3,
   "rv": "2026-12-04",
   "zOk": true
+ },
+ {
+  "id": "eedbek",
+  "s": "Sprachen der Welt",
+  "q": "Welche drei Amtssprachen hat Belgien?",
+  "a": [
+   "Niederländisch, Französisch, Deutsch",
+   "Französisch, Englisch, Deutsch",
+   "Niederländisch, Englisch, Französisch",
+   "Französisch, Luxemburgisch, Deutsch"
+  ],
+  "w": [
+   "",
+   "Englisch ist keine Amtssprache Belgiens.",
+   "Englisch ist keine Amtssprache Belgiens.",
+   "Luxemburgisch ist Amtssprache in Luxemburg."
+  ],
+  "e": "Flandern spricht Niederländisch, die Wallonie Französisch und eine kleine Gemeinschaft im Osten Deutsch. Brüssel ist zweisprachig.",
+  "h": "Eine Sprache spricht nur eine kleine Gemeinschaft im Osten.",
+  "d": 2,
+  "src": "Belgische Regierung: belgium.be",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "adm9kg",
+  "s": "Sprachen der Welt",
+  "q": "In welcher Sprache bedankt man sich mit „Arigatō“?",
+  "a": [
+   "Japanisch",
+   "Chinesisch",
+   "Koreanisch",
+   "Thailändisch"
+  ],
+  "w": [
+   "",
+   "Auf Chinesisch sagt man „Xièxie“.",
+   "Auf Koreanisch sagt man etwa „Kamsahamnida“.",
+   "Auf Thailändisch sagt man „Khop khun“."
+  ],
+  "e": "Höflicher ist „Arigatō gozaimasu“. Das Wort stammt nicht, wie oft behauptet, vom portugiesischen „obrigado“.",
+  "h": "Das Land ist ein Inselstaat.",
+  "d": 1,
+  "src": "Brockhaus: Japanische Sprache",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "u988st",
+  "s": "Sprachen der Welt",
+  "q": "Welche Sprache ist Amtssprache im Iran?",
+  "a": [
+   "Persisch",
+   "Arabisch",
+   "Türkisch",
+   "Urdu"
+  ],
+  "w": [
+   "",
+   "Arabisch ist Sprache des Korans, aber nicht Amtssprache.",
+   "Türkische Sprachen spricht eine Minderheit.",
+   "Urdu ist Amtssprache in Pakistan."
+  ],
+  "e": "Persisch, auch Farsi genannt, ist eine indogermanische Sprache und damit mit dem Deutschen entfernt verwandt. Geschrieben wird es in arabischer Schrift.",
+  "h": "Es ist mit dem Deutschen entfernt verwandt.",
+  "d": 2,
+  "src": "Brockhaus: Persische Sprache",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "ney0nm",
+  "s": "Sprachen der Welt",
+  "q": "In welchen afrikanischen Ländern ist Portugiesisch Amtssprache?",
+  "a": [
+   "Angola und Mosambik",
+   "Kenia und Tansania",
+   "Marokko und Algerien",
+   "Nigeria und Ghana"
+  ],
+  "w": [
+   "",
+   "Dort sind Swahili und Englisch Amtssprachen.",
+   "Dort sind Arabisch und Tamazight Amtssprachen.",
+   "Dort ist Englisch Amtssprache."
+  ],
+  "e": "Beide waren bis 1975 portugiesische Kolonien. Weltweit sprechen rund 260 Millionen Menschen Portugiesisch.",
+  "h": "Beide waren bis 1975 Kolonien.",
+  "d": 2,
+  "src": "Comunidade dos Países de Língua Portuguesa: cplp.org",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "yf2fz9",
+  "s": "Sprachen der Welt",
+  "q": "Wie viele Buchstaben hat das englische Alphabet?",
+  "a": [
+   "26",
+   "24",
+   "28",
+   "30"
+  ],
+  "w": [
+   "",
+   "Es sind zwei mehr.",
+   "Es sind zwei weniger.",
+   "So viele hat das deutsche Alphabet mit Umlauten und ß."
+  ],
+  "e": "Englisch kommt ohne Umlaute und ß aus. Das griechische Alphabet hat dagegen 24 Buchstaben.",
+  "h": "Ohne Umlaute und ß.",
+  "d": 1,
+  "src": "Oxford English Dictionary: oed.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1d88jx8",
+  "s": "Wörter & Herkunft",
+  "q": "Was bedeutet „Veni, vidi, vici“?",
+  "a": [
+   "Ich kam, sah und siegte",
+   "Gott ist mit uns",
+   "Der Würfel ist gefallen",
+   "Teile und herrsche"
+  ],
+  "w": [
+   "",
+   "Das hieße „Gott mit uns“.",
+   "Das ist „Alea iacta est“.",
+   "Das ist „Divide et impera“."
+  ],
+  "e": "Caesar meldete so 47 v. Chr. seinen schnellen Sieg über König Pharnakes bei Zela. Auch „Alea iacta est“ wird ihm zugeschrieben.",
+  "h": "Caesar meldete so einen Sieg.",
+  "d": 1,
+  "src": "Sueton: Caesar 37",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "8yhflx",
+  "s": "Wörter & Herkunft",
+  "q": "Was bedeutet das englische Wort „handy“?",
+  "a": [
+   "Praktisch",
+   "Mobiltelefon",
+   "Händler",
+   "Handschuh"
+  ],
+  "w": [
+   "",
+   "Ein Handy heißt auf Englisch „mobile phone“ oder „cell phone“.",
+   "Händler heißt „dealer“ oder „trader“.",
+   "Handschuh heißt „glove“."
+  ],
+  "e": "Das deutsche „Handy“ ist ein Scheinanglizismus. Englischsprachige verstehen darunter kein Telefon.",
+  "h": "Es ist ein falscher Freund.",
+  "d": 2,
+  "src": "Duden: Handy",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1ojcqio",
+  "s": "Wörter & Herkunft",
+  "q": "Was bedeutet das englische Wort „also“?",
+  "a": [
+   "Auch",
+   "Also",
+   "Deshalb",
+   "Allein"
+  ],
+  "w": [
+   "",
+   "„Also“ im deutschen Sinn heißt „so“ oder „therefore“.",
+   "Das heißt „therefore“.",
+   "Allein heißt „alone“."
+  ],
+  "e": "Gleich geschrieben, aber andere Bedeutung: Solche Wörter heißen falsche Freunde.",
+  "h": "Es ist ein falscher Freund.",
+  "d": 1,
+  "src": "Duden: falscher Freund",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1pqtomf",
+  "s": "Wörter & Herkunft",
+  "q": "Was bedeutet das englische Wort „chef“?",
+  "a": [
+   "Koch",
+   "Chef",
+   "Vorgesetzte",
+   "Häuptling"
+  ],
+  "w": [
+   "",
+   "Ein Chef im deutschen Sinn ist ein „boss“.",
+   "Vorgesetzte heißen „boss“ oder „supervisor“.",
+   "Häuptling heißt „chief“."
+  ],
+  "e": "Gemeint ist meist ein Küchenchef oder Koch. Beide Wörter stammen vom französischen „chef“ für Oberhaupt.",
+  "h": "Man trifft ihn in der Küche.",
+  "d": 2,
+  "src": "Oxford English Dictionary: oed.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1gd3rt6",
+  "s": "Wörter & Herkunft",
+  "q": "Was bedeutet das Wort „Bibel“ ursprünglich?",
+  "a": [
+   "Bücher",
+   "Gottes Wort",
+   "Gesetz",
+   "Heiliges Licht"
+  ],
+  "w": [
+   "",
+   "Das ist eine Deutung, nicht die Wortbedeutung.",
+   "Das hebräische Wort für Gesetz ist „Tora“.",
+   "Das ist keine Wortbedeutung."
+  ],
+  "e": "Es kommt vom griechischen „ta biblia“, die Bücher. Die Bibel ist eine Sammlung vieler Schriften.",
+  "h": "Die Bibel ist eine Sammlung von Schriften.",
+  "d": 2,
+  "src": "Deutsche Bibelgesellschaft: die-bibel.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "zca6j7",
+  "s": "Wörter & Herkunft",
+  "q": "Was bedeutet „Dinosaurier“ wörtlich?",
+  "a": [
+   "Schreckliche Echse",
+   "Riesiger Vogel",
+   "Uraltes Tier",
+   "Donnernder Fuß"
+  ],
+  "w": [
+   "",
+   "„Vogel“ steckt nicht im Namen.",
+   "„Uralt“ steckt nicht im Namen.",
+   "Das wäre eher „Brontopodus“."
+  ],
+  "e": "Der britische Forscher Richard Owen prägte den Namen 1842 aus griechisch „deinos“ (schrecklich) und „sauros“ (Echse).",
+  "h": "Der Name ist griechisch.",
+  "d": 2,
+  "src": "Natural History Museum London: nhm.ac.uk",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "11zdiri",
+  "s": "Wörter & Herkunft",
+  "q": "Woher stammt das Wort „Hängematte“?",
+  "a": [
+   "Aus einer Sprache der Karibik",
+   "Vom deutschen „hängen“ und „Matte“",
+   "Aus dem Hindi",
+   "Aus dem Lateinischen"
+  ],
+  "w": [
+   "",
+   "Das ist eine spätere Umdeutung.",
+   "Aus dem Hindi stammt etwa „Pyjama“.",
+   "Ein lateinisches Wort ist es nicht."
+  ],
+  "e": "Die Taíno nannten es „hamaca“. Über das Niederländische „hangmat“ wurde es so umgedeutet, dass es deutsch klingt.",
+  "h": "Es klingt nur deutsch.",
+  "d": 3,
+  "src": "Duden: Hängematte",
+  "p": 3,
+  "rv": "2026-12-04"
  }
 ]
