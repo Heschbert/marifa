@@ -4431,5 +4431,190 @@
   "src": "Europäische Behörde für Lebensmittelsicherheit: efsa.europa.eu",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "151h94u",
+  "s": "Körper & Medizin",
+  "q": "Welcher ist der größte Muskel des Menschen?",
+  "a": [
+   "Der große Gesäßmuskel",
+   "Der Bizeps",
+   "Das Herz",
+   "Der Kaumuskel"
+  ],
+  "w": [
+   "",
+   "Der Bizeps ist viel kleiner.",
+   "Das Herz ist ein Hohlmuskel, aber nicht der größte.",
+   "Der Kaumuskel gilt als besonders kräftig, ist aber klein."
+  ],
+  "e": "Er streckt die Hüfte und ist beim Aufstehen, Treppensteigen und Laufen gefordert.",
+  "h": "Man sitzt darauf.",
+  "d": 1,
+  "src": "Brockhaus: Gesäßmuskulatur",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "fnhnwv",
+  "s": "Körper & Medizin",
+  "q": "Was unterscheidet eine echte Grippe meist von einer Erkältung?",
+  "a": [
+   "Sie beginnt plötzlich mit hohem Fieber",
+   "Sie wird von Bakterien ausgelöst",
+   "Sie verläuft immer harmloser",
+   "Sie betrifft nur die Nase"
+  ],
+  "w": [
+   "",
+   "Beide werden von Viren ausgelöst.",
+   "Die Grippe verläuft oft schwerer.",
+   "Die Grippe erfasst den ganzen Körper."
+  ],
+  "e": "Typisch für Influenza sind schlagartiges Krankheitsgefühl, Fieber, Glieder- und Kopfschmerzen. Eine Erkältung beginnt schleichend mit Schnupfen und Halskratzen.",
+  "h": "Sie trifft einen wie ein Schlag.",
+  "d": 1,
+  "src": "Robert Koch-Institut: rki.de (Influenza)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "rrmk40",
+  "s": "Körper & Medizin",
+  "q": "Wofür steht beim Hautcheck die ABCDE-Regel?",
+  "a": [
+   "Merkmale verdächtiger Muttermale",
+   "Schritte der Wiederbelebung",
+   "Die wichtigsten Vitamine",
+   "Stufen des Sonnenschutzes"
+  ],
+  "w": [
+   "",
+   "Für die Wiederbelebung gibt es andere Schemata.",
+   "Vitamine heißen zwar A bis E, die Regel meint das aber nicht.",
+   "Sonnenschutz wird mit dem Lichtschutzfaktor angegeben."
+  ],
+  "e": "A wie Asymmetrie, B wie Begrenzung, C wie Colour (Farbe), D wie Durchmesser und E wie Entwicklung. Auffällige Male sollte man ärztlich prüfen lassen.",
+  "h": "Es geht um schwarzen Hautkrebs.",
+  "d": 2,
+  "src": "Deutsche Krebshilfe: krebshilfe.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "s1o8v1",
+  "s": "Körper & Medizin",
+  "q": "Welche Hormone bildet die Schilddrüse vor allem?",
+  "a": [
+   "Hormone, die den Stoffwechsel steuern",
+   "Insulin für den Blutzucker",
+   "Adrenalin bei Stress",
+   "Geschlechtshormone"
+  ],
+  "w": [
+   "",
+   "Insulin bildet die Bauchspeicheldrüse.",
+   "Adrenalin bildet die Nebenniere.",
+   "Geschlechtshormone bilden vor allem Eierstöcke und Hoden."
+  ],
+  "e": "Die Schilddrüsenhormone T3 und T4 brauchen Jod. Eine Überfunktion beschleunigt den Körper, eine Unterfunktion macht müde und träge.",
+  "h": "Für sie braucht der Körper Jod.",
+  "d": 2,
+  "src": "Gesundheitsinformation.de (IQWiG)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1v589gt",
+  "s": "Körper & Medizin",
+  "q": "Wie nennt man dauerhaft zu hohen Blutdruck?",
+  "a": [
+   "Hypertonie",
+   "Hypotonie",
+   "Arrhythmie",
+   "Anämie"
+  ],
+  "w": [
+   "",
+   "Hypotonie ist zu niedriger Blutdruck.",
+   "Arrhythmie ist ein unregelmäßiger Herzschlag.",
+   "Anämie ist Blutarmut."
+  ],
+  "e": "Etwa jeder dritte Erwachsene in Deutschland ist betroffen. Bluthochdruck tut oft nicht weh, erhöht aber das Risiko für Herzinfarkt und Schlaganfall.",
+  "h": "„Hyper“ heißt „über“.",
+  "d": 2,
+  "src": "Deutsche Hochdruckliga: hochdruckliga.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "zhvc07",
+  "s": "Körper & Medizin",
+  "q": "Was ist ein Bandscheibenvorfall?",
+  "a": [
+   "Gewebe der Bandscheibe drückt auf Nerven",
+   "Ein Bruch eines Wirbelknochens",
+   "Eine Entzündung der Rückenmuskeln",
+   "Ein gerissenes Kreuzband"
+  ],
+  "w": [
+   "",
+   "Das ist ein Wirbelbruch.",
+   "Das ist keine Bandscheibe.",
+   "Das Kreuzband liegt im Knie."
+  ],
+  "e": "Der weiche Kern tritt durch den Faserring aus. Viele Vorfälle bessern sich ohne Operation mit Bewegung und Schmerzmitteln.",
+  "h": "Die Bandscheiben liegen zwischen den Wirbeln.",
+  "d": 2,
+  "src": "Gesundheitsinformation.de (IQWiG)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "c7n1fy",
+  "s": "Ernährung & Lebensstil",
+  "q": "Wie lange sollte man Säuglinge laut WHO ausschließlich stillen, wenn möglich?",
+  "a": [
+   "Etwa sechs Monate",
+   "Etwa vier Wochen",
+   "Etwa zwei Jahre",
+   "Bis zum ersten Zahn"
+  ],
+  "w": [
+   "",
+   "Das ist deutlich kürzer als empfohlen.",
+   "Weitergestillt werden kann so lange, ausschließlich aber nicht.",
+   "Das ist kein Kriterium."
+  ],
+  "e": "Danach kommt Beikost hinzu, Stillen kann weitergehen. In Deutschland empfiehlt das Netzwerk Gesund ins Leben ausschließliches Stillen mindestens bis zum Beginn des 5. Monats.",
+  "h": "Ein halbes Jahr.",
+  "d": 2,
+  "src": "WHO: who.int (Breastfeeding)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1widdvm",
+  "s": "Erste Hilfe",
+  "q": "Was ist bei Verdacht auf einen Schlaganfall am wichtigsten?",
+  "a": [
+   "Sofort 112 rufen",
+   "Erst einmal abwarten und Ruhe geben",
+   "Etwas zu trinken geben",
+   "Eine Kopfschmerztablette geben"
+  ],
+  "w": [
+   "",
+   "Abwarten kostet Hirngewebe.",
+   "Schluckstörungen sind möglich, Trinken kann gefährlich sein.",
+   "Manche Schmerzmittel können eine Blutung verschlimmern."
+  ],
+  "e": "Nur in den ersten Stunden lassen sich Gerinnsel auflösen oder entfernen. Uhrzeit des Beginns merken, das hilft der Klinik.",
+  "h": "Jede Minute zählt.",
+  "d": 1,
+  "src": "Deutsche Schlaganfall-Hilfe: schlaganfall-hilfe.de",
+  "p": 1,
+  "rv": "2026-12-04"
  }
 ]
