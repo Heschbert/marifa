@@ -4626,5 +4626,259 @@
   "src": "Deutscher Wetterdienst: dwd.de",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "eq6vtx",
+  "s": "Physik & Astronomie",
+  "q": "Welcher Planet ist der Sonne am nächsten?",
+  "a": [
+   "Merkur",
+   "Venus",
+   "Mars",
+   "Erde"
+  ],
+  "w": [
+   "",
+   "Die Venus ist der zweite Planet.",
+   "Mars ist der vierte Planet.",
+   "Die Erde ist der dritte Planet."
+  ],
+  "e": "Merkur ist zugleich der kleinste Planet. Er hat keine nennenswerte Atmosphäre, deshalb schwankt seine Temperatur extrem.",
+  "h": "Er ist auch der kleinste Planet.",
+  "d": 1,
+  "src": "NASA: science.nasa.gov (Mercury)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "rgw6cd",
+  "s": "Physik & Astronomie",
+  "q": "Welcher Planet wird „Roter Planet“ genannt?",
+  "a": [
+   "Mars",
+   "Jupiter",
+   "Venus",
+   "Saturn"
+  ],
+  "w": [
+   "",
+   "Jupiter hat zwar einen roten Fleck, heißt aber nicht so.",
+   "Die Venus erscheint gelblich-weiß.",
+   "Saturn ist für seine Ringe bekannt."
+  ],
+  "e": "Eisenoxid, also Rost, färbt den Staub auf seiner Oberfläche rötlich. Dort steht mit dem Olympus Mons der höchste bekannte Vulkan im Sonnensystem.",
+  "h": "Rost färbt seine Oberfläche.",
+  "d": 1,
+  "src": "NASA: science.nasa.gov (Mars)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "kzc5kn",
+  "s": "Physik & Astronomie",
+  "q": "Warum gilt Pluto seit 2006 nicht mehr als Planet?",
+  "a": [
+   "Er hat seine Umlaufbahn nicht freigeräumt",
+   "Er ist inzwischen zerbrochen",
+   "Er umkreist gar nicht die Sonne",
+   "Er besteht nur aus Gas"
+  ],
+  "w": [
+   "",
+   "Pluto existiert weiter unverändert.",
+   "Er umkreist die Sonne.",
+   "Pluto besteht aus Gestein und Eis."
+  ],
+  "e": "Die Internationale Astronomische Union stufte ihn als Zwergplanet ein. Im Kuipergürtel gibt es viele ähnliche Körper.",
+  "h": "In seiner Umgebung kreisen viele ähnliche Körper.",
+  "d": 2,
+  "src": "Internationale Astronomische Union: iau.org",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "ujtodo",
+  "s": "Physik & Astronomie",
+  "q": "Warum kocht Wasser auf hohen Bergen schon unter 100 °C?",
+  "a": [
+   "Der Luftdruck ist niedriger",
+   "Die Luft ist kälter",
+   "Das Wasser ist reiner",
+   "Die Schwerkraft ist geringer"
+  ],
+  "w": [
+   "",
+   "Die Lufttemperatur bestimmt den Siedepunkt nicht.",
+   "Die Reinheit spielt kaum eine Rolle.",
+   "Die Schwerkraft ändert sich dort kaum."
+  ],
+  "e": "Auf der Zugspitze siedet Wasser bei etwa 90 °C, auf dem Everest bei rund 70 °C. Nudeln brauchen dort länger.",
+  "h": "Es hat mit der Luft über dem Topf zu tun.",
+  "d": 2,
+  "src": "Brockhaus: Siedepunkt",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "2o9zry",
+  "s": "Physik & Astronomie",
+  "q": "In welcher Einheit misst man die elektrische Stromstärke?",
+  "a": [
+   "Ampere",
+   "Volt",
+   "Watt",
+   "Ohm"
+  ],
+  "w": [
+   "",
+   "Volt ist die Einheit der Spannung.",
+   "Watt ist die Einheit der Leistung.",
+   "Ohm ist die Einheit des Widerstands."
+  ],
+  "e": "Benannt ist sie nach André-Marie Ampère. Eine typische Haushaltssicherung lässt 16 Ampere durch.",
+  "h": "Haushaltssicherungen haben oft 16 davon.",
+  "d": 1,
+  "src": "Physikalisch-Technische Bundesanstalt: ptb.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "km719o",
+  "s": "Physik & Astronomie",
+  "q": "Wohin zeigt die Nadel eines Kompasses?",
+  "a": [
+   "Zum magnetischen Pol im Norden",
+   "Genau zum geografischen Nordpol",
+   "Zur Sonne",
+   "Zum nächsten Eisenerz"
+  ],
+  "w": [
+   "",
+   "Der magnetische Pol liegt einige hundert Kilometer davon entfernt und wandert.",
+   "Die Sonne hat damit nichts zu tun.",
+   "Eisenerz lenkt nur in der Nähe leicht ab."
+  ],
+  "e": "Die Nadel richtet sich am Erdmagnetfeld aus. Physikalisch ist der Pol im Norden ein magnetischer Südpol, weil er den Nordpol der Nadel anzieht.",
+  "h": "Die Erde ist ein großer Magnet.",
+  "d": 2,
+  "src": "Deutsches GeoForschungsZentrum: gfz.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1jummmu",
+  "s": "Technik & IT",
+  "q": "Wer baute 1886 das erste praktisch nutzbare Automobil mit Benzinmotor?",
+  "a": [
+   "Carl Benz",
+   "Henry Ford",
+   "Rudolf Diesel",
+   "Gottlieb Daimler"
+  ],
+  "w": [
+   "",
+   "Ford führte 1913 das Fließband ein.",
+   "Diesel entwickelte einen anderen Motor.",
+   "Daimler baute im selben Jahr eine Motorkutsche, das Patent hatte aber Benz."
+  ],
+  "e": "Das Patent für den „Benz Patent-Motorwagen Nummer 1“ stammt vom Januar 1886. Seine Frau Bertha machte 1888 die erste Fernfahrt.",
+  "h": "Seine Frau fuhr damit 1888 nach Pforzheim.",
+  "d": 1,
+  "src": "Mercedes-Benz Classic: group.mercedes-benz.com",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1vrj9oi",
+  "s": "Technik & IT",
+  "q": "Wem gelang 1903 der erste gesteuerte Motorflug?",
+  "a": [
+   "Den Brüdern Wright",
+   "Otto Lilienthal",
+   "Ferdinand von Zeppelin",
+   "Den Brüdern Montgolfier"
+  ],
+  "w": [
+   "",
+   "Lilienthal flog ab 1891 als Gleitflieger ohne Motor.",
+   "Zeppelin baute Luftschiffe.",
+   "Sie starteten 1783 mit einem Heißluftballon."
+  ],
+  "e": "Der erste Flug in Kitty Hawk dauerte 12 Sekunden und führte über 37 Meter.",
+  "h": "Es waren zwei Brüder aus den USA.",
+  "d": 1,
+  "src": "Smithsonian National Air and Space Museum: airandspace.si.edu",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "34m0kq",
+  "s": "Technik & IT",
+  "q": "Welches Smartphone stellte Apple 2007 erstmals vor?",
+  "a": [
+   "Das iPhone",
+   "Das iPad",
+   "Den iPod",
+   "Das BlackBerry"
+  ],
+  "w": [
+   "",
+   "Das iPad kam 2010.",
+   "Der iPod kam 2001.",
+   "Das BlackBerry stammt von einer anderen Firma."
+  ],
+  "e": "Steve Jobs präsentierte es im Januar 2007. Die Bedienung per Fingertipp auf dem großen Touchscreen setzte sich danach durch.",
+  "h": "Steve Jobs stellte es vor.",
+  "d": 1,
+  "src": "Apple: apple.com (Newsroom 2007)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1ijfdsn",
+  "s": "Technik & IT",
+  "q": "Aus welchem Element bestehen die meisten Computerchips?",
+  "a": [
+   "Silizium",
+   "Kupfer",
+   "Gold",
+   "Aluminium"
+  ],
+  "w": [
+   "",
+   "Kupfer dient für Leiterbahnen.",
+   "Gold nutzt man für Kontakte.",
+   "Aluminium leitet, ist aber kein Halbleiter."
+  ],
+  "e": "Silizium ist ein Halbleiter und wird aus Quarzsand gewonnen. Daher der Name „Silicon Valley“.",
+  "h": "Ein Tal in Kalifornien ist danach benannt.",
+  "d": 1,
+  "src": "Brockhaus: Silicium",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "amt7s4",
+  "s": "Technik & IT",
+  "q": "Wer gründete 1975 die Firma Microsoft?",
+  "a": [
+   "Bill Gates und Paul Allen",
+   "Steve Jobs und Steve Wozniak",
+   "Larry Page und Sergey Brin",
+   "Mark Zuckerberg"
+  ],
+  "w": [
+   "",
+   "Sie gründeten 1976 Apple.",
+   "Sie gründeten 1998 Google.",
+   "Er gründete 2004 Facebook."
+  ],
+  "e": "Mit dem Betriebssystem MS-DOS und später Windows wurde Microsoft zu einem der größten Softwarekonzerne.",
+  "h": "Sie waren Schulfreunde aus Seattle.",
+  "d": 1,
+  "src": "Microsoft: news.microsoft.com",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
