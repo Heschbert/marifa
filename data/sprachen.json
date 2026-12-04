@@ -2649,5 +2649,213 @@
   "src": "Duden: Hängematte",
   "p": 3,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "1cuxyeg",
+  "s": "Wörter & Herkunft",
+  "q": "Was bedeutet das lateinische „omnibus“, aus dem unser Wort „Bus“ wurde?",
+  "a": [
+   "Für alle",
+   "Mit Rädern",
+   "Schneller Wagen",
+   "Durch die Stadt"
+  ],
+  "w": [
+   "",
+   "Räder heißen lateinisch „rotae“.",
+   "Das steckt nicht im Wort.",
+   "Das steckt nicht im Wort."
+  ],
+  "e": "„Omnibus“ ist der Dativ Plural von „omnis“ (jeder, alle). Ein Wagen für alle, also für die Allgemeinheit.",
+  "h": "Denk an „omnipräsent“.",
+  "d": 2,
+  "src": "Duden: Omnibus",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "n0wvun",
+  "s": "Wörter & Herkunft",
+  "q": "Was bedeutet das lateinische Wort „video“?",
+  "a": [
+   "Ich sehe",
+   "Ich zeige",
+   "Bild",
+   "Film"
+  ],
+  "w": [
+   "",
+   "„Ich zeige“ heißt „monstro“.",
+   "„Bild“ heißt „imago“.",
+   "Das ist kein lateinisches Wort."
+  ],
+  "e": "Von „videre“, sehen. Auch „Vision“ und „Visum“ gehen darauf zurück.",
+  "h": "Es ist eine Verbform.",
+  "d": 2,
+  "src": "Duden: Video",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1lwk0g4",
+  "s": "Wörter & Herkunft",
+  "q": "Was bedeutet „Ciao“ ursprünglich?",
+  "a": [
+   "Ihr Diener",
+   "Gute Reise",
+   "Bis morgen",
+   "Lebe wohl"
+  ],
+  "w": [
+   "",
+   "Das passt nicht zur Herkunft.",
+   "Das passt nicht zur Herkunft.",
+   "Das passt nicht zur Herkunft."
+  ],
+  "e": "Es kommt aus dem Venezianischen „s-ciào vostro“, wörtlich „Euer Sklave“, also eine höfliche Ergebenheitsformel.",
+  "h": "Es war eine höfliche Unterwerfungsformel.",
+  "d": 3,
+  "src": "Duden: ciao",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1sy4a8o",
+  "s": "Wörter & Herkunft",
+  "q": "Was bekommt man im britischen Englisch, wenn man „chips“ bestellt?",
+  "a": [
+   "Pommes frites",
+   "Kartoffelchips",
+   "Tortilla-Chips",
+   "Spielmarken"
+  ],
+  "w": [
+   "",
+   "Die heißen in Großbritannien „crisps“.",
+   "Das wären „tortilla chips“.",
+   "Spielchips heißen zwar auch „chips“, aber nicht im Imbiss."
+  ],
+  "e": "Daher „fish and chips“. Im amerikanischen Englisch heißen Pommes „French fries“ und Kartoffelchips „chips“.",
+  "h": "Denk an „fish and chips“.",
+  "d": 2,
+  "src": "Cambridge Dictionary: chips",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1uhlirv",
+  "s": "Wörter & Herkunft",
+  "q": "Was bedeutet das hebräische „Schalom“?",
+  "a": [
+   "Frieden",
+   "Danke",
+   "Gott",
+   "Familie"
+  ],
+  "w": [
+   "",
+   "„Danke“ heißt „toda“.",
+   "Das ist nicht gemeint.",
+   "Das ist nicht gemeint."
+  ],
+  "e": "Man nutzt es als Gruß zum Kommen und Gehen. Das arabische „Salam“ hat dieselbe Wurzel.",
+  "h": "Der arabische Gruß „Salam“ ist verwandt.",
+  "d": 1,
+  "src": "Duden: Schalom",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "8j5r2m",
+  "s": "Sprachen der Welt",
+  "q": "In welcher Sprache bedankt man sich mit „Dziękuję“?",
+  "a": [
+   "Polnisch",
+   "Tschechisch",
+   "Ungarisch",
+   "Rumänisch"
+  ],
+  "w": [
+   "",
+   "Auf Tschechisch sagt man „Děkuji“.",
+   "Auf Ungarisch sagt man „Köszönöm“.",
+   "Auf Rumänisch sagt man „Mulțumesc“."
+  ],
+  "e": "Polnisch ist eine westslawische Sprache und wird mit lateinischen Buchstaben und Sonderzeichen wie „ę“ geschrieben.",
+  "h": "Die Sprache unseres östlichen Nachbarn.",
+  "d": 2,
+  "src": "Duden: Polnisch",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "18grimd",
+  "s": "Sprachen der Welt",
+  "q": "In welcher Sprache sagt man „Spassibo“ für „Danke“?",
+  "a": [
+   "Russisch",
+   "Griechisch",
+   "Türkisch",
+   "Finnisch"
+  ],
+  "w": [
+   "",
+   "Auf Griechisch sagt man „Efcharistó“.",
+   "Auf Türkisch sagt man „Teşekkürler“.",
+   "Auf Finnisch sagt man „Kiitos“."
+  ],
+  "e": "Geschrieben wird es in kyrillischer Schrift: „спасибо“.",
+  "h": "Es wird kyrillisch geschrieben.",
+  "d": 1,
+  "src": "Duden: Russisch",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "bqq3po",
+  "s": "Sprachen der Welt",
+  "q": "Was bedeutet der Gruß „Namaste“?",
+  "a": [
+   "Ich verneige mich vor dir",
+   "Guten Appetit",
+   "Gute Nacht",
+   "Herzlich willkommen"
+  ],
+  "w": [
+   "",
+   "Das bedeutet er nicht.",
+   "Das bedeutet er nicht.",
+   "Das bedeutet er nicht."
+  ],
+  "e": "Der Gruß stammt aus dem Sanskrit und ist in Indien und Nepal üblich. Man legt dabei die Handflächen vor der Brust zusammen.",
+  "h": "Er stammt aus Indien.",
+  "d": 2,
+  "src": "Brockhaus: Namaste",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "173gnn5",
+  "s": "Sprachen der Welt",
+  "q": "Welche keltische Sprache ist in Wales neben Englisch Amtssprache?",
+  "a": [
+   "Walisisch",
+   "Gälisch",
+   "Bretonisch",
+   "Kornisch"
+  ],
+  "w": [
+   "",
+   "Schottisch-Gälisch spricht man in Schottland.",
+   "Bretonisch spricht man in Frankreich.",
+   "Kornisch ist in Cornwall fast ausgestorben und wird wiederbelebt."
+  ],
+  "e": "Laut Volkszählung 2021 spricht etwa jeder sechste Einwohner Walisisch. Ortsschilder sind zweisprachig.",
+  "h": "Die Sprache heißt wie das Land.",
+  "d": 1,
+  "src": "Welsh Government, Census 2021",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
  }
 ]
