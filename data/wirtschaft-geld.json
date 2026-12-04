@@ -3834,9 +3834,9 @@
   "q": "Wer zahlt die Beiträge zur gesetzlichen Rentenversicherung bei Angestellten?",
   "a": [
    "Arbeitnehmer und Arbeitgeber je zur Hälfte",
-   "Nur der Arbeitnehmer",
-   "Nur der Arbeitgeber",
-   "Allein der Staat aus Steuern"
+   "Allein der Arbeitnehmer über seinen Lohn",
+   "Allein der Arbeitgeber zusätzlich zum Lohn",
+   "Allein der Staat aus Steuermitteln"
   ],
   "w": [
    "",
