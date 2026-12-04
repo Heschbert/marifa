@@ -2629,5 +2629,327 @@
   "src": "Brockhaus: Synchronisation",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "6a0csw",
+  "s": "Film",
+  "q": "Welcher Hauptpreis wird bei der Berlinale vergeben?",
+  "a": [
+   "Der Goldene Bär",
+   "Die Goldene Palme",
+   "Der Goldene Löwe",
+   "Die Goldene Kamera"
+  ],
+  "w": [
+   "",
+   "Die Goldene Palme gibt es in Cannes.",
+   "Den Goldenen Löwen gibt es in Venedig.",
+   "Die Goldene Kamera ist ein Fernsehpreis."
+  ],
+  "e": "Die Berlinale findet jedes Jahr im Februar statt und zählt mit Cannes und Venedig zu den wichtigsten Filmfestivals.",
+  "h": "Das Tier ist das Berliner Wappentier.",
+  "d": 1,
+  "src": "Berlinale: berlinale.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "4uw2kw",
+  "s": "Film",
+  "q": "Wer führte Regie bei „Titanic“ (1997) und „Avatar“ (2009)?",
+  "a": [
+   "James Cameron",
+   "Steven Spielberg",
+   "Ridley Scott",
+   "Peter Jackson"
+  ],
+  "w": [
+   "",
+   "Spielberg drehte „E.T.“ und „Jurassic Park“.",
+   "Scott drehte „Alien“ und „Gladiator“.",
+   "Jackson drehte „Der Herr der Ringe“."
+  ],
+  "e": "Beide Filme gehören zu den erfolgreichsten Kinofilmen aller Zeiten. Cameron drehte auch „Terminator“.",
+  "h": "Er drehte auch „Terminator“.",
+  "d": 1,
+  "src": "Brockhaus: James Cameron",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1e7juer",
+  "s": "Film",
+  "q": "Welcher englischsprachige Sketch läuft in Deutschland traditionell an Silvester?",
+  "a": [
+   "„Dinner for One“",
+   "„Monty Python’s Flying Circus“",
+   "„Mr. Bean“",
+   "„Ein Herz und eine Seele“"
+  ],
+  "w": [
+   "",
+   "Monty Python ist nicht an Silvester gebunden.",
+   "Mr. Bean ist kein Silvesterritual.",
+   "Diese Sendung ist deutsch."
+  ],
+  "e": "Der NDR zeichnete den Sketch 1963 auf. „The same procedure as every year“ ist in Deutschland bekannter als in Großbritannien.",
+  "h": "„The same procedure as every year“.",
+  "d": 1,
+  "src": "NDR: ndr.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "6ch4w3",
+  "s": "Film",
+  "q": "Seit wann läuft die ARD-Krimireihe „Tatort“?",
+  "a": [
+   "Seit 1970",
+   "Seit 1955",
+   "Seit 1985",
+   "Seit 1995"
+  ],
+  "w": [
+   "",
+   "So früh gab es die Reihe noch nicht.",
+   "Da lief sie schon 15 Jahre.",
+   "Da lief sie schon 25 Jahre."
+  ],
+  "e": "Der erste Fall „Taxi nach Leipzig“ lief am 29. November 1970. Der Tatort ist die langlebigste Krimireihe im deutschen Fernsehen.",
+  "h": "Der erste Fall hieß „Taxi nach Leipzig“.",
+  "d": 2,
+  "src": "ARD: daserste.de/tatort",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "yj4uo8",
+  "s": "Film",
+  "q": "Welcher Märchenfilm läuft jedes Jahr zur Weihnachtszeit im deutschen Fernsehen?",
+  "a": [
+   "„Drei Haselnüsse für Aschenbrödel“",
+   "„Die Schöne und das Biest“",
+   "„Der kleine Muck“",
+   "„Rumpelstilzchen“"
+  ],
+  "w": [
+   "",
+   "Er ist kein fester Weihnachtsklassiker.",
+   "Er läuft nicht jedes Jahr zu Weihnachten.",
+   "Er ist kein fester Weihnachtsklassiker."
+  ],
+  "e": "Der tschechisch-deutsche Film von 1973 entstand als Gemeinschaftsproduktion mit der DEFA. Teile wurden auf Schloss Moritzburg bei Dresden gedreht.",
+  "h": "Ein Schloss in Sachsen war Drehort.",
+  "d": 1,
+  "src": "DEFA-Stiftung: defa-stiftung.de",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1fcvwva",
+  "s": "Film",
+  "q": "Unter welchem Künstlernamen wurde Vicco von Bülow bekannt?",
+  "a": [
+   "Loriot",
+   "Otto",
+   "Heinz Erhardt",
+   "Didi"
+  ],
+  "w": [
+   "",
+   "Otto heißt Otto Waalkes.",
+   "Heinz Erhardt war sein bürgerlicher Name.",
+   "Didi ist Dieter Hallervorden."
+  ],
+  "e": "Er schuf Sketche wie „Die Nudel“ und Filme wie „Ödipussi“. Sein Name ist das französische Wort für Pirol, das Wappentier der Familie.",
+  "h": "Der Name stammt von einem Vogel.",
+  "d": 2,
+  "src": "Brockhaus: Loriot",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "yizglt",
+  "s": "Film",
+  "q": "Wer schrieb die „Harry Potter“-Romane?",
+  "a": [
+   "J. K. Rowling",
+   "J. R. R. Tolkien",
+   "C. S. Lewis",
+   "Roald Dahl"
+  ],
+  "w": [
+   "",
+   "Tolkien schrieb „Der Herr der Ringe“.",
+   "Lewis schrieb „Die Chroniken von Narnia“.",
+   "Dahl schrieb „Charlie und die Schokoladenfabrik“."
+  ],
+  "e": "Der erste Band erschien 1997. Die acht Filme von 2001 bis 2011 gehören zu den erfolgreichsten Filmreihen.",
+  "h": "Die Autorin ist Britin.",
+  "d": 1,
+  "src": "Brockhaus: Harry Potter",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "8qhofn",
+  "s": "Musik",
+  "q": "Welche Sängerin wird „Queen of Pop“ genannt?",
+  "a": [
+   "Madonna",
+   "Whitney Houston",
+   "Tina Turner",
+   "Mariah Carey"
+  ],
+  "w": [
+   "",
+   "Houston wurde für ihre Stimme gefeiert, der Titel gehört aber Madonna.",
+   "Tina Turner galt als „Queen of Rock ’n’ Roll“.",
+   "Carey trägt diesen Titel nicht."
+  ],
+  "e": "Madonna wurde in den 1980er-Jahren mit Liedern wie „Like a Virgin“ zum Weltstar und gilt als eine der meistverkauften Sängerinnen.",
+  "h": "Sie wurde mit „Like a Virgin“ berühmt.",
+  "d": 1,
+  "src": "Brockhaus: Madonna",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1w2fzlw",
+  "s": "Musik",
+  "q": "Wer ist der Leadsänger der Rolling Stones?",
+  "a": [
+   "Mick Jagger",
+   "Keith Richards",
+   "Paul McCartney",
+   "Freddie Mercury"
+  ],
+  "w": [
+   "",
+   "Richards ist der Gitarrist.",
+   "McCartney war bei den Beatles.",
+   "Mercury sang bei Queen."
+  ],
+  "e": "Die Band wurde 1962 in London gegründet und zählt zu den langlebigsten der Rockgeschichte.",
+  "h": "Ein Hit von Maroon 5 trägt seinen Nachnamen im Titel.",
+  "d": 1,
+  "src": "Brockhaus: Rolling Stones",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1wptkmw",
+  "s": "Musik",
+  "q": "Zu welcher Instrumentengruppe zählt das Saxofon?",
+  "a": [
+   "Zu den Holzblasinstrumenten",
+   "Zu den Blechblasinstrumenten",
+   "Zu den Schlaginstrumenten",
+   "Zu den Streichinstrumenten"
+  ],
+  "w": [
+   "",
+   "Obwohl aus Metall, zählt es nicht dazu.",
+   "Es wird geblasen, nicht geschlagen.",
+   "Es hat keine Saiten."
+  ],
+  "e": "Entscheidend ist die Tonerzeugung: Ein Holzblatt schwingt am Mundstück wie bei der Klarinette. Erfunden hat es Adolphe Sax um 1840.",
+  "h": "Es kommt auf das Mundstück an, nicht auf das Material.",
+  "d": 2,
+  "src": "Brockhaus: Saxofon",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "hjrl0a",
+  "s": "Musik",
+  "q": "Welche deutsche Band wurde mit Liedern wie „Du hast“ weltweit bekannt?",
+  "a": [
+   "Rammstein",
+   "Die Toten Hosen",
+   "Tokio Hotel",
+   "Die Ärzte"
+  ],
+  "w": [
+   "",
+   "Die Toten Hosen sind vor allem im deutschsprachigen Raum erfolgreich.",
+   "Tokio Hotel wurde mit „Durch den Monsun“ bekannt.",
+   "Die Ärzte haben das Lied nicht gesungen."
+  ],
+  "e": "Rammstein singt fast nur auf Deutsch und füllt trotzdem Stadien in aller Welt. Bekannt ist die Band auch für ihre Pyrotechnik.",
+  "h": "Ihre Konzerte sind für Feuer bekannt.",
+  "d": 1,
+  "src": "Brockhaus: Rammstein",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "sfmg3b",
+  "s": "Musik",
+  "q": "Welcher Sänger veröffentlichte 1984 das Album „Bochum“?",
+  "a": [
+   "Herbert Grönemeyer",
+   "Marius Müller-Westernhagen",
+   "Udo Lindenberg",
+   "Peter Maffay"
+  ],
+  "w": [
+   "",
+   "Westernhagen wurde mit „Freiheit“ bekannt.",
+   "Lindenberg sang den „Sonderzug nach Pankow“.",
+   "Maffay wurde mit „Über sieben Brücken“ bekannt."
+  ],
+  "e": "Das Album mit „Männer“ und „Flugzeuge im Bauch“ machte ihn zum Star. Er spielte auch im Film „Das Boot“.",
+  "h": "Er spielte auch im Film „Das Boot“.",
+  "d": 2,
+  "src": "Brockhaus: Herbert Grönemeyer",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "b6w8x5",
+  "s": "Musik",
+  "q": "Wer komponierte „Eine kleine Nachtmusik“?",
+  "a": [
+   "Wolfgang Amadeus Mozart",
+   "Joseph Haydn",
+   "Ludwig van Beethoven",
+   "Franz Schubert"
+  ],
+  "w": [
+   "",
+   "Haydn schrieb etwa die Kaiserhymne.",
+   "Beethoven schrieb die „Mondscheinsonate“.",
+   "Schubert schrieb die „Unvollendete“."
+  ],
+  "e": "Die Serenade für Streicher entstand 1787 in Wien. Mozart vermerkte sie in seinem eigenen Werkverzeichnis.",
+  "h": "Er war ein Wunderkind der Wiener Klassik.",
+  "d": 1,
+  "src": "Internationale Stiftung Mozarteum: mozarteum.at",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "zj92wm",
+  "s": "Musik",
+  "q": "Wer komponierte das Klavierstück „Für Elise“?",
+  "a": [
+   "Ludwig van Beethoven",
+   "Frédéric Chopin",
+   "Johann Sebastian Bach",
+   "Robert Schumann"
+  ],
+  "w": [
+   "",
+   "Chopin schrieb Nocturnes und Polonaisen.",
+   "Bach lebte im Barock.",
+   "Schumann schrieb etwa die „Kinderszenen“."
+  ],
+  "e": "Das Stück wurde erst 40 Jahre nach seinem Tod veröffentlicht. Wer „Elise“ war, ist nicht sicher geklärt.",
+  "h": "Er wurde in Bonn geboren.",
+  "d": 1,
+  "src": "Beethoven-Haus Bonn: beethoven.de",
+  "p": 1,
+  "rv": "2026-12-04"
  }
 ]
