@@ -3499,5 +3499,214 @@
   "p": 2,
   "rv": "2026-12-04",
   "zOk": true
+ },
+ {
+  "id": "b12vjj",
+  "s": "Tiere",
+  "q": "Wie heißt das Jungtier eines Pferdes?",
+  "a": [
+   "Fohlen",
+   "Kalb",
+   "Lamm",
+   "Zicklein"
+  ],
+  "w": [
+   "",
+   "Ein Kalb ist ein junges Rind.",
+   "Ein Lamm ist ein junges Schaf.",
+   "Ein Zicklein ist eine junge Ziege."
+  ],
+  "e": "Fohlen können schon wenige Stunden nach der Geburt stehen und laufen. Sie sind typische Nestflüchter.",
+  "h": "Es steht schon kurz nach der Geburt.",
+  "d": 1,
+  "src": "Brockhaus: Pferd",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1jsti0c",
+  "s": "Tiere",
+  "q": "Woraus machen Honigbienen Honig?",
+  "a": [
+   "Aus Blütennektar",
+   "Aus Blütenstaub",
+   "Aus Baumharz",
+   "Aus Wasser und Wachs"
+  ],
+  "w": [
+   "",
+   "Pollen dient vor allem als Eiweißnahrung für die Brut.",
+   "Harz verarbeiten sie zu Propolis.",
+   "Wachs bilden sie aus Drüsen für die Waben."
+  ],
+  "e": "Die Bienen dicken den Nektar ein und reichern ihn mit Enzymen an. Für ein Glas Honig fliegen sie viele tausend Kilometer.",
+  "h": "Den süßen Saft liefern Blüten.",
+  "d": 1,
+  "src": "Deutscher Imkerbund: deutscherimkerbund.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "leso3z",
+  "s": "Tiere",
+  "q": "Warum leuchten Glühwürmchen?",
+  "a": [
+   "Durch eine chemische Reaktion im Körper",
+   "Sie speichern tagsüber Sonnenlicht",
+   "Sie reiben ihre Flügel aneinander",
+   "Sie tragen leuchtende Bakterien im Maul"
+  ],
+  "w": [
+   "",
+   "Sie speichern kein Licht.",
+   "Reibung erzeugt bei ihnen kein Licht.",
+   "Das gibt es bei manchen Tiefseefischen, nicht bei Glühwürmchen."
+  ],
+  "e": "Das Enzym Luciferase lässt einen Stoff mit Sauerstoff reagieren. Das Licht ist fast ohne Wärme. Glühwürmchen sind eigentlich Käfer.",
+  "h": "Man nennt das Biolumineszenz.",
+  "d": 2,
+  "src": "NABU: nabu.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "16pwgwc",
+  "s": "Tiere",
+  "q": "Welcher ist der größte lebende Vogel?",
+  "a": [
+   "Strauß",
+   "Kaiserpinguin",
+   "Andenkondor",
+   "Emu"
+  ],
+  "w": [
+   "",
+   "Er ist der größte Pinguin, aber viel kleiner.",
+   "Er hat eine riesige Spannweite, ist aber viel leichter.",
+   "Der Emu ist der zweitgrößte Vogel."
+  ],
+  "e": "Männchen werden bis zu 2,7 Meter hoch und über 100 kg schwer. Strauße können nicht fliegen, aber über 60 km/h schnell laufen.",
+  "h": "Er kann nicht fliegen.",
+  "d": 1,
+  "src": "Brockhaus: Strauß",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "1w8d3pf",
+  "s": "Tiere",
+  "q": "Was ist bei vielen Schnecken an der Fortpflanzung besonders?",
+  "a": [
+   "Sie sind Zwitter",
+   "Sie vermehren sich nur durch Teilung",
+   "Nur die Weibchen haben ein Haus",
+   "Sie gebären lebende Junge im Haus"
+  ],
+  "w": [
+   "",
+   "Schnecken teilen sich nicht.",
+   "Beide Geschlechter haben gleiche Häuser.",
+   "Die meisten Landschnecken legen Eier."
+  ],
+  "e": "Weinbergschnecken und Nacktschnecken haben männliche und weibliche Organe zugleich. Bei der Paarung befruchten sie sich meist gegenseitig.",
+  "h": "Jedes Tier hat beide Geschlechter.",
+  "d": 2,
+  "src": "Brockhaus: Schnecken",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "kng8zg",
+  "s": "Pflanzen & Ökologie",
+  "q": "Woher stammt die Kartoffel ursprünglich?",
+  "a": [
+   "Aus Südamerika",
+   "Aus Nordeuropa",
+   "Aus China",
+   "Aus Afrika"
+  ],
+  "w": [
+   "",
+   "In Europa kam sie erst im 16. Jahrhundert an.",
+   "China ist heute größter Produzent, aber nicht ihre Heimat.",
+   "Afrika ist nicht ihre Heimat."
+  ],
+  "e": "In den Anden wurde sie schon vor Jahrtausenden angebaut. Spanier brachten sie nach Europa, wo sie zunächst als Zierpflanze galt.",
+  "h": "Sie kommt aus den Anden.",
+  "d": 1,
+  "src": "Internationales Kartoffelzentrum: cipotato.org",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "uloeof",
+  "s": "Pflanzen & Ökologie",
+  "q": "Welcher Baum gilt als „lebendes Fossil“?",
+  "a": [
+   "Ginkgo",
+   "Eiche",
+   "Birke",
+   "Kastanie"
+  ],
+  "w": [
+   "",
+   "Eichen sind viel jüngere Gattungen.",
+   "Die Birke gilt nicht so.",
+   "Kastanien sind keine lebenden Fossilien."
+  ],
+  "e": "Die Gattung gibt es seit rund 200 Millionen Jahren. Ginkgos in Hiroshima überlebten 1945 die Atombombe und trieben wieder aus.",
+  "h": "Er hat fächerförmige Blätter.",
+  "d": 2,
+  "src": "Brockhaus: Ginkgo",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1gzvv8j",
+  "s": "Pflanzen & Ökologie",
+  "q": "Welche Pflanze hat die größte Einzelblüte der Welt?",
+  "a": [
+   "Rafflesia",
+   "Sonnenblume",
+   "Seerose",
+   "Magnolie"
+  ],
+  "w": [
+   "",
+   "Die Sonnenblume ist ein Blütenstand aus vielen Blüten.",
+   "Seerosen sind viel kleiner.",
+   "Magnolien sind viel kleiner."
+  ],
+  "e": "Die Blüte wird bis zu einem Meter breit und riecht nach Aas, um Fliegen anzulocken. Die Pflanze wächst als Schmarotzer in Südostasien.",
+  "h": "Sie riecht nach Aas.",
+  "d": 3,
+  "src": "Royal Botanic Gardens Kew: kew.org",
+  "p": 3,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "qxks6m",
+  "s": "Pflanzen & Ökologie",
+  "q": "Warum brennen Brennnesseln auf der Haut?",
+  "a": [
+   "Feine Haare brechen ab und geben Reizstoffe ab",
+   "Ihre Blätter sind mit Säure überzogen",
+   "Sie stechen mit Dornen ins Fleisch",
+   "Ihr Pollen löst Verbrennungen aus"
+  ],
+  "w": [
+   "",
+   "Die Stoffe sitzen in den Haaren, nicht auf der Oberfläche.",
+   "Brennnesseln haben keine Dornen.",
+   "Pollen ist nicht die Ursache."
+  ],
+  "e": "Die Haarspitzen brechen wie Glas ab und spritzen unter anderem Histamin und Acetylcholin in die Haut. Junge Blätter sind trotzdem essbar.",
+  "h": "Es sind winzige Spritzen.",
+  "d": 2,
+  "src": "NABU: nabu.de",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
