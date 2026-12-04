@@ -38,8 +38,8 @@
 
   /* Spielmodi sind eigenständige Bausteine. Neue Modi werden hier registriert. */
   /* App-Version: nur mit „node tools/version.mjs <neu>“ ändern, das setzt auch sw.js. */
-  WF.VERSION = "3.44";
-  WF.BUILD = "2026-12-03";
+  WF.VERSION = "3.45";
+  WF.BUILD = "2026-12-04";
 
   WF.registerMode = function (m) { WF.modes[m.id] = m; WF.modeOrder.push(m.id); };
 
