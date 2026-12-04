@@ -2673,5 +2673,237 @@
   "src": "NFL: nfl.com",
   "p": 3,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "1mev3j4",
+  "s": "Olympia & mehr",
+  "q": "Wie viele Löcher hat eine reguläre Golfrunde?",
+  "a": [
+   "18",
+   "9",
+   "12",
+   "24"
+  ],
+  "w": [
+   "",
+   "Neun Löcher sind eine halbe Runde.",
+   "Es sind mehr.",
+   "Es sind weniger."
+  ],
+  "e": "Der Old Course in St Andrews legte im 18. Jahrhundert die Zahl 18 fest. Kurzplätze haben oft nur neun Löcher.",
+  "h": "Doppelt so viele wie auf einem Kurzplatz.",
+  "d": 1,
+  "src": "Royal and Ancient Golf Club: randa.org",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "z0r6rr",
+  "s": "Olympia & mehr",
+  "q": "Wie lang ist ein olympisches Schwimmbecken?",
+  "a": [
+   "50 m",
+   "25 m",
+   "100 m",
+   "33 m"
+  ],
+  "w": [
+   "",
+   "25 m ist die Kurzbahn.",
+   "So lang ist es nicht.",
+   "Diese Länge gibt es nicht als Standard."
+  ],
+  "e": "Olympische Wettkämpfe finden auf der Langbahn statt. Das Becken hat meist zehn Bahnen.",
+  "h": "Es ist doppelt so lang wie die Kurzbahn.",
+  "d": 1,
+  "src": "World Aquatics: worldaquatics.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "e6gobg",
+  "s": "Olympia & mehr",
+  "q": "Welche Schwimmart ist am schnellsten?",
+  "a": [
+   "Kraul",
+   "Brust",
+   "Rücken",
+   "Schmetterling"
+  ],
+  "w": [
+   "",
+   "Brust ist die langsamste Lage.",
+   "Rücken ist langsamer als Kraul.",
+   "Schmetterling ist schnell, aber langsamer als Kraul."
+  ],
+  "e": "Im Freistil darf man jede Lage schwimmen. Fast alle wählen Kraul, weil es am schnellsten ist.",
+  "h": "Fast alle wählen sie im Freistil.",
+  "d": 1,
+  "src": "World Aquatics: worldaquatics.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1i3bzf0",
+  "s": "Olympia & mehr",
+  "q": "Aus wie vielen Disziplinen besteht der Zehnkampf?",
+  "a": [
+   "10",
+   "7",
+   "5",
+   "12"
+  ],
+  "w": [
+   "",
+   "Sieben hat der Siebenkampf der Frauen.",
+   "Fünf hat der Moderne Fünfkampf.",
+   "Es sind weniger."
+  ],
+  "e": "Er läuft über zwei Tage, mit Sprint, Sprung, Wurf und 1.500 m. Der Sieger gilt oft als „König der Athleten“.",
+  "h": "Der Name verrät es.",
+  "d": 1,
+  "src": "World Athletics: worldathletics.org",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1qi2bp",
+  "s": "Olympia & mehr",
+  "q": "Welche Schachfigur kann über andere Figuren springen?",
+  "a": [
+   "Der Springer",
+   "Der Läufer",
+   "Die Dame",
+   "Der Turm"
+  ],
+  "w": [
+   "",
+   "Der Läufer zieht nur diagonal ohne Springen.",
+   "Die Dame kann nicht springen.",
+   "Der Turm springt nur bei der Rochade über den König."
+  ],
+  "e": "Der Springer zieht in L-Form: zwei Felder gerade und eines zur Seite. Dabei darf er Figuren überspringen.",
+  "h": "Er zieht in L-Form.",
+  "d": 1,
+  "src": "FIDE-Schachregeln: fide.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "11zvrmn",
+  "s": "Olympia & mehr",
+  "q": "Wie hoch hängt ein Basketballkorb?",
+  "a": [
+   "3,05 m",
+   "2,75 m",
+   "3,50 m",
+   "4,00 m"
+  ],
+  "w": [
+   "",
+   "Er hängt höher.",
+   "Er hängt niedriger.",
+   "So hoch hängt er nicht."
+  ],
+  "e": "Die Höhe entspricht 10 Fuß und gilt seit der Erfindung des Spiels 1891. Damals hängte man Pfirsichkörbe an die Balustrade einer Turnhalle.",
+  "h": "Es sind genau 10 Fuß.",
+  "d": 2,
+  "src": "FIBA: fiba.basketball",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "sb37kp",
+  "s": "Olympia & mehr",
+  "q": "Wo endet die Tour de France traditionell?",
+  "a": [
+   "In Paris",
+   "In Nizza",
+   "In Lyon",
+   "In Marseille"
+  ],
+  "w": [
+   "",
+   "Nizza war 2024 wegen Olympia eine Ausnahme.",
+   "Lyon ist nicht der Zielort.",
+   "Marseille ist nicht der Zielort."
+  ],
+  "e": "Seit 1975 endet die letzte Etappe meist auf den Champs-Élysées. 2024 endete sie wegen der Olympischen Spiele ausnahmsweise in Nizza.",
+  "h": "Das Ziel liegt auf einem Prachtboulevard.",
+  "d": 1,
+  "src": "Tour de France: letour.fr",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "1v24kn3",
+  "s": "Olympia & mehr",
+  "q": "Wer erfand 1891 das Basketballspiel?",
+  "a": [
+   "James Naismith",
+   "Pierre de Coubertin",
+   "Walter Camp",
+   "Abner Doubleday"
+  ],
+  "w": [
+   "",
+   "Coubertin begründete die modernen Olympischen Spiele.",
+   "Camp prägte den American Football.",
+   "Doubleday wird fälschlich als Erfinder des Baseballs genannt."
+  ],
+  "e": "Der Sportlehrer suchte in Springfield (USA) ein Hallenspiel für den Winter. Er war gebürtiger Kanadier.",
+  "h": "Er war Sportlehrer in Springfield.",
+  "d": 3,
+  "src": "Naismith Memorial Basketball Hall of Fame: hoophall.com",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1xgyj01",
+  "s": "Fußball",
+  "q": "Wie oft darf eine Mannschaft in einem Fußball-Pflichtspiel der Bundesliga regulär auswechseln?",
+  "a": [
+   "Fünfmal",
+   "Dreimal",
+   "Siebenmal",
+   "Unbegrenzt"
+  ],
+  "w": [
+   "",
+   "Drei waren es bis 2020.",
+   "So viele sind es nicht.",
+   "Fliegende Wechsel gibt es im Fußball nicht."
+  ],
+  "e": "Die Regel wurde 2020 wegen Corona eingeführt und 2022 dauerhaft übernommen. Gewechselt wird in höchstens drei Unterbrechungen plus Halbzeit.",
+  "h": "Die Zahl wurde 2020 erhöht.",
+  "d": 2,
+  "src": "IFAB: theifab.com (Regel 3)",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "pqhi0",
+  "s": "Fußball",
+  "q": "Was ist ein Eigentor?",
+  "a": [
+   "Ein Tor ins eigene Netz",
+   "Ein Tor direkt nach Anstoß",
+   "Ein Tor durch Elfmeter",
+   "Ein Tor des Torwarts"
+  ],
+  "w": [
+   "",
+   "Das ist ein normales Tor.",
+   "Das ist ein Strafstoßtor.",
+   "Torhüter können auch regulär treffen."
+  ],
+  "e": "Es zählt für den Gegner. Ein Spieler lenkt den Ball dabei ins Tor der eigenen Mannschaft.",
+  "h": "Es zählt für die andere Mannschaft.",
+  "d": 1,
+  "src": "DFB-Fußballregeln: dfb.de",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
