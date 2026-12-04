@@ -2278,7 +2278,8 @@
   "d": 1,
   "src": "Census of India 2011: censusindia.gov.in",
   "p": 2,
-  "rv": "2026-12-04"
+  "rv": "2026-12-04",
+  "zOk": true
  },
  {
   "id": "185hdcr",
@@ -2370,6 +2371,7 @@
   "d": 2,
   "src": "Europäische Union: european-union.europa.eu (Sprachen)",
   "p": 3,
-  "rv": "2026-12-04"
+  "rv": "2026-12-04",
+  "zOk": true
  }
 ]

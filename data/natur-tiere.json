@@ -3195,7 +3195,8 @@
   "d": 2,
   "src": "BfN: bfn.de (Wildbienen)",
   "p": 2,
-  "rv": "2026-12-04"
+  "rv": "2026-12-04",
+  "zOk": true
  },
  {
   "id": "1lc8jm9",
@@ -3241,7 +3242,8 @@
   "d": 2,
   "src": "Museum für Naturkunde Berlin: museumfuernaturkunde.berlin",
   "p": 2,
-  "rv": "2026-12-04"
+  "rv": "2026-12-04",
+  "zOk": true
  },
  {
   "id": "32w10y",
@@ -3264,7 +3266,8 @@
   "d": 1,
   "src": "Spektrum Lexikon der Biologie: Insekten",
   "p": 2,
-  "rv": "2026-12-04"
+  "rv": "2026-12-04",
+  "zOk": true
  },
  {
   "id": "1de8ev2",
@@ -3494,6 +3497,7 @@
   "d": 3,
   "src": "Hallmann u. a., PLOS ONE 2017",
   "p": 2,
-  "rv": "2026-12-04"
+  "rv": "2026-12-04",
+  "zOk": true
  }
 ]
