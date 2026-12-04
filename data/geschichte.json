@@ -4713,5 +4713,304 @@
   "src": "Bundeszentrale für politische Bildung: bpb.de (Dekolonisation)",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "3iayl7",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Wer war der erste Bundeskanzler der Bundesrepublik Deutschland?",
+  "a": [
+   "Konrad Adenauer",
+   "Ludwig Erhard",
+   "Willy Brandt",
+   "Theodor Heuss"
+  ],
+  "w": [
+   "",
+   "Erhard folgte ihm 1963.",
+   "Brandt wurde 1969 Kanzler.",
+   "Heuss war der erste Bundespräsident."
+  ],
+  "e": "Adenauer regierte von 1949 bis 1963 und band die Bundesrepublik fest an den Westen. Bei Amtsantritt war er 73 Jahre alt.",
+  "h": "Er war zuvor Oberbürgermeister von Köln.",
+  "d": 1,
+  "src": "Konrad-Adenauer-Stiftung: kas.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "sak12d",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Wie hieß der letzte deutsche Kaiser?",
+  "a": [
+   "Wilhelm II.",
+   "Wilhelm I.",
+   "Friedrich III.",
+   "Franz Joseph I."
+  ],
+  "w": [
+   "",
+   "Wilhelm I. war der erste Kaiser des Reichs von 1871.",
+   "Friedrich III. regierte 1888 nur 99 Tage.",
+   "Er war Kaiser von Österreich."
+  ],
+  "e": "Er dankte im November 1918 ab und ging ins Exil in die Niederlande, wo er 1941 starb.",
+  "h": "Er ging nach dem Ersten Weltkrieg ins niederländische Exil.",
+  "d": 1,
+  "src": "Deutsches Historisches Museum: dhm.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "zciqka",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Wer war der erste Reichspräsident der Weimarer Republik?",
+  "a": [
+   "Friedrich Ebert",
+   "Paul von Hindenburg",
+   "Gustav Stresemann",
+   "Philipp Scheidemann"
+  ],
+  "w": [
+   "",
+   "Hindenburg folgte ihm 1925.",
+   "Stresemann war Kanzler und Außenminister.",
+   "Scheidemann rief 1918 die Republik aus und wurde Regierungschef."
+  ],
+  "e": "Der Sozialdemokrat war gelernter Sattler und amtierte von 1919 bis zu seinem Tod 1925.",
+  "h": "Er war Sozialdemokrat.",
+  "d": 2,
+  "src": "Reichspräsident-Friedrich-Ebert-Gedenkstätte: ebert-gedenkstaette.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1grfvda",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Welche beiden deutschen Staaten wurden 1949 gegründet?",
+  "a": [
+   "Die Bundesrepublik und die DDR",
+   "Österreich und die DDR",
+   "Die Bundesrepublik und Österreich",
+   "Das Saarland und die DDR"
+  ],
+  "w": [
+   "",
+   "Österreich wurde schon 1945 wiedergegründet.",
+   "Österreich war ein eigener Staat.",
+   "Das Saarland kam 1957 zur Bundesrepublik."
+  ],
+  "e": "Im Mai trat das Grundgesetz in Kraft, im Oktober folgte die DDR. Die Teilung hielt bis 1990.",
+  "h": "Einer wurde im Mai, einer im Oktober gegründet.",
+  "d": 1,
+  "src": "Bundeszentrale für politische Bildung: bpb.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "eb9dit",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Auf welche Städte warfen die USA 1945 Atombomben?",
+  "a": [
+   "Hiroshima und Nagasaki",
+   "Tokio und Osaka",
+   "Kyoto und Kobe",
+   "Hiroshima und Tokio"
+  ],
+  "w": [
+   "",
+   "Tokio wurde schwer konventionell bombardiert.",
+   "Kyoto wurde verschont.",
+   "Tokio war kein Atombombenziel."
+  ],
+  "e": "Am 6. und 9. August 1945 starben bis Jahresende über 200.000 Menschen. Kurz darauf kapitulierte Japan.",
+  "h": "Beide liegen im Süden Japans.",
+  "d": 1,
+  "src": "Hiroshima Peace Memorial Museum: hpmmuseum.jp",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1o8u65q",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Welche Staaten kämpften im Vietnamkrieg gegen Nordvietnam?",
+  "a": [
+   "Südvietnam und die USA",
+   "Die Sowjetunion und China",
+   "Frankreich und Großbritannien",
+   "Japan und Korea"
+  ],
+  "w": [
+   "",
+   "Sie unterstützten Nordvietnam.",
+   "Frankreich hatte schon 1954 Indochina verloren.",
+   "Japan kämpfte nicht mit."
+  ],
+  "e": "Die USA zogen 1973 ab, 1975 eroberte Nordvietnam Saigon. Der Krieg prägte eine ganze Protestgeneration.",
+  "h": "Saigon fiel 1975.",
+  "d": 2,
+  "src": "Brockhaus: Vietnamkrieg",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "4b1yxv",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Warum starben beim Untergang der Titanic 1912 so viele Menschen?",
+  "a": [
+   "Es gab zu wenige Rettungsboote",
+   "Das Schiff wurde torpediert",
+   "Ein Feuer brach an Bord aus",
+   "Die Funkanlage fehlte ganz"
+  ],
+  "w": [
+   "",
+   "Torpediert wurde 1915 die Lusitania.",
+   "Die Ursache war ein Eisberg.",
+   "Die Titanic hatte Funk und setzte Notrufe ab."
+  ],
+  "e": "Die Boote reichten nur für etwa die Hälfte der rund 2.200 Menschen an Bord, und viele wurden halb leer zu Wasser gelassen. Über 1.500 Menschen starben. Danach wurden die Regeln für Rettungsmittel verschärft.",
+  "h": "Das Schiff galt als unsinkbar.",
+  "d": 2,
+  "src": "Encyclopaedia Britannica: Titanic",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "187qmo",
+  "s": "Neuzeit (1450–1914)",
+  "q": "Was zerstörte 1812 Napoleons Armee in Russland?",
+  "a": [
+   "Der Rückzug im Winter",
+   "Eine Seuche vor Paris",
+   "Eine Niederlage in Spanien",
+   "Ein Aufstand in Paris"
+  ],
+  "w": [
+   "",
+   "Vor Paris gab es keine solche Seuche.",
+   "Spanien war ein anderer Kriegsschauplatz.",
+   "Ein Aufstand zerstörte die Armee nicht."
+  ],
+  "e": "Von rund 600.000 Soldaten kehrten nur wenige Zehntausend zurück. Hunger, Kälte und Angriffe auf dem Rückzug von Moskau entschieden den Feldzug.",
+  "h": "Moskau brannte, die Versorgung fehlte.",
+  "d": 2,
+  "src": "Deutsches Historisches Museum: dhm.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "6ykxh9",
+  "s": "Antike & Mittelalter",
+  "q": "Was veränderte sich in der Jungsteinzeit grundlegend?",
+  "a": [
+   "Die Menschen wurden sesshaft",
+   "Die Menschen erfanden die Schrift",
+   "Die Menschen lernten das Feuer",
+   "Die Menschen begannen mit Eisen"
+  ],
+  "w": [
+   "",
+   "Die Schrift kam erst Jahrtausende später.",
+   "Feuer nutzte man schon viel früher.",
+   "Die Eisenzeit begann erst um 1200 v. Chr."
+  ],
+  "e": "Ab etwa 10.000 v. Chr. begannen Menschen im Nahen Osten Ackerbau und Viehzucht. Man spricht von der neolithischen Revolution.",
+  "h": "Es begannen Ackerbau und Viehzucht.",
+  "d": 2,
+  "src": "Brockhaus: Neolithikum",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "hfa9vs",
+  "s": "Antike & Mittelalter",
+  "q": "Wo wurde 1991 die Gletschermumie „Ötzi“ gefunden?",
+  "a": [
+   "In den Ötztaler Alpen",
+   "Im Schwarzwald",
+   "In den Pyrenäen",
+   "In der Schweizer Jura"
+  ],
+  "w": [
+   "",
+   "Im Schwarzwald gibt es keine Gletscher.",
+   "Die Pyrenäen sind nicht der Fundort.",
+   "Dort liegen keine Gletscher."
+  ],
+  "e": "Der Mann lebte vor rund 5.300 Jahren. Er wurde von einem Pfeil getroffen. Heute liegt er im Südtiroler Archäologiemuseum in Bozen.",
+  "h": "Er wurde nach dem Fundort benannt.",
+  "d": 1,
+  "src": "Südtiroler Archäologiemuseum: iceman.it",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1c0k6if",
+  "s": "Antike & Mittelalter",
+  "q": "Wofür wurde das Kolosseum in Rom vor allem genutzt?",
+  "a": [
+   "Für Gladiatorenkämpfe",
+   "Für Senatssitzungen",
+   "Für Wagenrennen",
+   "Für Gottesdienste"
+  ],
+  "w": [
+   "",
+   "Der Senat tagte in der Kurie.",
+   "Wagenrennen fanden im Circus Maximus statt.",
+   "Es war kein Tempel."
+  ],
+  "e": "Das Amphitheater wurde 80 n. Chr. eröffnet und fasste rund 50.000 Zuschauer. Auch Tierhetzen und Hinrichtungen fanden dort statt.",
+  "h": "Wagenrennen fanden woanders statt.",
+  "d": 1,
+  "src": "Parco archeologico del Colosseo: colosseo.it",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1vvgnyi",
+  "s": "Antike & Mittelalter",
+  "q": "Bis wohin reichte das Reich Alexanders des Großen im Osten?",
+  "a": [
+   "Bis nach Indien",
+   "Bis nach China",
+   "Bis nach Japan",
+   "Bis nach Sibirien"
+  ],
+  "w": [
+   "",
+   "China erreichte er nicht.",
+   "Japan erreichte er nicht.",
+   "Sibirien erreichte er nicht."
+  ],
+  "e": "Alexander eroberte das Perserreich und zog bis zum Indus. Seine Soldaten weigerten sich 326 v. Chr. weiterzuziehen. Er starb mit 32 Jahren in Babylon.",
+  "h": "Er kam bis zum Indus.",
+  "d": 2,
+  "src": "Brockhaus: Alexander der Große",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "9tich4",
+  "s": "Antike & Mittelalter",
+  "q": "Wer war in der griechischen Mythologie der oberste Gott?",
+  "a": [
+   "Zeus",
+   "Apollon",
+   "Poseidon",
+   "Hades"
+  ],
+  "w": [
+   "",
+   "Apollon war Gott des Lichts und der Künste.",
+   "Poseidon herrschte über das Meer.",
+   "Hades herrschte über die Unterwelt."
+  ],
+  "e": "Zeus herrschte vom Olymp aus mit dem Blitz als Waffe. Bei den Römern entsprach ihm Jupiter.",
+  "h": "Bei den Römern hieß er Jupiter.",
+  "d": 1,
+  "src": "Brockhaus: Zeus",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
