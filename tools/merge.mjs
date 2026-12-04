@@ -89,6 +89,7 @@ input.forEach((raw, i) => {
   let id = q.id || hash(q.q); while (ids.has(id)) id = id + "x";
   const out = { id: id, s: q.s, q: q.q, a: q.a, w: q.w, e: q.e, h: q.h, d: q.d };
   if (q.src) out.src = q.src;
+  if ([1, 2, 3].includes(q.p)) out.p = q.p;
   files[t.file].push(out); ids.add(id); texts.set(k, q.c + " · " + q.q); bags.push({ w: w, label: q.c + " · " + q.q });
   added.push({ file: t.file, at: at });
   console.log("+ " + at + "  → " + t.file);
