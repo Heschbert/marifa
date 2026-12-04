@@ -6589,5 +6589,74 @@
   "p": 3,
   "zOk": true,
   "rv": "2026-12-03"
+ },
+ {
+  "id": "ks0t8u",
+  "s": "Deutschland",
+  "q": "Welche Küstenlandschaft der Nordsee ist UNESCO-Weltnaturerbe?",
+  "a": [
+   "Das Wattenmeer",
+   "Die Kreideküste",
+   "Die Förde",
+   "Die Boddenküste"
+  ],
+  "w": [
+   "",
+   "Die Kreideküste liegt an der Ostsee auf Rügen.",
+   "Förden gibt es an der Ostsee.",
+   "Boddenküsten liegen an der Ostsee."
+  ],
+  "e": "Das Wattenmeer fällt bei Ebbe trocken und reicht von den Niederlanden bis Dänemark. Es ist seit 2009 Welterbe.",
+  "h": "Bei Ebbe kann man darin wandern.",
+  "d": 1,
+  "src": "UNESCO: whc.unesco.org",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "19yn35u",
+  "s": "Deutschland",
+  "q": "Wo entspringt die Elbe?",
+  "a": [
+   "Im Riesengebirge in Tschechien",
+   "Im Harz",
+   "Im Fichtelgebirge",
+   "Im Thüringer Wald"
+  ],
+  "w": [
+   "",
+   "Im Harz entspringen etwa Bode und Oker.",
+   "Dort entspringen Main, Saale und Eger.",
+   "Dort entspringt etwa die Werra."
+  ],
+  "e": "Die Elbe fließt über Dresden, Magdeburg und Hamburg in die Nordsee. Rund ein Drittel ihres Laufs liegt in Tschechien.",
+  "h": "Die Quelle liegt im Ausland.",
+  "d": 2,
+  "src": "Internationale Kommission zum Schutz der Elbe: ikse-mkol.org",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "gzxrlp",
+  "s": "Deutschland",
+  "q": "In welchem Land mündet der Rhein in die Nordsee?",
+  "a": [
+   "In den Niederlanden",
+   "In Deutschland",
+   "In Belgien",
+   "In Frankreich"
+  ],
+  "w": [
+   "",
+   "Er verlässt Deutschland vorher.",
+   "Belgien liegt nicht an seinem Lauf.",
+   "Frankreich liegt nur am Oberrhein."
+  ],
+  "e": "Der Rhein entspringt in der Schweiz und bildet mit der Maas ein großes Delta. Rotterdam ist der größte Hafen Europas.",
+  "h": "Dort liegt der größte Hafen Europas.",
+  "d": 2,
+  "src": "Internationale Kommission zum Schutz des Rheins: iksr.org",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
