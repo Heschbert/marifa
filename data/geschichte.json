@@ -5012,5 +5012,236 @@
   "src": "Brockhaus: Zeus",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "3kckt7",
+  "s": "Antike & Mittelalter",
+  "q": "Auf welchem Burgberg steht der Parthenon-Tempel?",
+  "a": [
+   "Akropolis in Athen",
+   "Kapitol in Rom",
+   "Palatin in Rom",
+   "Olymp in Thessalien"
+  ],
+  "w": [
+   "",
+   "Das Kapitol war Roms heiliger Hügel, aber nicht der Ort des Parthenons.",
+   "Auf dem Palatin wohnten die römischen Kaiser.",
+   "Der Olymp ist ein Gebirge, kein Burgberg einer Stadt."
+  ],
+  "e": "Der Parthenon wurde im 5. Jh. v. Chr. für die Göttin Athene erbaut.",
+  "h": "Er ist der Göttin Athene geweiht.",
+  "d": 1,
+  "src": "Brockhaus: Akropolis",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "zcr8hv",
+  "s": "Antike & Mittelalter",
+  "q": "Wo ließ der römische Kaiser Hadrian ab 122 n. Chr. einen rund 117 km langen Grenzwall bauen?",
+  "a": [
+   "In Nordengland",
+   "Am Rhein in Germanien",
+   "In Nordafrika",
+   "An der Donau"
+  ],
+  "w": [
+   "",
+   "Dort lag der Limes, kein Hadrianswall.",
+   "In Nordafrika gab es andere Grenzanlagen.",
+   "An der Donau verlief ein Teil des Limes."
+  ],
+  "e": "Der Hadrianswall trennte die römische Provinz Britannia vom Norden der Insel. Er ist UNESCO-Welterbe.",
+  "h": "Die Insel war die Provinz Britannia.",
+  "d": 2,
+  "src": "Brockhaus: Hadrianswall",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "hsxmzb",
+  "s": "Antike & Mittelalter",
+  "q": "Was waren die Templer?",
+  "a": [
+   "Ein Ritterorden der Kreuzzugszeit",
+   "Römische Tempelpriester",
+   "Eine jüdische Glaubensrichtung",
+   "Baumeister gotischer Kirchen"
+  ],
+  "w": [
+   "",
+   "Gemeint ist ein christlicher Orden des Mittelalters.",
+   "Sie waren Christen.",
+   "Das waren Bauhütten und Steinmetze."
+  ],
+  "e": "Der Orden wurde um 1120 in Jerusalem gegründet und 1312 vom Papst aufgelöst, auf Druck des französischen Königs Philipp IV.",
+  "h": "Sie entstanden in Jerusalem.",
+  "d": 2,
+  "src": "Brockhaus: Templerorden",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1d7fjk8",
+  "s": "Neuzeit (1450–1914)",
+  "q": "In welcher Stadt gründete Jakob Fugger 1521 die Fuggerei, die älteste bestehende Sozialsiedlung der Welt?",
+  "a": [
+   "Augsburg",
+   "Nürnberg",
+   "Ulm",
+   "Regensburg"
+  ],
+  "w": [
+   "",
+   "Nürnberg war ebenfalls reich, aber nicht der Sitz der Fugger.",
+   "Ulm liegt nahe, aber die Fugger saßen woanders.",
+   "Regensburg ist nicht die Fuggerstadt."
+  ],
+  "e": "Die Jahresmiete beträgt bis heute symbolisch 0,88 Euro (Stand 2026). Die Fugger waren die reichste Kaufmannsfamilie ihrer Zeit.",
+  "h": "Die Stadt liegt in Bayerisch-Schwaben.",
+  "d": 2,
+  "src": "Brockhaus: Fuggerei",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "1qgr9tf",
+  "s": "Neuzeit (1450–1914)",
+  "q": "Wofür gilt Florence Nightingale als Pionierin?",
+  "a": [
+   "Moderne Krankenpflege",
+   "Das Frauenwahlrecht",
+   "Die Polarforschung",
+   "Die Fotografie"
+  ],
+  "w": [
+   "",
+   "Dafür kämpften vor allem die Suffragetten.",
+   "Sie war keine Entdeckerin.",
+   "Sie war keine Fotografin."
+  ],
+  "e": "Im Krimkrieg (1853–1856) verbesserte sie die Pflege verwundeter Soldaten. Ihr Geburtstag am 12. Mai ist Internationaler Tag der Pflege.",
+  "h": "Sie arbeitete in Lazaretten.",
+  "d": 2,
+  "src": "Brockhaus: Florence Nightingale",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "n6f3be",
+  "s": "Neuzeit (1450–1914)",
+  "q": "Welche Königin regierte England, als 1588 die Spanische Armada scheiterte?",
+  "a": [
+   "Elisabeth I.",
+   "Maria Stuart",
+   "Victoria",
+   "Anne"
+  ],
+  "w": [
+   "",
+   "Maria Stuart war Königin von Schottland und wurde 1587 hingerichtet.",
+   "Victoria regierte im 19. Jahrhundert.",
+   "Anne regierte Anfang des 18. Jahrhunderts."
+  ],
+  "e": "Spanien wollte England erobern. Englische Schiffe und Stürme vernichteten große Teile der Flotte.",
+  "h": "Sie war die Tochter Heinrichs VIII.",
+  "d": 2,
+  "src": "Brockhaus: Armada",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "b9ql81",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Welche drei Siegermächte berieten im Sommer 1945 in Potsdam über Deutschland?",
+  "a": [
+   "USA, Sowjetunion, Großbritannien",
+   "USA, Sowjetunion, Frankreich",
+   "USA, Großbritannien, Frankreich",
+   "Großbritannien, Frankreich, Sowjetunion"
+  ],
+  "w": [
+   "",
+   "Frankreich war nicht eingeladen.",
+   "Die Sowjetunion war dabei, Frankreich nicht.",
+   "Die USA waren dabei, Frankreich nicht."
+  ],
+  "e": "Truman, Stalin und Churchill (später Attlee) verhandelten. Frankreich stimmte den Beschlüssen später nur teilweise zu.",
+  "h": "Ein Land mit Besatzungszone fehlte.",
+  "d": 2,
+  "src": "Brockhaus: Potsdamer Konferenz",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "a6reew",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Was geschah im Juni 1989 auf dem Platz des Himmlischen Friedens in Peking?",
+  "a": [
+   "Das Militär schlug Proteste blutig nieder",
+   "Mao rief die Volksrepublik China aus",
+   "China feierte die Olympischen Spiele",
+   "Die Mauer zu Hongkong fiel"
+  ],
+  "w": [
+   "",
+   "Das geschah 1949.",
+   "Die Spiele in Peking waren 2008.",
+   "Eine solche Mauer gab es nicht."
+  ],
+  "e": "Studenten forderten mehr Freiheit. Die Zahl der Toten ist bis heute unklar, Schätzungen reichen von Hunderten bis über Tausend.",
+  "h": "Es ging um Demokratie.",
+  "d": 2,
+  "src": "Brockhaus: Tian'anmen",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "82o0ki",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Gegen welche Bevölkerungsgruppe richtete sich der Völkermord in Ruanda 1994?",
+  "a": [
+   "Tutsi",
+   "Hutu",
+   "Massai",
+   "Zulu"
+  ],
+  "w": [
+   "",
+   "Extremisten der Hutu waren die Haupttäter.",
+   "Die Massai leben in Kenia und Tansania.",
+   "Die Zulu leben in Südafrika."
+  ],
+  "e": "In etwa 100 Tagen wurden schätzungsweise 800.000 bis 1 Million Menschen ermordet, auch gemäßigte Hutu.",
+  "h": "Die Täter gehörten zur Mehrheitsgruppe.",
+  "d": 2,
+  "src": "Brockhaus: Ruanda",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "ftuia7",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Welches Land besetzte der Irak unter Saddam Hussein im August 1990?",
+  "a": [
+   "Kuwait",
+   "Iran",
+   "Saudi-Arabien",
+   "Syrien"
+  ],
+  "w": [
+   "",
+   "Gegen den Iran führte der Irak 1980–1988 Krieg.",
+   "Saudi-Arabien wurde nicht besetzt.",
+   "Syrien wurde nicht besetzt."
+  ],
+  "e": "Eine Koalition unter Führung der USA befreite das Land Anfang 1991 im Zweiten Golfkrieg.",
+  "h": "Ein kleiner Ölstaat am Persischen Golf.",
+  "d": 2,
+  "src": "Brockhaus: Golfkrieg",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
