@@ -2951,5 +2951,235 @@
   "src": "Beethoven-Haus Bonn: beethoven.de",
   "p": 1,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "1ph9znq",
+  "s": "Film",
+  "q": "Welche Filmfigur sagt „Das Leben ist wie eine Schachtel Pralinen“?",
+  "a": [
+   "Forrest Gump",
+   "Rocky Balboa",
+   "Indiana Jones",
+   "Ferris Bueller"
+  ],
+  "w": [
+   "",
+   "Rocky ist ein Boxer und bekannt für andere Sätze.",
+   "Indiana Jones ist Archäologe.",
+   "Ferris Bueller schwänzt die Schule."
+  ],
+  "e": "Tom Hanks spielte die Rolle 1994 und gewann dafür den Oscar als bester Hauptdarsteller.",
+  "h": "Tom Hanks spielte ihn.",
+  "d": 1,
+  "src": "Forrest Gump (1994)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "vokrd4",
+  "s": "Film",
+  "q": "Welche Figur spielte Pierre Brice in den Karl-May-Filmen der 1960er-Jahre?",
+  "a": [
+   "Winnetou",
+   "Old Shatterhand",
+   "Old Surehand",
+   "Sam Hawkens"
+  ],
+  "w": [
+   "",
+   "Old Shatterhand spielte Lex Barker.",
+   "Old Surehand spielte Stewart Granger.",
+   "Sam Hawkens ist eine Nebenfigur."
+  ],
+  "e": "Der Franzose Brice wurde durch die Rolle des Apachen-Häuptlings in Deutschland zum Star.",
+  "h": "Ein Apachen-Häuptling.",
+  "d": 2,
+  "src": "Brockhaus: Pierre Brice",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "ef8jyj",
+  "s": "Film",
+  "q": "Was verheimlicht Alex in „Good Bye, Lenin!“ seiner kranken Mutter?",
+  "a": [
+   "Dass die DDR untergegangen ist",
+   "Dass er die Schule abgebrochen hat",
+   "Dass er in den Westen ziehen will",
+   "Dass er heimlich geheiratet hat"
+  ],
+  "w": [
+   "",
+   "Darum geht es nicht.",
+   "Das ist nicht die Handlung.",
+   "Darum geht es nicht."
+  ],
+  "e": "Die Mutter liegt im Koma, als die Mauer fällt. Der Arzt warnt vor jeder Aufregung, also spielt Alex ihr die DDR weiter vor. Regie: Wolfgang Becker (2003).",
+  "h": "Der Film spielt 1989/90 in Ost-Berlin.",
+  "d": 2,
+  "src": "Good Bye, Lenin! (2003)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "o01ti8",
+  "s": "Film",
+  "q": "Was erzählt der Film „Schindlers Liste“ (1993)?",
+  "a": [
+   "Ein Unternehmer rettet über 1.000 Juden",
+   "Ein Spion verrät Pläne der Nazis",
+   "Ein Junge flieht aus Berlin",
+   "Ein Richter verurteilt Kriegsverbrecher"
+  ],
+  "w": [
+   "",
+   "Darum geht es nicht.",
+   "Darum geht es nicht.",
+   "Das ist das Thema anderer Filme über Nürnberg."
+  ],
+  "e": "Oskar Schindler beschäftigte jüdische Zwangsarbeiter in seiner Fabrik und bewahrte sie so vor der Ermordung. Regie führte Steven Spielberg.",
+  "h": "Oskar Schindler war Fabrikant.",
+  "d": 2,
+  "src": "Brockhaus: Oskar Schindler",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "11ft3s6",
+  "s": "Film",
+  "q": "Welche Tiere sind Tom und Jerry?",
+  "a": [
+   "Kater und Maus",
+   "Hund und Katze",
+   "Fuchs und Hase",
+   "Maus und Elefant"
+  ],
+  "w": [
+   "",
+   "Ein Hund kommt als Nebenfigur vor.",
+   "Das sind keine Hauptfiguren der Serie.",
+   "Ein Elefant ist keine Hauptfigur."
+  ],
+  "e": "Die Zeichentrickfiguren entstanden 1940 bei MGM. Tom jagt Jerry, verliert aber fast immer.",
+  "h": "Einer jagt den anderen.",
+  "d": 1,
+  "src": "Tom und Jerry",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "19pqfm4",
+  "s": "Film",
+  "q": "In welcher Stadt liegt das traditionsreiche Filmstudio Babelsberg?",
+  "a": [
+   "Potsdam",
+   "München",
+   "Köln",
+   "Hamburg"
+  ],
+  "w": [
+   "",
+   "In München liegen die Bavaria Studios.",
+   "In Köln wird viel Fernsehen produziert, aber Babelsberg liegt woanders.",
+   "Hamburg ist nicht der Standort."
+  ],
+  "e": "Das Studio wurde 1912 gegründet. Dort entstand 1927 Fritz Langs „Metropolis“.",
+  "h": "Die Stadt grenzt an Berlin.",
+  "d": 2,
+  "src": "Brockhaus: Babelsberg",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "i710kw",
+  "s": "Musik",
+  "q": "Welche Band machte 1991 mit „Smells Like Teen Spirit“ den Grunge weltberühmt?",
+  "a": [
+   "Nirvana",
+   "Pearl Jam",
+   "Metallica",
+   "Green Day"
+  ],
+  "w": [
+   "",
+   "Pearl Jam war auch eine Grunge-Band, aber nicht mit diesem Song.",
+   "Metallica spielt Metal.",
+   "Green Day spielt Punk-Rock."
+  ],
+  "e": "Sänger Kurt Cobain starb 1994. Das Album hieß „Nevermind“.",
+  "h": "Sänger war Kurt Cobain.",
+  "d": 2,
+  "src": "Brockhaus: Nirvana",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "lef7mh",
+  "s": "Musik",
+  "q": "Aus welchem Land stammt das Didgeridoo?",
+  "a": [
+   "Australien",
+   "Neuseeland",
+   "Südafrika",
+   "Peru"
+  ],
+  "w": [
+   "",
+   "Die Maori Neuseelands spielen andere Instrumente.",
+   "In Südafrika hat das Instrument keinen Ursprung.",
+   "In Peru sind Panflöten typisch."
+  ],
+  "e": "Es ist ein langes Blasinstrument aus einem hohlen Ast. Es stammt von den Aborigines.",
+  "h": "Die Ureinwohner heißen Aborigines.",
+  "d": 1,
+  "src": "Brockhaus: Didgeridoo",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1yew4u0",
+  "s": "Musik",
+  "q": "Wie nennt man den Gesang mit schnellem Wechsel zwischen Brust- und Kopfstimme, typisch für die Alpen?",
+  "a": [
+   "Jodeln",
+   "Kanon",
+   "Rezitativ",
+   "Beatboxing"
+  ],
+  "w": [
+   "",
+   "Beim Kanon singen mehrere Stimmen versetzt dieselbe Melodie.",
+   "Das ist Sprechgesang in der Oper.",
+   "Dabei ahmt man mit dem Mund Schlagzeug nach."
+  ],
+  "e": "Ursprünglich diente es auch zur Verständigung über weite Strecken im Gebirge.",
+  "h": "Man hört es auf der Alm.",
+  "d": 1,
+  "src": "Brockhaus: Jodeln",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "xpc9np",
+  "s": "Musik",
+  "q": "Zu welcher Instrumentengruppe gehört das Xylophon?",
+  "a": [
+   "Schlaginstrumente",
+   "Holzblasinstrumente",
+   "Zupfinstrumente",
+   "Tasteninstrumente"
+  ],
+  "w": [
+   "",
+   "Man bläst nicht hinein, obwohl es aus Holz ist.",
+   "Es hat keine Saiten.",
+   "Es hat Klangstäbe, aber keine Tastatur."
+  ],
+  "e": "Man schlägt mit Schlägeln auf Holzstäbe. Der Name kommt vom griechischen „xylon“, Holz.",
+  "h": "Man spielt es mit Schlägeln.",
+  "d": 1,
+  "src": "Brockhaus: Xylophon",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
