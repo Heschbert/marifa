@@ -1979,5 +1979,695 @@
   "p": 2,
   "zOk": true,
   "rv": "2026-12-03"
+ },
+ {
+  "id": "h6lrkk",
+  "s": "Olympia & mehr",
+  "q": "Für wen sind die Paralympischen Spiele gedacht?",
+  "a": [
+   "Sportler mit Behinderung",
+   "Sportler unter 18 Jahren",
+   "Ehemalige Profisportler",
+   "Sportler aus dem Militär"
+  ],
+  "w": [
+   "",
+   "Für junge Sportler gibt es die Olympischen Jugendspiele.",
+   "Für ehemalige Profis gibt es keine eigenen Spiele dieser Art.",
+   "Für Soldaten gibt es die Militärweltspiele, nicht die Paralympics."
+  ],
+  "e": "Die ersten Paralympischen Sommerspiele fanden 1960 in Rom statt. Heute folgen sie kurz nach den Olympischen Spielen in derselben Stadt.",
+  "h": "„Para“ bedeutet „neben“: die Spiele neben Olympia.",
+  "d": 1,
+  "src": "IPC: paralympic.org",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "sxw1we",
+  "s": "Fußball",
+  "q": "Wie viele Spieler stehen beim Fußball pro Mannschaft zu Beginn auf dem Feld, den Torwart eingeschlossen?",
+  "a": [
+   "11",
+   "10",
+   "12",
+   "9"
+  ],
+  "w": [
+   "",
+   "Mit zehn Spielern spielt ein Team erst nach einem Platzverweis.",
+   "Zwölf Spieler wären einer zu viel.",
+   "Neun Spieler sind zu wenig."
+  ],
+  "e": "Elf Spieler pro Team, davon ein Torwart. Sinkt die Zahl durch Platzverweise unter sieben, wird das Spiel abgebrochen.",
+  "h": "Es sind mehr als beim Handball, aber weniger als beim Rugby.",
+  "d": 1,
+  "src": "IFAB/DFB: Fußball-Regeln (dfb.de)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "62n7r8",
+  "s": "Fußball",
+  "q": "Was folgt im Fußball auf eine Rote Karte?",
+  "a": [
+   "Platzverweis ohne Ersatz",
+   "Zwei Minuten Zeitstrafe",
+   "Nur ein Freistoß für den Gegner",
+   "Platzverweis mit Ersatzspieler"
+  ],
+  "w": [
+   "",
+   "Zwei-Minuten-Strafen gibt es im Handball.",
+   "Der Freistoß kommt hinzu, der Spieler muss aber auch vom Platz.",
+   "Die Mannschaft darf den Spieler nicht ersetzen und spielt in Unterzahl weiter."
+  ],
+  "e": "Wer die Rote Karte sieht, muss das Spielfeld verlassen und wird meist zusätzlich für weitere Spiele gesperrt.",
+  "h": "Die Mannschaft spielt danach mit einem Spieler weniger.",
+  "d": 1,
+  "src": "IFAB/DFB: Fußball-Regeln (dfb.de)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "188zcbu",
+  "s": "Fußball",
+  "q": "Wann gibt es im Fußball einen Strafstoß (Elfmeter)?",
+  "a": [
+   "Bei Foul der Abwehr im eigenen Strafraum",
+   "Bei jedem Foul in der gegnerischen Hälfte",
+   "Wenn die Abwehr den Ball ins Toraus spielt",
+   "Bei der zweiten Gelben Karte eines Spielers"
+  ],
+  "w": [
+   "",
+   "Fouls außerhalb des Strafraums führen zu einem Freistoß.",
+   "Dann gibt es einen Eckstoß.",
+   "Dann gibt es Gelb-Rot, aber keinen Strafstoß."
+  ],
+  "e": "Begeht die verteidigende Mannschaft im eigenen Strafraum ein Vergehen, das sonst einen direkten Freistoß ergäbe (Foul, Handspiel), gibt es Strafstoß vom Punkt in 11 m Entfernung.",
+  "h": "Es hängt davon ab, wo das Vergehen passiert.",
+  "d": 1,
+  "src": "IFAB/DFB: Fußball-Regeln (dfb.de)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "lhioc8",
+  "s": "Fußball",
+  "q": "Wann gibt es im Fußball einen Eckstoß?",
+  "a": [
+   "Abwehr spielt den Ball über die eigene Torlinie",
+   "Angreifer spielt den Ball über die Torlinie",
+   "Der Ball rollt über die Seitenlinie",
+   "Der Torwart hält den Ball zu lange fest"
+  ],
+  "w": [
+   "",
+   "Dann gibt es Abstoß für die verteidigende Mannschaft.",
+   "Dann gibt es Einwurf.",
+   "Dann gibt es einen indirekten Freistoß."
+  ],
+  "e": "Berührt zuletzt ein Verteidiger den Ball, bevor er neben dem Tor über die Torlinie geht, führt der Gegner einen Eckstoß aus.",
+  "h": "Entscheidend ist, wer den Ball zuletzt berührt hat.",
+  "d": 1,
+  "src": "IFAB/DFB: Fußball-Regeln (dfb.de)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "i80k4l",
+  "s": "Fußball",
+  "q": "Wie viele Punkte bekommt eine Mannschaft in der Fußball-Bundesliga für einen Sieg?",
+  "a": [
+   "3",
+   "2",
+   "1",
+   "4"
+  ],
+  "w": [
+   "",
+   "Zwei Punkte gab es bis zur Saison 1994/95.",
+   "Einen Punkt gibt es für ein Unentschieden.",
+   "Vier Punkte gibt es für keinen Spielausgang."
+  ],
+  "e": "Seit der Saison 1995/96 gilt die Drei-Punkte-Regel. Sie soll Siege attraktiver machen als Unentschieden.",
+  "h": "Für ein Unentschieden gibt es einen Punkt.",
+  "d": 1,
+  "src": "DFL: bundesliga.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1p9ly71",
+  "s": "Fußball",
+  "q": "Wie oft findet die Fußball-Weltmeisterschaft der Männer statt?",
+  "a": [
+   "Alle vier Jahre",
+   "Alle zwei Jahre",
+   "Jedes Jahr",
+   "Alle fünf Jahre"
+  ],
+  "w": [
+   "",
+   "Alle zwei Jahre wechseln sich WM und EM ab, die WM selbst nicht.",
+   "Jährlich gibt es Vereinswettbewerbe wie die Champions League.",
+   "Einen Fünfjahresrhythmus gibt es nicht."
+  ],
+  "e": "Die WM findet seit 1930 alle vier Jahre statt, nur 1942 und 1946 fiel sie wegen des Zweiten Weltkriegs aus. Die EM liegt jeweils zwei Jahre versetzt.",
+  "h": "Der Rhythmus entspricht dem der Olympischen Spiele.",
+  "d": 1,
+  "src": "FIFA: fifa.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1li2d34",
+  "s": "Fußball",
+  "q": "Welche drei Länder richteten die Fußball-WM 2026 gemeinsam aus?",
+  "a": [
+   "USA, Kanada, Mexiko",
+   "USA, Kanada, Brasilien",
+   "Mexiko, Kolumbien, USA",
+   "Kanada, USA, Kuba"
+  ],
+  "w": [
+   "",
+   "Brasilien war 2014 Gastgeber.",
+   "Kolumbien war nicht Gastgeber.",
+   "Kuba war nicht Gastgeber."
+  ],
+  "e": "Es war die erste WM mit drei Gastgebern und mit 48 Mannschaften.",
+  "h": "Alle drei Gastgeber liegen in Nordamerika.",
+  "d": 1,
+  "src": "FIFA: fifa.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "13p1rtf",
+  "s": "Fußball",
+  "q": "Welcher Verband richtet die Champions League aus?",
+  "a": [
+   "UEFA",
+   "FIFA",
+   "DFL",
+   "IOC"
+  ],
+  "w": [
+   "",
+   "Die FIFA ist der Weltverband und richtet die WM aus.",
+   "Die DFL organisiert die Bundesliga.",
+   "Das IOC ist für die Olympischen Spiele zuständig."
+  ],
+  "e": "Die UEFA ist der europäische Fußballverband mit Sitz in Nyon (Schweiz). Sie richtet auch die Europameisterschaft aus.",
+  "h": "Es ist der Verband für Europa.",
+  "d": 2,
+  "src": "UEFA: uefa.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "zkmkm9",
+  "s": "Fußball",
+  "q": "In welcher Stadt findet das Finale des DFB-Pokals seit 1985 statt?",
+  "a": [
+   "Berlin",
+   "München",
+   "Dortmund",
+   "Frankfurt am Main"
+  ],
+  "w": [
+   "",
+   "In München spielt der FC Bayern, das Pokalfinale aber nicht.",
+   "Dortmund ist kein fester Finalort.",
+   "In Frankfurt sitzt der DFB, das Finale findet dort nicht statt."
+  ],
+  "e": "Das Pokalfinale wird jedes Jahr im Berliner Olympiastadion ausgetragen. Fans sprechen von „Berlin, Berlin, wir fahren nach Berlin“.",
+  "h": "Es ist die Hauptstadt.",
+  "d": 2,
+  "src": "DFB: dfb.de (DFB-Pokal)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "376ey5",
+  "s": "Fußball",
+  "q": "Wie viele Mannschaften steigen aus der Fußball-Bundesliga direkt ab?",
+  "a": [
+   "Zwei",
+   "Drei",
+   "Eine",
+   "Vier"
+  ],
+  "w": [
+   "",
+   "Drei direkte Absteiger gab es bis 2008; seitdem spielt der Drittletzte Relegation.",
+   "Nur ein direkter Absteiger wäre zu wenig.",
+   "Vier Absteiger gibt es nicht."
+  ],
+  "e": "Die Plätze 17 und 18 steigen direkt ab. Der 16. spielt in der Relegation gegen den Dritten der 2. Bundesliga.",
+  "h": "Es gibt außerdem eine Relegation.",
+  "d": 2,
+  "src": "DFL: dfl.de (Spielordnung)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "asnb89",
+  "s": "Olympia & mehr",
+  "q": "Wie wird innerhalb eines Tennisspiels gezählt?",
+  "a": [
+   "15, 30, 40, Spiel",
+   "10, 20, 30, Spiel",
+   "15, 30, 45, Spiel",
+   "1, 2, 3, Spiel"
+  ],
+  "w": [
+   "",
+   "Diese Zählweise gibt es im Tennis nicht.",
+   "Statt 45 sagt man 40.",
+   "So zählt man im Tiebreak, nicht im normalen Spiel."
+  ],
+  "e": "Bei 40:40 heißt es „Einstand“. Dann braucht man zwei Punkte Vorsprung, um das Spiel zu gewinnen.",
+  "h": "Die Zählweise erinnert an eine Uhr mit Viertelstunden.",
+  "d": 1,
+  "src": "ITF: Rules of Tennis (itftennis.com)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1pvktgy",
+  "s": "Olympia & mehr",
+  "q": "Bei welchem Stand wird im Tennis meist ein Tiebreak gespielt?",
+  "a": [
+   "6:6 in Spielen",
+   "40:40 in Punkten",
+   "5:5 in Spielen",
+   "1:1 in Sätzen"
+  ],
+  "w": [
+   "",
+   "Bei 40:40 heißt es „Einstand“, ein Tiebreak folgt nicht.",
+   "Bei 5:5 wird normal weitergespielt.",
+   "Bei 1:1 in Sätzen folgt ein weiterer Satz."
+  ],
+  "e": "Der Tiebreak entscheidet einen Satz, der 6:6 steht. Gewonnen hat, wer zuerst 7 Punkte mit zwei Punkten Vorsprung erreicht.",
+  "h": "Ein Satz wird normalerweise mit sechs Spielen gewonnen.",
+  "d": 2,
+  "src": "ITF: Rules of Tennis (itftennis.com)",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "q3zvic",
+  "s": "Olympia & mehr",
+  "q": "Wie lange dauert ein Handballspiel bei Erwachsenen ohne Verlängerung?",
+  "a": [
+   "2 × 30 Minuten",
+   "2 × 45 Minuten",
+   "4 × 15 Minuten",
+   "3 × 20 Minuten"
+  ],
+  "w": [
+   "",
+   "So lange dauert ein Fußballspiel.",
+   "Vier Viertel zu 15 Minuten hat American Football in der NFL.",
+   "Drei Drittel zu 20 Minuten hat Eishockey."
+  ],
+  "e": "Ein Handballspiel hat zwei Halbzeiten zu je 30 Minuten. Bei Fouls gibt es Zeitstrafen von zwei Minuten.",
+  "h": "Die Gesamtzeit ist eine Stunde.",
+  "d": 2,
+  "src": "IHF: Spielregeln (ihf.info)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "6l52r1",
+  "s": "Olympia & mehr",
+  "q": "Wie viele Punkte zählt im Basketball ein Korb von außerhalb der Dreipunktelinie?",
+  "a": [
+   "3",
+   "2",
+   "1",
+   "4"
+  ],
+  "w": [
+   "",
+   "Zwei Punkte zählt ein Korb innerhalb der Linie.",
+   "Einen Punkt zählt ein Freiwurf.",
+   "Für einen einzelnen Wurf gibt es keine vier Punkte."
+  ],
+  "e": "Der Dreier wurde in der NBA 1979 eingeführt, international 1984. Würfe innerhalb der Linie zählen zwei Punkte.",
+  "h": "Der Name der Linie verrät es.",
+  "d": 1,
+  "src": "FIBA: Official Basketball Rules (fiba.basketball)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1r2z4a7",
+  "s": "Olympia & mehr",
+  "q": "Bis zu wie vielen Punkten wird ein normaler Satz im Hallenvolleyball gespielt?",
+  "a": [
+   "25",
+   "21",
+   "15",
+   "11"
+  ],
+  "w": [
+   "",
+   "Bis 21 spielt man im Beachvolleyball.",
+   "Bis 15 geht nur der Entscheidungssatz.",
+   "Bis 11 spielt man im Tischtennis."
+  ],
+  "e": "Ein Satz endet bei 25 Punkten mit mindestens zwei Punkten Vorsprung. Gewinnt eine Mannschaft drei Sätze, ist das Spiel vorbei.",
+  "h": "Die Zahl ist ein Viertel von 100.",
+  "d": 2,
+  "src": "FIVB: Official Volleyball Rules (fivb.com)",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "zt7lsq",
+  "s": "Olympia & mehr",
+  "q": "Wie heißt es im Schach, wenn der König angegriffen ist und dem Angriff nicht entkommen kann?",
+  "a": [
+   "Schachmatt",
+   "Patt",
+   "Remis",
+   "Rochade"
+  ],
+  "w": [
+   "",
+   "Patt heißt: kein Zug möglich, ohne im Schach zu stehen.",
+   "Remis ist ein Unentschieden.",
+   "Die Rochade ist ein Zug von König und Turm."
+  ],
+  "e": "Schachmatt beendet die Partie, der angreifende Spieler gewinnt. Das Wort kommt aus dem Persischen: „schah mat“, der König ist hilflos.",
+  "h": "Danach ist die Partie entschieden.",
+  "d": 1,
+  "src": "FIDE: Laws of Chess (fide.com)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "z8ixh2",
+  "s": "Olympia & mehr",
+  "q": "Was bedeutet ein Patt im Schach?",
+  "a": [
+   "Unentschieden, weil kein Zug möglich ist",
+   "Niederlage, weil der König bedroht ist",
+   "Sieg, weil der Gegner aufgibt",
+   "Pause, weil die Bedenkzeit abläuft"
+  ],
+  "w": [
+   "",
+   "Das wäre Schachmatt.",
+   "Eine Aufgabe ist kein Patt.",
+   "Läuft die Bedenkzeit ab, verliert man meist."
+  ],
+  "e": "Beim Patt steht der Spieler am Zug nicht im Schach, hat aber keinen regelgerechten Zug. Die Partie endet unentschieden.",
+  "h": "Wer weit vorn liegt, muss das unbedingt vermeiden.",
+  "d": 2,
+  "src": "FIDE: Laws of Chess (fide.com)",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1mexit0",
+  "s": "Olympia & mehr",
+  "q": "Wie oft wurde Michael Schumacher Formel-1-Weltmeister?",
+  "a": [
+   "Siebenmal",
+   "Fünfmal",
+   "Viermal",
+   "Sechsmal"
+  ],
+  "w": [
+   "",
+   "Fünf Titel holte Juan Manuel Fangio.",
+   "Viermal wurde Sebastian Vettel Weltmeister.",
+   "Sechs Titel sind zu wenig."
+  ],
+  "e": "Schumacher gewann 1994 und 1995 mit Benetton sowie 2000 bis 2004 mit Ferrari. Lewis Hamilton erreichte 2020 ebenfalls sieben Titel.",
+  "h": "Fünf davon gewann er in Folge mit Ferrari.",
+  "d": 2,
+  "src": "Formula 1: formula1.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1jhl6l5",
+  "s": "Olympia & mehr",
+  "q": "Was gelang Steffi Graf 1988 als bisher einziger Person im Tennis-Einzel (Stand 2026)?",
+  "a": [
+   "Alle vier Grand Slams und Olympiagold",
+   "Erster Wimbledonsieg einer Deutschen",
+   "Olympiagold im gemischten Doppel",
+   "Vier Grand-Slam-Titel im Doppel"
+  ],
+  "w": [
+   "",
+   "Schon 1931 gewann Cilly Aussem in Wimbledon.",
+   "Ein gemischtes Doppel gab es 1988 im olympischen Tennis nicht.",
+   "Ihre Rekorde 1988 betrafen das Einzel."
+  ],
+  "e": "Dieser „Golden Slam“ in einem Kalenderjahr gelang sonst niemandem im Einzel. Graf gewann insgesamt 22 Grand-Slam-Titel.",
+  "h": "Die Olympischen Spiele 1988 fanden in Seoul statt.",
+  "d": 2,
+  "src": "ITF / Brockhaus: Steffi Graf",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "t2piki",
+  "s": "Olympia & mehr",
+  "q": "Seit wann sind die antiken Olympischen Spiele der Überlieferung nach belegt?",
+  "a": [
+   "776 v. Chr.",
+   "490 v. Chr.",
+   "1200 v. Chr.",
+   "44 v. Chr."
+  ],
+  "w": [
+   "",
+   "490 v. Chr. fand die Schlacht bei Marathon statt.",
+   "1200 v. Chr. ist für Olympia nicht überliefert.",
+   "44 v. Chr. wurde Caesar ermordet."
+  ],
+  "e": "Die Spiele wurden zu Ehren des Zeus in Olympia ausgetragen und endeten um 393 n. Chr. unter Kaiser Theodosius.",
+  "h": "Die Griechen zählten ihre Jahre in Olympiaden.",
+  "d": 3,
+  "src": "IOC: olympics.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "lmrxty",
+  "s": "Olympia & mehr",
+  "q": "Seit wann finden Olympische Sommer- und Winterspiele nicht mehr im selben Jahr statt?",
+  "a": [
+   "Seit 1994",
+   "Seit 1988",
+   "Seit 2000",
+   "Seit 1976"
+  ],
+  "w": [
+   "",
+   "1988 fanden beide noch im selben Jahr statt (Calgary und Seoul).",
+   "2000 lag der Wechsel schon hinter uns.",
+   "1976 fanden beide im selben Jahr statt (Innsbruck und Montreal)."
+  ],
+  "e": "Nach Albertville 1992 folgten die Winterspiele schon 1994 in Lillehammer. Seitdem gibt es alle zwei Jahre Olympische Spiele im Wechsel.",
+  "h": "Die Winterspiele wurden einmalig nach nur zwei Jahren wiederholt.",
+  "d": 3,
+  "src": "IOC: olympics.com",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "16xxl90",
+  "s": "Olympia & mehr",
+  "q": "Welche Disziplinen verbindet die Nordische Kombination?",
+  "a": [
+   "Skispringen und Langlauf",
+   "Langlauf und Schießen",
+   "Abfahrt und Slalom",
+   "Skispringen und Abfahrt"
+  ],
+  "w": [
+   "",
+   "Langlauf und Schießen bilden den Biathlon.",
+   "Abfahrt und Slalom bilden die Alpine Kombination.",
+   "Diese Kombination gibt es nicht."
+  ],
+  "e": "Zuerst wird gesprungen, die Sprungweite bestimmt dann den Startabstand im Langlauf. Wer zuerst ins Ziel kommt, gewinnt.",
+  "h": "Beide Teile gehören zum nordischen Skisport.",
+  "d": 2,
+  "src": "FIS: fis-ski.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1ebybe4",
+  "s": "Olympia & mehr",
+  "q": "Was meint „Fair Play“ im Sport?",
+  "a": [
+   "Regeln achten, Gegner respektieren",
+   "Mit wenig Kraftaufwand spielen",
+   "Allen gleich viel Spielzeit geben",
+   "Unentschieden als Sieg werten"
+  ],
+  "w": [
+   "",
+   "Mit Kraftaufwand hat Fair Play nichts zu tun.",
+   "Spielzeiten legt der Trainer fest.",
+   "Ein Unentschieden bleibt ein Unentschieden."
+  ],
+  "e": "Fair Play heißt mehr als Regeln befolgen: Respekt vor Gegnern, Schiedsrichtern und Zuschauern, auch wenn es niemand sieht.",
+  "h": "Das englische „fair“ bedeutet gerecht.",
+  "d": 1,
+  "src": "DOSB: dosb.de (Fair Play)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1phuep5",
+  "s": "Olympia & mehr",
+  "q": "Was verursacht nach heutigem Wissen Muskelkater?",
+  "a": [
+   "Winzige Risse in den Muskelfasern",
+   "Angestaute Milchsäure im Muskel",
+   "Ein Mangel an Magnesium",
+   "Verkrampfte Blutgefäße"
+  ],
+  "w": [
+   "",
+   "Milchsäure (Laktat) ist wenige Stunden nach dem Sport abgebaut.",
+   "Magnesiummangel kann Krämpfe fördern, nicht Muskelkater.",
+   "Muskelkater entsteht nicht in den Blutgefäßen."
+  ],
+  "e": "Ungewohnte Belastung, vor allem beim Abbremsen, verursacht Mikroverletzungen. Die Entzündung schmerzt 12 bis 48 Stunden später.",
+  "h": "Der Schmerz kommt erst am nächsten Tag.",
+  "d": 2,
+  "src": "Deutsche Sporthochschule Köln / Brockhaus: Muskelkater",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "i2j4hf",
+  "s": "Olympia & mehr",
+  "q": "Was bewirkt das Dopingmittel EPO?",
+  "a": [
+   "Mehr rote Blutkörperchen",
+   "Mehr Muskelmasse",
+   "Weniger Schmerzempfinden",
+   "Schnelleres Reaktionsvermögen"
+  ],
+  "w": [
+   "",
+   "Für Muskelaufbau missbraucht man Anabolika.",
+   "Das bewirken Schmerzmittel.",
+   "Das sollen Stimulanzien bewirken."
+  ],
+  "e": "Erythropoetin regt die Bildung roter Blutkörperchen an, die Sauerstoff transportieren. Das hilft bei Ausdauersport, macht das Blut aber dicker und gefährlich.",
+  "h": "Es wirkt auf das Blut.",
+  "d": 2,
+  "src": "WADA: wada-ama.org (EPO)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "2zz7un",
+  "s": "Olympia & mehr",
+  "q": "Woran erinnert der Name des Marathonlaufs?",
+  "a": [
+   "An einen Lauf nach der Schlacht bei Marathon",
+   "An einen griechischen Läufer namens Marathon",
+   "An eine alte Pilgerstrecke rund um Athen",
+   "An einen Gott, der über Läufer wachte"
+  ],
+  "w": [
+   "",
+   "Der Läufer der Legende hieß nicht Marathon.",
+   "Marathon ist ein Ort, keine Pilgerstrecke.",
+   "Einen solchen Gott gibt es nicht."
+  ],
+  "e": "Der Legende nach lief ein Bote 490 v. Chr. von Marathon nach Athen, um den Sieg über die Perser zu melden. Die heutige Länge gilt seit 1921.",
+  "h": "Marathon ist ein Ort in Griechenland.",
+  "d": 2,
+  "src": "World Athletics: worldathletics.org",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "mb0kg0",
+  "s": "Olympia & mehr",
+  "q": "Wo fanden die Olympischen Sommerspiele 2024 statt?",
+  "a": [
+   "Paris",
+   "Tokio",
+   "Los Angeles",
+   "London"
+  ],
+  "w": [
+   "",
+   "Tokio war 2021 Gastgeber (Spiele von 2020).",
+   "Los Angeles folgt 2028.",
+   "London war 2012 Gastgeber."
+  ],
+  "e": "Paris war nach 1900 und 1924 zum dritten Mal Gastgeber.",
+  "h": "Die Stadt war schon 1924 Gastgeber.",
+  "d": 1,
+  "src": "IOC: olympics.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "10tndv7",
+  "s": "Olympia & mehr",
+  "q": "Wie heißt der größte Dachverband des Sports in Deutschland?",
+  "a": [
+   "DOSB",
+   "DFB",
+   "DFL",
+   "IOC"
+  ],
+  "w": [
+   "",
+   "Der DFB ist der größte Einzelverband, aber kein Dachverband aller Sportarten.",
+   "Die DFL organisiert den Profifußball.",
+   "Das IOC ist international."
+  ],
+  "e": "Der Deutsche Olympische Sportbund vertritt über 85.000 Sportvereine und schickt das deutsche Team zu den Olympischen Spielen.",
+  "h": "Im Namen steckt Olympia.",
+  "d": 2,
+  "src": "DOSB: dosb.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "xjy4yq",
+  "s": "Olympia & mehr",
+  "q": "In welcher Sportart wird der Super Bowl entschieden?",
+  "a": [
+   "American Football",
+   "Baseball",
+   "Basketball",
+   "Eishockey"
+  ],
+  "w": [
+   "",
+   "Im Baseball heißt das Finale World Series.",
+   "Im Basketball heißt es NBA Finals.",
+   "Im Eishockey geht es um den Stanley Cup."
+  ],
+  "e": "Der Super Bowl ist das Finale der NFL und eines der meistgesehenen Sportereignisse der USA.",
+  "h": "Gespielt wird mit einem eiförmigen Ball.",
+  "d": 1,
+  "src": "NFL: nfl.com",
+  "p": 3,
+  "rv": "2026-12-04"
  }
 ]
