@@ -4181,5 +4181,537 @@
   "id": "n214b8f7",
   "p": 1,
   "rv": "2026-12-03"
+ },
+ {
+  "id": "1dk17rp",
+  "s": "Neuzeit (1450–1914)",
+  "q": "Was suchte Kolumbus, als er 1492 Amerika erreichte?",
+  "a": [
+   "Einen Seeweg nach Indien",
+   "Die sagenhafte Insel Atlantis",
+   "Neues Siedlungsland für Bauern",
+   "Eine Route zum Nordpol"
+  ],
+  "w": [
+   "",
+   "Atlantis war nicht sein Ziel.",
+   "Siedlungen folgten erst später.",
+   "Den Nordpol suchte er nicht."
+  ],
+  "e": "Kolumbus wollte Asien auf dem Westweg erreichen und glaubte bis zu seinem Tod, dort gewesen zu sein. Daher der Name „Indianer“. Wikinger hatten Amerika schon um 1000 erreicht.",
+  "h": "Er segelte nach Westen, um in den Osten zu gelangen.",
+  "d": 1,
+  "src": "Brockhaus: Christoph Kolumbus",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "2latak",
+  "s": "Neuzeit (1450–1914)",
+  "q": "Welches Ereignis am 14. Juli 1789 gilt als Beginn der Französischen Revolution?",
+  "a": [
+   "Der Sturm auf die Bastille",
+   "Die Hinrichtung Ludwigs XVI.",
+   "Die Kaiserkrönung Napoleons",
+   "Die Flucht des Königs nach Varennes"
+  ],
+  "w": [
+   "",
+   "Ludwig XVI. wurde erst 1793 hingerichtet.",
+   "Napoleon krönte sich 1804.",
+   "Die Flucht des Königs scheiterte 1791."
+  ],
+  "e": "Die Pariser stürmten das Staatsgefängnis als Symbol königlicher Willkür. Der 14. Juli ist heute französischer Nationalfeiertag.",
+  "h": "Es war ein Gefängnis in Paris.",
+  "d": 1,
+  "src": "Bundeszentrale für politische Bildung: bpb.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "9h0kx8",
+  "s": "Neuzeit (1450–1914)",
+  "q": "Was tagte 1848/49 in der Frankfurter Paulskirche?",
+  "a": [
+   "Die erste gewählte deutsche Nationalversammlung",
+   "Der Reichstag des Kaiserreichs",
+   "Der Wiener Kongress",
+   "Das erste Bundesverfassungsgericht"
+  ],
+  "w": [
+   "",
+   "Den Reichstag gab es erst ab 1871 in Berlin.",
+   "Der Wiener Kongress tagte 1814/15 in Wien.",
+   "Das Bundesverfassungsgericht entstand 1951 in Karlsruhe."
+  ],
+  "e": "Die Nationalversammlung beschloss eine Verfassung mit Grundrechten. Sie scheiterte, weil der preußische König die Kaiserkrone ablehnte.",
+  "h": "Sie entstand aus der Märzrevolution.",
+  "d": 2,
+  "src": "Deutscher Bundestag: bundestag.de (Paulskirche)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1dlzxur",
+  "s": "Neuzeit (1450–1914)",
+  "q": "Wo wurde 1871 das Deutsche Kaiserreich proklamiert?",
+  "a": [
+   "Im Spiegelsaal von Versailles",
+   "Im Berliner Stadtschloss",
+   "In der Frankfurter Paulskirche",
+   "In der Wiener Hofburg"
+  ],
+  "w": [
+   "",
+   "Berlin wurde Hauptstadt, die Proklamation fand aber in Frankreich statt.",
+   "In der Paulskirche tagte 1848 die Nationalversammlung.",
+   "Österreich gehörte nicht zum neuen Kaiserreich."
+  ],
+  "e": "Am 18. Januar 1871 wurde Wilhelm I. im besiegten Frankreich zum Kaiser ausgerufen, eine Demütigung, die Frankreich nicht vergaß.",
+  "h": "Es geschah im Land des Kriegsgegners.",
+  "d": 2,
+  "src": "Deutsches Historisches Museum: dhm.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "ol5cfl",
+  "s": "Antike & Mittelalter",
+  "q": "Wo wurde Karl der Große im Jahr 800 zum Kaiser gekrönt?",
+  "a": [
+   "In Rom",
+   "In Aachen",
+   "In Paris",
+   "In Konstantinopel"
+  ],
+  "w": [
+   "",
+   "Aachen war seine Lieblingspfalz, die Krönung fand dort nicht statt.",
+   "Paris war nicht der Krönungsort.",
+   "In Konstantinopel herrschte der oströmische Kaiser."
+  ],
+  "e": "Papst Leo III. krönte ihn an Weihnachten 800 im Petersdom. Damit wurde das westliche Kaisertum erneuert.",
+  "h": "Der Papst setzte ihm die Krone auf.",
+  "d": 2,
+  "src": "Brockhaus: Karl der Große",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "f02xno",
+  "s": "Antike & Mittelalter",
+  "q": "Welches Ereignis gilt traditionell als Ende des Weströmischen Reichs im Jahr 476?",
+  "a": [
+   "Odoaker setzte den letzten Kaiser ab",
+   "Die Hunnen eroberten Rom",
+   "Das Reich wurde in Ost und West geteilt",
+   "Die Osmanen eroberten Konstantinopel"
+  ],
+  "w": [
+   "",
+   "Die Hunnen eroberten Rom nicht.",
+   "Die Teilung erfolgte schon 395.",
+   "Das geschah erst 1453 und beendete das Oströmische Reich."
+  ],
+  "e": "Der germanische Heerführer Odoaker setzte Romulus Augustulus ab und schickte die Kaiserinsignien nach Konstantinopel. Das Oströmische Reich bestand bis 1453.",
+  "h": "Ein germanischer Heerführer war beteiligt.",
+  "d": 3,
+  "src": "Brockhaus: Römisches Reich",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1btbawo",
+  "s": "Neuzeit (1450–1914)",
+  "q": "Wie viele Menschen wurden im transatlantischen Sklavenhandel etwa aus Afrika verschleppt?",
+  "a": [
+   "Rund 12 Millionen",
+   "Rund 1 Million",
+   "Rund 100.000",
+   "Rund 100 Millionen"
+  ],
+  "w": [
+   "",
+   "Es waren mehr als zehnmal so viele.",
+   "Es waren weit mehr.",
+   "So viele waren es nicht."
+  ],
+  "e": "Zwischen dem 16. und 19. Jahrhundert wurden rund 12,5 Millionen Menschen verschleppt, fast 2 Millionen starben schon auf der Überfahrt.",
+  "h": "Es waren mehr als zehn Millionen.",
+  "d": 3,
+  "src": "Slave Voyages Database: slavevoyages.org",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1e72zqu",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "An welchen Völkern beging das Deutsche Reich 1904 bis 1908 in Deutsch-Südwestafrika einen Völkermord?",
+  "a": [
+   "Herero und Nama",
+   "Zulu und Xhosa",
+   "Massai und Kikuyu",
+   "Ashanti und Ewe"
+  ],
+  "w": [
+   "",
+   "Zulu und Xhosa leben in Südafrika, einer britischen Kolonie.",
+   "Massai und Kikuyu leben in Kenia, einer britischen Kolonie.",
+   "Ashanti und Ewe leben in Ghana und Togo."
+  ],
+  "e": "Zehntausende starben in Kämpfen, in der Wüste und in Lagern. Die Bundesregierung erkannte die Taten 2021 als Völkermord an.",
+  "h": "Das Gebiet ist heute Namibia.",
+  "d": 2,
+  "src": "Auswärtiges Amt: auswaertiges-amt.de (Namibia)",
+  "p": 1,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "1axzzb2",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Was versuchte Hitler am 9. November 1923 in München?",
+  "a": [
+   "Einen Putsch gegen die Regierung",
+   "Die Wahl zum Reichskanzler",
+   "Die Gründung der NSDAP",
+   "Ein Attentat auf den Kaiser"
+  ],
+  "w": [
+   "",
+   "Kanzler wurde er erst 1933 durch Ernennung.",
+   "Die Partei bestand bereits seit 1920.",
+   "Einen Kaiser gab es seit 1918 nicht mehr."
+  ],
+  "e": "Der Putsch scheiterte. In der Festungshaft schrieb Hitler „Mein Kampf“. Der 9. November ist auch Datum von Revolution 1918, Pogromnacht 1938 und Mauerfall 1989.",
+  "h": "Er endete an der Feldherrnhalle.",
+  "d": 2,
+  "src": "Deutsches Historisches Museum: dhm.de (Hitlerputsch)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "5icoj1",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Was geschah am 10. Mai 1933 in vielen deutschen Universitätsstädten?",
+  "a": [
+   "Bücher verfemter Autoren wurden verbrannt",
+   "Jüdische Geschäfte wurden boykottiert",
+   "Die Universitäten wurden geschlossen",
+   "Die Studenten streikten gegen Hitler"
+  ],
+  "w": [
+   "",
+   "Der Boykott jüdischer Geschäfte war am 1. April 1933.",
+   "Die Universitäten blieben geöffnet.",
+   "Studenten organisierten vielfach die Aktion mit."
+  ],
+  "e": "Werke von Autoren wie Heinrich Heine, Erich Kästner und Kurt Tucholsky wurden ins Feuer geworfen. Kästner sah in Berlin selbst zu.",
+  "h": "Studenten warfen Werke ins Feuer.",
+  "d": 2,
+  "src": "Bundeszentrale für politische Bildung: bpb.de (Bücherverbrennung)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "12wtqam",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Was wurde auf der Wannseekonferenz im Januar 1942 organisiert?",
+  "a": [
+   "Die Ermordung der europäischen Juden",
+   "Der Angriff auf die Sowjetunion",
+   "Die Aufteilung Polens",
+   "Die Kapitulation Frankreichs"
+  ],
+  "w": [
+   "",
+   "Der Angriff auf die Sowjetunion begann bereits im Juni 1941.",
+   "Polen wurde schon 1939 aufgeteilt.",
+   "Frankreich kapitulierte 1940."
+  ],
+  "e": "Hohe NS-Beamte koordinierten unter Reinhard Heydrich die Deportation und Ermordung von rund 11 Millionen Juden, die sie in Europa vermuteten. Die Villa ist heute eine Gedenkstätte.",
+  "h": "Die Villa liegt in Berlin und ist heute eine Gedenkstätte.",
+  "d": 2,
+  "src": "Gedenkstätte Haus der Wannsee-Konferenz: ghwk.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1mupeul",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Wer waren Sophie und Hans Scholl?",
+  "a": [
+   "Studenten im Widerstand gegen Hitler",
+   "Erfinder der Enigma-Maschine",
+   "Offiziere des 20. Juli 1944",
+   "Gründer der Bundesrepublik"
+  ],
+  "w": [
+   "",
+   "Die Enigma entwickelte Arthur Scherbius.",
+   "Das Attentat des 20. Juli verübten Offiziere um Stauffenberg.",
+   "Die Scholls überlebten den Krieg nicht."
+  ],
+  "e": "Als Teil der „Weißen Rose“ verteilten sie in München Flugblätter. Sie wurden im Februar 1943 verhaftet und hingerichtet.",
+  "h": "Die Gruppe hieß „Weiße Rose“.",
+  "d": 1,
+  "src": "Weiße Rose Stiftung: weisse-rose-stiftung.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1gvjxb5",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Welches Lager wurde zum Symbol des Holocaust?",
+  "a": [
+   "Auschwitz-Birkenau",
+   "Dachau",
+   "Bergen-Belsen",
+   "Buchenwald"
+  ],
+  "w": [
+   "",
+   "Dachau war das erste KZ (1933), aber kein reines Vernichtungslager.",
+   "In Bergen-Belsen starb Anne Frank, es war kein Vernichtungslager.",
+   "Buchenwald war ein Konzentrationslager bei Weimar."
+  ],
+  "e": "In Auschwitz wurden über eine Million Menschen ermordet, die meisten Juden. Der Tag der Befreiung, der 27. Januar 1945, ist heute Gedenktag.",
+  "h": "Es lag im besetzten Polen.",
+  "d": 1,
+  "src": "Gedenkstätte Auschwitz-Birkenau: auschwitz.org",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "177oqch",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Mit welcher Methode kämpfte Mahatma Gandhi für die Unabhängigkeit Indiens?",
+  "a": [
+   "Gewaltloser Widerstand",
+   "Bewaffneter Aufstand",
+   "Militärputsch",
+   "Diplomatie im Völkerbund"
+  ],
+  "w": [
+   "",
+   "Gandhi lehnte Gewalt grundsätzlich ab.",
+   "Einen Putsch strebte er nicht an.",
+   "Indien war als Kolonie nicht selbst im Völkerbund aktiv."
+  ],
+  "e": "Mit Boykotten und Protesten wie dem Salzmarsch 1930 setzte Gandhi die Briten unter Druck. Indien wurde 1947 unabhängig.",
+  "h": "Ein bekannter Protest war der Salzmarsch.",
+  "d": 1,
+  "src": "Brockhaus: Mahatma Gandhi",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "j634sb",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Mit welchem Hauptziel wurden 1945 die Vereinten Nationen gegründet?",
+  "a": [
+   "Frieden und Sicherheit wahren",
+   "Eine Weltwährung schaffen",
+   "Den Welthandel zollfrei machen",
+   "Die Kolonien neu verteilen"
+  ],
+  "w": [
+   "",
+   "Eine Weltwährung gibt es nicht.",
+   "Den Handel regelt eher die WTO.",
+   "Die UN förderten im Gegenteil die Entkolonialisierung."
+  ],
+  "e": "Nach zwei Weltkriegen sollte die Organisation Kriege verhindern. Daneben fördert sie Menschenrechte und Entwicklung.",
+  "h": "Die Gründung folgte direkt auf den Zweiten Weltkrieg.",
+  "d": 1,
+  "src": "Vereinte Nationen: un.org (UN-Charta)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1g46hsf",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Was bezeichnet der Begriff „Kalter Krieg“?",
+  "a": [
+   "Ost-West-Konflikt ohne direkten Krieg",
+   "Kämpfe von Truppen in der Arktis",
+   "Der Winterfeldzug vor Moskau 1941",
+   "Ein Handelskrieg zwischen EU und China"
+  ],
+  "w": [
+   "",
+   "Gemeint ist kein Krieg im Eis.",
+   "Der Winterfeldzug war Teil des Zweiten Weltkriegs.",
+   "Der Begriff bezieht sich auf die Zeit 1947 bis 1991."
+  ],
+  "e": "USA und Sowjetunion rüsteten auf, führten aber keinen direkten Krieg gegeneinander. Stellvertreterkriege gab es etwa in Korea und Vietnam.",
+  "h": "„Kalt“, weil nicht geschossen wurde.",
+  "d": 1,
+  "src": "Bundeszentrale für politische Bildung: bpb.de (Kalter Krieg)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1wcs274",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Worum ging es in der Kubakrise 1962?",
+  "a": [
+   "Sowjetische Atomraketen auf Kuba",
+   "Eine US-Invasion in der Schweinebucht",
+   "Ein Embargo gegen kubanischen Zucker",
+   "Die Flucht Fidel Castros in die USA"
+  ],
+  "w": [
+   "",
+   "Die Invasion in der Schweinebucht scheiterte schon 1961.",
+   "Das Embargo war nicht der Auslöser der Krise.",
+   "Castro floh nie in die USA."
+  ],
+  "e": "Die Welt stand am Rand eines Atomkriegs. Die Sowjetunion zog die Raketen ab, die USA später ihre Raketen aus der Türkei. Danach richtete man einen „heißen Draht“ ein.",
+  "h": "Es ging um Waffen vor der Küste der USA.",
+  "d": 2,
+  "src": "Bundeszentrale für politische Bildung: bpb.de (Kubakrise)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1pl8pxk",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Wofür kämpfte Martin Luther King in den USA?",
+  "a": [
+   "Gleiche Rechte für Schwarze",
+   "Die Unabhängigkeit von Kuba",
+   "Ein Ende der Prohibition",
+   "Ein Wahlrecht für Frauen"
+  ],
+  "w": [
+   "",
+   "Mit Kuba hatte er nichts zu tun.",
+   "Die Prohibition endete schon 1933.",
+   "Das Frauenwahlrecht kam in den USA 1920."
+  ],
+  "e": "King führte die gewaltfreie Bürgerrechtsbewegung an, 1963 hielt er die Rede „I Have a Dream“. Er erhielt 1964 den Friedensnobelpreis und wurde 1968 ermordet.",
+  "h": "Seine berühmteste Rede beginnt mit einem Traum.",
+  "d": 1,
+  "src": "Encyclopaedia Britannica: Martin Luther King Jr.",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1daf3fu",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Was tat Rosa Parks 1955 in Montgomery?",
+  "a": [
+   "Sie weigerte sich, ihren Busplatz zu räumen",
+   "Sie zog als erste Schwarze ins Parlament",
+   "Sie gründete eine Universität für Schwarze",
+   "Sie gewann als erste Schwarze Olympiagold"
+  ],
+  "w": [
+   "",
+   "Sie war keine Abgeordnete.",
+   "Sie gründete keine Universität.",
+   "Sie war keine Sportlerin."
+  ],
+  "e": "Ihre Festnahme löste einen über einjährigen Busboykott aus. 1956 erklärte das Oberste Gericht die Rassentrennung in Bussen für verfassungswidrig.",
+  "h": "Es geschah in einem Bus.",
+  "d": 2,
+  "src": "Encyclopaedia Britannica: Rosa Parks",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "xnfddq",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Wo ereignete sich 1986 der bis dahin schwerste Unfall in einem Kernkraftwerk?",
+  "a": [
+   "Tschernobyl",
+   "Fukushima",
+   "Harrisburg",
+   "Sellafield"
+  ],
+  "w": [
+   "",
+   "Fukushima folgte erst 2011.",
+   "Der Unfall in Harrisburg (1979) war weniger schwer.",
+   "In Sellafield gab es 1957 einen Brand, aber nicht 1986."
+  ],
+  "e": "Der Reaktor in der heutigen Ukraine explodierte am 26. April 1986. Radioaktive Wolken zogen bis nach Deutschland.",
+  "h": "Der Ort liegt in der heutigen Ukraine.",
+  "d": 1,
+  "src": "Bundesamt für Strahlenschutz: bfs.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1ryhu1e",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Wann begann Russland seinen großangelegten Angriff auf die gesamte Ukraine?",
+  "a": [
+   "Februar 2022",
+   "März 2014",
+   "August 2008",
+   "Dezember 2019"
+  ],
+  "w": [
+   "",
+   "2014 annektierte Russland die Krim.",
+   "2008 führte Russland Krieg gegen Georgien.",
+   "2019 gab es keinen großen Angriff."
+  ],
+  "e": "Am 24. Februar 2022 griffen russische Truppen aus mehreren Richtungen an. Es ist der größte Krieg in Europa seit 1945.",
+  "h": "Es war kurz nach den Olympischen Winterspielen in Peking.",
+  "d": 1,
+  "src": "Bundeszentrale für politische Bildung: bpb.de (Krieg in der Ukraine)",
+  "p": 1,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "dppj5x",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Wann erklärte die WHO COVID-19 zur Pandemie?",
+  "a": [
+   "März 2020",
+   "Dezember 2019",
+   "Januar 2021",
+   "Juni 2020"
+  ],
+  "w": [
+   "",
+   "Im Dezember 2019 wurden die ersten Fälle in Wuhan bekannt.",
+   "Im Januar 2021 liefen bereits Impfungen.",
+   "Im Juni 2020 galt die Pandemie schon seit Monaten."
+  ],
+  "e": "Am 11. März 2020 sprach die WHO von einer Pandemie. Bald darauf folgten in Deutschland Schulschließungen und Kontaktbeschränkungen.",
+  "h": "Kurz danach begann der erste Lockdown.",
+  "d": 1,
+  "src": "WHO: who.int",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "10k55l4",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Warum heißt 1960 das „Afrikanische Jahr“?",
+  "a": [
+   "17 Staaten wurden unabhängig",
+   "Die Afrikanische Union wurde gegründet",
+   "Nelson Mandela wurde Präsident",
+   "Die Apartheid wurde beendet"
+  ],
+  "w": [
+   "",
+   "Die Afrikanische Union entstand 2002.",
+   "Mandela wurde erst 1994 Präsident.",
+   "Die Apartheid endete in den 1990er-Jahren."
+  ],
+  "e": "1960 wurden unter anderem Nigeria, Senegal und der Kongo unabhängig, die meisten von Frankreich.",
+  "h": "Viele Kolonien endeten.",
+  "d": 3,
+  "src": "Bundeszentrale für politische Bildung: bpb.de (Dekolonisation)",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
