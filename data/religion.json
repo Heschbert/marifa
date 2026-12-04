@@ -2875,5 +2875,166 @@
   "src": "Brockhaus: Halloween",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "259tfp",
+  "s": "Bibel & Feste",
+  "q": "Warum konnten die Menschen laut Bibel den Turm zu Babel nicht vollenden?",
+  "a": [
+   "Gott verwirrte ihre Sprache",
+   "Ein Erdbeben zerstörte ihn",
+   "Ihnen gingen die Steine aus",
+   "Eine Sintflut spülte ihn fort"
+  ],
+  "w": [
+   "",
+   "Von einem Erdbeben erzählt die Geschichte nichts.",
+   "Am Material scheiterte der Bau nicht.",
+   "Die Sintflut kommt früher in der Bibel vor, bei Noah."
+  ],
+  "e": "1. Mose 11: Die Menschen verstanden einander nicht mehr und zerstreuten sich über die Erde. Die Geschichte erklärt so die Vielfalt der Sprachen.",
+  "h": "Sie verstanden sich nicht mehr.",
+  "d": 2,
+  "src": "Bibel, 1. Mose 11",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1vy8s25",
+  "s": "Bibel & Feste",
+  "q": "Welche drei Gaben brachten die Weisen aus dem Morgenland dem Jesuskind?",
+  "a": [
+   "Gold, Weihrauch und Myrrhe",
+   "Brot, Wein und Öl",
+   "Silber, Seide und Salz",
+   "Gold, Silber und Edelsteine"
+  ],
+  "w": [
+   "",
+   "Diese Gaben nennt die Weihnachtsgeschichte nicht.",
+   "Diese Gaben nennt die Weihnachtsgeschichte nicht.",
+   "Silber und Edelsteine kommen nicht vor."
+  ],
+  "e": "Matthäus 2,11. Die Zahl drei wird aus den drei Gaben abgeleitet. Die Bibel nennt keine Zahl und keine Namen.",
+  "h": "Zwei davon sind Harze.",
+  "d": 1,
+  "src": "Bibel, Matthäus 2",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "16yjijz",
+  "s": "Bibel & Feste",
+  "q": "Wo verbrachte der Prophet Jona laut Bibel drei Tage und drei Nächte?",
+  "a": [
+   "Im Bauch eines großen Fisches",
+   "In einer Löwengrube",
+   "In einem Feuerofen",
+   "Auf einem Berggipfel"
+  ],
+  "w": [
+   "",
+   "In der Löwengrube saß Daniel.",
+   "Im Feuerofen saßen drei Freunde Daniels.",
+   "Das passt eher zu Mose auf dem Sinai."
+  ],
+  "e": "Jona floh vor Gottes Auftrag, nach Ninive zu gehen. Oft heißt es „Wal“, im Text steht „großer Fisch“.",
+  "h": "Er war auf einem Schiff und wurde ins Meer geworfen.",
+  "d": 1,
+  "src": "Bibel, Jona 2",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1w1df3r",
+  "s": "Bibel & Feste",
+  "q": "Wie fand König Salomo laut Bibel heraus, welche von zwei Frauen die echte Mutter eines Kindes war?",
+  "a": [
+   "Er drohte, das Kind zu teilen",
+   "Er ließ die Frauen schwören",
+   "Er fragte das Kind selbst",
+   "Er ließ die Frauen losen"
+  ],
+  "w": [
+   "",
+   "Ein Schwur hätte die Lügnerin nicht entlarvt.",
+   "Das Kind war ein Säugling.",
+   "Ein Los hätte nichts bewiesen."
+  ],
+  "e": "Die echte Mutter verzichtete lieber, damit das Kind lebt. Daher kommt der Ausdruck „salomonisches Urteil“.",
+  "h": "Die echte Mutter wollte das Kind retten.",
+  "d": 2,
+  "src": "Bibel, 1. Könige 3",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "emzr7s",
+  "s": "Bibel & Feste",
+  "q": "Was ist ein Rosenkranz?",
+  "a": [
+   "Eine Gebetskette im katholischen Glauben",
+   "Ein Blumenschmuck zur Hochzeit",
+   "Ein Kirchenfenster in Rosenform",
+   "Ein Kranz für den Advent"
+  ],
+  "w": [
+   "",
+   "Als Brautschmuck ist das nicht gemeint.",
+   "Ein rundes Kirchenfenster heißt Rosette.",
+   "Das ist der Adventskranz."
+  ],
+  "e": "Man betet dabei Perle für Perle feste Gebete, vor allem das „Gegrüßet seist du, Maria“.",
+  "h": "Man zählt damit Gebete.",
+  "d": 1,
+  "src": "Brockhaus: Rosenkranz",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "p0l13o",
+  "s": "Bibel & Feste",
+  "q": "Zu welchem Ziel führt der Jakobsweg?",
+  "a": [
+   "Santiago de Compostela",
+   "Rom zum Petersdom",
+   "Jerusalem zur Grabeskirche",
+   "Lourdes in den Pyrenäen"
+  ],
+  "w": [
+   "",
+   "Nach Rom führt etwa die Via Francigena.",
+   "Nach Jerusalem pilgert man meist nicht zu Fuß aus Europa.",
+   "Lourdes ist ein Marienwallfahrtsort in Frankreich."
+  ],
+  "e": "In der Kathedrale im Nordwesten Spaniens soll der Apostel Jakobus begraben sein.",
+  "h": "Die Stadt liegt in Galicien.",
+  "d": 1,
+  "src": "Brockhaus: Jakobsweg",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "17p3hkx",
+  "s": "Weltreligionen",
+  "q": "In welchem US-Bundesstaat liegt das Zentrum der Mormonen, der „Kirche Jesu Christi der Heiligen der Letzten Tage“?",
+  "a": [
+   "Utah",
+   "Texas",
+   "Kalifornien",
+   "Florida"
+  ],
+  "w": [
+   "",
+   "Texas ist nicht ihr Zentrum.",
+   "Kalifornien ist nicht ihr Zentrum.",
+   "Florida ist nicht ihr Zentrum."
+  ],
+  "e": "Die Kirche wurde 1830 von Joseph Smith gegründet. Ihr Sitz ist Salt Lake City.",
+  "h": "Die Hauptstadt liegt an einem Salzsee.",
+  "d": 2,
+  "src": "Brockhaus: Mormonen",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
