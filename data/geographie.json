@@ -6658,5 +6658,124 @@
   "src": "Internationale Kommission zum Schutz des Rheins: iksr.org",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "1npa35m",
+  "s": "Welt & Natur",
+  "q": "Welcher Kontinent ist der größte?",
+  "a": [
+   "Asien",
+   "Afrika",
+   "Nordamerika",
+   "Antarktika"
+  ],
+  "w": [
+   "",
+   "Afrika ist der zweitgrößte.",
+   "Nordamerika ist der drittgrößte.",
+   "Die Antarktis ist kleiner."
+  ],
+  "e": "Asien umfasst rund 30 % der Landfläche der Erde, und dort leben fast 60 % aller Menschen.",
+  "h": "Dort leben die meisten Menschen.",
+  "d": 1,
+  "src": "Brockhaus: Asien",
+  "p": 1,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "1rmbtio",
+  "s": "Welt & Natur",
+  "q": "Wie viele Ozeane unterscheidet man heute meist?",
+  "a": [
+   "Fünf",
+   "Drei",
+   "Vier",
+   "Sieben"
+  ],
+  "w": [
+   "",
+   "Drei sind es nur ohne Süd- und Nordpolarmeer.",
+   "Mit dem Südlichen Ozean sind es mehr.",
+   "Die „sieben Meere“ sind eine Redewendung."
+  ],
+  "e": "Pazifik, Atlantik, Indischer Ozean, Südlicher Ozean und Arktischer Ozean. Den Südlichen Ozean erkennen viele Stellen erst seit 2000 an.",
+  "h": "Um die Antarktis liegt einer davon.",
+  "d": 2,
+  "src": "National Oceanic and Atmospheric Administration: noaa.gov",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "15at9e2",
+  "s": "Welt & Natur",
+  "q": "Wo liegt der nördliche Wendekreis?",
+  "a": [
+   "Bei etwa 23,4° nördlicher Breite",
+   "Genau am Nordpol",
+   "Bei 66,5° nördlicher Breite",
+   "Genau am Äquator"
+  ],
+  "w": [
+   "",
+   "Am Nordpol endet die Breitenzählung bei 90°.",
+   "Dort liegt der nördliche Polarkreis.",
+   "Der Äquator liegt bei 0°."
+  ],
+  "e": "Nur zwischen den Wendekreisen kann die Sonne mittags senkrecht stehen. Die Lage ergibt sich aus der Neigung der Erdachse.",
+  "h": "Er entspricht der Neigung der Erdachse.",
+  "d": 2,
+  "src": "Brockhaus: Wendekreis",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "15d23xt",
+  "s": "Welt & Natur",
+  "q": "Welche beiden Flüsse kommen für den Titel „längster Fluss der Erde“ infrage?",
+  "a": [
+   "Nil und Amazonas",
+   "Mississippi und Jangtse",
+   "Wolga und Donau",
+   "Kongo und Niger"
+  ],
+  "w": [
+   "",
+   "Beide sind deutlich kürzer.",
+   "Sie sind Europas längste Flüsse, aber viel kürzer.",
+   "Sie sind Afrikas Nummer zwei und drei."
+  ],
+  "e": "Beide sind je nach Messung rund 6.400 bis 7.000 km lang. Welcher vorn liegt, hängt davon ab, wo man Quelle und Mündung festlegt, und ist bis heute umstritten.",
+  "h": "Einer fließt durch Ägypten.",
+  "d": 2,
+  "src": "Encyclopaedia Britannica: Nile / Amazon River",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "ai9tcz",
+  "s": "Asien",
+  "q": "Welches Land hat die meisten Einwohner in Asien nach Indien und China?",
+  "a": [
+   "Indonesien",
+   "Japan",
+   "Pakistan",
+   "Bangladesch"
+  ],
+  "w": [
+   "",
+   "Japan hat rund 124 Millionen Einwohner.",
+   "Pakistan ist knapp kleiner.",
+   "Bangladesch ist kleiner."
+  ],
+  "e": "Indonesien hat rund 280 Millionen Einwohner und ist damit das viertbevölkerungsreichste Land der Welt nach Indien, China und den USA.",
+  "h": "Es besteht aus Tausenden Inseln.",
+  "d": 2,
+  "src": "UN World Population Prospects: population.un.org",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
  }
 ]
