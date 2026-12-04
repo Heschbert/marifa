@@ -4606,30 +4606,6 @@
   "rv": "2026-12-04"
  },
  {
-  "id": "49zt4u",
-  "s": "Erde & Klima",
-  "q": "Welches Ziel setzt das Pariser Klimaabkommen von 2015?",
-  "a": [
-   "Erwärmung deutlich unter 2 °C halten",
-   "CO₂-Ausstoß bis 2020 halbieren",
-   "Weltweiter Kohleausstieg bis 2030",
-   "Erwärmung auf höchstens 3 °C begrenzen"
-  ],
-  "w": [
-   "",
-   "Ein solches Ziel steht nicht darin.",
-   "Ein festes Kohleausstiegsdatum enthält es nicht.",
-   "Das Ziel ist deutlich strenger."
-  ],
-  "e": "Die Staaten wollen die Erwärmung auf deutlich unter 2 °C begrenzen und Anstrengungen für 1,5 °C unternehmen, jeweils gegenüber vorindustrieller Zeit.",
-  "h": "Es gibt auch ein ehrgeizigeres Zusatzziel.",
-  "d": 2,
-  "src": "UNFCCC: unfccc.int (Paris Agreement)",
-  "p": 1,
-  "rv": "2026-12-04",
-  "zOk": true
- },
- {
   "id": "a1ayav",
   "s": "Erde & Klima",
   "q": "Was ist El Niño?",
