@@ -2139,5 +2139,488 @@
   "id": "nff6bb03",
   "rv": "2026-12-03",
   "zOk": true
+ },
+ {
+  "id": "d6erjq",
+  "s": "Bibel & Feste",
+  "q": "Was meint die christliche Lehre von der Dreifaltigkeit?",
+  "a": [
+   "Ein Gott als Vater, Sohn und Geist",
+   "Drei gleichrangige, getrennte Götter",
+   "Gott, Maria und Jesus als Einheit",
+   "Gott, die Engel und die Menschen"
+  ],
+  "w": [
+   "",
+   "Das wäre Vielgötterei; das Christentum ist monotheistisch.",
+   "Maria wird verehrt, gehört aber nicht zur Dreifaltigkeit.",
+   "Engel und Menschen sind Geschöpfe, nicht Gott."
+  ],
+  "e": "Christen glauben an einen Gott in drei „Personen“: Vater, Sohn (Jesus Christus) und Heiliger Geist. Die Lehre wurde auf den Konzilien von Nizäa (325) und Konstantinopel (381) festgelegt.",
+  "h": "Ein Kreuzzeichen nennt alle drei.",
+  "d": 2,
+  "src": "EKD: ekd.de (Trinität)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1se42qo",
+  "s": "Bibel & Feste",
+  "q": "Wie viele Sakramente kennt die katholische Kirche?",
+  "a": [
+   "Sieben",
+   "Zwei",
+   "Drei",
+   "Zehn"
+  ],
+  "w": [
+   "",
+   "Zwei Sakramente (Taufe und Abendmahl) kennen die evangelischen Kirchen.",
+   "Drei ist zu wenig.",
+   "Zehn ist die Zahl der Gebote."
+  ],
+  "e": "Taufe, Firmung, Eucharistie, Buße, Krankensalbung, Weihe und Ehe. Evangelische Kirchen zählen nur Taufe und Abendmahl.",
+  "h": "Es sind deutlich mehr als bei den evangelischen Kirchen.",
+  "d": 2,
+  "src": "Katholische Kirche in Deutschland: katholisch.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1d7xlxx",
+  "s": "Bibel & Feste",
+  "q": "Wie heißt das Fest, bei dem katholische Kinder meist mit etwa neun Jahren erstmals das Abendmahl empfangen?",
+  "a": [
+   "Erstkommunion",
+   "Firmung",
+   "Konfirmation",
+   "Taufe"
+  ],
+  "w": [
+   "",
+   "Die Firmung folgt im Jugendalter.",
+   "Die Konfirmation ist evangelisch.",
+   "Die Taufe erfolgt meist im Säuglingsalter."
+  ],
+  "e": "Die Erstkommunion findet meist in der Zeit nach Ostern statt, oft am Weißen Sonntag. Die Kinder werden vorher in der Gemeinde vorbereitet.",
+  "h": "Das Fest wird oft am Weißen Sonntag gefeiert.",
+  "d": 1,
+  "src": "Katholische Kirche in Deutschland: katholisch.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "bufr4h",
+  "s": "Bibel & Feste",
+  "q": "Was bedeutet der Zölibat für katholische Priester der lateinischen Kirche?",
+  "a": [
+   "Sie dürfen nicht heiraten",
+   "Sie müssen vegetarisch leben",
+   "Sie dürfen kein Geld besitzen",
+   "Sie müssen im Kloster leben"
+  ],
+  "w": [
+   "",
+   "Fleisch ist Priestern nicht verboten.",
+   "Priester dürfen eigenes Geld besitzen; Armut geloben Ordensleute.",
+   "Gemeindepriester leben in der Regel nicht im Kloster."
+  ],
+  "e": "Die Ehelosigkeit ist für Priester seit dem Mittelalter verpflichtend. In katholischen Ostkirchen dürfen verheiratete Männer Priester werden.",
+  "h": "Es betrifft die Ehe.",
+  "d": 1,
+  "src": "Katholische Kirche in Deutschland: katholisch.de (Zölibat)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "13gdjld",
+  "s": "Bibel & Feste",
+  "q": "Wie heißt die Versammlung der Kardinäle, die einen neuen Papst wählt?",
+  "a": [
+   "Konklave",
+   "Konzil",
+   "Synode",
+   "Kurie"
+  ],
+  "w": [
+   "",
+   "Ein Konzil ist eine Versammlung von Bischöfen zu Glaubensfragen.",
+   "Eine Synode berät über kirchliche Fragen.",
+   "Die Kurie ist die Verwaltung des Vatikans."
+  ],
+  "e": "Wahlberechtigt sind Kardinäle unter 80 Jahren, nötig ist eine Zweidrittelmehrheit. Weißer Rauch aus der Sixtinischen Kapelle zeigt die erfolgreiche Wahl.",
+  "h": "Das Wort bedeutet „mit Schlüssel“, die Kardinäle werden eingeschlossen.",
+  "d": 2,
+  "src": "Vatican News: vaticannews.va",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1szwxdg",
+  "s": "Bibel & Feste",
+  "q": "Wer ist seit Mai 2025 Papst (Stand 2026)?",
+  "a": [
+   "Leo XIV.",
+   "Franziskus",
+   "Benedikt XVI.",
+   "Johannes Paul III."
+  ],
+  "w": [
+   "",
+   "Franziskus starb im April 2025.",
+   "Benedikt XVI. trat 2013 zurück und starb 2022.",
+   "Einen Papst Johannes Paul III. gibt es nicht."
+  ],
+  "e": "Der US-Amerikaner Robert Francis Prevost wurde am 8. Mai 2025 gewählt. Er ist der erste Papst aus den USA.",
+  "h": "Er stammt aus Chicago.",
+  "d": 1,
+  "src": "Vatican News: vaticannews.va",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "9bnjob",
+  "s": "Bibel & Feste",
+  "q": "Was bezeichnet der Begriff Ökumene?",
+  "a": [
+   "Zusammenarbeit christlicher Kirchen",
+   "Dialog aller Weltreligionen",
+   "Austritt aus einer Kirche",
+   "Mission unter fremden Völkern"
+  ],
+  "w": [
+   "",
+   "Gespräche zwischen Religionen heißen interreligiöser Dialog.",
+   "Der Austritt ist ein rechtlicher Vorgang beim Amt.",
+   "Mission ist die Verbreitung des Glaubens."
+  ],
+  "e": "Ökumene (griechisch „bewohnte Erde“) meint das Bemühen um Einheit der christlichen Konfessionen, etwa durch gemeinsame Gottesdienste.",
+  "h": "Katholiken und Protestanten feiern dabei gemeinsam.",
+  "d": 2,
+  "src": "EKD: ekd.de (Ökumene)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "138bp6e",
+  "s": "Weltreligionen",
+  "q": "Was garantiert die Religionsfreiheit im Grundgesetz?",
+  "a": [
+   "Glauben frei wählen oder keinen haben",
+   "Schutz nur für christliche Kirchen",
+   "Pflicht, einer Religion anzugehören",
+   "Eine staatlich festgelegte Hauptreligion"
+  ],
+  "w": [
+   "",
+   "Sie gilt für alle Religionen und Weltanschauungen.",
+   "Niemand muss einer Religion angehören.",
+   "Eine Staatskirche gibt es in Deutschland nicht."
+  ],
+  "e": "Artikel 4 schützt Glauben, Gewissen und ungestörte Religionsausübung. Dazu gehört auch das Recht, keinen Glauben zu haben oder auszutreten.",
+  "h": "Es geht um Freiheit in beide Richtungen.",
+  "d": 1,
+  "src": "Grundgesetz Art. 4: gesetze-im-internet.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "z0gggf",
+  "s": "Weltreligionen",
+  "q": "Welches europäische Land trennt Staat und Religion besonders streng (Laizität)?",
+  "a": [
+   "Frankreich",
+   "Italien",
+   "Polen",
+   "Irland"
+  ],
+  "w": [
+   "",
+   "Italien hat ein Konkordat mit der katholischen Kirche.",
+   "In Polen hat die katholische Kirche großen staatlichen Einfluss.",
+   "Irland ist stark katholisch geprägt, kennt aber keine strenge Trennung."
+  ],
+  "e": "Das Gesetz von 1905 trennte Kirche und Staat. Religiöse Symbole sind etwa an öffentlichen Schulen verboten.",
+  "h": "Das Gesetz stammt von 1905.",
+  "d": 2,
+  "src": "Bundeszentrale für politische Bildung: bpb.de (Laizität)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1kgdqyj",
+  "s": "Weltreligionen",
+  "q": "Welche Gruppe ist in Deutschland am größten (Stand 2024)?",
+  "a": [
+   "Konfessionslose",
+   "Katholiken",
+   "Evangelische",
+   "Muslime"
+  ],
+  "w": [
+   "",
+   "Rund 24 % gehören der katholischen Kirche an.",
+   "Rund 22 % gehören einer evangelischen Landeskirche an.",
+   "Muslime machen etwa 6 bis 7 % aus."
+  ],
+  "e": "Fast die Hälfte der Menschen gehört keiner Religionsgemeinschaft an. Die beiden großen Kirchen verlieren jedes Jahr Hunderttausende Mitglieder.",
+  "h": "Die Kirchen verlieren seit Jahren Mitglieder.",
+  "d": 2,
+  "src": "Deutsche Bischofskonferenz / EKD: Kirchenstatistik 2024",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "t8olfd",
+  "s": "Weltreligionen",
+  "q": "Wie heißt die Kopfbedeckung, die jüdische Männer beim Gebet tragen?",
+  "a": [
+   "Kippa",
+   "Tallit",
+   "Fes",
+   "Turban"
+  ],
+  "w": [
+   "",
+   "Der Tallit ist der Gebetsschal.",
+   "Der Fes ist eine traditionelle Kappe aus dem Osmanischen Reich.",
+   "Den Turban tragen etwa Sikhs."
+  ],
+  "e": "Die Kippa ist eine kleine runde Kappe. Sie drückt Ehrfurcht vor Gott aus; manche tragen sie den ganzen Tag.",
+  "h": "Sie ist klein und rund.",
+  "d": 1,
+  "src": "Zentralrat der Juden: zentralratderjuden.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1rm9mr5",
+  "s": "Weltreligionen",
+  "q": "Wie heißt der Turm einer Moschee, von dem traditionell zum Gebet gerufen wird?",
+  "a": [
+   "Minarett",
+   "Kuppel",
+   "Mihrab",
+   "Minbar"
+  ],
+  "w": [
+   "",
+   "Die Kuppel überspannt den Gebetsraum.",
+   "Der Mihrab ist die Gebetsnische in Richtung Mekka.",
+   "Der Minbar ist die Kanzel für die Predigt."
+  ],
+  "e": "Vom Minarett ruft der Muezzin den Adhan. Heute geschieht das oft per Lautsprecher.",
+  "h": "Es ist schlank und hoch.",
+  "d": 1,
+  "src": "Brockhaus: Moschee",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "n5ewzu",
+  "s": "Weltreligionen",
+  "q": "An welchem Wochentag findet im Islam das gemeinsame Hauptgebet statt?",
+  "a": [
+   "Freitag",
+   "Samstag",
+   "Sonntag",
+   "Donnerstag"
+  ],
+  "w": [
+   "",
+   "Der Samstag ist der jüdische Ruhetag (Schabbat).",
+   "Der Sonntag ist der christliche Ruhetag.",
+   "Am Donnerstag gibt es kein besonderes Gemeinschaftsgebet."
+  ],
+  "e": "Das Freitagsgebet zur Mittagszeit wird mit einer Predigt in der Moschee gesprochen. In vielen islamischen Ländern ist der Freitag arbeitsfrei.",
+  "h": "Juden ruhen am Samstag, Christen am Sonntag.",
+  "d": 1,
+  "src": "Brockhaus: Freitagsgebet",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1e7gvff",
+  "s": "Weltreligionen",
+  "q": "Was bezeichnet der Begriff Scharia?",
+  "a": [
+   "Die religiösen Normen des Islam",
+   "Das Fastenbrechen im Ramadan",
+   "Die Gebetsnische einer Moschee",
+   "Die Pilgerreise nach Medina"
+  ],
+  "w": [
+   "",
+   "Das Fastenbrechen heißt Iftar.",
+   "Die Gebetsnische heißt Mihrab.",
+   "Die Pilgerreise nach Mekka heißt Hadsch."
+  ],
+  "e": "Die Scharia umfasst Regeln für Gebet, Fasten, Ehe oder Erbrecht. Sie ist kein einheitliches Gesetzbuch und wird sehr unterschiedlich ausgelegt.",
+  "h": "Das Wort bedeutet ursprünglich „Weg zur Wasserstelle“.",
+  "d": 2,
+  "src": "Bundeszentrale für politische Bildung: bpb.de (Scharia)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "lmnnxc",
+  "s": "Weltreligionen",
+  "q": "Warum essen viele Hindus kein Rindfleisch?",
+  "a": [
+   "Die Kuh gilt als heilig",
+   "Rindfleisch gilt als unrein wie Schwein",
+   "Rinder sind in Indien selten",
+   "Es ist zu teuer"
+  ],
+  "w": [
+   "",
+   "Unreinheit von Schweinefleisch ist ein Gebot in Judentum und Islam.",
+   "Indien hat einen der größten Rinderbestände der Welt.",
+   "Der Grund ist religiös, nicht der Preis."
+  ],
+  "e": "Die Kuh gilt als Symbol für Leben und Mutterschaft. Viele Hindus leben außerdem vegetarisch, wegen der Lehre der Gewaltlosigkeit (Ahimsa).",
+  "h": "Das Tier wird im Hinduismus besonders verehrt.",
+  "d": 1,
+  "src": "Brockhaus: Hinduismus",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "hypv73",
+  "s": "Weltreligionen",
+  "q": "Was bezeichnet Antisemitismus?",
+  "a": [
+   "Feindschaft gegenüber Juden",
+   "Ablehnung jeder Religion",
+   "Kritik an alten Sprachen",
+   "Feindschaft gegenüber Christen"
+  ],
+  "w": [
+   "",
+   "Ablehnung aller Religionen ist eher Religionsfeindlichkeit.",
+   "Mit Sprachkritik hat der Begriff nichts zu tun.",
+   "Christenfeindlichkeit ist etwas anderes."
+  ],
+  "e": "Der Begriff kam um 1879 in Deutschland auf. Antisemitismus führte zum Holocaust und ist bis heute verbreitet; in Deutschland ist Volksverhetzung strafbar.",
+  "h": "Er richtet sich gegen eine bestimmte Religion und Gruppe.",
+  "d": 1,
+  "src": "Bundeszentrale für politische Bildung: bpb.de (Antisemitismus)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "17j3y6",
+  "s": "Bibel & Feste",
+  "q": "Welcher Reformator wirkte vor allem in Genf?",
+  "a": [
+   "Johannes Calvin",
+   "Martin Luther",
+   "Ulrich Zwingli",
+   "Thomas Müntzer"
+  ],
+  "w": [
+   "",
+   "Luther wirkte in Wittenberg.",
+   "Zwingli wirkte in Zürich.",
+   "Müntzer wirkte in Thüringen und starb 1525 im Bauernkrieg."
+  ],
+  "e": "Calvin prägte die reformierten Kirchen, etwa in der Schweiz, den Niederlanden und Schottland. Seine Anhänger in Frankreich hießen Hugenotten.",
+  "h": "Er war Franzose und lebte in der Schweiz.",
+  "d": 2,
+  "src": "Brockhaus: Johannes Calvin",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "j37atr",
+  "s": "Bibel & Feste",
+  "q": "Welcher englische König löste 1534 die Kirche von England von Rom?",
+  "a": [
+   "Heinrich VIII.",
+   "Elisabeth I.",
+   "Jakob I.",
+   "Eduard VI."
+  ],
+  "w": [
+   "",
+   "Elisabeth I. festigte die Kirche später, gründete sie aber nicht.",
+   "Jakob I. ließ 1611 die King-James-Bibel drucken.",
+   "Eduard VI. regierte erst ab 1547."
+  ],
+  "e": "Der Papst verweigerte Heinrich die Annullierung seiner Ehe. Mit dem Suprematsakt machte er sich selbst zum Oberhaupt der englischen Kirche.",
+  "h": "Er war sechsmal verheiratet.",
+  "d": 2,
+  "src": "Brockhaus: Anglikanische Kirche",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "182sdyw",
+  "s": "Bibel & Feste",
+  "q": "In welcher Sprache wurde das Neue Testament ursprünglich geschrieben?",
+  "a": [
+   "Griechisch",
+   "Hebräisch",
+   "Latein",
+   "Aramäisch"
+  ],
+  "w": [
+   "",
+   "Hebräisch ist die Hauptsprache des Alten Testaments.",
+   "Latein ist die Sprache der späteren Vulgata.",
+   "Aramäisch sprach Jesus, aufgeschrieben wurde das Neue Testament aber nicht darin."
+  ],
+  "e": "Das Neue Testament entstand im griechischsprachigen Osten des Römischen Reiches, in der Alltagsform Koine.",
+  "h": "Es war die Verkehrssprache im östlichen Mittelmeer.",
+  "d": 2,
+  "src": "Deutsche Bibelgesellschaft: die-bibel.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "7bey2c",
+  "s": "Weltreligionen",
+  "q": "Welche Person aus der Bibel gilt auch im Islam als Prophet?",
+  "a": [
+   "Jesus",
+   "Paulus",
+   "Petrus",
+   "Judas"
+  ],
+  "w": [
+   "",
+   "Paulus spielt im Islam keine Rolle als Prophet.",
+   "Petrus gilt im Islam nicht als Prophet.",
+   "Judas gilt im Islam nicht als Prophet."
+  ],
+  "e": "Im Koran heißt Jesus „Isa“ und gilt als bedeutender Prophet, aber nicht als Sohn Gottes. Auch Abraham, Mose und Noah sind Propheten im Islam.",
+  "h": "Im Koran heißt er Isa.",
+  "d": 2,
+  "src": "Bundeszentrale für politische Bildung: bpb.de (Islam)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "pnen59",
+  "s": "Weltreligionen",
+  "q": "Wie viele Arme hat die Menora, der Leuchter des Tempels?",
+  "a": [
+   "Sieben",
+   "Neun",
+   "Fünf",
+   "Zwölf"
+  ],
+  "w": [
+   "",
+   "Neun Arme hat der Chanukka-Leuchter (Chanukkia).",
+   "Fünf Arme sind zu wenig.",
+   "Zwölf ist die Zahl der Stämme Israels."
+  ],
+  "e": "Die siebenarmige Menora ist ein Symbol des Judentums und Teil des Staatswappens Israels.",
+  "h": "Der Leuchter ist Teil des Staatswappens Israels.",
+  "d": 2,
+  "src": "Zentralrat der Juden: zentralratderjuden.de",
+  "p": 3,
+  "rv": "2026-12-04"
  }
 ]
