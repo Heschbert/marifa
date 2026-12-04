@@ -4327,5 +4327,421 @@
   "id": "nf701365",
   "zOk": true,
   "rv": "2026-12-03"
+ },
+ {
+  "id": "14fzed0",
+  "s": "Chemie & Biologie",
+  "q": "Welches Gas geben Pflanzen bei der Photosynthese ab?",
+  "a": [
+   "Sauerstoff",
+   "Kohlendioxid",
+   "Stickstoff",
+   "Methan"
+  ],
+  "w": [
+   "",
+   "Kohlendioxid nehmen sie auf.",
+   "Stickstoff spielt dabei keine Rolle.",
+   "Methan entsteht bei Fäulnis und Verdauung."
+  ],
+  "e": "Mit Licht bauen Pflanzen aus Kohlendioxid und Wasser Zucker auf und setzen dabei Sauerstoff frei.",
+  "h": "Wir brauchen es zum Atmen.",
+  "d": 1,
+  "src": "Brockhaus: Photosynthese",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1cqq961",
+  "s": "Chemie & Biologie",
+  "q": "Was zeigt ein pH-Wert unter 7 an?",
+  "a": [
+   "Eine saure Lösung",
+   "Eine basische Lösung",
+   "Eine neutrale Lösung",
+   "Eine salzige Lösung"
+  ],
+  "w": [
+   "",
+   "Basisch ist es über 7.",
+   "Neutral ist genau 7.",
+   "Der pH-Wert misst nicht den Salzgehalt."
+  ],
+  "e": "Je kleiner der pH-Wert, desto saurer. Zitronensaft liegt bei etwa 2, Seifenlauge über 9.",
+  "h": "Zitronensaft hat so einen Wert.",
+  "d": 1,
+  "src": "Brockhaus: pH-Wert",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "17gh4ku",
+  "s": "Chemie & Biologie",
+  "q": "Für welches Element steht das Symbol Fe?",
+  "a": [
+   "Eisen",
+   "Fluor",
+   "Francium",
+   "Phosphor"
+  ],
+  "w": [
+   "",
+   "Fluor hat das Symbol F.",
+   "Francium hat das Symbol Fr.",
+   "Phosphor hat das Symbol P."
+  ],
+  "e": "Fe kommt vom lateinischen „ferrum“. Viele Symbole stammen aus dem Lateinischen, etwa Au für Gold.",
+  "h": "Daraus besteht Stahl größtenteils.",
+  "d": 1,
+  "src": "IUPAC: Periodensystem",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "w4oi7x",
+  "s": "Chemie & Biologie",
+  "q": "Was entsteht, wenn Kohlenstoff mit genug Sauerstoff verbrennt?",
+  "a": [
+   "Kohlendioxid",
+   "Kohlenmonoxid",
+   "Methan",
+   "Ozon"
+  ],
+  "w": [
+   "",
+   "Kohlenmonoxid entsteht bei Sauerstoffmangel.",
+   "Methan ist ein Brennstoff, kein Verbrennungsprodukt.",
+   "Ozon besteht nur aus Sauerstoff."
+  ],
+  "e": "Bei vollständiger Verbrennung entsteht CO₂. Fehlt Sauerstoff, bildet sich das giftige Kohlenmonoxid, etwa in schlecht belüfteten Öfen.",
+  "h": "Es ist ein wichtiges Treibhausgas.",
+  "d": 2,
+  "src": "Brockhaus: Verbrennung",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "6h1ycw",
+  "s": "Chemie & Biologie",
+  "q": "Welches Metall ist bei Raumtemperatur flüssig?",
+  "a": [
+   "Quecksilber",
+   "Blei",
+   "Zinn",
+   "Natrium"
+  ],
+  "w": [
+   "",
+   "Blei schmilzt erst bei 327 °C.",
+   "Zinn schmilzt bei 232 °C.",
+   "Natrium schmilzt bei 98 °C."
+  ],
+  "e": "Quecksilber schmilzt bei −39 °C. Wegen seiner Giftigkeit ist es in Fieberthermometern in der EU verboten.",
+  "h": "Früher steckte es in Fieberthermometern.",
+  "d": 1,
+  "src": "Brockhaus: Quecksilber",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1g57frz",
+  "s": "Chemie & Biologie",
+  "q": "In welchem Zellbestandteil findet die Photosynthese statt?",
+  "a": [
+   "In den Chloroplasten",
+   "In den Mitochondrien",
+   "In den Ribosomen",
+   "Im Zellkern"
+  ],
+  "w": [
+   "",
+   "Mitochondrien liefern Energie durch Zellatmung.",
+   "Ribosomen bauen Proteine.",
+   "Der Zellkern enthält das Erbgut."
+  ],
+  "e": "Chloroplasten enthalten das grüne Chlorophyll. Sie kommen nur in Pflanzen und Algen vor.",
+  "h": "Sie machen Blätter grün.",
+  "d": 2,
+  "src": "Brockhaus: Chloroplast",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "xbgehh",
+  "s": "Chemie & Biologie",
+  "q": "Was ist ein Gen?",
+  "a": [
+   "Ein DNA-Abschnitt mit Erbinformation",
+   "Ein Eiweiß, das Erbgut kopiert",
+   "Ein ganzes Chromosomenpaar",
+   "Ein Botenstoff im Blut"
+  ],
+  "w": [
+   "",
+   "Kopieren übernehmen Enzyme.",
+   "Ein Chromosom trägt viele Gene.",
+   "Botenstoffe im Blut sind Hormone."
+  ],
+  "e": "Ein Gen enthält meist die Bauanleitung für ein Protein. Der Mensch hat rund 20.000 proteinkodierende Gene.",
+  "h": "Es ist Teil der Doppelhelix.",
+  "d": 2,
+  "src": "Brockhaus: Gen",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "qg9ieq",
+  "s": "Chemie & Biologie",
+  "q": "Wie heißt der Vorgang, mit dem Hefe Brotteig aufgehen lässt?",
+  "a": [
+   "Gärung",
+   "Photosynthese",
+   "Osmose",
+   "Zellteilung"
+  ],
+  "w": [
+   "",
+   "Photosynthese betreiben Pflanzen.",
+   "Osmose ist Wasserwanderung durch Membranen.",
+   "Zellteilung allein bildet kein Gas."
+  ],
+  "e": "Hefe baut Zucker ohne Sauerstoff ab. Dabei entstehen CO₂, das den Teig lockert, und Alkohol, der beim Backen verdampft.",
+  "h": "Auch Bier und Wein entstehen so.",
+  "d": 2,
+  "src": "Brockhaus: Gärung",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "2byv13",
+  "s": "Chemie & Biologie",
+  "q": "Was passiert chemisch, wenn Eisen rostet?",
+  "a": [
+   "Eisen reagiert mit Sauerstoff und Wasser",
+   "Eisen verliert seine Neutronen",
+   "Eisen nimmt Stickstoff aus der Luft auf",
+   "Eisen wandelt sich in Kupfer um"
+  ],
+  "w": [
+   "",
+   "Neutronen bleiben bei chemischen Reaktionen gleich.",
+   "Stickstoff ist daran nicht beteiligt.",
+   "Ein Element wandelt sich chemisch nicht in ein anderes um."
+  ],
+  "e": "Rost ist eine Oxidation. Er ist porös, deshalb frisst er sich immer tiefer. Lack oder Zink schützen davor.",
+  "h": "Ohne Feuchtigkeit geht es kaum.",
+  "d": 2,
+  "src": "Brockhaus: Rost",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "s45at0",
+  "s": "Erde & Klima",
+  "q": "Wodurch entsteht ein Tsunami meistens?",
+  "a": [
+   "Durch ein Erdbeben unter dem Meer",
+   "Durch einen Orkan auf hoher See",
+   "Durch die Anziehung des Mondes",
+   "Durch abbrechendes Packeis"
+  ],
+  "w": [
+   "",
+   "Stürme erzeugen Wind- und Sturmflutwellen.",
+   "Der Mond verursacht die Gezeiten.",
+   "Packeis löst keine solchen Wellen aus."
+  ],
+  "e": "Der Meeresboden hebt oder senkt sich und verdrängt riesige Wassermengen. 2004 tötete ein Tsunami im Indischen Ozean über 200.000 Menschen.",
+  "h": "Der Meeresboden bewegt sich.",
+  "d": 1,
+  "src": "Deutsches GeoForschungsZentrum: gfz.de",
+  "p": 1,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "1lp8h0i",
+  "s": "Erde & Klima",
+  "q": "Wodurch entstehen Ebbe und Flut hauptsächlich?",
+  "a": [
+   "Durch die Anziehung des Mondes",
+   "Durch den Wind über dem Meer",
+   "Durch warme Meeresströmungen",
+   "Durch Erdbeben am Meeresboden"
+  ],
+  "w": [
+   "",
+   "Wind kann Wasser stauen, erzeugt aber keine Gezeiten.",
+   "Strömungen verursachen keinen Tidenwechsel.",
+   "Erdbeben können Tsunamis auslösen."
+  ],
+  "e": "Der Mond zieht das Wasser an, die Sonne verstärkt oder schwächt das. Etwa alle 12 Stunden und 25 Minuten wiederholt sich die Flut.",
+  "h": "Ein Himmelskörper ist beteiligt.",
+  "d": 1,
+  "src": "Bundesamt für Seeschifffahrt und Hydrographie: bsh.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "mryr9c",
+  "s": "Erde & Klima",
+  "q": "Welche Wirkung hat der Golfstrom auf Europa?",
+  "a": [
+   "Er macht das Klima in Nordwesteuropa milder",
+   "Er bringt Dürre nach Südeuropa",
+   "Er kühlt das Mittelmeer stark ab",
+   "Er verursacht die Alpenstürme"
+  ],
+  "w": [
+   "",
+   "Dürren in Südeuropa haben andere Ursachen.",
+   "Er fließt nicht ins Mittelmeer.",
+   "Alpenstürme wie der Föhn haben andere Ursachen."
+  ],
+  "e": "Die warme Strömung und ihre Fortsetzung, der Nordatlantikstrom, bringen Wärme nach Norden. Deshalb sind norwegische Häfen eisfrei.",
+  "h": "Er transportiert warmes Wasser.",
+  "d": 2,
+  "src": "Deutscher Wetterdienst: dwd.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "49zt4u",
+  "s": "Erde & Klima",
+  "q": "Welches Ziel setzt das Pariser Klimaabkommen von 2015?",
+  "a": [
+   "Erwärmung deutlich unter 2 °C halten",
+   "CO₂-Ausstoß bis 2020 halbieren",
+   "Weltweiter Kohleausstieg bis 2030",
+   "Erwärmung auf höchstens 3 °C begrenzen"
+  ],
+  "w": [
+   "",
+   "Ein solches Ziel steht nicht darin.",
+   "Ein festes Kohleausstiegsdatum enthält es nicht.",
+   "Das Ziel ist deutlich strenger."
+  ],
+  "e": "Die Staaten wollen die Erwärmung auf deutlich unter 2 °C begrenzen und Anstrengungen für 1,5 °C unternehmen, jeweils gegenüber vorindustrieller Zeit.",
+  "h": "Es gibt auch ein ehrgeizigeres Zusatzziel.",
+  "d": 2,
+  "src": "UNFCCC: unfccc.int (Paris Agreement)",
+  "p": 1,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "a1ayav",
+  "s": "Erde & Klima",
+  "q": "Was ist El Niño?",
+  "a": [
+   "Eine Erwärmung des tropischen Ostpazifiks",
+   "Ein Wirbelsturm in der Karibik",
+   "Ein Monsunwind in Südasien",
+   "Eine Kältewelle in Südamerika"
+  ],
+  "w": [
+   "",
+   "Karibische Wirbelstürme heißen Hurrikane.",
+   "Der Monsun ist ein anderes Phänomen.",
+   "El Niño bringt eher warmes Wasser."
+  ],
+  "e": "Alle paar Jahre erwärmt sich das Meer vor Südamerika ungewöhnlich stark. Das verändert weltweit Wetter, etwa Dürren in Australien.",
+  "h": "Der Name bedeutet „das Christkind“.",
+  "d": 3,
+  "src": "Deutscher Wetterdienst: dwd.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1n88e0i",
+  "s": "Erde & Klima",
+  "q": "Wie heißt ein tropischer Wirbelsturm im Nordatlantik?",
+  "a": [
+   "Hurrikan",
+   "Taifun",
+   "Tornado",
+   "Monsun"
+  ],
+  "w": [
+   "",
+   "Taifune toben im Nordwestpazifik.",
+   "Tornados sind kleine Wirbel über Land.",
+   "Der Monsun ist ein jahreszeitlicher Wind."
+  ],
+  "e": "Es ist dasselbe Phänomen mit anderem Namen je nach Region: Hurrikan, Taifun oder Zyklon.",
+  "h": "Er trifft oft Florida.",
+  "d": 2,
+  "src": "Deutscher Wetterdienst: dwd.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1i2pau9",
+  "s": "Erde & Klima",
+  "q": "Welches Treibhausgas entsteht bei der Verdauung von Rindern?",
+  "a": [
+   "Methan",
+   "Lachgas",
+   "Ozon",
+   "Wasserstoff"
+  ],
+  "w": [
+   "",
+   "Lachgas stammt vor allem aus Düngung.",
+   "Ozon entsteht nicht im Rindermagen.",
+   "Wasserstoff ist kein Treibhausgas im engeren Sinn."
+  ],
+  "e": "Mikroben im Pansen bilden Methan, das die Tiere ausstoßen. Methan wärmt über 20 Jahre gerechnet etwa 80-mal stärker als CO₂.",
+  "h": "Es ist auch Hauptbestandteil von Erdgas.",
+  "d": 2,
+  "src": "Umweltbundesamt: umweltbundesamt.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "bj410n",
+  "s": "Erde & Klima",
+  "q": "Was ist der Pazifische Feuerring?",
+  "a": [
+   "Ein Gürtel aus Vulkanen um den Pazifik",
+   "Ein Korallenriff vor Australien",
+   "Eine heiße Meeresströmung",
+   "Ein Polarlicht über dem Südpol"
+  ],
+  "w": [
+   "",
+   "Das Große Barriereriff ist etwas anderes.",
+   "Er ist keine Strömung.",
+   "Polarlichter haben damit nichts zu tun."
+  ],
+  "e": "Rund um den Pazifik stoßen Erdplatten aneinander. Dort liegen etwa drei Viertel der aktiven Vulkane, und es bebt besonders oft.",
+  "h": "Japan und Chile liegen darauf.",
+  "d": 2,
+  "src": "U.S. Geological Survey: usgs.gov",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "60khur",
+  "s": "Erde & Klima",
+  "q": "Woraus bestehen Wolken?",
+  "a": [
+   "Aus Wassertröpfchen oder Eiskristallen",
+   "Aus unsichtbarem, gasförmigem Wasserdampf",
+   "Aus Staub und Rauch",
+   "Aus besonders dichter Luft"
+  ],
+  "w": [
+   "",
+   "Wasserdampf ist unsichtbar, Wolken sind es nicht.",
+   "Staub dient nur als Kondensationskeim.",
+   "Dichte Luft allein ist unsichtbar."
+  ],
+  "e": "Steigt feuchte Luft auf, kühlt sie ab, und der Dampf kondensiert an Staubteilchen zu winzigen Tropfen oder gefriert zu Eis.",
+  "h": "Wasserdampf selbst sieht man nicht.",
+  "d": 2,
+  "src": "Deutscher Wetterdienst: dwd.de",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
