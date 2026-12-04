@@ -2622,5 +2622,258 @@
   "src": "Zentralrat der Juden: zentralratderjuden.de",
   "p": 3,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "1coavux",
+  "s": "Bibel & Feste",
+  "q": "In welchem Staat hat der Papst seinen Sitz?",
+  "a": [
+   "Vatikanstadt",
+   "Italien",
+   "San Marino",
+   "Malta"
+  ],
+  "w": [
+   "",
+   "Der Vatikan liegt in Rom, ist aber ein eigener Staat.",
+   "San Marino ist ein anderer Kleinstaat.",
+   "Malta ist ein eigener Inselstaat."
+  ],
+  "e": "Der Vatikan ist mit rund 0,44 km² der kleinste Staat der Welt. Er ist seit den Lateranverträgen von 1929 unabhängig.",
+  "h": "Er ist der kleinste Staat der Welt.",
+  "d": 1,
+  "src": "Vatikanstaat: vaticanstate.va",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1osrrhv",
+  "s": "Weltreligionen",
+  "q": "In welcher Stadt wurde der Prophet Mohammed geboren?",
+  "a": [
+   "Mekka",
+   "Medina",
+   "Jerusalem",
+   "Bagdad"
+  ],
+  "w": [
+   "",
+   "Nach Medina wanderte er 622 aus.",
+   "Jerusalem ist die dritte heilige Stadt des Islams.",
+   "Bagdad wurde erst 762 gegründet."
+  ],
+  "e": "Mohammed wurde um 570 in Mekka geboren. Dort steht die Kaaba, das zentrale Heiligtum des Islams.",
+  "h": "Dort steht die Kaaba.",
+  "d": 1,
+  "src": "Brockhaus: Mohammed",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "14jc9i5",
+  "s": "Weltreligionen",
+  "q": "Wie heißt ein jüdischer Gelehrter und religiöser Lehrer?",
+  "a": [
+   "Rabbiner",
+   "Imam",
+   "Mönch",
+   "Mufti"
+  ],
+  "w": [
+   "",
+   "Ein Imam leitet das Gebet im Islam.",
+   "Mönche gibt es etwa im Christentum und Buddhismus.",
+   "Ein Mufti erteilt im Islam Rechtsgutachten."
+  ],
+  "e": "Das Wort bedeutet „mein Lehrer“. Rabbiner legen die Tora aus und leiten Gemeinden. Es gibt auch Rabbinerinnen.",
+  "h": "Das Wort bedeutet „mein Lehrer“.",
+  "d": 1,
+  "src": "Zentralrat der Juden: zentralratderjuden.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1esu5s5",
+  "s": "Weltreligionen",
+  "q": "An welchen Kreislauf glauben Hinduismus und Buddhismus?",
+  "a": [
+   "An die Wiedergeburt",
+   "An die Auferstehung der Toten am Jüngsten Tag",
+   "An ein einziges Leben ohne Fortsetzung",
+   "An die Rückkehr der Ahnen als Götter"
+  ],
+  "w": [
+   "",
+   "Das gehört zum christlichen und islamischen Glauben.",
+   "Beide lehren einen Kreislauf.",
+   "Das ist keine Lehre dieser Religionen."
+  ],
+  "e": "Der Kreislauf heißt Samsara. Ziel ist es, ihm zu entkommen, im Buddhismus durch das Erreichen des Nirwana.",
+  "h": "Der Kreislauf heißt Samsara.",
+  "d": 1,
+  "src": "Brockhaus: Wiedergeburt",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1qqamzu",
+  "s": "Bibel & Feste",
+  "q": "Auf welchem Berg empfing Mose der Bibel zufolge die Gesetzestafeln?",
+  "a": [
+   "Sinai",
+   "Ararat",
+   "Golgatha",
+   "Olymp"
+  ],
+  "w": [
+   "",
+   "Auf dem Ararat landete der Überlieferung nach die Arche.",
+   "Auf Golgatha wurde Jesus gekreuzigt.",
+   "Der Olymp war der Sitz der griechischen Götter."
+  ],
+  "e": "Laut dem Buch Exodus empfing Mose die Gebote auf zwei steinernen Tafeln. Welcher Berg genau gemeint ist, ist unter Forschern umstritten.",
+  "h": "Eine ägyptische Halbinsel trägt denselben Namen.",
+  "d": 1,
+  "src": "Deutsche Bibelgesellschaft: die-bibel.de (Exodus 19–20)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "14lwwps",
+  "s": "Weltreligionen",
+  "q": "Was bedeutet der Titel „Buddha“?",
+  "a": [
+   "Der Erwachte",
+   "Der Erlöser",
+   "Der Prophet",
+   "Der König"
+  ],
+  "w": [
+   "",
+   "Erlöser heißt etwa „Messias“ oder „Christus“.",
+   "Ein Prophet verkündet Gottes Wort.",
+   "Siddhartha war zwar ein Prinz, Buddha heißt aber anders."
+  ],
+  "e": "Siddhartha Gautama erhielt den Titel, nachdem er unter einem Feigenbaum Erleuchtung erlangt haben soll.",
+  "h": "Es geht um die Erleuchtung.",
+  "d": 2,
+  "src": "Brockhaus: Buddha",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1hs86gn",
+  "s": "Weltreligionen",
+  "q": "Was bedeutet das arabische Wort „Islam“?",
+  "a": [
+   "Hingabe an Gott",
+   "Friede auf Erden",
+   "Die heilige Schrift",
+   "Der rechte Weg"
+  ],
+  "w": [
+   "",
+   "„Salam“ heißt Frieden, ist aber verwandt, nicht gleich.",
+   "Die heilige Schrift heißt Koran.",
+   "Der rechte Weg ist ein Begriff aus der ersten Sure."
+  ],
+  "e": "„Muslim“ bedeutet entsprechend „der sich Gott Hingebende“. Beide Wörter teilen die Wurzel s-l-m mit „Salam“.",
+  "h": "Das Wort „Muslim“ ist verwandt.",
+  "d": 2,
+  "src": "Brockhaus: Islam",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "p6mxm4",
+  "s": "Bibel & Feste",
+  "q": "Was bedeutet das Wort „Evangelium“?",
+  "a": [
+   "Gute Nachricht",
+   "Heiliges Buch",
+   "Göttliches Gesetz",
+   "Ewiges Leben"
+  ],
+  "w": [
+   "",
+   "Das heißt eher „Bibel“.",
+   "Das wäre eher „Tora“.",
+   "Das ist kein Teil der Wortbedeutung."
+  ],
+  "e": "Es kommt vom griechischen „euangelion“. Die vier Evangelien erzählen vom Leben Jesu.",
+  "h": "Das Wort ist griechisch.",
+  "d": 2,
+  "src": "Deutsche Bibelgesellschaft: die-bibel.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1sph7g2",
+  "s": "Weltreligionen",
+  "q": "Wie heißt das jüdische Neujahrsfest?",
+  "a": [
+   "Rosch ha-Schana",
+   "Purim",
+   "Sukkot",
+   "Schawuot"
+  ],
+  "w": [
+   "",
+   "Purim erinnert an die Rettung durch Ester.",
+   "Sukkot ist das Laubhüttenfest.",
+   "Schawuot ist das Wochenfest."
+  ],
+  "e": "Es fällt in den September oder Oktober. Zehn Tage später folgt Jom Kippur, der Versöhnungstag.",
+  "h": "Zehn Tage später folgt Jom Kippur.",
+  "d": 2,
+  "src": "Zentralrat der Juden: zentralratderjuden.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1dlusjo",
+  "s": "Bibel & Feste",
+  "q": "Wie wird der Termin des Ostersonntags bestimmt?",
+  "a": [
+   "Am Sonntag nach dem ersten Frühlingsvollmond",
+   "Immer am ersten Sonntag im April",
+   "Am 40. Tag nach Aschermittwoch",
+   "Am Sonntag nach dem 21. März"
+  ],
+  "w": [
+   "",
+   "Ostern kann zwischen 22. März und 25. April liegen.",
+   "Ostern liegt 46 Tage nach Aschermittwoch.",
+   "Der Vollmond ist entscheidend, nicht nur das Datum."
+  ],
+  "e": "Den Grundsatz legte das Konzil von Nicäa 325 fest. Deshalb wandert Ostern zwischen dem 22. März und dem 25. April, und Feiertage wie Pfingsten wandern mit.",
+  "h": "Der Mond spielt eine Rolle.",
+  "d": 2,
+  "src": "Physikalisch-Technische Bundesanstalt: ptb.de (Osterdatum)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "38sve3",
+  "s": "Bibel & Feste",
+  "q": "Was ist Halloween ursprünglich?",
+  "a": [
+   "Der Abend vor Allerheiligen",
+   "Ein amerikanisches Erntedankfest",
+   "Das Ende der Fastenzeit",
+   "Der Geburtstag des heiligen Martin"
+  ],
+  "w": [
+   "",
+   "Erntedank in den USA heißt Thanksgiving.",
+   "Die Fastenzeit endet an Ostern.",
+   "Martinstag ist der 11. November."
+  ],
+  "e": "Der Name kommt von „All Hallows’ Eve“. Bräuche stammen auch aus dem keltischen Fest Samhain und kamen über Irland nach Amerika.",
+  "h": "Der Name ist eine Verkürzung aus dem Englischen.",
+  "d": 2,
+  "src": "Brockhaus: Halloween",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
