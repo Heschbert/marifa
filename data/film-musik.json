@@ -2074,5 +2074,557 @@
   "id": "nec30f15",
   "p": 2,
   "rv": "2026-12-03"
+ },
+ {
+  "id": "1egm1hv",
+  "s": "Musik",
+  "q": "Welche drei Komponisten bilden die Wiener Klassik?",
+  "a": [
+   "Haydn, Mozart, Beethoven",
+   "Bach, Händel, Vivaldi",
+   "Schubert, Schumann, Brahms",
+   "Wagner, Verdi, Puccini"
+  ],
+  "w": [
+   "",
+   "Das sind Komponisten des Barock.",
+   "Das sind Komponisten der Romantik.",
+   "Das sind Opernkomponisten des 19. Jahrhunderts."
+  ],
+  "e": "Alle drei wirkten zwischen etwa 1770 und 1827 in Wien. Typisch sind klare Formen wie Sinfonie, Sonate und Streichquartett.",
+  "h": "Einer davon ist in Salzburg geboren.",
+  "d": 2,
+  "src": "Brockhaus: Wiener Klassik",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1hxulzz",
+  "s": "Musik",
+  "q": "In welcher Reihenfolge folgen diese Musikepochen aufeinander?",
+  "a": [
+   "Barock, Klassik, Romantik",
+   "Klassik, Barock, Romantik",
+   "Romantik, Barock, Klassik",
+   "Barock, Romantik, Klassik"
+  ],
+  "w": [
+   "",
+   "Der Barock (bis etwa 1750) kommt vor der Klassik.",
+   "Die Romantik ist die jüngste der drei.",
+   "Die Klassik liegt zwischen Barock und Romantik."
+  ],
+  "e": "Barock etwa 1600–1750 (Bach), Klassik etwa 1750–1820 (Mozart), Romantik etwa 1820–1900 (Schumann, Wagner).",
+  "h": "Bach starb 1750, Mozart wurde 1756 geboren.",
+  "d": 2,
+  "src": "Brockhaus: Musikgeschichte",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "c0a9qm",
+  "s": "Musik",
+  "q": "Welche Einschränkung hatte Ludwig van Beethoven in seinen späten Lebensjahren?",
+  "a": [
+   "Er war fast taub",
+   "Er war erblindet",
+   "Er war gelähmt",
+   "Er war stumm"
+  ],
+  "w": [
+   "",
+   "Erblindet war etwa Händel im Alter.",
+   "Gelähmt war Beethoven nicht.",
+   "Stumm war er nicht."
+  ],
+  "e": "Sein Gehör ließ ab etwa 1798 nach. Die 9. Sinfonie komponierte er 1824 nahezu taub.",
+  "h": "Ausgerechnet der wichtigste Sinn eines Musikers.",
+  "d": 1,
+  "src": "Beethoven-Haus Bonn: beethoven.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "p8vdup",
+  "s": "Musik",
+  "q": "Wer komponierte das „Weihnachtsoratorium“ (1734)?",
+  "a": [
+   "Johann Sebastian Bach",
+   "Georg Friedrich Händel",
+   "Wolfgang Amadeus Mozart",
+   "Georg Philipp Telemann"
+  ],
+  "w": [
+   "",
+   "Händel schrieb den „Messias“.",
+   "Mozart lebte erst später (1756–1791).",
+   "Telemann schrieb viel geistliche Musik, aber nicht dieses Werk."
+  ],
+  "e": "Die sechs Kantaten wurden 1734/35 in Leipzig uraufgeführt. Es beginnt mit „Jauchzet, frohlocket!“.",
+  "h": "Er war Thomaskantor in Leipzig.",
+  "d": 2,
+  "src": "Bach-Archiv Leipzig: bach-leipzig.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1t9gegr",
+  "s": "Musik",
+  "q": "Was ist die Hauptaufgabe eines Dirigenten?",
+  "a": [
+   "Tempo und Einsätze vorgeben",
+   "Die Noten für alle schreiben",
+   "Die erste Geige spielen",
+   "Die Akustik im Saal regeln"
+  ],
+  "w": [
+   "",
+   "Noten schreibt der Komponist.",
+   "Die erste Geige spielt der Konzertmeister.",
+   "Die Akustik betreuen Tontechniker."
+  ],
+  "e": "Der Dirigent leitet mit Taktstock und Gesten, gibt Einsätze und formt die Interpretation. In den Proben legt er Lautstärke und Ausdruck fest.",
+  "h": "Er steht vor dem Orchester.",
+  "d": 1,
+  "src": "Brockhaus: Dirigent",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1arwyfo",
+  "s": "Musik",
+  "q": "Wie viele Viertelnoten ergeben zusammen die Dauer einer ganzen Note?",
+  "a": [
+   "4",
+   "2",
+   "8",
+   "3"
+  ],
+  "w": [
+   "",
+   "Zwei Viertel ergeben eine halbe Note.",
+   "Acht Achtel ergeben eine ganze Note.",
+   "Drei Viertel ergeben eine punktierte halbe Note."
+  ],
+  "e": "Ganze = 2 Halbe = 4 Viertel = 8 Achtel. Im 4/4-Takt füllt eine ganze Note genau einen Takt.",
+  "h": "Der Name „Viertel“ verrät den Anteil.",
+  "d": 1,
+  "src": "Brockhaus: Notenwert",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "145sy8u",
+  "s": "Musik",
+  "q": "Was bedeutet „a cappella“?",
+  "a": [
+   "Gesang ohne Begleitinstrumente",
+   "Gesang nur mit Orgel",
+   "Sehr schneller Gesang",
+   "Gesang in einer Kirche"
+  ],
+  "w": [
+   "",
+   "Mit Orgel ist es gerade nicht a cappella.",
+   "Das Tempo spielt keine Rolle.",
+   "A cappella kann man überall singen."
+  ],
+  "e": "Der Ausdruck bedeutet „wie in der Kapelle“, weil Kirchenchöre früher oft ohne Instrumente sangen.",
+  "h": "Es kommt nur auf Stimmen an.",
+  "d": 1,
+  "src": "Duden: a cappella",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1imomst",
+  "s": "Musik",
+  "q": "Was ist ein Kanon in der Musik?",
+  "a": [
+   "Dieselbe Melodie, zeitversetzt gesungen",
+   "Ein Lied mit nur einer Strophe",
+   "Ein Stück nur für Trommeln",
+   "Ein Wechsel von Solo und Chor"
+  ],
+  "w": [
+   "",
+   "Die Zahl der Strophen macht keinen Kanon.",
+   "Mit Trommeln hat der Begriff nichts zu tun.",
+   "Das nennt man Wechselgesang oder Responsorium."
+  ],
+  "e": "Eine Stimme beginnt, die nächsten setzen später mit derselben Melodie ein, etwa bei „Bruder Jakob“.",
+  "h": "Denk an „Bruder Jakob“.",
+  "d": 1,
+  "src": "Brockhaus: Kanon",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "vsvyq3",
+  "s": "Musik",
+  "q": "Wie heißt die höchste Frauenstimme im Chor?",
+  "a": [
+   "Sopran",
+   "Alt",
+   "Tenor",
+   "Bass"
+  ],
+  "w": [
+   "",
+   "Der Alt ist die tiefere Frauenstimme.",
+   "Der Tenor ist die hohe Männerstimme.",
+   "Der Bass ist die tiefste Männerstimme."
+  ],
+  "e": "Ein gemischter Chor besteht meist aus Sopran, Alt, Tenor und Bass, abgekürzt SATB.",
+  "h": "Sie steht in der Chorabkürzung SATB an erster Stelle.",
+  "d": 1,
+  "src": "Brockhaus: Stimmlage",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1n1yeov",
+  "s": "Musik",
+  "q": "Welcher Musiker gehörte nicht zu den Beatles?",
+  "a": [
+   "Mick Jagger",
+   "John Lennon",
+   "Paul McCartney",
+   "Ringo Starr"
+  ],
+  "w": [
+   "",
+   "Lennon war Sänger und Gitarrist der Beatles.",
+   "McCartney war Sänger und Bassist der Beatles.",
+   "Starr war Schlagzeuger der Beatles."
+  ],
+  "e": "Mick Jagger ist Sänger der Rolling Stones. Vierter Beatle war George Harrison.",
+  "h": "Er singt bei einer anderen britischen Band.",
+  "d": 1,
+  "src": "Encyclopaedia Britannica: The Beatles",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1d66d5q",
+  "s": "Musik",
+  "q": "Welcher Preis gilt als wichtigster Musikpreis der USA?",
+  "a": [
+   "Grammy",
+   "Oscar",
+   "Emmy",
+   "Tony"
+  ],
+  "w": [
+   "",
+   "Der Oscar ist ein Filmpreis.",
+   "Der Emmy ist ein Fernsehpreis.",
+   "Der Tony ist ein Theaterpreis."
+  ],
+  "e": "Die Grammys werden seit 1959 jährlich von der Recording Academy vergeben. Der Name kommt vom Grammophon.",
+  "h": "Der Name erinnert an ein altes Abspielgerät.",
+  "d": 1,
+  "src": "Recording Academy: grammy.com",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "poi9oh",
+  "s": "Musik",
+  "q": "Welche Düsseldorfer Band gilt als Pionier der elektronischen Popmusik?",
+  "a": [
+   "Kraftwerk",
+   "Rammstein",
+   "Scorpions",
+   "Tokio Hotel"
+  ],
+  "w": [
+   "",
+   "Rammstein spielt Metal und stammt aus Berlin.",
+   "Die Scorpions spielen Hardrock und stammen aus Hannover.",
+   "Tokio Hotel stammt aus Magdeburg."
+  ],
+  "e": "Kraftwerk wurde 1970 gegründet. Alben wie „Autobahn“ (1974) beeinflussten Synthiepop, Techno und Hip-Hop weltweit.",
+  "h": "Ihr Album „Autobahn“ erschien 1974.",
+  "d": 2,
+  "src": "Encyclopaedia Britannica: Kraftwerk",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "6ltxhm",
+  "s": "Musik",
+  "q": "Mit welchem Lied wurde Nena 1983 international bekannt?",
+  "a": [
+   "99 Luftballons",
+   "Major Tom",
+   "Da Da Da",
+   "Rock Me Amadeus"
+  ],
+  "w": [
+   "",
+   "„Major Tom“ sang Peter Schilling.",
+   "„Da Da Da“ sang die Band Trio.",
+   "„Rock Me Amadeus“ sang Falco."
+  ],
+  "e": "Das Antikriegslied erreichte 1984 Platz 2 der US-Charts, eine Ausnahme für ein deutschsprachiges Lied.",
+  "h": "Es geht um Spielzeug am Himmel.",
+  "d": 1,
+  "src": "Billboard: billboard.com",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "x0vijl",
+  "s": "Musik",
+  "q": "In welcher Stadt steht die 2017 eröffnete Elbphilharmonie?",
+  "a": [
+   "Hamburg",
+   "Dresden",
+   "Magdeburg",
+   "Bremen"
+  ],
+  "w": [
+   "",
+   "Dresden liegt zwar an der Elbe, hat aber die Semperoper.",
+   "Magdeburg liegt an der Elbe, die Elbphilharmonie aber nicht dort.",
+   "Bremen liegt an der Weser."
+  ],
+  "e": "Das Konzerthaus steht auf einem alten Kaispeicher in der HafenCity. Der Bau dauerte fast zehn Jahre und wurde viel teurer als geplant.",
+  "h": "Sie steht am Hafen der größten deutschen Hafenstadt.",
+  "d": 1,
+  "src": "Elbphilharmonie: elbphilharmonie.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "4zzj3v",
+  "s": "Musik",
+  "q": "Welches Musical von Andrew Lloyd Webber spielt in der Pariser Oper?",
+  "a": [
+   "Das Phantom der Oper",
+   "Cats",
+   "Evita",
+   "Starlight Express"
+  ],
+  "w": [
+   "",
+   "„Cats“ handelt von Katzen nach Gedichten von T. S. Eliot.",
+   "„Evita“ handelt von Eva Perón in Argentinien.",
+   "„Starlight Express“ handelt von Zügen auf Rollschuhen."
+  ],
+  "e": "Das Musical (1986) beruht auf dem Roman von Gaston Leroux und gehört zu den erfolgreichsten Musicals überhaupt.",
+  "h": "Ein maskierter Mann lebt unter dem Gebäude.",
+  "d": 2,
+  "src": "Brockhaus: Andrew Lloyd Webber",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "z5uyjm",
+  "s": "Musik",
+  "q": "Auf welchem Theaterstück beruht die „West Side Story“?",
+  "a": [
+   "Romeo und Julia",
+   "Hamlet",
+   "Othello",
+   "Macbeth"
+  ],
+  "w": [
+   "",
+   "Hamlet handelt von einem rächenden Prinzen.",
+   "Othello handelt von Eifersucht.",
+   "Macbeth handelt von Machtgier."
+  ],
+  "e": "Leonard Bernstein verlegte die Geschichte 1957 nach New York: Zwei verfeindete Jugendbanden statt zweier Familien.",
+  "h": "Zwei Liebende aus verfeindeten Lagern.",
+  "d": 2,
+  "src": "Brockhaus: West Side Story",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "p3b2hw",
+  "s": "Musik",
+  "q": "In welcher Stadt entstand ab 1990 eine weltbekannte Techno-Szene um Clubs wie den „Tresor“?",
+  "a": [
+   "Berlin",
+   "Hamburg",
+   "München",
+   "Köln"
+  ],
+  "w": [
+   "",
+   "Hamburg ist eher für den Kiez und Musicals bekannt.",
+   "München hatte keine vergleichbare Szene.",
+   "Köln ist eher für Karneval und Medien bekannt."
+  ],
+  "e": "Nach dem Mauerfall entstanden Clubs in leeren Gebäuden. Die Love Parade zog in den 1990ern Hunderttausende an.",
+  "h": "Leer stehende Gebäude nach dem Mauerfall halfen.",
+  "d": 1,
+  "src": "Bundeszentrale für politische Bildung: bpb.de (Techno in Berlin)",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1kp4fiw",
+  "s": "Film",
+  "q": "Welcher Film von 1927 gilt als erster großer Tonfilm?",
+  "a": [
+   "Der Jazzsänger",
+   "Metropolis",
+   "Casablanca",
+   "Vom Winde verweht"
+  ],
+  "w": [
+   "",
+   "„Metropolis“ ist ein Stummfilm.",
+   "„Casablanca“ entstand 1942.",
+   "„Vom Winde verweht“ entstand 1939."
+  ],
+  "e": "In „The Jazz Singer“ sang und sprach Al Jolson synchron zum Bild. Danach setzte sich der Tonfilm innerhalb weniger Jahre durch.",
+  "h": "Der Hauptdarsteller sang darin.",
+  "d": 2,
+  "src": "Brockhaus: Tonfilm",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1ol8snw",
+  "s": "Film",
+  "q": "Welche Schauspielerin wurde 1930 mit „Der blaue Engel“ weltberühmt?",
+  "a": [
+   "Marlene Dietrich",
+   "Romy Schneider",
+   "Hildegard Knef",
+   "Greta Garbo"
+  ],
+  "w": [
+   "",
+   "Romy Schneider wurde in den 1950ern mit „Sissi“ bekannt.",
+   "Hildegard Knef wurde nach dem Krieg bekannt.",
+   "Greta Garbo war Schwedin und spielte nicht in diesem Film."
+  ],
+  "e": "Dietrich spielte die Sängerin Lola Lola. Sie ging nach Hollywood und lehnte später die Nationalsozialisten offen ab.",
+  "h": "Sie sang „Ich bin von Kopf bis Fuß auf Liebe eingestellt“.",
+  "d": 2,
+  "src": "Deutsche Kinemathek: deutsche-kinemathek.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "19k4qjk",
+  "s": "Film",
+  "q": "Welche Schauspielerin spielte in den 1950ern die Kaiserin „Sissi“?",
+  "a": [
+   "Romy Schneider",
+   "Marlene Dietrich",
+   "Hildegard Knef",
+   "Lilli Palmer"
+  ],
+  "w": [
+   "",
+   "Dietrich war damals längst in Hollywood.",
+   "Knef spielte nicht Sissi.",
+   "Palmer spielte nicht Sissi."
+  ],
+  "e": "Die drei Filme (1955–1957) werden bis heute zu Weihnachten im Fernsehen gezeigt. Schneider wurde später in Frankreich ein Star.",
+  "h": "Sie war damals noch ein Teenager.",
+  "d": 1,
+  "src": "Deutsches Filminstitut: dff.film",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "b1u255",
+  "s": "Film",
+  "q": "Wer komponierte die Filmmusik zu „Star Wars“ und „Der weiße Hai“?",
+  "a": [
+   "John Williams",
+   "Hans Zimmer",
+   "Ennio Morricone",
+   "Howard Shore"
+  ],
+  "w": [
+   "",
+   "Zimmer komponierte etwa „Der König der Löwen“.",
+   "Morricone komponierte „Spiel mir das Lied vom Tod“.",
+   "Shore komponierte „Der Herr der Ringe“."
+  ],
+  "e": "Williams gewann fünf Oscars und schrieb auch die Musik zu „E.T.“, „Jurassic Park“ und den ersten „Harry Potter“-Filmen.",
+  "h": "Er arbeitete oft mit Steven Spielberg.",
+  "d": 2,
+  "src": "Encyclopaedia Britannica: John Williams",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1fm29fu",
+  "s": "Film",
+  "q": "Welcher in Frankfurt geborene Komponist gewann Oscars für „Der König der Löwen“ und „Dune“?",
+  "a": [
+   "Hans Zimmer",
+   "Klaus Doldinger",
+   "Harold Faltermeyer",
+   "Max Richter"
+  ],
+  "w": [
+   "",
+   "Doldinger schrieb die Musik zu „Das Boot“.",
+   "Faltermeyer schrieb die Musik zu „Beverly Hills Cop“.",
+   "Max Richter ist bekannt für neoklassische Musik."
+  ],
+  "e": "Zimmer gewann 1995 und 2022 den Oscar für die beste Filmmusik. Er lebt in Los Angeles.",
+  "h": "Er schrieb auch die Musik zu „Gladiator“.",
+  "d": 2,
+  "src": "Academy Awards: oscars.org",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "ennoy1",
+  "s": "Film",
+  "q": "Wofür steht im Film die Abkürzung CGI?",
+  "a": [
+   "Computererzeugte Bilder",
+   "Kameragestützte Großaufnahmen",
+   "Kino mit Großbildleinwand",
+   "Kostüm- und Garderobeninventar"
+  ],
+  "w": [
+   "",
+   "Großaufnahmen heißen Close-ups.",
+   "Großbildkinos heißen etwa IMAX.",
+   "Das Kostümbild hat keine solche Abkürzung."
+  ],
+  "e": "CGI heißt „computer-generated imagery“. „Toy Story“ (1995) war der erste Spielfilm ganz aus CGI.",
+  "h": "Die Technik machte „Jurassic Park“ (1993) berühmt.",
+  "d": 2,
+  "src": "Encyclopaedia Britannica: computer-generated imagery",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1gepye3",
+  "s": "Film",
+  "q": "Wie nennt man das Ersetzen der Originalsprache eines Films durch eine andere?",
+  "a": [
+   "Synchronisation",
+   "Untertitelung",
+   "Neuverfilmung",
+   "Voice-over"
+  ],
+  "w": [
+   "",
+   "Untertitel zeigen den Text, der Originalton bleibt.",
+   "Eine Neuverfilmung ist ein Remake.",
+   "Beim Voice-over hört man den Originalton leise darunter."
+  ],
+  "e": "In Deutschland werden fast alle Kinofilme synchronisiert, viele Stars haben eine feste deutsche Stimme.",
+  "h": "Lippenbewegungen sollen möglichst passen.",
+  "d": 1,
+  "src": "Brockhaus: Synchronisation",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
