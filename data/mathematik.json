@@ -5570,5 +5570,235 @@
   "d": 3,
   "p": 3,
   "rv": "2026-12-03"
+ },
+ {
+  "id": "bgbqib",
+  "s": "Geometrie",
+  "q": "Wie viele Zentimeter entsprechen einem Zoll?",
+  "a": [
+   "2,54 cm",
+   "2,00 cm",
+   "3,00 cm",
+   "1,54 cm"
+  ],
+  "w": [
+   "",
+   "Es ist etwas mehr.",
+   "Es ist etwas weniger.",
+   "Es ist genau ein Zentimeter mehr."
+  ],
+  "e": "In Zoll misst man etwa Bildschirmdiagonalen: Ein 55-Zoll-Fernseher hat rund 140 cm Diagonale.",
+  "h": "Fernseher werden so gemessen.",
+  "d": 2,
+  "src": "Physikalisch-Technische Bundesanstalt: ptb.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1c2475h",
+  "s": "Geometrie",
+  "q": "Wie viele Kilometer entsprechen etwa einer Meile (Landmeile)?",
+  "a": [
+   "1,6 km",
+   "1,0 km",
+   "1,2 km",
+   "2,0 km"
+  ],
+  "w": [
+   "",
+   "Eine Meile ist länger.",
+   "Eine Meile ist länger.",
+   "So lang ist sie nicht."
+  ],
+  "e": "Genau sind es 1,609 km. Faustregel: Meilen mal 8 durch 5 ergibt Kilometer, 50 Meilen sind also rund 80 km.",
+  "h": "Fünf Meilen sind etwa acht Kilometer.",
+  "d": 2,
+  "src": "Physikalisch-Technische Bundesanstalt: ptb.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1tb9ktd",
+  "s": "Geometrie",
+  "q": "Wie viele Liter passen in einen Kubikmeter?",
+  "a": [
+   "1.000",
+   "100",
+   "10.000",
+   "10"
+  ],
+  "w": [
+   "",
+   "Es sind zehnmal mehr.",
+   "Es sind zehnmal weniger.",
+   "Es sind viel mehr."
+  ],
+  "e": "Ein Kubikmeter besteht aus 10 · 10 · 10 kleinen Würfeln von je einem Liter. Eine Badewanne fasst etwa 150 Liter.",
+  "h": "Ein Meter hat 10 Dezimeter, und das in drei Richtungen.",
+  "d": 1,
+  "src": "Physikalisch-Technische Bundesanstalt: ptb.de",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1yhkq50",
+  "s": "Geometrie",
+  "q": "Wie viele Hektar hat ein Quadratkilometer?",
+  "a": [
+   "100",
+   "10",
+   "1.000",
+   "10.000"
+  ],
+  "w": [
+   "",
+   "Es sind mehr.",
+   "Es sind weniger.",
+   "So viele Quadratmeter hat ein Hektar."
+  ],
+  "e": "Ein Hektar ist ein Quadrat mit 100 m Seitenlänge, ein Quadratkilometer eines mit 1.000 m. Zehn mal zehn ergibt 100.",
+  "h": "Vergleiche die Seitenlängen 100 m und 1.000 m.",
+  "d": 2,
+  "src": "Physikalisch-Technische Bundesanstalt: ptb.de",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "wfdimy",
+  "s": "Kopfrechnen",
+  "q": "Du fährst eine Strecke mit 60 km/h hin und mit 40 km/h zurück. Wie hoch ist der Durchschnitt?",
+  "a": [
+   "48 km/h",
+   "50 km/h",
+   "45 km/h",
+   "52 km/h"
+  ],
+  "w": [
+   "",
+   "Das wäre der einfache Mittelwert, du fährst aber länger langsam.",
+   "Es ist etwas mehr.",
+   "Es ist etwas weniger."
+  ],
+  "e": "Bei 120 km Strecke dauert die Hinfahrt 2 h, die Rückfahrt 3 h. 240 km in 5 h ergibt 48 km/h. Das ist das harmonische Mittel.",
+  "h": "Man ist länger langsam unterwegs.",
+  "d": 3,
+  "src": "Mathematik: harmonisches Mittel",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "gnm7gw",
+  "s": "Kopfrechnen",
+  "q": "3 Brötchen kosten 1,20 €. Was kosten 5 Brötchen?",
+  "a": [
+   "2,00 €",
+   "1,80 €",
+   "2,20 €",
+   "2,40 €"
+  ],
+  "w": [
+   "",
+   "Das wären 4,5 Brötchen.",
+   "Das ist zu viel.",
+   "Das wären 6 Brötchen."
+  ],
+  "e": "Ein Brötchen kostet 0,40 €, fünf also 2,00 €. Erst auf eins, dann auf die gesuchte Menge: das ist der Dreisatz.",
+  "h": "Rechne erst den Preis für eines aus.",
+  "d": 1,
+  "src": "Mathematik: Dreisatz",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "29xya4",
+  "s": "Prozent & Zinsen",
+  "q": "Wie viel sind 0,5 % von 2.000 €?",
+  "a": [
+   "10 €",
+   "100 €",
+   "1 €",
+   "5 €"
+  ],
+  "w": [
+   "",
+   "Das wären 5 %.",
+   "Das wären 0,05 %.",
+   "Das wären 0,25 %."
+  ],
+  "e": "1 % von 2.000 € sind 20 €, die Hälfte davon 10 €. Solche kleinen Prozentsätze kommen bei Gebühren oft vor.",
+  "h": "Rechne erst 1 % aus.",
+  "d": 1,
+  "src": "Mathematik: Prozentrechnung",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1fl5vde",
+  "s": "Kopfrechnen",
+  "q": "Ein Auto verbraucht 6 Liter auf 100 km. Wie viel braucht es für 350 km?",
+  "a": [
+   "21 Liter",
+   "18 Liter",
+   "24 Liter",
+   "35 Liter"
+  ],
+  "w": [
+   "",
+   "Das reicht für 300 km.",
+   "Das reicht für 400 km.",
+   "Das wären 10 Liter auf 100 km."
+  ],
+  "e": "350 km sind 3,5-mal 100 km, also 3,5 · 6 = 21 Liter.",
+  "h": "Die Strecke ist 3,5-mal so lang.",
+  "d": 1,
+  "src": "Mathematik: Dreisatz",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "tlx3ox",
+  "s": "Kopfrechnen",
+  "q": "Es ist 18:30 Uhr. Wie spät ist es 7 Stunden und 45 Minuten später?",
+  "a": [
+   "2:15 Uhr",
+   "1:15 Uhr",
+   "2:45 Uhr",
+   "3:15 Uhr"
+  ],
+  "w": [
+   "",
+   "Eine Stunde fehlt.",
+   "Die Minuten stimmen nicht.",
+   "Das ist eine Stunde zu viel."
+  ],
+  "e": "18:30 plus 7 Stunden ergibt 1:30, plus 45 Minuten 2:15 Uhr am nächsten Tag.",
+  "h": "Es geht über Mitternacht.",
+  "d": 1,
+  "src": "Mathematik: Zeitrechnung",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1489xy0",
+  "s": "Geometrie",
+  "q": "Wie viel Grad Fahrenheit entsprechen 100 °C?",
+  "a": [
+   "212 °F",
+   "100 °F",
+   "180 °F",
+   "32 °F"
+  ],
+  "w": [
+   "",
+   "100 °F sind nur etwa 38 °C.",
+   "180 ist nur der Abstand zwischen Gefrier- und Siedepunkt.",
+   "32 °F ist der Gefrierpunkt."
+  ],
+  "e": "Umrechnung: °C · 1,8 + 32. Wasser gefriert bei 32 °F und siedet bei 212 °F.",
+  "h": "Zum Gefrierpunkt 32 kommen 180 Grad hinzu.",
+  "d": 2,
+  "src": "Physikalisch-Technische Bundesanstalt: ptb.de",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
