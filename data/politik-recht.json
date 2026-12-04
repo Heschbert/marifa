@@ -3856,28 +3856,5 @@
   "p": 2,
   "rv": "2026-12-04",
   "zOk": true
- },
- {
-  "id": "h97owq",
-  "s": "EU & Welt",
-  "q": "Wie viele EU-Staaten haben den Euro (Stand 2026)?",
-  "a": [
-   "21",
-   "19",
-   "24",
-   "27"
-  ],
-  "w": [
-   "",
-   "So viele waren es bis 2022, dann kamen Kroatien und Bulgarien hinzu.",
-   "Es sind weniger.",
-   "Nicht alle EU-Länder haben den Euro, etwa Polen und Schweden nicht."
-  ],
-  "e": "Kroatien führte den Euro 2023 ein, Bulgarien am 1. Januar 2026. Dänemark hat eine Ausnahmeregel.",
-  "h": "Bulgarien kam 2026 hinzu.",
-  "d": 3,
-  "src": "Europäische Zentralbank: ecb.europa.eu",
-  "p": 2,
-  "rv": "2026-12-04"
  }
 ]
