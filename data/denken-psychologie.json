@@ -3368,5 +3368,212 @@
   "p": 1,
   "id": "n7b54b6c",
   "rv": "2026-12-03"
+ },
+ {
+  "id": "j13k3b",
+  "s": "Denkfehler",
+  "q": "Menschen mit wenig Wissen auf einem Gebiet überschätzen ihr Können oft besonders stark. Wie heißt dieser Effekt?",
+  "a": [
+   "Dunning-Kruger-Effekt",
+   "Halo-Effekt",
+   "Placebo-Effekt",
+   "Barnum-Effekt"
+  ],
+  "w": [
+   "",
+   "Beim Halo-Effekt färbt eine Eigenschaft das Gesamturteil.",
+   "Placebo meint Wirkung durch Erwartung.",
+   "Barnum meint vage Aussagen, die auf jeden passen."
+  ],
+  "e": "Kruger und Dunning beschrieben ihn 1999. Wie groß der Effekt wirklich ist, ist umstritten: Ein Teil lässt sich auch statistisch erklären.",
+  "h": "Benannt nach zwei US-Psychologen.",
+  "d": 2,
+  "src": "Kruger & Dunning, Journal of Personality and Social Psychology 1999",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1dkmpq8",
+  "s": "Entscheiden & Argumentieren",
+  "q": "Was zeigte das Milgram-Experiment in den 1960er-Jahren?",
+  "a": [
+   "Viele gehorchen Autoritäten auch gegen ihr Gewissen",
+   "Menschen helfen Fremden in Notlagen fast immer sofort",
+   "Gruppen entscheiden stets klüger als Einzelne",
+   "Kinder lernen vor allem durch Lob und Belohnung"
+  ],
+  "w": [
+   "",
+   "Das Experiment zeigte nichts darüber.",
+   "Das war nicht die Frage.",
+   "Das untersuchte Milgram nicht."
+  ],
+  "e": "Rund zwei Drittel der Versuchspersonen gingen bis zur höchsten Stufe, obwohl der „Schüler“ schrie. Die Stromstöße waren nur gespielt.",
+  "h": "Es ging um Gehorsam.",
+  "d": 2,
+  "src": "Milgram, Journal of Abnormal and Social Psychology 1963",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "wsasfi",
+  "s": "Entscheiden & Argumentieren",
+  "q": "Was zeigte Iwan Pawlow mit seinen Hunden?",
+  "a": [
+   "Klassische Konditionierung",
+   "Echoortung",
+   "Spiegel-Selbsterkennung",
+   "Werkzeuggebrauch"
+  ],
+  "w": [
+   "",
+   "Echoortung nutzen etwa Fledermäuse.",
+   "Diese Tests machte man mit Affen und Elefanten.",
+   "Das untersuchte Pawlow nicht."
+  ],
+  "e": "Die Hunde lernten, auf einen Ton hin Speichel zu bilden, weil er vorher immer mit Futter kam. Pawlow erhielt 1904 den Medizin-Nobelpreis, aber für Verdauungsforschung.",
+  "h": "Ein Ton kündigte Futter an.",
+  "d": 2,
+  "src": "Nobelprize.org: Ivan Pavlov",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "53jr3c",
+  "s": "Entscheiden & Argumentieren",
+  "q": "Wofür ist der Psychologe Abraham Maslow bekannt?",
+  "a": [
+   "Für eine Rangfolge menschlicher Bedürfnisse",
+   "Für eine Methode zur Deutung von Träumen",
+   "Für die ersten Intelligenztests bei Kindern",
+   "Für das umstrittene Gefängnis-Experiment"
+  ],
+  "w": [
+   "",
+   "Traumdeutung verbindet man mit Freud.",
+   "Intelligenztests begründete Binet.",
+   "Das Stanford-Experiment leitete Zimbardo."
+  ],
+  "e": "Erst Grundbedürfnisse wie Essen und Sicherheit, ganz oben Selbstverwirklichung. Die bekannte Pyramide zeichneten übrigens erst andere nach seinem Modell.",
+  "h": "Sie wird meist als Pyramide gezeichnet.",
+  "d": 2,
+  "src": "Maslow, Psychological Review 1943",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "mpl2jc",
+  "s": "Entscheiden & Argumentieren",
+  "q": "Was untersuchte der Marshmallow-Test?",
+  "a": [
+   "Belohnungsaufschub bei Kindern",
+   "Geschmacksvorlieben von Kindern",
+   "Wie schnell Kinder zählen lernen",
+   "Wie Kinder Zucker verdauen"
+  ],
+  "w": [
+   "",
+   "Vorlieben waren nicht die Frage.",
+   "Zählen wurde nicht getestet.",
+   "Verdauung wurde nicht getestet."
+  ],
+  "e": "Kinder konnten eine Süßigkeit sofort essen oder später zwei bekommen. Spätere Studien fanden, dass der Zusammenhang mit späterem Erfolg schwächer ist und stark vom Elternhaus abhängt.",
+  "h": "Sofort eins oder später zwei.",
+  "d": 2,
+  "src": "Watts, Duncan & Quan, Psychological Science 2018",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "ijw9x4",
+  "s": "Entscheiden & Argumentieren",
+  "q": "Wie nennt man das wiederholte Aufschieben wichtiger Aufgaben?",
+  "a": [
+   "Prokrastination",
+   "Resilienz",
+   "Sublimation",
+   "Empathie"
+  ],
+  "w": [
+   "",
+   "Resilienz ist seelische Widerstandskraft.",
+   "Sublimation meint die Umlenkung von Trieben.",
+   "Empathie ist Einfühlungsvermögen."
+  ],
+  "e": "Oft geht es weniger um Faulheit als darum, unangenehme Gefühle zu vermeiden. Kleine erste Schritte und feste Zeiten helfen.",
+  "h": "Das Wort kommt vom lateinischen „cras“, morgen.",
+  "d": 1,
+  "src": "Duden: Prokrastination",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "a88g8c",
+  "s": "Entscheiden & Argumentieren",
+  "q": "Was beschreibt der Begriff „Flow“?",
+  "a": [
+   "Völliges Aufgehen in einer Tätigkeit",
+   "Einen Zustand großer Erschöpfung",
+   "Das Fließen von Gedanken im Schlaf",
+   "Schnelles Wechseln zwischen Aufgaben"
+  ],
+  "w": [
+   "",
+   "Das ist eher ein Burnout-Symptom.",
+   "Das beschreibt Flow nicht.",
+   "Das ist Multitasking."
+  ],
+  "e": "Mihály Csíkszentmihályi prägte den Begriff. Flow entsteht, wenn Anforderung und Können gut zusammenpassen.",
+  "h": "Anforderung und Können passen zusammen.",
+  "d": 2,
+  "src": "Csíkszentmihályi: Flow (1990)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "18g0yy9",
+  "s": "Denkfehler",
+  "q": "Eine Lehrerin hält eine Schülerin für begabt, fördert sie mehr, und sie wird tatsächlich besser. Wie nennt man das?",
+  "a": [
+   "Selbsterfüllende Prophezeiung",
+   "Rückschaufehler",
+   "Verfügbarkeitsheuristik",
+   "Ankereffekt"
+  ],
+  "w": [
+   "",
+   "Der Rückschaufehler betrifft das Urteil im Nachhinein.",
+   "Sie betrifft Urteile nach leicht abrufbaren Beispielen.",
+   "Der Ankereffekt betrifft Schätzungen nach einer Zahl."
+  ],
+  "e": "Erwartungen verändern Verhalten und führen so zum erwarteten Ergebnis. In der Schule heißt das auch Pygmalion-Effekt, die Größe des Effekts ist aber umstritten.",
+  "h": "Die Erwartung bewirkt das Ergebnis.",
+  "d": 2,
+  "src": "Rosenthal & Jacobson: Pygmalion in the Classroom (1968)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1nt3efb",
+  "s": "Denkfehler",
+  "q": "Wie heißt das Gegenstück zum Placebo-Effekt, bei dem negative Erwartungen Beschwerden auslösen?",
+  "a": [
+   "Nocebo-Effekt",
+   "Halo-Effekt",
+   "Bumerang-Effekt",
+   "Spotlight-Effekt"
+  ],
+  "w": [
+   "",
+   "Er betrifft das Urteil über Personen.",
+   "Er beschreibt eine Gegenreaktion auf Überzeugungsversuche.",
+   "Er meint das Gefühl, stark beachtet zu werden."
+  ],
+  "e": "Wer den Beipackzettel liest, spürt manchmal genau die genannten Nebenwirkungen, auch mit einem Scheinmedikament.",
+  "h": "Der Name kommt aus dem Lateinischen: „ich werde schaden“.",
+  "d": 2,
+  "src": "Deutsches Ärzteblatt: aerzteblatt.de",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
