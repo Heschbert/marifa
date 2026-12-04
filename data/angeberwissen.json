@@ -1166,5 +1166,282 @@
   "d": 3,
   "p": 3,
   "rv": "2026-12-03"
+ },
+ {
+  "id": "8p5m4t",
+  "s": "Natur & Körper",
+  "q": "Womit schmecken Schmetterlinge unter anderem?",
+  "a": [
+   "Mit den Füßen",
+   "Mit den Flügeln",
+   "Mit den Augen",
+   "Mit dem Hinterleib"
+  ],
+  "w": [
+   "",
+   "Die Flügel dienen dem Fliegen und der Tarnung.",
+   "Mit den Augen sehen sie.",
+   "Dort sitzen keine Geschmackssinne."
+  ],
+  "e": "An ihren Beinen sitzen Sinneszellen. Landen sie auf einem Blatt, prüfen sie so etwa, ob es für ihre Eier taugt.",
+  "h": "Sie prüfen den Untergrund bei der Landung.",
+  "d": 2,
+  "src": "Brockhaus: Schmetterlinge",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "6dnijk",
+  "s": "Natur & Körper",
+  "q": "Was wächst oft im Fell von Faultieren?",
+  "a": [
+   "Algen",
+   "Pilze, die leuchten",
+   "Moos mit Blüten",
+   "Kleine Farne"
+  ],
+  "w": [
+   "",
+   "Leuchtende Pilze wachsen dort nicht.",
+   "Blühendes Moos gibt es nicht.",
+   "Farne wachsen dort nicht."
+  ],
+  "e": "Die Algen färben das Fell grünlich und tarnen die Tiere. Im Fell leben außerdem Motten und Käfer.",
+  "h": "Sie färben das Fell grünlich.",
+  "d": 2,
+  "src": "Smithsonian Magazine: smithsonianmag.com",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "pephzm",
+  "s": "Natur & Körper",
+  "q": "Wie viele Knochen hat ein Neugeborenes ungefähr?",
+  "a": [
+   "Rund 300",
+   "Rund 150",
+   "Genau 206",
+   "Rund 500"
+  ],
+  "w": [
+   "",
+   "Es sind deutlich mehr.",
+   "So viele hat ein Erwachsener.",
+   "So viele sind es nicht."
+  ],
+  "e": "Viele Knochen wachsen im Lauf der Kindheit zusammen, etwa am Schädel und am Kreuzbein. Am Ende bleiben 206.",
+  "h": "Es sind mehr als beim Erwachsenen.",
+  "d": 2,
+  "src": "Brockhaus: Skelett",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "w4zv1b",
+  "s": "Natur & Körper",
+  "q": "Warum kann man sich nicht selbst kitzeln?",
+  "a": [
+   "Das Gehirn sagt die eigene Berührung voraus",
+   "Die Haut wird an den Fingern taub",
+   "Die eigenen Finger sind zu warm",
+   "Kitzeln wirkt nur bei Fremden im Blickfeld"
+  ],
+  "w": [
+   "",
+   "Die Haut wird dabei nicht taub.",
+   "Die Temperatur spielt keine Rolle.",
+   "Auch mit geschlossenen Augen kitzelt eine fremde Hand."
+  ],
+  "e": "Das Kleinhirn berechnet die Folgen eigener Bewegungen und dämpft das Gefühl. Ohne Überraschung kein Kitzel.",
+  "h": "Es fehlt die Überraschung.",
+  "d": 2,
+  "src": "Blakemore et al., Nature Neuroscience 1998",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1wtj1mr",
+  "s": "Geschichte & Menschen",
+  "q": "Was gab es früher auf der Erde: Haie oder Bäume?",
+  "a": [
+   "Haie",
+   "Bäume",
+   "Beide entstanden gleichzeitig",
+   "Das ist völlig unbekannt"
+  ],
+  "w": [
+   "",
+   "Die ersten Bäume kamen erst später.",
+   "Zwischen beiden liegen viele Millionen Jahre.",
+   "Fossilien geben gute Hinweise."
+  ],
+  "e": "Haiartige Fische gibt es seit über 400 Millionen Jahren. Die ersten echten Bäume wuchsen vor rund 385 Millionen Jahren.",
+  "h": "Die Antwort überrascht die meisten.",
+  "d": 3,
+  "src": "Natural History Museum London: nhm.ac.uk",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1kxzps4",
+  "s": "Geschichte & Menschen",
+  "q": "Wem lebte der Tyrannosaurus rex zeitlich näher: dem Stegosaurus oder uns Menschen?",
+  "a": [
+   "Uns Menschen",
+   "Dem Stegosaurus",
+   "Beiden gleich nah",
+   "Er lebte zur selben Zeit wie der Stegosaurus"
+  ],
+  "w": [
+   "",
+   "Zum Stegosaurus waren es über 80 Millionen Jahre.",
+   "Die Abstände unterscheiden sich deutlich.",
+   "Der Stegosaurus war längst ausgestorben."
+  ],
+  "e": "Der Stegosaurus lebte vor etwa 150 Millionen Jahren, der T. rex vor etwa 68 bis 66 Millionen Jahren.",
+  "h": "Das Erdmittelalter war sehr lang.",
+  "d": 3,
+  "src": "Natural History Museum London: nhm.ac.uk",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "uvtyt5",
+  "s": "Geschichte & Menschen",
+  "q": "Womit begann die Firma Nintendo 1889?",
+  "a": [
+   "Mit Spielkarten",
+   "Mit Reiskochern",
+   "Mit Holzspielzeug",
+   "Mit Fahrrädern"
+  ],
+  "w": [
+   "",
+   "Reiskocher stellte Nintendo nicht her.",
+   "Holzspielzeug war nicht der Anfang.",
+   "Fahrräder baute Nintendo nicht."
+  ],
+  "e": "Gründer Fusajiro Yamauchi stellte in Kyoto Hanafuda-Karten her. Videospiele kamen erst in den 1970er-Jahren.",
+  "h": "Sie stammen aus einem traditionellen japanischen Spiel.",
+  "d": 2,
+  "src": "Nintendo: nintendo.co.jp (Unternehmensgeschichte)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "crr5d7",
+  "s": "Geschichte & Menschen",
+  "q": "Wie lange war die Cheops-Pyramide das höchste Bauwerk der Welt?",
+  "a": [
+   "Rund 3.800 Jahre",
+   "Rund 500 Jahre",
+   "Rund 1.000 Jahre",
+   "Rund 200 Jahre"
+  ],
+  "w": [
+   "",
+   "Es war viel länger.",
+   "Es war fast viermal so lang.",
+   "Es war viel länger."
+  ],
+  "e": "Erst die Kathedrale von Lincoln mit ihrem Turmhelm übertraf sie um 1311.",
+  "h": "Eine englische Kathedrale löste sie ab.",
+  "d": 3,
+  "src": "Guinness World Records: guinnessworldrecords.com",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "x1g7f3",
+  "s": "Sprache & Alltag",
+  "q": "Woher hat der Hamburger seinen Namen?",
+  "a": [
+   "Von der Stadt Hamburg",
+   "Vom englischen „ham“ für Schinken",
+   "Von einem Koch namens Hamburg",
+   "Von einer US-Stadt namens Hamburger"
+  ],
+  "w": [
+   "",
+   "Ein Hamburger enthält keinen Schinken.",
+   "So ein Koch ist nicht belegt.",
+   "Eine solche Stadt gibt es nicht."
+  ],
+  "e": "Das „Hamburger Steak“ kam mit Auswanderern über den Hafen nach Amerika. Wer es zuerst ins Brötchen legte, ist umstritten.",
+  "h": "Es hat nichts mit Schinken zu tun.",
+  "d": 1,
+  "src": "Duden: Hamburger",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "lfawxr",
+  "s": "Sprache & Alltag",
+  "q": "Welche Farbe hatten Möhren ursprünglich meist?",
+  "a": [
+   "Violett oder gelb",
+   "Blau",
+   "Weiß und rot gestreift",
+   "Schwarz"
+  ],
+  "w": [
+   "",
+   "Blaue Möhren gab es nicht.",
+   "Gestreifte Sorten waren nicht der Ursprung.",
+   "Ganz schwarz waren sie nicht."
+  ],
+  "e": "Die orangefarbene Möhre setzte sich erst ab dem 17. Jahrhundert in den Niederlanden durch. Dass sie dem Haus Oranien zu Ehren gezüchtet wurde, ist wohl eine Legende.",
+  "h": "Die heutige Farbe stammt aus den Niederlanden.",
+  "d": 2,
+  "src": "Brockhaus: Möhre",
+  "p": 3,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1kprqvf",
+  "s": "Wissenschaft & Weltall",
+  "q": "Wie viel wiegt etwa ein Teelöffel Materie aus einem Neutronenstern?",
+  "a": [
+   "Milliarden Tonnen",
+   "Etwa ein Kilogramm",
+   "Etwa eine Tonne",
+   "Etwa hundert Tonnen"
+  ],
+  "w": [
+   "",
+   "Das ist viel zu wenig.",
+   "Das ist viel zu wenig.",
+   "Auch das ist viel zu wenig."
+  ],
+  "e": "Ein Neutronenstern hat mehr Masse als die Sonne, ist aber nur etwa 20 km groß. Die Dichte entspricht der eines Atomkerns.",
+  "h": "Er ist so dicht wie ein Atomkern.",
+  "d": 2,
+  "src": "NASA: nasa.gov (Neutron Stars)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1bojjcl",
+  "s": "Wissenschaft & Weltall",
+  "q": "Was macht der Mond jedes Jahr?",
+  "a": [
+   "Er entfernt sich um etwa 3,8 cm",
+   "Er nähert sich um etwa 1 m",
+   "Er wird um etwa 1 km kleiner",
+   "Er dreht sich immer schneller"
+  ],
+  "w": [
+   "",
+   "Er entfernt sich, statt näher zu kommen.",
+   "Er schrumpft nicht messbar in diesem Maß.",
+   "Seine Drehung beschleunigt sich nicht."
+  ],
+  "e": "Das zeigen Laser, die seit der Apollo-Zeit an Spiegeln auf dem Mond reflektiert werden. Ursache sind die Gezeitenkräfte.",
+  "h": "Messungen mit Spiegeln auf dem Mond zeigen es.",
+  "d": 2,
+  "src": "NASA: nasa.gov (Lunar Laser Ranging)",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
