@@ -4536,53 +4536,6 @@
   "rv": "2026-12-04"
  },
  {
-  "id": "s45at0",
-  "s": "Erde & Klima",
-  "q": "Wodurch entsteht ein Tsunami meistens?",
-  "a": [
-   "Durch ein Erdbeben unter dem Meer",
-   "Durch einen Orkan auf hoher See",
-   "Durch die Anziehung des Mondes",
-   "Durch abbrechendes Packeis"
-  ],
-  "w": [
-   "",
-   "Stürme erzeugen Wind- und Sturmflutwellen.",
-   "Der Mond verursacht die Gezeiten.",
-   "Packeis löst keine solchen Wellen aus."
-  ],
-  "e": "Der Meeresboden hebt oder senkt sich und verdrängt riesige Wassermengen. 2004 tötete ein Tsunami im Indischen Ozean über 200.000 Menschen.",
-  "h": "Der Meeresboden bewegt sich.",
-  "d": 1,
-  "src": "Deutsches GeoForschungsZentrum: gfz.de",
-  "p": 1,
-  "rv": "2026-12-04",
-  "zOk": true
- },
- {
-  "id": "1lp8h0i",
-  "s": "Erde & Klima",
-  "q": "Wodurch entstehen Ebbe und Flut hauptsächlich?",
-  "a": [
-   "Durch die Anziehung des Mondes",
-   "Durch den Wind über dem Meer",
-   "Durch warme Meeresströmungen",
-   "Durch Erdbeben am Meeresboden"
-  ],
-  "w": [
-   "",
-   "Wind kann Wasser stauen, erzeugt aber keine Gezeiten.",
-   "Strömungen verursachen keinen Tidenwechsel.",
-   "Erdbeben können Tsunamis auslösen."
-  ],
-  "e": "Der Mond zieht das Wasser an, die Sonne verstärkt oder schwächt das. Etwa alle 12 Stunden und 25 Minuten wiederholt sich die Flut.",
-  "h": "Ein Himmelskörper ist beteiligt.",
-  "d": 1,
-  "src": "Bundesamt für Seeschifffahrt und Hydrographie: bsh.de",
-  "p": 1,
-  "rv": "2026-12-04"
- },
- {
   "id": "mryr9c",
   "s": "Erde & Klima",
   "q": "Welche Wirkung hat der Golfstrom auf Europa?",
@@ -4603,29 +4556,6 @@
   "d": 2,
   "src": "Deutscher Wetterdienst: dwd.de",
   "p": 1,
-  "rv": "2026-12-04"
- },
- {
-  "id": "a1ayav",
-  "s": "Erde & Klima",
-  "q": "Was ist El Niño?",
-  "a": [
-   "Eine Erwärmung des tropischen Ostpazifiks",
-   "Ein Wirbelsturm in der Karibik",
-   "Ein Monsunwind in Südasien",
-   "Eine Kältewelle in Südamerika"
-  ],
-  "w": [
-   "",
-   "Karibische Wirbelstürme heißen Hurrikane.",
-   "Der Monsun ist ein anderes Phänomen.",
-   "El Niño bringt eher warmes Wasser."
-  ],
-  "e": "Alle paar Jahre erwärmt sich das Meer vor Südamerika ungewöhnlich stark. Das verändert weltweit Wetter, etwa Dürren in Australien.",
-  "h": "Der Name bedeutet „das Christkind“.",
-  "d": 3,
-  "src": "Deutscher Wetterdienst: dwd.de",
-  "p": 2,
   "rv": "2026-12-04"
  },
  {
@@ -4671,29 +4601,6 @@
   "h": "Es ist auch Hauptbestandteil von Erdgas.",
   "d": 2,
   "src": "Umweltbundesamt: umweltbundesamt.de",
-  "p": 2,
-  "rv": "2026-12-04"
- },
- {
-  "id": "bj410n",
-  "s": "Erde & Klima",
-  "q": "Was ist der Pazifische Feuerring?",
-  "a": [
-   "Ein Gürtel aus Vulkanen um den Pazifik",
-   "Ein Korallenriff vor Australien",
-   "Eine heiße Meeresströmung",
-   "Ein Polarlicht über dem Südpol"
-  ],
-  "w": [
-   "",
-   "Das Große Barriereriff ist etwas anderes.",
-   "Er ist keine Strömung.",
-   "Polarlichter haben damit nichts zu tun."
-  ],
-  "e": "Rund um den Pazifik stoßen Erdplatten aneinander. Dort liegen etwa drei Viertel der aktiven Vulkane, und es bebt besonders oft.",
-  "h": "Japan und Chile liegen darauf.",
-  "d": 2,
-  "src": "U.S. Geological Survey: usgs.gov",
   "p": 2,
   "rv": "2026-12-04"
  },
