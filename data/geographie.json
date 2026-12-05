@@ -6777,5 +6777,97 @@
   "p": 2,
   "rv": "2026-12-04",
   "zOk": true
+ },
+ {
+  "id": "wk58ug",
+  "s": "Südamerika",
+  "q": "In welcher Stadt steht die große Christusstatue auf dem Berg Corcovado?",
+  "a": [
+   "Rio de Janeiro",
+   "São Paulo",
+   "Lissabon",
+   "Buenos Aires"
+  ],
+  "w": [
+   "",
+   "São Paulo ist die größte Stadt Brasiliens, aber nicht der Ort der Statue.",
+   "Lissabon hat eine ähnliche, kleinere Statue: Cristo Rei.",
+   "Buenos Aires liegt in Argentinien."
+  ],
+  "e": "Die Statue „Cristo Redentor“ ist rund 30 m hoch und wurde 1931 eingeweiht. In derselben Stadt liegen der Zuckerhut und die Copacabana.",
+  "h": "Auch der Zuckerhut liegt dort.",
+  "d": 1,
+  "src": "Brockhaus: Rio de Janeiro",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1r22lxf",
+  "s": "Asien",
+  "q": "In welchem Land liegt die Tempelanlage Angkor Wat?",
+  "a": [
+   "Kambodscha",
+   "Thailand",
+   "Vietnam",
+   "Laos"
+  ],
+  "w": [
+   "",
+   "Thailand grenzt an, die Anlage liegt aber nicht dort.",
+   "Vietnam grenzt an, die Anlage liegt aber nicht dort.",
+   "Laos grenzt an, die Anlage liegt aber nicht dort."
+  ],
+  "e": "Sie wurde im 12. Jahrhundert gebaut und gilt als größter religiöser Bau der Welt. Sie ist auf der Landesflagge abgebildet.",
+  "h": "Hauptstadt ist Phnom Penh.",
+  "d": 2,
+  "src": "UNESCO: Angkor",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1i3tz7y",
+  "s": "Nord- & Mittelamerika",
+  "q": "Welche vier US-Präsidenten sind am Mount Rushmore in den Fels gemeißelt?",
+  "a": [
+   "Washington, Jefferson, T. Roosevelt, Lincoln",
+   "Washington, Lincoln, Kennedy, F. D. Roosevelt",
+   "Jefferson, Lincoln, Kennedy, Obama",
+   "Washington, Adams, Lincoln, Eisenhower"
+  ],
+  "w": [
+   "",
+   "Kennedy und F. D. Roosevelt sind nicht dabei.",
+   "Kennedy und Obama sind nicht dabei.",
+   "Adams und Eisenhower sind nicht dabei."
+  ],
+  "e": "Die Köpfe sind etwa 18 m hoch und entstanden 1927 bis 1941 in South Dakota.",
+  "h": "Der Bau endete 1941.",
+  "d": 2,
+  "src": "National Park Service: Mount Rushmore",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "v1mafc",
+  "s": "Asien",
+  "q": "Welche Religion prägt die indonesische Insel Bali, anders als den Rest des Landes?",
+  "a": [
+   "Hinduismus",
+   "Islam",
+   "Buddhismus",
+   "Christentum"
+  ],
+  "w": [
+   "",
+   "Der Islam ist im übrigen Indonesien vorherrschend.",
+   "Buddhisten sind auf Bali eine kleine Minderheit.",
+   "Christen sind auf Bali eine kleine Minderheit."
+  ],
+  "e": "Rund 85 bis 90 % der Balinesen sind Hindus. Die Insel wird oft „Insel der Götter“ genannt.",
+  "h": "Es gibt viele Tempel mit Opfergaben.",
+  "d": 2,
+  "src": "Brockhaus: Bali",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
