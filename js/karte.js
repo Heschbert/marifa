@@ -15,9 +15,13 @@
   var KINDS = [["land", "Länder"], ["cap", "Hauptstädte"], ["river", "Flüsse"], ["mt", "Gebirge"], ["wonder", "Weltwunder"]];
   /* Punkt-Orte (Hauptstädte, Weltwunder): Antwort per Abstand in km statt per Fläche */
   function isPt(k) { return k === "cap" || k === "wonder"; }
+  var WSET = [["neu", "Neue Sieben"], ["antik", "Antike Sieben"], ["welterbe", "Welterbe"], ["alle", "Alle"]];
+  /* Gebiet der Auswahl: bei Weltwundern die gewählte Gruppe, sonst der Erdteil */
+  function area(c) { return c.k === "wonder" ? c.w : c.r; }
+  function areaLab(c) { if (c.k === "wonder") return WSET.filter(function (x) { return x[0] === c.w; })[0][1]; return RLAB[c.r] || c.r; }
   var WTYP = { neu: "Neues Weltwunder (2007)", antik: "Antikes Weltwunder", welterbe: "UNESCO-Welterbe" }, WORD = ["neu", "antik", "welterbe"];
   var PACK = 7;
-  function cfg() { var s = S().settings; s.map = s.map || {}; var m = s.map; m.k = m.k || "land"; m.r = m.r || "Europa"; m.mode = m.mode || "learn"; return m; }
+  function cfg() { var s = S().settings; s.map = s.map || {}; var m = s.map; m.k = m.k || "land"; m.r = m.r || "Europa"; m.mode = m.mode || "learn"; m.w = m.w || "neu"; return m; }
   function prog() { return S().mapL || (S().mapL = {}); }
   function load() {
     if (MAP) return Promise.resolve(MAP);
@@ -46,7 +50,7 @@
     } else if (k === "cap") {
       MAP.caps.forEach(function (x) { if (region === "Welt" || x.r === region) out.push({ k: k, id: x.a, n: x.n, land: x.l, a: x.a, r: x.r, x: x.x, y: x.y, b: [x.x, x.y, x.x, x.y] }); });
     } else if (k === "wonder") {
-      MAP.wo.forEach(function (x) { if (region === "Welt" || x.r === region) out.push({ k: k, id: x.n, n: x.n, land: nameOf(x.a), a: x.a, r: x.r, x: x.x, y: x.y, b: [x.x, x.y, x.x, x.y], t: x.t, i: x.i }); });
+      MAP.wo.forEach(function (x) { if (region === "alle" || x.t === region) out.push({ k: k, id: x.n, n: x.n, land: nameOf(x.a), a: x.a, r: x.r, x: x.x, y: x.y, b: [x.x, x.y, x.x, x.y], t: x.t, i: x.i }); });
     } else {
       (k === "river" ? MAP.rv : MAP.mt).forEach(function (x) { if (region === "Welt" || x.r.indexOf(region) >= 0) out.push({ k: k, id: x.n, n: x.n, r: region === "Welt" ? x.r[0] : region, b: x.b, l: x.l || [] }); });
     }
@@ -103,10 +107,8 @@
   function packs(k, region) {
     var all = items(k, region);
     if (k === "land" || k === "cap") return groupPacks(all, region);
-    /* Weltwunder: weltweit erst die neuen, dann die antiken, dann Welterbe je Erdteil; in einem Erdteil alles zusammen (Bekanntes zuerst) */
+    /* Weltwunder: Auswahl statt Gebiet (region = "neu" | "antik" | "welterbe" | "alle"); Welterbe in Gruppen je Erdteil */
     if (k === "wonder") {
-      var byT = function (a, b) { return WORD.indexOf(a.t) - WORD.indexOf(b.t); };
-      if (region !== "Welt") return named(all.sort(byT), "Weltwunder");
       var out = named(all.filter(function (x) { return x.t === "neu"; }), "Neue Sieben (2007)").concat(named(all.filter(function (x) { return x.t === "antik"; }), "Antike Sieben"));
       regionNames().forEach(function (r) { var l = all.filter(function (x) { return x.t === "welterbe" && x.r === r; }); if (l.length) out = out.concat(named(l, "Welterbe " + (RLAB[r] || r))); });
       return out;
@@ -131,12 +133,20 @@
   }
 
   /* ---------- Ausschnitt ---------- */
-  function ratio() { var w = Math.min(560, window.innerWidth) - 32, h = Math.min(window.innerHeight * 0.58, w * 1.2); return Math.max(0.7, Math.min(1.6, w / h)); }
+  /* Seitenverhältnis des Kartenkastens: ohne Inhalt wie bisher; mit Inhalt (cr = Breite/Höhe) so nah wie möglich daran,
+     damit breite Gebiete (Welt, Europa) nicht in einem hohen Kasten mit viel Meer oben kleben */
+  function ratio(cr) {
+    var w = Math.min(560, window.innerWidth) - 32, hMax = Math.min(window.innerHeight * 0.58, w * 1.2), lo = Math.max(0.7, w / hMax);
+    return cr ? Math.max(lo, Math.min(1.9, cr)) : Math.max(0.7, Math.min(1.6, w / hMax));
+  }
   function fit(b, minW, pad) {
-    var rt = ratio(), bw = b[2] - b[0], bh = b[3] - b[1];
+    var bw = b[2] - b[0], bh = b[3] - b[1], rt = ratio(Math.max(bw, minW || 60) / Math.max(bh, (minW || 60) / 1.9, 1));
     var ww = Math.max(minW || 60, bw * (pad || 1.3), bh * (pad || 1.3) * rt), wh = ww / rt;
     var x = (b[0] + b[2]) / 2 - ww / 2, y = (b[1] + b[3]) / 2 - wh / 2;
-    return [Math.max(-20, Math.min(MAP.w - ww + 20, x)), Math.max(-20, Math.min(MAP.h - wh + 20, y)), ww, wh];
+    /* Am Kartenrand nicht über die Karte hinausschieben; ist der Ausschnitt größer als die Karte, mittig lassen */
+    if (ww <= MAP.w + 40) x = Math.max(-20, Math.min(MAP.w - ww + 20, x)); else x = (MAP.w - ww) / 2;
+    if (wh <= MAP.h + 40) y = Math.max(-20, Math.min(MAP.h - wh + 20, y)); else y = (MAP.h - wh) / 2;
+    return [x, y, ww, wh];
   }
   /* Quiz: Fenster um den Ort, der Ort liegt zufällig im mittleren Bereich (verrät die Lage nicht) */
   function around(b, minW) {
@@ -330,13 +340,14 @@
     var c = cfg(), regs = regionNames().concat(["Welt"]), learn = c.mode === "learn";
     /* Der Modus ergibt sich aus dem Einstieg: unter Lernen nur Lernen in Gruppen, unter Spielen nur das Quiz */
     var opts = ui.optSeg("Was", "kset", c.k, KINDS, { data: { f: "k" }, cols: 2, note: learn ? "In kleinen Gruppen: erst ansehen, dann üben, bis alles sitzt." : "10 zufällige Fragen. Tipps kosten XP." }) +
-      ui.optSeg("Gebiet", "kset", c.r, regs.map(function (r) { return [r, RLAB[r] || r]; }), { data: { f: "r" }, cols: 3 });
+      (c.k === "wonder" ? ui.optSeg("Auswahl", "kset", c.w, WSET, { data: { f: "w" }, cols: 2 })
+        : ui.optSeg("Gebiet", "kset", c.r, regs.map(function (r) { return [r, RLAB[r] || r]; }), { data: { f: "r" }, cols: 3 }));
     var body = "", start, hero = "";
     if (!learn) {
-      var best = S().best["map_" + c.k];
-      start = { act: "kquiz", label: "Quiz starten", sub: "10 Fragen · " + kindName(c.k) + " · " + (RLAB[c.r] || c.r) + (best ? " · Rekord " + best : "") };
+      var best = S().best["map_" + c.k + (c.k === "wonder" ? "_" + c.w : "")];
+      start = { act: "kquiz", label: "Quiz starten", sub: "10 Fragen · " + kindName(c.k) + " · " + areaLab(c) + (best ? " · Rekord " + best : "") };
     } else {
-      var P = packs(c.k, c.r), all = [].concat.apply([], P), ok = all.filter(sure).length, lr = all.filter(learned).length, pd = P.filter(packDone).length, next = nextPack(P, -1);
+      var P = packs(c.k, area(c)), all = [].concat.apply([], P), ok = all.filter(sure).length, lr = all.filter(learned).length, pd = P.filter(packDone).length, next = nextPack(P, -1);
       var go = next >= 0 ? (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name : "Alles sicher. Im Quiz testen";
       var pct = all.length ? Math.round(lr / all.length * 100) : 0;
       hero = '<button class="khero" data-act="' + (next >= 0 ? "kexp" : "kset") + '"' + (next >= 0 ? ' data-p="' + next + '"' : ' data-f="mode" data-v="quiz"') + ">" +
@@ -350,7 +361,7 @@
           '</div><div class="small mute">' + esc(names.slice(0, 4).join(", ") + (names.length > 4 ? " …" : "")) + '</div></div><span class="chev">›</span></button>';
       });
       body += "</div>";
-      if (next >= 0) start = { act: "kexp", label: (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name, sub: P[next].length + " Orte · " + kindName(c.k) + " · " + (RLAB[c.r] || c.r), data: { p: next } };
+      if (next >= 0) start = { act: "kexp", label: (packDone(P[next]) ? "Festigen: " : "Weiter: ") + P[next].name, sub: P[next].length + " Orte · " + kindName(c.k) + " · " + areaLab(c), data: { p: next } };
       else if (all.length) { body += '<p class="small mute">Alles sicher. Stark! Teste dich im Quiz.</p>'; start = { act: "kset", label: "Im Quiz testen", data: { f: "mode", v: "quiz" } }; }
     }
     showPage(ui.setupPage({ title: learn ? "Karte lernen" : "Karte: Quiz", desc: "", top: hero, opts: opts, body: body, start: start }));
@@ -363,7 +374,7 @@
 
   /* ---------- Lernen: Teil ansehen ---------- */
   H.kexp = function (d) {
-    var c = cfg(), P = packs(c.k, c.r), p = P[+d.p]; if (!p) return;
+    var c = cfg(), P = packs(c.k, area(c)), p = P[+d.p]; if (!p) return;
     var vb = fit(bboxOf(p), isPt(c.k) ? 90 : 70);
     G = {}; setBase(vb);
     var focus = {}, show = {};
@@ -379,9 +390,9 @@
 
   /* ---------- Üben (Teil) und Quiz ---------- */
   H.kprac = function (d) {
-    var c = cfg(), p = packs(c.k, c.r)[+d.p]; if (!p) return;
+    var c = cfg(), p = packs(c.k, area(c))[+d.p]; if (!p) return;
     /* Am Ende kommen bis zu zwei schon gelernte Orte aus früheren Gruppen dazu (verteilte Wiederholung) */
-    var rev = U.shuffle([].concat.apply([], packs(c.k, c.r).filter(function (q, i) { return i !== +d.p; })).filter(learned)).slice(0, 2);
+    var rev = U.shuffle([].concat.apply([], packs(c.k, area(c)).filter(function (q, i) { return i !== +d.p; })).filter(learned)).slice(0, 2);
     rev.forEach(function (it) { it.rev = 1; });
     var queue = U.shuffle(p.slice()).concat(rev);
     G = { mode: "learn", pack: +d.p, k: c.k, queue: queue, first: {}, done: 0, total: queue.length, score: 0, xp: 0, pool: p, r: c.r };
@@ -389,7 +400,7 @@
     ask();
   };
   H.kquiz = function () {
-    var c = cfg(), list = U.shuffle(items(c.k, c.r)).slice(0, 10);
+    var c = cfg(), list = U.shuffle(items(c.k, area(c))).slice(0, 10);
     if (list.length < 3) { ui.toast({ title: "Zu wenig für diese Auswahl" }); return; }
     G = { mode: "quiz", k: c.k, queue: list, first: {}, done: 0, total: list.length, score: 0, xp: 0, log: [], r: c.r };
     ask();
@@ -499,19 +510,19 @@
   function end() {
     var c = cfg(), st = S();
     if (G.mode === "quiz") {
-      var k = "map_" + G.k, best = st.best[k] || 0; if (G.score > best) st.best[k] = G.score; WF.store.save();
-      showPage(ui.endHero({ k: "Kartenquiz · " + kindName(G.k) + " · " + (RLAB[c.r] || c.r), big: G.score + " von " + G.total, sub: "beim ersten Versuch richtig", chips: ["+" + G.xp + " XP", "Rekord " + Math.max(best, G.score)].concat(G.score > best && best ? ["Neuer Rekord"] : []) }) +
+      var k = "map_" + G.k + (G.k === "wonder" ? "_" + c.w : ""), best = st.best[k] || 0; if (G.score > best) st.best[k] = G.score; WF.store.save();
+      showPage(ui.endHero({ k: "Kartenquiz · " + kindName(G.k) + " · " + areaLab(c), big: G.score + " von " + G.total, sub: "beim ersten Versuch richtig", chips: ["+" + G.xp + " XP", "Rekord " + Math.max(best, G.score)].concat(G.score > best && best ? ["Neuer Rekord"] : []) }) +
         '<div class="card"><div class="kdots">' + G.log.map(function (o) { return '<span class="' + (o.ok ? "ok" : "bad") + '">' + esc(o.n) + "</span>"; }).join("") + "</div></div>" +
         ui.endBar({ act: "kquiz", label: "Nochmal", sub: "10 neue Fragen" }, [{ act: "kstart", label: "Auswahl" }]), null);
       return;
     }
-    var P = packs(c.k, c.r), p = P[G.pack], s = p.filter(sure).length, nextI = nextPack(P, G.pack);
-    if (s === p.length) WF.emit("celebrate", { icon: "🗺", kind: "course", title: p.name + " sitzt", sub: kindName(G.k) + " · " + c.r });
+    var P = packs(c.k, area(c)), p = P[G.pack], s = p.filter(sure).length, nextI = nextPack(P, G.pack);
+    if (s === p.length) WF.emit("celebrate", { icon: "🗺", kind: "course", title: p.name + " sitzt", sub: kindName(G.k) + " · " + areaLab(c) });
     var more = [{ act: "kstart", label: "Übersicht" }], main;
     if (nextI >= 0 && packDone(p)) { main = { act: "kexp", label: packDone(P[nextI]) ? "Festigen" : "Weiter", sub: P[nextI].name, icon: "›", data: { p: nextI } }; if (s < p.length) more.push({ act: "kprac", label: "Nochmal", icon: "↻", data: { p: G.pack } }); }
     else if (s < p.length) main = { act: "kprac", label: "Gleich nochmal üben", sub: p.name, data: { p: G.pack } };
     else main = { act: "kstart", label: "Zur Übersicht", icon: "✓" }, more = [];
-    showPage(ui.endHero({ k: kindName(G.k) + " · " + (RLAB[c.r] || c.r), big: esc(p.name), sub: packDone(p) ? "geschafft" : "noch nicht ganz", chips: [G.score + " von " + G.total + " beim ersten Versuch", s + " von " + p.length + " sicher", "+" + G.xp + " XP"] }) +
+    showPage(ui.endHero({ k: kindName(G.k) + " · " + areaLab(c), big: esc(p.name), sub: packDone(p) ? "geschafft" : "noch nicht ganz", chips: [G.score + " von " + G.total + " beim ersten Versuch", s + " von " + p.length + " sicher", "+" + G.xp + " XP"] }) +
       (s < p.length ? '<p class="small mute">Sicher ist ein Ort, wenn du ihn zweimal beim ersten Versuch richtig hattest. Am besten morgen noch einmal üben.</p>' : "") +
       ui.endBar(main, more), null);
   }
