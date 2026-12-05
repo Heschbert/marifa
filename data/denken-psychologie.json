@@ -3575,5 +3575,212 @@
   "src": "Deutsches Ärzteblatt: aerzteblatt.de",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "1k0hefk",
+  "s": "Denkfehler",
+  "q": "Was zeigte Solomon Asch in den 1950ern mit dem Vergleich von Strichlängen?",
+  "a": [
+   "Viele passen sich einer falschen Gruppenmeinung an",
+   "Menschen schätzen Längen meist sehr genau",
+   "Gruppen urteilen klüger als Einzelne",
+   "Linkshänder schätzen Längen schlechter"
+  ],
+  "w": [
+   "",
+   "Allein lagen fast alle richtig. Gerade das machte das Ergebnis auffällig.",
+   "Das zeigt eher Galtons Ochsen-Schätzung, nicht Asch.",
+   "Das wurde nicht untersucht."
+  ],
+  "e": "Eingeweihte Helfer gaben absichtlich falsche Antworten. Etwa ein Drittel der Antworten der echten Teilnehmer folgte ihnen. Spätere Studien fanden je nach Kultur und Zeit schwächere Effekte.",
+  "h": "Es ging um Gruppendruck.",
+  "d": 2,
+  "src": "Asch 1956, Psychological Monographs",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "tsb1cc",
+  "s": "Entscheiden & Argumentieren",
+  "q": "Welche drei Instanzen der Psyche unterschied Sigmund Freud?",
+  "a": [
+   "Es, Ich, Über-Ich",
+   "Geist, Seele, Körper",
+   "Denken, Fühlen, Wollen",
+   "Kind, Eltern, Erwachsener"
+  ],
+  "w": [
+   "",
+   "Diese Dreiteilung ist viel älter und nicht von Freud.",
+   "Diese Einteilung stammt aus der älteren Philosophie.",
+   "Das sind die Ich-Zustände der Transaktionsanalyse von Eric Berne."
+  ],
+  "e": "Das Es steht für Triebe, das Über-Ich für Moral und Normen, das Ich vermittelt zwischen beiden und der Realität. Das Modell ist heute wissenschaftlich kaum belegt, aber kulturell einflussreich.",
+  "h": "Eines davon ist für Moral zuständig.",
+  "d": 2,
+  "src": "Freud 1923, Das Ich und das Es",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "15zx1i7",
+  "s": "Denkfehler",
+  "q": "Wie viele Einheiten kann das Kurzzeitgedächtnis nach George Miller (1956) etwa gleichzeitig halten?",
+  "a": [
+   "7 ± 2",
+   "3 ± 1",
+   "12 ± 3",
+   "20 ± 5"
+  ],
+  "w": [
+   "",
+   "Neuere Forschung nennt eher rund 4, aber Miller nannte mehr.",
+   "Das ist zu viel.",
+   "Das ist viel zu viel."
+  ],
+  "e": "Millers Aufsatz hieß „The Magical Number Seven, Plus or Minus Two“. Neuere Studien schätzen das Arbeitsgedächtnis eher auf etwa 4 Einheiten.",
+  "h": "Eine „magische Zahl“.",
+  "d": 2,
+  "src": "Miller 1956; Cowan 2001",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1iulj8j",
+  "s": "Entscheiden & Argumentieren",
+  "q": "Welches Merkmal gehört zu den „Big Five“ der Persönlichkeitspsychologie?",
+  "a": [
+   "Gewissenhaftigkeit",
+   "Intelligenz",
+   "Humor",
+   "Ehrgeiz"
+  ],
+  "w": [
+   "",
+   "Intelligenz misst man getrennt von der Persönlichkeit.",
+   "Humor ist kein eigener Faktor des Modells.",
+   "Ehrgeiz ist kein eigener Faktor des Modells."
+  ],
+  "e": "Die fünf Faktoren sind Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit und Neurotizismus (OCEAN). Das Modell ist in der Forschung das am besten belegte.",
+  "h": "Merkwort: OCEAN.",
+  "d": 2,
+  "src": "McCrae & Costa 1987",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "jzurdb",
+  "s": "Denkfehler",
+  "q": "Wie nennt man die schnelle Stressreaktion des Körpers bei Gefahr?",
+  "a": [
+   "Kampf-oder-Flucht-Reaktion",
+   "Placebo-Reaktion",
+   "Winterschlaf-Reflex",
+   "Pawlowscher Reflex"
+  ],
+  "w": [
+   "",
+   "Der Placebo-Effekt beruht auf Erwartungen an eine Behandlung.",
+   "Das gibt es beim Menschen nicht.",
+   "Das ist ein erlernter Reflex."
+  ],
+  "e": "Adrenalin lässt Herz und Atmung schneller werden, die Muskeln werden besser durchblutet. Der Begriff stammt von Walter Cannon (1915).",
+  "h": "Adrenalin spielt eine Hauptrolle.",
+  "d": 1,
+  "src": "Cannon 1915",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1q86xxd",
+  "s": "Denkfehler",
+  "q": "Was beschreibt der Begriff „Filterblase“?",
+  "a": [
+   "Algorithmen zeigen vor allem Passendes",
+   "Ein Spamfilter blockiert wichtige Mails",
+   "Ein Browser speichert zu viele Daten",
+   "Werbung wird vollständig ausgeblendet"
+  ],
+  "w": [
+   "",
+   "Das ist ein Fehlalarm des Spamfilters.",
+   "Das ist ein voller Cache.",
+   "Das macht ein Werbeblocker."
+  ],
+  "e": "Eli Pariser prägte den Begriff 2011: Plattformen zeigen vor allem Inhalte, die zu bisherigen Klicks und Ansichten passen. Wie stark der Effekt ist, ist in Studien umstritten.",
+  "h": "Es geht um soziale Medien und Suchmaschinen.",
+  "d": 1,
+  "src": "Pariser 2011, The Filter Bubble",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1526jw",
+  "s": "Denkfehler",
+  "q": "Was bedeutet „Gaslighting“?",
+  "a": [
+   "Jemanden gezielt an seiner Wahrnehmung zweifeln lassen",
+   "Jemanden vor anderen öffentlich bloßstellen",
+   "Jemanden mit Geschenken an sich binden",
+   "Jemanden durch Schweigen bestrafen"
+  ],
+  "w": [
+   "",
+   "Das ist eine Bloßstellung, kein Gaslighting.",
+   "Das ist eher „Love Bombing“.",
+   "Das nennt man oft „Silent Treatment“."
+  ],
+  "e": "Der Begriff stammt aus dem Film „Gaslight“ (1944): Ein Mann dimmt heimlich das Gaslicht und behauptet, seine Frau bilde sich das ein.",
+  "h": "Der Name kommt von einem Film.",
+  "d": 2,
+  "src": "Duden: Gaslighting",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "x2mh9o",
+  "s": "Denkfehler",
+  "q": "Was beschreibt das Hochstapler-Syndrom (Impostor-Phänomen)?",
+  "a": [
+   "Erfolgreiche fürchten, als Betrüger aufzufliegen",
+   "Betrüger halten sich selbst für ehrlich",
+   "Menschen geben mit erfundenen Titeln an",
+   "Menschen überschätzen stets ihr Können"
+  ],
+  "w": [
+   "",
+   "Das ist nicht gemeint.",
+   "Das ist echte Hochstapelei.",
+   "Das ähnelt eher dem Dunning-Kruger-Effekt."
+  ],
+  "e": "Betroffene führen ihren Erfolg auf Glück zurück, nicht auf eigene Leistung. Beschrieben wurde es 1978 von Pauline Clance und Suzanne Imes. Es ist keine medizinische Diagnose.",
+  "h": "Betroffene unterschätzen sich.",
+  "d": 2,
+  "src": "Clance & Imes 1978",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1o4zsy3",
+  "s": "Denkfehler",
+  "q": "Wie heißt das Phänomen, dass man auf einer lauten Party plötzlich den eigenen Namen heraushört?",
+  "a": [
+   "Cocktailparty-Effekt",
+   "Baader-Meinhof-Phänomen",
+   "Mere-Exposure-Effekt",
+   "Halo-Effekt"
+  ],
+  "w": [
+   "",
+   "Das bezeichnet das plötzliche Überall-Bemerken von etwas Neuem.",
+   "Dabei wird Vertrautes sympathischer.",
+   "Dabei färbt ein Merkmal das Gesamturteil."
+  ],
+  "e": "Das Gehirn filtert Geräusche, prüft aber im Hintergrund weiter auf Wichtiges. Beschrieben hat es Colin Cherry 1953.",
+  "h": "Benannt nach einer Feier.",
+  "d": 2,
+  "src": "Cherry 1953",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
