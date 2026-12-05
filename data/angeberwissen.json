@@ -1443,5 +1443,191 @@
   "src": "NASA: nasa.gov (Lunar Laser Ranging)",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "1yirid3",
+  "s": "Natur & Körper",
+  "q": "Welches Tier hat die größten Augen?",
+  "a": [
+   "Der Koloss-Kalmar",
+   "Der Blauwal",
+   "Der Afrikanische Strauß",
+   "Der Koboldmaki"
+  ],
+  "w": [
+   "",
+   "Seine Augen sind etwa so groß wie eine Grapefruit, also deutlich kleiner.",
+   "Der Strauß hat die größten Augen aller Landtiere, etwa 5 cm.",
+   "Koboldmakis haben im Verhältnis zum Kopf riesige Augen, absolut aber kleine."
+  ],
+  "e": "Seine Augen erreichen etwa 27 cm Durchmesser. So sieht er in der dunklen Tiefsee auch schwaches Licht.",
+  "h": "Er lebt in der Tiefsee.",
+  "d": 2,
+  "src": "Nilsson et al., Current Biology 2012",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "ba5pri",
+  "s": "Natur & Körper",
+  "q": "Wie verhindern Seeotter, dass sie beim Schlafen abtreiben?",
+  "a": [
+   "Sie halten sich an den Pfoten",
+   "Sie beißen sich am Fels fest",
+   "Sie schlafen nur an Land",
+   "Sie tauchen zum Schlafen ab"
+  ],
+  "w": [
+   "",
+   "Sie schlafen auf dem Rücken im Wasser.",
+   "Sie schlafen meist im Wasser.",
+   "Sie atmen Luft und schlafen an der Oberfläche."
+  ],
+  "e": "Oft wickeln sie sich auch in Seetang ein. Das Händchenhalten wurde vor allem bei Tieren in Gefangenschaft beobachtet.",
+  "h": "Es sieht sehr niedlich aus.",
+  "d": 2,
+  "src": "Monterey Bay Aquarium: Sea Otters",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1pzfubg",
+  "s": "Geschichte & Menschen",
+  "q": "Was erfand die US-Amerikanerin Mary Anderson 1903?",
+  "a": [
+   "Den Scheibenwischer",
+   "Die Ampel",
+   "Den Reißverschluss",
+   "Die Spülmaschine"
+  ],
+  "w": [
+   "",
+   "Die elektrische Ampel geht auf andere Erfinder zurück.",
+   "Der Reißverschluss wurde von Männern wie Whitcomb Judson und Gideon Sundback entwickelt.",
+   "Die Spülmaschine erfand Josephine Cochrane schon 1886."
+  ],
+  "e": "Sie sah, wie Straßenbahnfahrer bei Schnee den Kopf aus dem Fenster streckten. Ihr Wischer wurde per Hebel von innen bedient.",
+  "h": "Es ging um Sicht bei Schnee.",
+  "d": 2,
+  "src": "National Inventors Hall of Fame: Mary Anderson",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1e8iacb",
+  "s": "Sprache & Alltag",
+  "q": "Nach welchem germanischen Gott ist der Donnerstag benannt?",
+  "a": [
+   "Donar (Thor)",
+   "Wodan (Odin)",
+   "Tyr (Ziu)",
+   "Freya"
+  ],
+  "w": [
+   "",
+   "Nach Wodan ist im Englischen der „Wednesday“ benannt.",
+   "Nach Ziu ist der Dienstag benannt, englisch „Tuesday“.",
+   "Nach Frija oder Freya ist der Freitag benannt."
+  ],
+  "e": "Donar ist der Gott des Donners. Im Englischen heißt der Tag deshalb „Thursday“.",
+  "h": "Der Name steckt im Wetterphänomen.",
+  "d": 2,
+  "src": "Duden: Donnerstag",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "14y5f89",
+  "s": "Sprache & Alltag",
+  "q": "Woher kommt laut der heute verbreitetsten Erklärung das Wort „OK“?",
+  "a": [
+   "Von „oll korrect“, einem Wortwitz von 1839",
+   "Von „null Kill“ aus dem Bürgerkrieg",
+   "Von der Firma „Oskar Kohl“",
+   "Vom griechischen „ola kala“"
+  ],
+  "w": [
+   "",
+   "Diese Erklärung ist nicht belegt.",
+   "Diese Erklärung ist frei erfunden.",
+   "Diese Erklärung gibt es, sie gilt aber als unwahrscheinlich."
+  ],
+  "e": "Eine Bostoner Zeitung nutzte die absichtlich falsch geschriebene Abkürzung für „all correct“. Ganz sicher ist die Herkunft nicht.",
+  "h": "Es ist eine Abkürzung mit Rechtschreibfehler.",
+  "d": 3,
+  "src": "Allen Walker Read, American Speech 1963",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "1rrgw6u",
+  "s": "Wissenschaft & Weltall",
+  "q": "Welche Farbe hat ein Sonnenuntergang auf dem Mars?",
+  "a": [
+   "Bläulich",
+   "Tiefrot",
+   "Grün",
+   "Violett"
+  ],
+  "w": [
+   "",
+   "Rötlich ist auf dem Mars eher der Himmel am Tag.",
+   "Grün ist er nicht.",
+   "Violett ist er nicht."
+  ],
+  "e": "Der feine Staub streut blaues Licht nahe der Sonne nach vorn. Die Rover der NASA haben das fotografiert.",
+  "h": "Es ist umgekehrt wie auf der Erde.",
+  "d": 2,
+  "src": "NASA: Curiosity Sunset 2015",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "hm18ok",
+  "s": "Wissenschaft & Weltall",
+  "q": "Nach welchem schwedischen Dorf sind gleich vier chemische Elemente benannt?",
+  "a": [
+   "Ytterby",
+   "Uppsala",
+   "Kiruna",
+   "Falun"
+  ],
+  "w": [
+   "",
+   "Uppsala ist eine Universitätsstadt, aber kein Elementname.",
+   "In Kiruna gibt es Eisenerz, aber kein Element mit dem Namen.",
+   "Falun ist für Kupfer bekannt, aber kein Elementname."
+  ],
+  "e": "Yttrium, Ytterbium, Terbium und Erbium. In einer Grube bei dem Dorf fand man ein Mineral mit vielen Seltenen Erden.",
+  "h": "Denk an Yttrium.",
+  "d": 3,
+  "src": "Royal Society of Chemistry: Ytterby",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "3re0ch",
+  "s": "Geschichte & Menschen",
+  "q": "Welches Restaurant gilt laut Guinness-Buch als ältestes durchgehend betriebenes der Welt?",
+  "a": [
+   "Sobrino de Botín in Madrid",
+   "Zum Arabischen Coffe Baum in Leipzig",
+   "Le Procope in Paris",
+   "Rules in London"
+  ],
+  "w": [
+   "",
+   "Das Leipziger Lokal ist alt, aber nicht das älteste.",
+   "Le Procope (1686) gilt als ältestes Café von Paris, führt aber nicht die Guinness-Liste an.",
+   "Rules (1798) ist jünger."
+  ],
+  "e": "Es wurde 1725 gegründet. Der Holzofen soll seitdem nie ganz ausgegangen sein.",
+  "h": "Es liegt in Spanien.",
+  "d": 3,
+  "src": "Guinness World Records",
+  "p": 3,
+  "rv": "2026-12-04"
  }
 ]
