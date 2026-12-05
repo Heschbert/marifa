@@ -4544,5 +4544,236 @@
   "src": "Duden: Nagel (Redewendungen)",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "w4vyuq",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Welche vier Tiere ziehen im Grimm-Märchen als „Bremer Stadtmusikanten“ los?",
+  "a": [
+   "Esel, Hund, Katze, Hahn",
+   "Pferd, Hund, Katze, Gans",
+   "Esel, Schaf, Katze, Hahn",
+   "Esel, Hund, Maus, Ente"
+  ],
+  "w": [
+   "",
+   "Pferd und Gans sind nicht dabei.",
+   "Das Schaf ist nicht dabei.",
+   "Maus und Ente sind nicht dabei."
+  ],
+  "e": "Sie kommen nie in Bremen an, sondern vertreiben Räuber aus einem Haus und bleiben dort. In Bremen steht eine Bronzefigur der vier übereinander.",
+  "h": "Sie stehen übereinander, der größte unten.",
+  "d": 1,
+  "src": "Grimm, KHM 27",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "10194it",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Was verursacht laut Grimm-Märchen den Schnee, wenn Frau Holle ihre Arbeit tut?",
+  "a": [
+   "Das Ausschütteln der Betten",
+   "Das Kämmen ihrer Haare",
+   "Das Mahlen von Mehl",
+   "Das Fegen ihres Hofes"
+  ],
+  "w": [
+   "",
+   "Das kommt im Märchen nicht vor.",
+   "Das kommt im Märchen nicht vor.",
+   "Das kommt im Märchen nicht vor."
+  ],
+  "e": "Die fleißige Goldmarie wird mit Gold überschüttet, die faule Pechmarie mit Pech.",
+  "h": "Es hat mit Federn zu tun.",
+  "d": 1,
+  "src": "Grimm, KHM 24",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "7ssc2z",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Was fällt der Prinzessin im Märchen „Der Froschkönig“ in den Brunnen?",
+  "a": [
+   "Eine goldene Kugel",
+   "Ein Ring",
+   "Eine Krone",
+   "Ein Schlüssel"
+  ],
+  "w": [
+   "",
+   "Ein Ring ist es nicht.",
+   "Eine Krone ist es nicht.",
+   "Ein Schlüssel ist es nicht."
+  ],
+  "e": "Der Frosch holt sie herauf und verlangt dafür, ihr Freund zu sein. In der Grimm-Fassung wirft die Prinzessin ihn an die Wand, statt ihn zu küssen.",
+  "h": "Sie spielt damit.",
+  "d": 1,
+  "src": "Grimm, KHM 1",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1jvrf7g",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Woraus ist das Haus der Hexe in „Hänsel und Gretel“?",
+  "a": [
+   "Aus Brot, Kuchen und Zucker",
+   "Aus Gold und Edelsteinen",
+   "Aus Stroh und Lehm",
+   "Aus Spiegelglas"
+  ],
+  "w": [
+   "",
+   "Das passt nicht zum Märchen.",
+   "Das passt nicht zum Märchen.",
+   "Das passt nicht zum Märchen."
+  ],
+  "e": "Daher stammt das Bild vom Lebkuchenhaus. Gretel stößt die Hexe am Ende in den Ofen.",
+  "h": "Die hungrigen Kinder knabbern daran.",
+  "d": 1,
+  "src": "Grimm, KHM 15",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "p4la74",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Wie gelangt die Zauberin im Grimm-Märchen in Rapunzels Turm?",
+  "a": [
+   "Sie klettert an Rapunzels Haar hinauf",
+   "Über eine geheime Treppe",
+   "Sie fliegt auf einem Besen",
+   "Durch ein Kellerfenster"
+  ],
+  "w": [
+   "",
+   "Der Turm hat keine Treppe und keine Tür.",
+   "Das kommt im Märchen nicht vor.",
+   "Das kommt im Märchen nicht vor."
+  ],
+  "e": "Sie ruft: „Rapunzel, Rapunzel, lass dein Haar herunter!“ Später macht es ein Prinz genauso.",
+  "h": "Der Turm hat keine Tür.",
+  "d": 1,
+  "src": "Grimm, KHM 12",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "74dvbs",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Welche mexikanische Malerin ist vor allem für ihre Selbstbildnisse bekannt?",
+  "a": [
+   "Frida Kahlo",
+   "Georgia O'Keeffe",
+   "Tamara de Lempicka",
+   "Paula Modersohn-Becker"
+  ],
+  "w": [
+   "",
+   "O'Keeffe war US-Amerikanerin und malte vor allem Blumen und Landschaften.",
+   "De Lempicka war eine polnische Art-déco-Malerin.",
+   "Sie war eine deutsche Malerin aus Worpswede."
+  ],
+  "e": "Nach einem schweren Busunfall malte sie oft im Liegen mit einem Spiegel über dem Bett. Sie war mit Diego Rivera verheiratet.",
+  "h": "Markant sind ihre zusammengewachsenen Augenbrauen.",
+  "d": 1,
+  "src": "Brockhaus: Frida Kahlo",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1hpya4k",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Von welchem Künstler stammt der Farbholzschnitt „Die große Welle vor Kanagawa“?",
+  "a": [
+   "Katsushika Hokusai",
+   "Utagawa Hiroshige",
+   "Kitagawa Utamaro",
+   "Yayoi Kusama"
+  ],
+  "w": [
+   "",
+   "Hiroshige ist für Landschaftsserien bekannt, aber nicht für dieses Bild.",
+   "Utamaro ist für Frauenbildnisse bekannt.",
+   "Kusama ist eine Gegenwartskünstlerin mit Punkten."
+  ],
+  "e": "Das Bild entstand um 1830 in der Serie „36 Ansichten des Berges Fuji“. Im Hintergrund ist der Fuji klein zu sehen.",
+  "h": "Er schuf eine Serie mit Ansichten des Fuji.",
+  "d": 2,
+  "src": "Brockhaus: Hokusai",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1sbkvm",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Was ist das Besondere an dem Street-Art-Künstler Banksy?",
+  "a": [
+   "Seine Identität ist offiziell unbekannt",
+   "Er malt ausschließlich mit den Füßen",
+   "Er stellt nur in staatlichen Museen aus",
+   "Er signiert jedes Werk mit vollem Namen"
+  ],
+  "w": [
+   "",
+   "Das trifft nicht zu.",
+   "Seine Werke tauchen gerade auf Straßen auf.",
+   "Gerade sein Name ist das Geheimnis."
+  ],
+  "e": "Bekannt sind Schablonenbilder wie „Mädchen mit Ballon“. Ein Druck davon schredderte sich 2018 direkt nach einer Auktion teilweise selbst.",
+  "h": "Er stammt vermutlich aus Bristol.",
+  "d": 1,
+  "src": "Brockhaus: Banksy",
+  "p": 1,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "10jihfh",
+  "s": "Literatur, Kunst & Musik",
+  "q": "In welcher Stadt ist die Büste der ägyptischen Königin Nofretete ausgestellt?",
+  "a": [
+   "Berlin",
+   "Kairo",
+   "Paris",
+   "London"
+  ],
+  "w": [
+   "",
+   "Ägypten fordert sie zurück, sie steht aber nicht dort.",
+   "Im Louvre steht sie nicht.",
+   "Im British Museum steht sie nicht."
+  ],
+  "e": "Sie wurde 1912 bei einer deutschen Grabung gefunden und steht heute im Neuen Museum. Ägypten fordert seit Langem ihre Rückgabe.",
+  "h": "Sie steht auf der Museumsinsel.",
+  "d": 2,
+  "src": "Staatliche Museen zu Berlin",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "u9rylq",
+  "s": "Literatur, Kunst & Musik",
+  "q": "Wofür ist der Maler Caravaggio vor allem berühmt?",
+  "a": [
+   "Starke Hell-Dunkel-Kontraste",
+   "Bilder aus kleinen Farbpunkten",
+   "Zerlegte, kantige Formen",
+   "Zarte Pastell-Landschaften"
+  ],
+  "w": [
+   "",
+   "Das ist Pointillismus.",
+   "Das ist Kubismus.",
+   "Das passt nicht zu ihm."
+  ],
+  "e": "Seine Figuren treten wie im Scheinwerferlicht aus dunklem Hintergrund hervor. Er lebte um 1600 und beeinflusste den ganzen Barock.",
+  "h": "Er arbeitete wie mit einem Scheinwerfer.",
+  "d": 2,
+  "src": "Brockhaus: Caravaggio",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
