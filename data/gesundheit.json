@@ -4616,5 +4616,212 @@
   "src": "Deutsche Schlaganfall-Hilfe: schlaganfall-hilfe.de",
   "p": 1,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "19b4omc",
+  "s": "Körper & Medizin",
+  "q": "Wo liegt der Wurmfortsatz, der bei einer „Blinddarmentzündung“ entzündet ist?",
+  "a": [
+   "Im rechten Unterbauch",
+   "Im linken Oberbauch",
+   "Direkt unter dem Brustbein",
+   "Im linken Unterbauch"
+  ],
+  "w": [
+   "",
+   "Dort liegen etwa Magen und Milz.",
+   "Dort liegt der Magen.",
+   "Links unten liegt ein anderer Darmabschnitt."
+  ],
+  "e": "Die Schmerzen beginnen oft um den Bauchnabel und wandern dann nach rechts unten. Bei Verdacht sollte man rasch zum Arzt.",
+  "h": "Auf der Seite der Leber, aber weiter unten.",
+  "d": 1,
+  "src": "gesund.bund.de: Blinddarmentzündung",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1wsc8vi",
+  "s": "Körper & Medizin",
+  "q": "Was lagert sich bei Gicht in den Gelenken ab?",
+  "a": [
+   "Harnsäurekristalle",
+   "Kalk aus dem Trinkwasser",
+   "Cholesterin",
+   "Eisen"
+  ],
+  "w": [
+   "",
+   "Kalk aus dem Wasser lagert sich nicht in Gelenken ab.",
+   "Cholesterin lagert sich in Gefäßen ab.",
+   "Eisen ist nicht die Ursache."
+  ],
+  "e": "Typisch ist ein plötzlicher, sehr schmerzhafter Anfall, oft am Großzehengrundgelenk. Fleisch, Innereien und Alkohol, besonders Bier, können Anfälle begünstigen.",
+  "h": "Der Stoff wird normalerweise über die Nieren ausgeschieden.",
+  "d": 2,
+  "src": "gesund.bund.de: Gicht",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "gy3v92",
+  "s": "Körper & Medizin",
+  "q": "Was ist typisch für Migräne, anders als für Spannungskopfschmerzen?",
+  "a": [
+   "Pulsierender Schmerz, oft mit Übelkeit",
+   "Dumpfer Druck wie ein enges Band",
+   "Schmerz nur nach dem Aufstehen",
+   "Schmerz nur bei Fieber"
+  ],
+  "w": [
+   "",
+   "Das beschreibt eher Spannungskopfschmerz.",
+   "Das ist nicht typisch für Migräne.",
+   "Das ist nicht typisch für Migräne."
+  ],
+  "e": "Migräne ist oft einseitig, Licht und Lärm werden schlecht vertragen. Manche haben vorher eine Aura mit Sehstörungen.",
+  "h": "Licht und Lärm stören dabei sehr.",
+  "d": 2,
+  "src": "gesund.bund.de: Migräne",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1hg9ix",
+  "s": "Körper & Medizin",
+  "q": "Was ist ein Tinnitus?",
+  "a": [
+   "Ein Ohrgeräusch ohne äußere Quelle",
+   "Eine Entzündung des Mittelohrs",
+   "Ein Riss im Trommelfell",
+   "Eine angeborene Taubheit"
+  ],
+  "w": [
+   "",
+   "Das ist eine Mittelohrentzündung.",
+   "Das ist eine Trommelfellverletzung.",
+   "Taubheit ist ein Hörverlust, kein Geräusch."
+  ],
+  "e": "Betroffene hören etwa Pfeifen, Rauschen oder Brummen. Häufig ist er harmlos und vorübergehend. Hält er an, sollte man ihn ärztlich abklären lassen.",
+  "h": "Man hört etwas, das andere nicht hören.",
+  "d": 1,
+  "src": "gesund.bund.de: Tinnitus",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1sxs4xp",
+  "s": "Körper & Medizin",
+  "q": "Was ist die Ursache von Sodbrennen?",
+  "a": [
+   "Magensäure steigt in die Speiseröhre",
+   "Die Galle produziert zu wenig Saft",
+   "Der Dünndarm ist entzündet",
+   "Die Mundschleimhaut ist zu trocken"
+  ],
+  "w": [
+   "",
+   "Galle hilft bei der Fettverdauung.",
+   "Das ist nicht die Ursache.",
+   "Das ist nicht die Ursache."
+  ],
+  "e": "Es brennt hinter dem Brustbein. Fette Speisen, Alkohol und spätes Essen können es fördern. Häufiges Sodbrennen sollte ärztlich abgeklärt werden.",
+  "h": "Der Schließmuskel am Mageneingang ist beteiligt.",
+  "d": 1,
+  "src": "gesund.bund.de: Sodbrennen",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1q949yf",
+  "s": "Körper & Medizin",
+  "q": "Was ist Arthrose?",
+  "a": [
+   "Verschleiß des Gelenkknorpels",
+   "Eine bakterielle Gelenkentzündung",
+   "Ein Bruch in Gelenknähe",
+   "Eine Verkalkung von Sehnen"
+  ],
+  "w": [
+   "",
+   "Gelenkentzündungen nennt man Arthritis.",
+   "Das ist eine Fraktur.",
+   "Das ist eine Kalkschulter oder Ähnliches, keine Arthrose."
+  ],
+  "e": "Sie ist die häufigste Gelenkerkrankung, besonders an Knie und Hüfte. Bewegung und ein gesundes Gewicht helfen, sie zu bremsen.",
+  "h": "Es betrifft oft Knie und Hüfte im Alter.",
+  "d": 2,
+  "src": "gesund.bund.de: Arthrose",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "yailig",
+  "s": "Körper & Medizin",
+  "q": "Was sind Krampfadern?",
+  "a": [
+   "Erweiterte oberflächliche Venen",
+   "Verkrampfte Wadenmuskeln",
+   "Verengte Herzkranzgefäße",
+   "Entzündete Lymphknoten"
+  ],
+  "w": [
+   "",
+   "Das ist ein Wadenkrampf.",
+   "Das ist eine koronare Herzkrankheit.",
+   "Das ist eine Lymphknotenschwellung."
+  ],
+  "e": "Die Venenklappen schließen nicht mehr richtig, Blut staut sich. Meist sind die Beine betroffen. Viel Stehen und Sitzen begünstigt sie.",
+  "h": "Sie sind oft bläulich an den Beinen zu sehen.",
+  "d": 1,
+  "src": "gesund.bund.de: Krampfadern",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1u4xcn4",
+  "s": "Körper & Medizin",
+  "q": "Was passiert bei einer Gänsehaut?",
+  "a": [
+   "Winzige Muskeln richten die Haare auf",
+   "Die Haut zieht Wasser aus dem Blut",
+   "Die Schweißdrüsen verstopfen kurz",
+   "Die Hautnerven sterben kurz ab"
+  ],
+  "w": [
+   "",
+   "Das passiert nicht.",
+   "Das passiert nicht.",
+   "Das passiert nicht."
+  ],
+  "e": "Ausgelöst wird sie durch Kälte oder starke Gefühle. Bei Tieren mit Fell hält das Aufstellen der Haare warm oder lässt sie größer wirken.",
+  "h": "Bei Katzen sieht man den Effekt am Fell.",
+  "d": 2,
+  "src": "Brockhaus: Gänsehaut",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1macrdg",
+  "s": "Körper & Medizin",
+  "q": "Zu welchem Körpersystem gehören die Gaumenmandeln?",
+  "a": [
+   "Immunsystem",
+   "Verdauungssystem",
+   "Hormonsystem",
+   "Atmungssystem"
+  ],
+  "w": [
+   "",
+   "Sie liegen im Rachen, verdauen aber nicht.",
+   "Sie bilden keine Hormone.",
+   "Sie liegen am Atemweg, tragen aber nicht zur Atmung bei."
+  ],
+  "e": "Sie prüfen Erreger, die über Mund und Nase eindringen. Bei häufigen Entzündungen werden sie manchmal entfernt.",
+  "h": "Sie wehren Erreger ab.",
+  "d": 2,
+  "src": "gesund.bund.de: Mandelentzündung",
+  "p": 1,
+  "rv": "2026-12-04"
  }
 ]
