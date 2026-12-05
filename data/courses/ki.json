@@ -1540,6 +1540,19 @@
        ],
        "e": "Testdaten mitzutrainieren verfälscht nur die Bewertung.",
        "id": "ki.m3.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was macht Datenaugmentation?",
+       "o": [
+        "Erzeugt Varianten der Daten",
+        "Löscht doppelte Datensätze",
+        "Vergrößert das Netz automatisch",
+        "Beschriftet Daten automatisch"
+       ],
+       "a": 0,
+       "e": "Zum Beispiel gedrehte oder gespiegelte Bilder: Das Modell sieht mehr Vielfalt, ohne dass neue Daten gesammelt werden.",
+       "id": "ki.m3.l4.q5"
       }
      ]
     }
@@ -3054,6 +3067,19 @@
        ],
        "e": "Dort sind Fehler folgenreich oder schwer zu erkennen.",
        "id": "ki.m6.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Du willst einen Vertrag mit Kundendaten von einem öffentlichen KI-Chat zusammenfassen lassen. Was gilt?",
+       "o": [
+        "Nur mit Freigabe für diese Daten",
+        "Immer erlaubt, KI speichert nichts",
+        "Verboten, KI darf nie Verträge sehen",
+        "Erlaubt, wenn man ihn später löscht"
+       ],
+       "a": 0,
+       "e": "Faustregel der Lektion: keine vertraulichen Daten ohne Freigabe. Ob ein Dienst Eingaben speichert, hängt von Anbieter und Vertrag ab.",
+       "id": "ki.m6.l4.q5"
       }
      ],
      "vol": true
@@ -3566,6 +3592,19 @@
        ],
        "e": "Dazu Inventar, Anbieterprüfung und Prozesse.",
        "id": "ki.m7.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was ist ein KI-Inventar?",
+       "o": [
+        "Liste aller KI-Anwendungen im Haus",
+        "Lager für die KI-Hardware",
+        "Liste der Beschäftigten mit KI-Kurs",
+        "Archiv aller KI-Ausgaben"
+       ],
+       "a": 0,
+       "e": "Eine Übersicht, welche KI-Systeme wo, wofür und mit welchen Daten genutzt werden. Grundlage für Risikoeinschätzung und Pflichten.",
+       "id": "ki.m7.l4.q5"
       }
      ],
      "vol": true
@@ -3914,6 +3953,19 @@
        "a": 0,
        "e": "Deshalb braucht es zusätzlich Medienkompetenz und Regeln.",
        "id": "ki.m8.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Womit startet ein Diffusionsmodell beim Erzeugen eines neuen Bildes?",
+       "o": [
+        "Mit zufälligem Rauschen",
+        "Mit einem Foto aus dem Netz",
+        "Mit einer weißen Fläche",
+        "Mit einer Skizze"
+       ],
+       "a": 0,
+       "e": "Es beginnt mit reinem Rauschen und entfernt es schrittweise, gesteuert durch die Textbeschreibung.",
+       "id": "ki.m8.l3.q5"
       }
      ]
     },

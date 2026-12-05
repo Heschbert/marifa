@@ -1,4 +1,6 @@
 // Prüft die Kursdateien in data/courses: Aufbau, eindeutige IDs, gültige Antworten, Quellen und Erklärungen.
+// Bücher und Normen brauchen keinen Link (gedruckt bzw. kostenpflichtig)
+const PRINT = /Springer|Verlag|Addison-Wesley|IT Revolution|\b(ISO|IEC|IEEE|SAE)\b|Normen|Code of Regulations/;
 // Aufruf: node tools/check-courses.mjs
 import { readFileSync } from "node:fs";
 const dir = new URL("../data/courses/", import.meta.url);
@@ -16,7 +18,7 @@ for (const f of idx.courses) {
       uniq(l.id, "Lektion");
       if (!l.body || !l.body.length) bad(`${l.id}: kein Lerntext`);
       if (!l.src || !l.src.length) bad(`${l.id}: keine Quellen`);
-      for (const s of l.src || []) if (!s.u) note(`${l.id}: Quelle ohne Link: ${s.n}`);
+      for (const s of l.src || []) if (!s.u && !PRINT.test(s.n)) note(`${l.id}: Quelle ohne Link: ${s.n}`);
       if ((l.qs || []).length < 5) note(`${l.id}: nur ${(l.qs || []).length} Fragen`);
       for (const k of l.cards || []) { uniq(k.id, "Karte"); nk++; if (!k.f || !k.b) bad(`${k.id}: Vorder- oder Rückseite fehlt`); }
       for (const q of l.qs || []) {

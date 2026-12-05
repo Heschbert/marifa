@@ -3980,6 +3980,19 @@
        "a": 0,
        "e": "Banken prüfen gerade die schlechten Fälle.",
        "id": "bess.m7.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Warum sinken in einzelnen Märkten wie FCR die Erlöse für Speicher?",
+       "o": [
+        "Viele neue Speicher teilen sich den Markt",
+        "Batterien altern dort deutlich schneller",
+        "FCR wurde 2025 vollständig abgeschafft",
+        "Der Preis ist dort gesetzlich festgelegt"
+       ],
+       "a": 0,
+       "e": "Kannibalisierung: Wenn viele Speicher denselben begrenzten Markt bedienen, sinken dort die Preise.",
+       "id": "bess.m7.l4.q5"
       }
      ],
      "vol": true
@@ -4331,6 +4344,19 @@
        "a": 0,
        "e": "Ein aktives Feld bei Netzbetreibern, Herstellern und Forschung.",
        "id": "bess.m8.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Warum wird Momentanreserve aus Speichern wichtiger?",
+       "o": [
+        "Rotierende Großkraftwerke gehen vom Netz",
+        "Der Strombedarf sinkt jedes Jahr stark",
+        "Wechselrichter sind lauter als Generatoren",
+        "Speicher dürfen sonst nichts vermarkten"
+       ],
+       "a": 0,
+       "e": "Mit weniger großen Generatoren fehlt deren Schwungmasse. Netzbildende Speicher können diese Trägheit nachbilden.",
+       "id": "bess.m8.l3.q5"
       }
      ]
     },
@@ -4446,6 +4472,19 @@
        "a": 0,
        "e": "Deshalb vor Entscheidungen den Primärtext prüfen.",
        "id": "bess.m8.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Herstellerverband meldet einen Speicherboom mit eigenen Zahlen. Was tust du zuerst?",
+       "o": [
+        "Mit Primärdaten abgleichen",
+        "Die Zahlen direkt übernehmen",
+        "Die Meldung komplett ignorieren",
+        "Nur die Überschrift zitieren"
+       ],
+       "a": 0,
+       "e": "Verbände sind sachkundig, vertreten aber Interessen. Zahlen mit Primärdaten wie dem Marktstammdatenregister prüfen.",
+       "id": "bess.m8.l4.q5"
       }
      ]
     }

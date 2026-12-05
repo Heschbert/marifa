@@ -124,6 +124,19 @@
        "a": 0,
        "e": "Laplace setzt gleich wahrscheinliche Ergebnisse voraus. Beim Wetter hängt es von der Lage ab.",
        "id": "wkeit.m1.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Welche Menge beschreibt beim Würfel das Ereignis „Augenzahl kleiner als 3“?",
+       "o": [
+        "{1, 2}",
+        "{1, 2, 3}",
+        "{3}",
+        "{0, 1, 2}"
+       ],
+       "a": 0,
+       "e": "Kleiner als 3 sind nur 1 und 2. Die 0 gehört nicht zur Ergebnismenge eines Würfels.",
+       "id": "wkeit.m1.l1.q5"
       }
      ]
     },
@@ -218,6 +231,15 @@
        "a": 0,
        "e": "Kleine Stichproben schwanken stark. Erst bei vielen Würfen wird der Anteil stabil.",
        "id": "wkeit.m1.l2.q4"
+      },
+      {
+       "t": "num",
+       "q": "Ein fairer Würfel wird 600-mal geworfen. Wie oft erwartet man ungefähr eine 6?",
+       "a": 100,
+       "e": "600 · 1/6 = 100. Die tatsächliche Anzahl schwankt etwas um diesen Wert.",
+       "tol": 0.5,
+       "unit": "-mal",
+       "id": "wkeit.m1.l2.q5"
       }
      ],
      "figs": [
@@ -311,6 +333,19 @@
        "tol": 0.5,
        "e": "1 − 0,15 = 0,85.",
        "id": "wkeit.m1.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Wie groß ist die Wahrscheinlichkeit, bei drei Münzwürfen mindestens einmal Kopf zu werfen?",
+       "o": [
+        "7/8",
+        "3/4",
+        "1/2",
+        "1/8"
+       ],
+       "a": 0,
+       "e": "Gegenereignis „keinmal Kopf“ = dreimal Zahl = 1/8. Also 1 − 1/8 = 7/8.",
+       "id": "wkeit.m1.l3.q5"
       }
      ]
     },
@@ -395,6 +430,19 @@
        "tol": 0.1,
        "e": "3 ÷ 40 = 0,075.",
        "id": "wkeit.m1.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Welche Angabe ist am größten?",
+       "o": [
+        "1/3",
+        "0,3",
+        "30 %",
+        "3 von 11"
+       ],
+       "a": 0,
+       "e": "1/3 ≈ 33,3 %. 0,3 und 30 % sind gleich groß, 3 von 11 sind nur etwa 27,3 %.",
+       "id": "wkeit.m1.l4.q5"
       }
      ]
     }
@@ -478,6 +526,19 @@
        "tol": 0,
        "e": "10 · 10 · 10 = 1.000.",
        "id": "wkeit.m2.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Kennzeichen besteht aus 2 Buchstaben (je 26 Möglichkeiten) und 3 Ziffern. Wie viele gibt es?",
+       "o": [
+        "676.000",
+        "67.600",
+        "26.000",
+        "6.760.000"
+       ],
+       "a": 0,
+       "e": "26 · 26 · 10 · 10 · 10 = 676 · 1.000 = 676.000.",
+       "id": "wkeit.m2.l1.q5"
       }
      ]
     },
@@ -558,6 +619,14 @@
        "tol": 0,
        "e": "4! = 24.",
        "id": "wkeit.m2.l2.q4"
+      },
+      {
+       "t": "num",
+       "q": "Bei einem Rennen mit 10 Teilnehmenden werden Gold, Silber und Bronze vergeben. Wie viele Möglichkeiten gibt es?",
+       "a": 720,
+       "e": "Reihenfolge zählt: 10 · 9 · 8 = 720.",
+       "tol": 0.5,
+       "id": "wkeit.m2.l2.q5"
       }
      ]
     },
@@ -638,6 +707,19 @@
        "tol": 0,
        "e": "10 · 9 ÷ 2 = 45.",
        "id": "wkeit.m2.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was ist größer: „10 über 3“ oder „10 über 7“?",
+       "o": [
+        "Beide sind gleich groß",
+        "10 über 3 ist größer",
+        "10 über 7 ist größer",
+        "Das lässt sich nicht sagen"
+       ],
+       "a": 0,
+       "e": "3 auswählen ist dasselbe wie 7 weglassen. Beide Werte sind 120.",
+       "id": "wkeit.m2.l3.q5"
       }
      ]
     },
@@ -721,6 +803,14 @@
        "a": 0,
        "e": "Bei 23 Personen liegt die Wahrscheinlichkeit bei etwa 50,7 %.",
        "id": "wkeit.m2.l4.q4"
+      },
+      {
+       "t": "num",
+       "q": "Wie viele Paare lassen sich aus 23 Personen bilden?",
+       "a": 253,
+       "e": "23 · 22 ÷ 2 = 253 Paare. Deshalb ist ein gemeinsamer Geburtstag schon bei 23 Personen wahrscheinlicher als nicht.",
+       "tol": 0.5,
+       "id": "wkeit.m2.l4.q5"
       }
      ],
      "figs": [
@@ -822,6 +912,15 @@
        ],
        "e": "So geht man jede mehrstufige Aufgabe systematisch an.",
        "id": "wkeit.m3.l1.q4"
+      },
+      {
+       "t": "num",
+       "q": "60 % einer Klasse sind Mädchen. 50 % der Mädchen und 30 % der Jungen fahren mit dem Rad zur Schule. Wie viel Prozent der Klasse fahren Rad?",
+       "a": 42,
+       "e": "Zwei Pfade addieren: 0,6 · 0,5 + 0,4 · 0,3 = 0,30 + 0,12 = 0,42.",
+       "tol": 0.5,
+       "unit": "%",
+       "id": "wkeit.m3.l1.q5"
       }
      ],
      "figs": [
@@ -915,6 +1014,19 @@
        "a": 0,
        "e": "Bei sehr großer Grundgesamtheit verändert ein Zug die Anteile kaum.",
        "id": "wkeit.m3.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "In einer Schublade liegen 2 schwarze und 2 weiße Socken. Du ziehst blind zwei. Wie wahrscheinlich ist ein passendes Paar?",
+       "o": [
+        "1/3",
+        "1/2",
+        "2/3",
+        "1/4"
+       ],
+       "a": 0,
+       "e": "Die erste Socke ist egal. Von den 3 übrigen passt nur 1, also 1/3.",
+       "id": "wkeit.m3.l2.q5"
       }
      ]
     },
@@ -996,6 +1108,19 @@
        "tol": 0.2,
        "e": "0,3 · 0,5 = 0,15.",
        "id": "wkeit.m3.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Wann sind zwei Ereignisse A und B abhängig?",
+       "o": [
+        "Wenn P(A und B) ≠ P(A) · P(B)",
+        "Wenn beide gleichzeitig eintreten",
+        "Wenn P(A) und P(B) gleich groß sind",
+        "Wenn A zeitlich vor B passiert"
+       ],
+       "a": 0,
+       "e": "Abhängig heißt: Das Eintreten von A verändert die Chance von B. Dann stimmt die Produktformel nicht.",
+       "id": "wkeit.m3.l3.q5"
       }
      ]
     },
@@ -1079,6 +1204,19 @@
        "a": 0,
        "e": "Lange Serien sind normal; Menschen erwarten zu viel Abwechslung.",
        "id": "wkeit.m3.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Nach fünfmal Schwarz setzt jemand auf Rot, „weil Rot jetzt dran ist“. Wie heißt dieser Denkfehler?",
+       "o": [
+        "Spielerfehlschluss",
+        "Regression zur Mitte",
+        "Survivorship Bias",
+        "Basisratenfehler"
+       ],
+       "a": 0,
+       "e": "Der Spielerfehlschluss: Unabhängige Runden haben kein Gedächtnis, Rot ist nicht „fällig“.",
+       "id": "wkeit.m3.l4.q5"
       }
      ]
     }
@@ -1171,6 +1309,15 @@
        "tol": 0.1,
        "e": "300 ÷ 1.000 = 0,3.",
        "id": "wkeit.m4.l1.q4"
+      },
+      {
+       "t": "num",
+       "q": "In einer Firma sind 40 % der Beschäftigten Frauen. 10 % aller Beschäftigten sind Frauen in Führungspositionen. Wie groß ist P(Führung | Frau) in Prozent?",
+       "a": 25,
+       "e": "P(Führung | Frau) = P(Frau und Führung) ÷ P(Frau) = 0,10 ÷ 0,40 = 25 %.",
+       "tol": 0.5,
+       "unit": "%",
+       "id": "wkeit.m4.l1.q5"
       }
      ]
     },
@@ -1276,6 +1423,19 @@
        "a": 0,
        "e": "Ein unabhängiger Bestätigungstest senkt den Anteil falsch-positiver Befunde stark.",
        "id": "wkeit.m4.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Test bleibt gleich gut, aber die Krankheit wird häufiger. Was passiert mit dem Anteil echter Kranker unter den Positiven?",
+       "o": [
+        "Er steigt",
+        "Er sinkt",
+        "Er bleibt gleich",
+        "Er wird genau 50 %"
+       ],
+       "a": 0,
+       "e": "Mehr Kranke bedeutet mehr echte Positive bei fast gleich vielen Fehlalarmen. Der Anteil steigt.",
+       "id": "wkeit.m4.l2.q5"
       }
      ],
      "figs": [
@@ -1376,6 +1536,19 @@
        "a": 0,
        "e": "Erst die Bedingung klärt, welche Richtung P(A | B) gemeint ist.",
        "id": "wkeit.m4.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "„Die meisten verletzten Unfallopfer trugen einen Gurt.“ Was ist die beste Reaktion?",
+       "o": [
+        "Logisch, fast alle tragen einen Gurt",
+        "Gurte erhöhen offenbar das Unfallrisiko",
+        "Ohne Gurt fährt man also sicherer",
+        "Gurte haben keinerlei Einfluss"
+       ],
+       "a": 0,
+       "e": "Entscheidend ist P(verletzt | Gurt) gegenüber P(verletzt | ohne Gurt), nicht der Anteil der Gurtträger unter den Opfern.",
+       "id": "wkeit.m4.l3.q5"
       }
      ]
     },
@@ -1461,6 +1634,19 @@
        "a": 0,
        "e": "Weil der Moderator nie die Autotür öffnet, steckt in seiner Wahl Information.",
        "id": "wkeit.m4.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Du wählst Tür 1, der wissende Moderator öffnet Tür 3 mit einer Ziege. Wo steht das Auto mit Wahrscheinlichkeit 2/3?",
+       "o": [
+        "Hinter Tür 2",
+        "Hinter Tür 1",
+        "Hinter Tür 3",
+        "Überall gleich"
+       ],
+       "a": 0,
+       "e": "Deine Tür behält 1/3. Die 2/3 der beiden anderen Türen gehen auf die Tür über, die der Moderator geschlossen lässt.",
+       "id": "wkeit.m4.l4.q5"
       }
      ],
      "figs": [
@@ -1560,6 +1746,15 @@
        "a": 0,
        "e": "Irgendein Wert tritt sicher ein.",
        "id": "wkeit.m5.l1.q4"
+      },
+      {
+       "t": "num",
+       "q": "Wie groß ist die Wahrscheinlichkeit für die Augensumme 7 bei zwei Würfeln (in Prozent, gerundet)?",
+       "a": 16.7,
+       "e": "6 der 36 Kombinationen ergeben 7: 6/36 = 1/6 ≈ 16,7 %.",
+       "tol": 0.1,
+       "unit": "%",
+       "id": "wkeit.m5.l1.q5"
       }
      ],
      "figs": [
@@ -1653,6 +1848,19 @@
        "tol": 0.01,
        "e": "Erwarteter Gewinn 8 € · 1/4 = 2 €.",
        "id": "wkeit.m5.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Glücksrad zahlt mit 1/2 nichts, mit 1/3 3 € und mit 1/6 6 €. Wie groß ist der Erwartungswert?",
+       "o": [
+        "2 €",
+        "3 €",
+        "1,50 €",
+        "9 €"
+       ],
+       "a": 0,
+       "e": "E = 1/2 · 0 + 1/3 · 3 + 1/6 · 6 = 0 + 1 + 1 = 2 €.",
+       "id": "wkeit.m5.l2.q5"
       }
      ]
     },
@@ -1739,6 +1947,19 @@
        "tol": 0.01,
        "e": "√(35/12) ≈ 1,71.",
        "id": "wkeit.m5.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was passiert mit der Standardabweichung, wenn man alle Werte verdoppelt?",
+       "o": [
+        "Sie verdoppelt sich",
+        "Sie vervierfacht sich",
+        "Sie bleibt gleich",
+        "Sie halbiert sich"
+       ],
+       "a": 0,
+       "e": "Die Varianz vervierfacht sich, die Wurzel daraus verdoppelt sich.",
+       "id": "wkeit.m5.l3.q5"
       }
      ]
     },
@@ -1833,6 +2054,15 @@
        "a": 0,
        "e": "Haftpflichtschäden können existenzbedrohend sein; die anderen betreffen kleine, tragbare Schäden.",
        "id": "wkeit.m5.l4.q4"
+      },
+      {
+       "t": "num",
+       "q": "Eine Garantieverlängerung kostet 30 €. Mit 5 % fällt in der Zeit eine Reparatur für 200 € an. Wie hoch ist der erwartete Schaden ohne Garantie (in Euro)?",
+       "a": 10,
+       "e": "0,05 · 200 € = 10 €. Die Garantie kostet 30 €, im Schnitt also ein Verlustgeschäft, sofern 200 € nicht existenzbedrohend sind.",
+       "tol": 0.5,
+       "unit": "€",
+       "id": "wkeit.m5.l4.q5"
       }
      ]
     }
@@ -1934,6 +2164,15 @@
        "tol": 0,
        "e": "√(100 · 0,5 · 0,5) = √25 = 5.",
        "id": "wkeit.m6.l1.q4"
+      },
+      {
+       "t": "num",
+       "q": "Wie groß ist P(genau 5-mal Kopf bei 10 Münzwürfen) in Prozent (gerundet)?",
+       "a": 24.6,
+       "e": "(10 über 5) · 0,5¹⁰ = 252 ÷ 1.024 ≈ 24,6 %.",
+       "tol": 0.2,
+       "unit": "%",
+       "id": "wkeit.m6.l1.q5"
       }
      ],
      "figs": [
@@ -2029,6 +2268,19 @@
        "tol": 1,
        "e": "68-95-99,7-Regel.",
        "id": "wkeit.m6.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Körpergrößen sind normalverteilt mit μ = 170 cm und σ = 10 cm. Etwa wie viel Prozent sind größer als 190 cm?",
+       "o": [
+        "2,5 %",
+        "5 %",
+        "16 %",
+        "0,15 %"
+       ],
+       "a": 0,
+       "e": "190 cm = μ + 2σ. Innerhalb von ±2σ liegen 95 %, die übrigen 5 % teilen sich auf beide Seiten: oben 2,5 %.",
+       "id": "wkeit.m6.l2.q5"
       }
      ],
      "figs": [
@@ -2117,6 +2369,15 @@
        "a": 0,
        "e": "Zählungen seltener, unabhängiger Ereignisse in einem Zeitraum.",
        "id": "wkeit.m6.l3.q4"
+      },
+      {
+       "t": "num",
+       "q": "Im Mittel passieren 2 Ereignisse pro Tag (Poisson). Wie groß ist die Wahrscheinlichkeit für keinen an einem Tag (in Prozent, gerundet)?",
+       "a": 13.5,
+       "e": "P(0) = e⁻² ≈ 0,135 = 13,5 %.",
+       "tol": 0.2,
+       "unit": "%",
+       "id": "wkeit.m6.l3.q5"
       }
      ]
     },
@@ -2206,6 +2467,19 @@
        "a": 0,
        "e": "Summen vieler unabhängiger Größen werden annähernd normal.",
        "id": "wkeit.m6.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Eine Messung hat σ = 10. Wie viele Messungen braucht man, damit der Standardfehler des Mittelwerts 1 ist?",
+       "o": [
+        "100",
+        "10",
+        "1.000",
+        "20"
+       ],
+       "a": 0,
+       "e": "σ ÷ √n = 1 → √n = 10 → n = 100.",
+       "id": "wkeit.m6.l4.q5"
       }
      ]
     }
@@ -2310,6 +2584,15 @@
        "a": 0,
        "e": "Die 95 % beziehen sich auf das Verfahren bei vielen Wiederholungen.",
        "id": "wkeit.m7.l1.q4"
+      },
+      {
+       "t": "num",
+       "q": "Umfrage mit n = 2.500 und p = 50 %. Wie groß ist der Standardfehler in Prozentpunkten?",
+       "a": 1,
+       "e": "√(0,5 · 0,5 ÷ 2.500) = √0,0001 = 0,01 = 1 Prozentpunkt.",
+       "tol": 0.05,
+       "unit": "Prozentpunkte",
+       "id": "wkeit.m7.l1.q5"
       }
      ]
     },
@@ -2413,6 +2696,19 @@
        "a": 0,
        "e": "Vielfaches Ausprobieren erzeugt zufällige „Signifikanzen“.",
        "id": "wkeit.m7.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Eine Studie findet p = 0,20. Was ist die richtige Folgerung?",
+       "o": [
+        "Kein klarer Beleg für Effekt",
+        "Es gibt sicher keinen Effekt",
+        "H₀ ist zu 80 % wahr",
+        "Der Effekt beträgt genau 20 %"
+       ],
+       "a": 0,
+       "e": "Ein großer p-Wert heißt nur: Die Daten passen auch zu „kein Effekt“. Ein Beweis für „kein Effekt“ ist das nicht.",
+       "id": "wkeit.m7.l2.q5"
       }
      ]
     },
@@ -2510,6 +2806,19 @@
        "a": 0,
        "e": "Power = 1 − Wahrscheinlichkeit des Fehlers 2. Art.",
        "id": "wkeit.m7.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was passiert, wenn man α von 5 % auf 1 % senkt und die Stichprobe gleich bleibt?",
+       "o": [
+        "Weniger falsche Alarme, mehr übersehene Effekte",
+        "Weniger falsche Alarme und weniger Übersehenes",
+        "Mehr falsche Alarme, weniger übersehene Effekte",
+        "Nichts, α hat darauf keinen Einfluss"
+       ],
+       "a": 0,
+       "e": "Ein strengeres α senkt Fehler 1. Art, erhöht aber Fehler 2. Art. Beides zugleich senken nur mehr Daten.",
+       "id": "wkeit.m7.l3.q5"
       }
      ]
     },
@@ -2610,6 +2919,19 @@
        "a": 0,
        "e": "Eine Störvariable (Temperatur) beeinflusst beide.",
        "id": "wkeit.m7.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Mittel senkt ein Risiko „um 50 %“. Welche Information fehlt am dringendsten?",
+       "o": [
+        "Das Risiko ohne Mittel",
+        "Der Name des Herstellers",
+        "Der Preis einer Packung",
+        "Das Jahr der Zulassung"
+       ],
+       "a": 0,
+       "e": "Erst mit dem Ausgangsrisiko wird klar, ob 50 % heißt: von 2 auf 1 von 1.000 oder von 40 auf 20 von 100.",
+       "id": "wkeit.m7.l4.q5"
       }
      ]
     }
@@ -2709,6 +3031,19 @@
        "a": 0,
        "e": "Quotienten unabhängiger Hinweise multiplizieren sich: 4 · 5 = 20.",
        "id": "wkeit.m8.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Hinweis hat den Likelihood-Quotienten 1. Was bewirkt er?",
+       "o": [
+        "Die Chancen bleiben gleich",
+        "Die Chancen verdoppeln sich",
+        "Die Chancen halbieren sich",
+        "Die Hypothese ist widerlegt"
+       ],
+       "a": 0,
+       "e": "Prior-Chancen · 1 = Prior-Chancen. Ein solcher Hinweis ist unter beiden Hypothesen gleich wahrscheinlich und sagt nichts aus.",
+       "id": "wkeit.m8.l1.q5"
       }
      ]
     },
@@ -2793,6 +3128,19 @@
        "a": 0,
        "e": "PageRank modelliert einen Zufallssurfer als Markow-Kette.",
        "id": "wkeit.m8.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Würfel wird immer wieder geworfen. Ist die Folge der Augenzahlen eine Markow-Kette?",
+       "o": [
+        "Ja, ein Spezialfall ohne Gedächtnis",
+        "Nein, Würfel haben ein Gedächtnis",
+        "Nein, es gibt zu viele Zustände",
+        "Nur bei einem gezinkten Würfel"
+       ],
+       "a": 0,
+       "e": "Der nächste Wurf hängt nicht einmal vom aktuellen ab. Die Markow-Eigenschaft ist damit erst recht erfüllt.",
+       "id": "wkeit.m8.l2.q5"
       }
      ]
     },
@@ -2875,6 +3223,15 @@
        "tol": 0.1,
        "e": "1.670 ÷ 10.000 = 0,167.",
        "id": "wkeit.m8.l3.q4"
+      },
+      {
+       "t": "num",
+       "q": "Ein Monte-Carlo-Wert hat mit 10.000 Läufen etwa ±1 % Fehler. Wie viele Läufe braucht man ungefähr für ±0,5 %?",
+       "a": 40000,
+       "e": "Fehler ∝ 1/√Läufe: halber Fehler braucht 4-mal so viele Läufe, also 40.000.",
+       "tol": 1,
+       "unit": "Läufe",
+       "id": "wkeit.m8.l3.q5"
       }
      ],
      "figs": [
@@ -2975,6 +3332,19 @@
        "tol": 0,
        "e": "Absolute Reduktion 2/1.000 = 0,002; 1 ÷ 0,002 = 500.",
        "id": "wkeit.m8.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Eine Untersuchung senkt das Sterberisiko von 5 auf 4 von 1.000. Wie groß ist die absolute Risikoreduktion?",
+       "o": [
+        "1 von 1.000",
+        "20 %",
+        "1 %",
+        "4 von 1.000"
+       ],
+       "a": 0,
+       "e": "5 − 4 = 1 von 1.000 (0,1 Prozentpunkte). Die 20 % sind die relative Reduktion.",
+       "id": "wkeit.m8.l4.q5"
       }
      ]
     }
