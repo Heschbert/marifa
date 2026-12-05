@@ -284,6 +284,12 @@
     var steps = [[]];
     l.body.forEach(function (t, i) { if (t.indexOf("## ") === 0 && steps[steps.length - 1].length) steps.push([]); steps[steps.length - 1].push(i); });
     var pool = U.shuffle(l.qs.slice()), used = 0, out = [];
+    if (l.qs.some(function (q) { return q.s != null; })) {
+      // Feste Zuordnung: q.s = Nummer des Abschnitts, nach dem die Frage kommt
+      steps.forEach(function (idx, k) { out.push({ k: "text", idx: idx, n: k }); l.qs.forEach(function (q) { if (q.s === k) out.push({ k: "q", q: q }); }); });
+      out.push({ k: "key" });
+      return out.concat(qCards(l.qs.filter(function (q) { return q.s == null || q.s >= steps.length; })));
+    }
     steps.forEach(function (idx, k) {
       out.push({ k: "text", idx: idx, n: k });
       if (k === steps.length - 1 || used >= 3) return;
