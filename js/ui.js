@@ -9,7 +9,7 @@
   function stopTick() { if (tick) { clearInterval(tick); tick = null; } }
   var view = null;
   var keepScroll = false, keepTop = 0;
-  var KEEP = { diff: 1, pref: 1, kset: 1, fgset: 1, suopt: 1, sutog: 1, suall: 1, sutop: 1, susub: 1, suexp: 1, dnum: 1, drounds: 1, dmode: 1, dest: 1, djoker: 1, cfac: 1, cset: 1, calnav: 1, topicpick: 1, repdel: 1 };
+  var KEEP = { diff: 1, pref: 1, kset: 1, fgset: 1, suopt: 1, sutog: 1, suall: 1, sutop: 1, susub: 1, suexp: 1, dnum: 1, drounds: 1, dmode: 1, dest: 1, djoker: 1, c4fac: 1, calnav: 1, topicpick: 1, repdel: 1 };
   function show(html, tab, learn) {
     stopTick();
     if (ui.glow && !(E.s && !E.s.over && html.indexOf('id="opts"') >= 0)) ui.glow(0);
@@ -21,6 +21,7 @@
     document.body.classList.toggle("course", learn === "course");
     document.body.classList.toggle("pub", learn === "pub");
     document.body.classList.toggle("ldr", learn === "ldr");
+    document.body.classList.toggle("kurs", learn === "kurs");
     document.body.classList.toggle("prof", tab === "profile" && !learn);
     document.body.classList.toggle("play", !learn && tab !== "profile" && tab !== "courses");
     tabs.hidden = !tab;
@@ -207,6 +208,7 @@
       armed = false;
       var cel = document.querySelector(".celeb:not(.out)");
       if (cel) { cel.click(); arm(); return; }
+      if (ui.closeSheet && ui.closeSheet()) { arm(); return; }
       var b = app.querySelector("button.ghost");
       if (b && !b.disabled) { b.click(); arm(); return; }
       if (tabs.hidden) { ui.back(); arm(); return; }
