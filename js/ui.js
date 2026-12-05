@@ -195,6 +195,26 @@
   ui.back = function () { var r = ret; ret = null; if (r) r(); else ui.go(lastTab); };
   H.back = function () { ui.back(); };
   ui.markRet = function () { if (view) ret = view; };
+  /* System-Zurück (Android-Taste, Wischgeste, Browser-Pfeil): Ein Schutz-Eintrag im Verlauf fängt sie ab, damit die App
+     nicht geschlossen wird. Sie wirkt wie der Zurück- bzw. Beenden-Knopf oben auf der Seite (alle haben die Klasse „ghost“).
+     Ohne solchen Knopf: in der App zurück; auf einer Rubrik-Startseite zu „Spielen“; erst dort verlässt Zurück die App. */
+  (function () {
+    if (!window.history || !history.pushState) return;
+    var armed = false;
+    function arm() { try { history.pushState({ wf: 1 }, ""); armed = true; } catch (e) { armed = false; } }
+    window.addEventListener("popstate", function () {
+      if (!armed) return;
+      armed = false;
+      var cel = document.querySelector(".celeb:not(.out)");
+      if (cel) { cel.click(); arm(); return; }
+      var b = app.querySelector("button.ghost");
+      if (b && !b.disabled) { b.click(); arm(); return; }
+      if (tabs.hidden) { ui.back(); arm(); return; }
+      if (lastTab !== "home") { ui.go("home"); arm(); return; }
+      history.back();
+    });
+    arm();
+  })();
   tabs.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) ui.go(b.dataset.t); });
   /* Tippen auf den oberen Rand (schmaler Streifen ganz oben) oder auf freie Fläche im Kopfband scrollt nach oben */
   function toTop() { var sc = document.getElementById("scroller"); if (!sc) return; try { sc.scrollTo({ top: 0, behavior: ui.reduced() ? "auto" : "smooth" }); } catch (e) { sc.scrollTop = 0; } }
