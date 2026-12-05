@@ -29,62 +29,74 @@
   {
    "id": "wkeit",
    "file": "wkeit.json",
-   "fac": "mathe"
+   "fac": "mathe",
+   "ico": "∑"
   },
   {
    "id": "bess",
    "file": "bess.json",
-   "fac": "energie"
+   "fac": "energie",
+   "ico": "🔋"
   },
   {
    "id": "ki",
    "file": "ki.json",
-   "fac": "info"
+   "fac": "info",
+   "ico": "🤖"
   },
   {
    "id": "ecu",
    "file": "ecu.json",
-   "fac": "auto"
+   "fac": "auto",
+   "ico": "⚙️"
   },
   {
    "id": "diag",
    "file": "diag.json",
-   "fac": "auto"
+   "fac": "auto",
+   "ico": "🔧"
   },
   {
    "id": "eu7",
    "file": "eu7.json",
-   "fac": "auto"
+   "fac": "auto",
+   "ico": "📋"
   },
   {
    "id": "net",
    "file": "net.json",
-   "fac": "auto"
+   "fac": "auto",
+   "ico": "🔗"
   },
   {
    "id": "sec",
    "file": "sec.json",
-   "fac": "auto"
+   "fac": "auto",
+   "ico": "🛡️"
   },
   {
    "id": "ad",
    "file": "ad.json",
-   "fac": "auto"
+   "fac": "auto",
+   "ico": "🚘"
   },
   {
    "id": "mcu",
    "file": "mcu.json",
-   "fac": "auto"
+   "fac": "auto",
+   "ico": "🔌"
   },
   {
    "id": "abgas",
    "file": "abgas.json",
-   "fac": "auto"
+   "fac": "auto",
+   "ico": "💨"
   },
   {
    "id": "devops",
    "file": "devops.json",
-   "fac": "info"
+   "fac": "info",
+   "ico": "∞"
   }
  ],
  "planned": []
