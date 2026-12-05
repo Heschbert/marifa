@@ -3414,5 +3414,190 @@
   "src": "Brockhaus: Akkordeon",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "1ogmm7e",
+  "s": "Film",
+  "q": "In welchem Zeichentrickfilm von 1928 wurde Micky Maus berühmt?",
+  "a": [
+   "Steamboat Willie",
+   "Fantasia",
+   "Bambi",
+   "Pinocchio"
+  ],
+  "w": [
+   "",
+   "„Fantasia“ kam erst 1940.",
+   "„Bambi“ kam erst 1942.",
+   "„Pinocchio“ kam erst 1940."
+  ],
+  "e": "Es war einer der ersten Zeichentrickfilme mit synchronem Ton. Micky steuert darin pfeifend einen Dampfer.",
+  "h": "Micky steuert ein Dampfschiff.",
+  "d": 2,
+  "src": "Walt Disney Archives",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1rdi40z",
+  "s": "Film",
+  "q": "Welche Kinderfigur sagt seit 1959 im Fernsehen „Gute Nacht“?",
+  "a": [
+   "Das Sandmännchen",
+   "Die Maus",
+   "Pumuckl",
+   "Das Krümelmonster"
+  ],
+  "w": [
+   "",
+   "Die Maus hat eine eigene Sachsendung.",
+   "Pumuckl ist ein Kobold aus München.",
+   "Das Krümelmonster gehört zur Sesamstraße."
+  ],
+  "e": "1959 entstanden fast gleichzeitig eine Ost- und eine Westversion. Das Ost-Sandmännchen läuft bis heute.",
+  "h": "Es streut Schlafsand.",
+  "d": 1,
+  "src": "rbb: Unser Sandmännchen",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "antrv2",
+  "s": "Film",
+  "q": "Welche Kindersendung erklärt seit 1971 die Welt mit „Lach- und Sachgeschichten“?",
+  "a": [
+   "Die Sendung mit der Maus",
+   "Löwenzahn mit Peter Lustig",
+   "Die deutsche Sesamstraße",
+   "Logo! Kindernachrichten"
+  ],
+  "w": [
+   "",
+   "„Löwenzahn“ startete 1981.",
+   "Die deutsche „Sesamstraße“ startete 1973.",
+   "„Logo!“ sind Kindernachrichten des ZDF."
+  ],
+  "e": "Die Hauptfigur ist orange und hat einen blauen Elefanten als Freund.",
+  "h": "Die Hauptfigur ist orange.",
+  "d": 1,
+  "src": "WDR: Die Sendung mit der Maus",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1wf3ggh",
+  "s": "Film",
+  "q": "In welchem Film fällt der Satz „Ich seh’ dir in die Augen, Kleines“?",
+  "a": [
+   "Casablanca",
+   "Vom Winde verweht",
+   "Der dritte Mann",
+   "Frühstück bei Tiffany"
+  ],
+  "w": [
+   "",
+   "Dort heißt es „Morgen ist auch ein Tag“.",
+   "Der Film spielt in Wien.",
+   "Die Hauptrolle spielte Audrey Hepburn."
+  ],
+  "e": "Humphrey Bogart sagt ihn 1942 zu Ingrid Bergman. Im Original: „Here’s looking at you, kid.“",
+  "h": "Humphrey Bogart sagt es.",
+  "d": 2,
+  "src": "Casablanca (1942)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1jh71l7",
+  "s": "Film",
+  "q": "Wie heißt das Mädchen, das im „Zauberer von Oz“ zurück nach Kansas will?",
+  "a": [
+   "Dorothy",
+   "Alice",
+   "Wendy",
+   "Heidi"
+  ],
+  "w": [
+   "",
+   "Alice reist ins Wunderland.",
+   "Wendy fliegt mit Peter Pan.",
+   "Heidi lebt in den Schweizer Bergen."
+  ],
+  "e": "Judy Garland spielte sie 1939 und sang „Over the Rainbow“. Sie trägt rote Zauberschuhe.",
+  "h": "Judy Garland spielte sie.",
+  "d": 2,
+  "src": "The Wizard of Oz (1939)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1ya9yub",
+  "s": "Film",
+  "q": "Wie heißt die Königin mit Eiskräften in Disneys „Die Eiskönigin“ (2013)?",
+  "a": [
+   "Elsa",
+   "Anna",
+   "Merida",
+   "Aurora"
+  ],
+  "w": [
+   "",
+   "Anna ist ihre jüngere Schwester.",
+   "Merida ist die Heldin aus „Merida“.",
+   "Aurora ist Dornröschen."
+  ],
+  "e": "Ihr Lied heißt auf Deutsch „Lass jetzt los“. Der Schneemann Olaf ist ihr Begleiter.",
+  "h": "Ihr Lied heißt „Lass jetzt los“.",
+  "d": 1,
+  "src": "Frozen (2013)",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1vga86q",
+  "s": "Film",
+  "q": "Wer moderierte „Wetten, dass..?“ am längsten?",
+  "a": [
+   "Thomas Gottschalk",
+   "Frank Elstner",
+   "Markus Lanz",
+   "Günther Jauch"
+  ],
+  "w": [
+   "",
+   "Elstner erfand die Show und moderierte sie von 1981 bis 1987.",
+   "Lanz moderierte von 2012 bis 2014.",
+   "Jauch moderierte die Show nie."
+  ],
+  "e": "Er moderierte von 1987 bis 2011 mit kurzer Unterbrechung und kehrte für einzelne Ausgaben zurück.",
+  "h": "Er hat blonde Locken.",
+  "d": 1,
+  "src": "ZDF",
+  "p": 1,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "1lxbda1",
+  "s": "Film",
+  "q": "Um wie viel Uhr läuft die Hauptausgabe der „Tagesschau“ im Ersten?",
+  "a": [
+   "20 Uhr",
+   "19 Uhr",
+   "21 Uhr",
+   "18 Uhr"
+  ],
+  "w": [
+   "",
+   "Um 19 Uhr laufen die „heute“-Nachrichten im ZDF.",
+   "Um 21 Uhr läuft meist ein anderes Programm.",
+   "Zu dieser Zeit gibt es nur Kurzausgaben."
+  ],
+  "e": "Die Sendung startete 1952 und ist die älteste noch laufende Sendung im deutschen Fernsehen.",
+  "h": "Danach beginnt der Hauptabend.",
+  "d": 1,
+  "src": "ARD: tagesschau",
+  "p": 1,
+  "rv": "2026-12-04"
  }
 ]
