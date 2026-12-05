@@ -1823,3 +1823,11 @@ body.course .b3:not(.bad) { color: var(--accent-fg); }
 .kwt.antik { background: #eee4d8; color: #6b4f2a; }
 .kwt.natur { background: #d9f2df; color: #1f6b35; }
 .kwt.modern { background: #dbeafe; color: #1e4f9c; }
+/* Kurs-Sterne wie im Spiel (5, halbe Schritte) */
+.c4stars5 { display: flex; flex-direction: column; align-items: center; gap: 6px; margin: 14px 0 4px; }
+.stars5.big .st5 { font-size: 46px; }
+.stars5.xs { gap: 1px; vertical-align: -1px; } .stars5.xs .st5 { font-size: 13px; }
+/* Wo man gerade steht: dezent hervorheben (aktuelles Modul, nächste Kartengruppe) */
+.c4mod.cur { box-shadow: var(--shadow), inset 0 0 0 2px color-mix(in srgb, var(--course) 70%, transparent); background: color-mix(in srgb, var(--course) 7%, var(--card)); }
+.c4mod.cur .c4modn { background: var(--course); color: var(--course-fg); }
+.kpart.next { background: color-mix(in srgb, var(--accent) 7%, var(--card)); }

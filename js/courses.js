@@ -67,7 +67,8 @@
     var k = c.cards.filter(function (x) { var r = p.cards[x.id]; return r && r.due && r.due <= t; });
     return { q: q, k: k };
   }
-  function stars(v) { return v === undefined ? 0 : v >= 100 ? 3 : v >= 70 ? 2 : 1; }
+  /* Sterne wie im Spiel: 0 bis 5 in halben Schritten, direkt aus dem Prozentwert (60 % = 3 Sterne) */
+  function stars(v) { return v === undefined ? 0 : Math.round(v / 10) / 2; }
   function starTxt(n) { return "★★★".slice(0, n) + "☆☆☆".slice(n); }
   function sources(list) {
     if (!list || !list.length) return "";
@@ -191,7 +192,7 @@
     var f = p.final, cert = f && f.pass;
     h += ui.hub({ lead: ui.ring(pr, "var(--course)", pr + "%"), k: now ? (started(c) ? "Als Nächstes" : "Los geht’s") : "Kurs geschafft", t: now ? esc(now.t) : cert ? "🎓 Zertifikat erhalten" : "Alles erledigt",
       sub: now && now.m ? "Modul " + (now.mi + 1) + (now.k === "les" ? " · Lektion " + (now.i + 1) + " · ca. " + (now.l.min || 5) + " Min." : "") : cert ? "Bestanden mit " + f.best + " %" : "",
-      stats: [[nD + "/" + nL, "Lektionen"], [nStars + "★", "von " + nL * 3], [tests + "/" + mods.length, "Tests"]],
+      stats: [[nD + "/" + nL, "Lektionen"], [String(nStars).replace(".", ",") + "★", "von " + nL * 5], [tests + "/" + mods.length, "Tests"]],
       main: now ? { act: "c4run", label: "▶ " + (now.k === "les" ? (started(c) ? "Weiterlernen" : "Kurs starten") : stLabel(now)), data: { c: cid, i: now.idx } } : null,
       more: { key: "cmore", label: "Glossar, Wiederholen, Infos", html: moreHtml(c) } });
     var vols = 0; c.modules.forEach(function (m) { m.lessons.forEach(function (l) { if (l.vol) vols++; }); });
@@ -202,13 +203,13 @@
       var mi = c.modules.indexOf(m), ss = st.list.filter(function (s) { return s.m === m; }), unl = modOpen(m), passed = modPassed(m), ld = lessonsDone(m), nl = m.lessons.length, r = p.mods[m.id];
       var isOpen = openSet[m.id] !== undefined ? !!openSet[m.id] : !!(now && now.m === m);
       var sub = passed ? "✓ Bestanden" + (r && r.best ? " · Test " + r.best + " %" : "") + (r && r.skip ? " · übersprungen" : "") : unl ? ld + " von " + nl + " Lektionen" + (ld === nl ? " · Test offen" : "") : "🔒 Gesperrt";
-      h += '<section class="c4mod' + (passed ? " done" : unl ? "" : " lock") + (isOpen ? " open" : "") + '"><button class="c4modh" data-act="c4tog" data-c="' + esc(cid) + '" data-m="' + esc(m.id) + '" aria-expanded="' + isOpen + '"><span class="c4modn" aria-hidden="true">' + (passed ? "✓" : mi + 1) + '</span><span class="c4modt"><b>' + esc(m.title) + "</b><span>" + sub + "</span>" +
+      h += '<section class="c4mod' + (passed ? " done" : unl ? "" : " lock") + (isOpen ? " open" : "") + (now && now.m === m ? " cur" : "") + '"><button class="c4modh" data-act="c4tog" data-c="' + esc(cid) + '" data-m="' + esc(m.id) + '" aria-expanded="' + isOpen + '"><span class="c4modn" aria-hidden="true">' + (passed ? "✓" : mi + 1) + '</span><span class="c4modt"><b>' + esc(m.title) + "</b><span>" + sub + "</span>" +
         (unl ? '<span class="c4pb"><i style="width:' + Math.round((ld + (passed ? 1 : 0)) / (nl + 1) * 100) + '%"></i></span>' : "") + '</span><span class="c4chev" aria-hidden="true">⌄</span></button>';
       if (isOpen) {
         h += '<div class="c4modb"><ul class="c4tl">';
         ss.forEach(function (s) {
           var cls = s.done ? "done" : s.now ? "now" : s.av ? "" : "lock", ico, t, sb;
-          if (s.k === "les") { var sc = stars(p.lessons[s.l.id]); ico = s.done ? "✓" : String(s.i + 1); t = s.l.title; sb = (s.l.min || 5) + " Min." + (s.done ? ' · <span class="c4st" aria-label="' + sc + ' von 3 Sternen">' + "★★★".slice(0, sc) + "<s>" + "★★★".slice(sc) + "</s></span>" : ""); }
+          if (s.k === "les") { var sc = stars(p.lessons[s.l.id]); ico = s.done ? "✓" : String(s.i + 1); t = s.l.title; sb = (s.l.min || 5) + " Min." + (s.done ? " · " + WF.starsHtml(sc, "xs") : ""); }
           else if (s.k === "chest") { ico = "🃏"; t = "Karteikarten"; sb = m.cards.length + " Begriffe wiederholen" + (s.done ? " · erledigt" : " · +" + CHEST_XP + " XP"); }
           else { ico = "🏁"; t = "Modultest"; sb = s.done ? "Bestanden" + (r && r.best ? " mit " + r.best + " %" : "") : Math.min(TEST_N, m.qs.length) + " Fragen · ab " + PASS + " % ist das nächste Modul frei"; }
           h += '<li><button class="c4row2 ' + cls + '" data-act="c4run" data-c="' + esc(cid) + '" data-i="' + s.idx + '"' + (s.av ? "" : ' aria-disabled="true"') + '><span class="c4dot" aria-hidden="true"><i>' + ico + '</i></span><span class="c4tt"><b>' + esc(t) + "</b><span>" + sb + "</span></span>" +
@@ -491,7 +492,7 @@
   /* ---------- 4 · Ergebnis ---------- */
   function days(n) { return n + (n === 1 ? " Tag" : " Tage"); }
   function chips(xp, pct) { return ["+" + xp + " XP", "🔥 " + days(E.curStreak()), pct + " % richtig"]; }
-  function starRow(n) { return '<div class="c4stars" aria-label="' + n + ' von 3 Sternen">' + [1, 2, 3].map(function (i) { return '<span class="' + (i <= n ? "on" : "") + '">★</span>'; }).join("") + "</div>"; }
+  function starRow(n) { return '<div class="c4stars5">' + WF.starsHtml(n, "big") + '<span class="small mute">' + String(n).replace(".", ",") + " von 5 Sternen</span></div>"; }
   function nextUp(c, m) {
     var p = P(c.id), h = "";
     if (m && modOpen(m)) {
