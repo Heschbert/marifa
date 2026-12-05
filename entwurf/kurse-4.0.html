@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kurse 4.0 – Entwurf</title>
+<style>
+@font-face { font-family: "Inter"; font-weight: 100 900; font-display: swap; src: url(../fonts/inter-latin-wght-normal.woff2) format("woff2"); }
+:root {
+  --bg: #f5f6f8; --card: #fff; --fg: #14171c; --mute: #5f687c; --line: #e3e6ec; --soft: #eef1f6;
+  --c: #2b8a3e; --c-dk: #1f6b2f; --c-fg: #fff; --c-soft: #e6f4ea;
+  --gold: #f5b301; --boss: #7048e8; --boss-soft: #efeafd; --lock: #c9ced8;
+  --r: 16px; --shadow: 0 1px 2px rgba(0,0,0,.06), 0 4px 14px rgba(0,0,0,.06);
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1115; --card: #1b1f26; --fg: #eceef2; --mute: #99a1af; --line: #2a2f38; --soft: #232831;
+  --c: #69db7c; --c-dk: #3fae55; --c-fg: #07170b; --c-soft: #12301a; --boss: #9775fa; --boss-soft: #2a2140; --lock: #3a404b;
+  --shadow: 0 0 0 1px rgba(255,255,255,.06);
+} }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #d9dde4; }
+body { font-family: Inter, system-ui, sans-serif; color: var(--fg); -webkit-font-smoothing: antialiased; }
+.phone { max-width: 430px; min-height: 100vh; margin: 0 auto; background: var(--bg); position: relative; overflow: hidden; display: flex; flex-direction: column; }
+.scr { flex: 1; overflow-y: auto; padding-bottom: 96px; }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; }
+.note { position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 50; background: #14171c; color: #fff; font-size: 12px; padding: 5px 10px; border-radius: 99px; opacity: .85; white-space: nowrap; }
+
+/* Menüleiste */
+.tabs { position: absolute; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(4, 1fr); background: var(--card); border-top: 1px solid var(--line); padding: 8px 6px 14px; }
+.tabs span { text-align: center; font-size: 12px; color: var(--mute); font-weight: 600; }
+.tabs span i { display: block; font-style: normal; font-size: 20px; margin-bottom: 2px; }
+.tabs .on { color: var(--c); }
+.tabs .on i { background: var(--c-soft); border-radius: 99px; width: 56px; margin: 0 auto 2px; }
+
+/* Kopfband */
+.band { background: linear-gradient(135deg, #2b8a3e, #20a26b); color: #fff; padding: 22px 20px 26px; border-radius: 0 0 26px 26px; }
+.band h1 { margin: 0; font-size: 30px; letter-spacing: -.02em; }
+.band p { margin: 4px 0 0; opacity: .9; font-size: 15px; }
+
+/* Weiterlernen-Karte */
+.hero { margin: -14px 16px 0; background: var(--card); border-radius: 20px; box-shadow: var(--shadow); padding: 16px; position: relative; }
+.hero .k { font-size: 12px; font-weight: 800; letter-spacing: .06em; color: var(--c); text-transform: uppercase; }
+.hero .row { display: flex; gap: 14px; align-items: center; margin-top: 8px; }
+.ring { --p: 0; width: 58px; height: 58px; border-radius: 50%; flex: none; display: grid; place-items: center; font-weight: 800; font-size: 14px;
+  background: radial-gradient(closest-side, var(--card) 76%, transparent 78% 100%), conic-gradient(var(--c) calc(var(--p) * 1%), var(--soft) 0); }
+.hero h2 { margin: 0; font-size: 19px; line-height: 1.2; }
+.hero .s { color: var(--mute); font-size: 14px; margin-top: 3px; }
+.go { display: flex; width: 100%; align-items: center; justify-content: center; gap: 8px; margin-top: 14px; background: var(--c); color: var(--c-fg); font-weight: 800; font-size: 17px; padding: 15px; border-radius: 14px; box-shadow: 0 4px 0 var(--c-dk); }
+.go:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--c-dk); }
+.go small { display: block; font-weight: 600; opacity: .85; font-size: 13px; }
+.go2 { display: flex; width: 100%; justify-content: space-between; align-items: center; margin-top: 10px; padding: 12px 14px; border-radius: 14px; background: var(--c-soft); font-weight: 700; }
+.go2 b { background: var(--c); color: var(--c-fg); border-radius: 99px; padding: 2px 9px; font-size: 13px; }
+
+h3.sec { margin: 24px 20px 10px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); }
+.chips { display: flex; gap: 8px; overflow-x: auto; padding: 0 16px 4px; scrollbar-width: none; }
+.chip { flex: none; padding: 8px 14px; border-radius: 99px; background: var(--card); box-shadow: var(--shadow); font-weight: 700; font-size: 14px; }
+.chip.on { background: var(--fg); color: var(--bg); }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 12px 16px; }
+.tile { background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: 14px; text-align: left; display: flex; flex-direction: column; gap: 8px; min-height: 150px; }
+.tile .ic { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; font-size: 20px; background: var(--c-soft); }
+.tile b { font-size: 15px; line-height: 1.25; }
+.tile .m { margin-top: auto; font-size: 12px; color: var(--mute); }
+.pb { height: 6px; border-radius: 99px; background: var(--soft); overflow: hidden; }
+.pb i { display: block; height: 100%; background: var(--c); border-radius: 99px; }
+
+/* Pfad */
+.top { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 8px; padding: 12px 12px 10px; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px); }
+.top .t { flex: 1; font-weight: 800; font-size: 17px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.icb { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; font-size: 22px; font-weight: 700; background: var(--card); box-shadow: var(--shadow); }
+.stats { display: flex; gap: 8px; justify-content: center; padding: 2px 16px 8px; }
+.stats span { background: var(--card); box-shadow: var(--shadow); border-radius: 99px; padding: 6px 12px; font-weight: 700; font-size: 14px; }
+.banner { position: sticky; top: 62px; z-index: 4; margin: 14px 16px 6px; border-radius: 16px; padding: 12px 14px; background: var(--c); color: var(--c-fg); box-shadow: 0 4px 0 var(--c-dk); }
+.banner.l2 { background: #1971c2; box-shadow: 0 4px 0 #135c9e; color: #fff; }
+.banner .k { font-size: 12px; font-weight: 800; letter-spacing: .06em; opacity: .85; text-transform: uppercase; }
+.banner b { display: block; font-size: 17px; margin-top: 2px; }
+.path { position: relative; padding: 18px 0 6px; }
+.node { position: relative; display: block; width: 76px; height: 70px; margin: 0 auto 22px; border-radius: 50%; font-size: 28px; font-weight: 900; }
+.node .disc { position: absolute; inset: 0; border-radius: 50%; display: grid; place-items: center; background: var(--c); color: var(--c-fg); box-shadow: 0 6px 0 var(--c-dk); }
+.node.done .disc { background: var(--gold); box-shadow: 0 6px 0 #c48f00; color: #3b2a00; }
+.node.lock .disc { background: var(--lock); box-shadow: 0 6px 0 color-mix(in srgb, var(--lock) 70%, #000); color: #fff; }
+.node.chest .disc { border-radius: 20px; }
+.node.boss .disc { background: var(--boss); box-shadow: 0 6px 0 #4c2fb8; color: #fff; border-radius: 22px; }
+.node.boss.lock .disc { background: var(--lock); box-shadow: 0 6px 0 color-mix(in srgb, var(--lock) 70%, #000); }
+.node.cur::before { content: ""; position: absolute; inset: -9px; border-radius: 50%; border: 4px solid var(--c); opacity: .35; animation: pulse 1.6s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: scale(1.08); opacity: .15; } }
+@media (prefers-reduced-motion: reduce) { .node.cur::before { animation: none; } }
+.node .tag { position: absolute; top: -30px; left: 50%; transform: translateX(-50%); background: var(--card); color: var(--c); font-size: 12px; font-weight: 900; padding: 4px 10px; border-radius: 10px; box-shadow: var(--shadow); letter-spacing: .05em; }
+.node .st { position: absolute; bottom: -18px; left: 50%; transform: translateX(-50%); font-size: 13px; letter-spacing: -1px; color: var(--gold); white-space: nowrap; }
+.node .lbl { position: absolute; top: 50%; transform: translateY(-50%); width: 120px; font-size: 13px; font-weight: 600; color: var(--mute); line-height: 1.25; text-align: left; }
+.node.r .lbl { left: 92px; } .node.l .lbl { right: 92px; text-align: right; }
+.final { text-align: center; padding: 10px 0 30px; color: var(--mute); font-weight: 700; }
+
+/* Unteres Fenster */
+.dim { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 20; display: none; }
+.sheet { position: fixed; left: 50%; bottom: 0; width: 100%; max-width: 430px; transform: translate(-50%, 110%); transition: transform .25s ease; z-index: 21; background: var(--card); border-radius: 24px 24px 0 0; padding: 10px 20px 26px; }
+.sheet.open { transform: translate(-50%, 0); } .dim.open { display: block; }
+.grab { width: 40px; height: 5px; border-radius: 9px; background: var(--line); margin: 0 auto 14px; }
+.sheet .k { font-size: 12px; font-weight: 800; letter-spacing: .06em; color: var(--c); text-transform: uppercase; }
+.sheet h2 { margin: 4px 0 6px; font-size: 22px; }
+.sheet .s { color: var(--mute); font-size: 15px; }
+.sheet .meta { display: flex; gap: 8px; margin: 14px 0 4px; flex-wrap: wrap; }
+.sheet .meta span { background: var(--soft); border-radius: 99px; padding: 6px 11px; font-size: 13px; font-weight: 700; }
+.menu button { display: flex; width: 100%; align-items: center; gap: 12px; padding: 14px 4px; border-bottom: 1px solid var(--line); font-weight: 700; font-size: 16px; text-align: left; }
+.menu button span { width: 34px; height: 34px; border-radius: 10px; background: var(--soft); display: grid; place-items: center; }
+
+/* Lektion im Vollbild */
+.lhead { display: flex; align-items: center; gap: 12px; padding: 14px 16px; }
+.lbar { flex: 1; display: grid; grid-template-columns: repeat(var(--n), 1fr); gap: 5px; }
+.lbar i { height: 10px; border-radius: 99px; background: var(--soft); }
+.lbar i.on { background: var(--c); }
+.lbody { padding: 6px 22px 120px; font-size: 18px; line-height: 1.6; }
+.lbody .k { font-size: 13px; font-weight: 800; letter-spacing: .06em; color: var(--c); text-transform: uppercase; margin-top: 8px; }
+.lbody h2 { font-size: 26px; line-height: 1.2; margin: 6px 0 14px; letter-spacing: -.01em; }
+.lbody .gl { border-bottom: 2px dotted var(--c); font-weight: 700; }
+.fig { margin: 18px 0; background: var(--card); border-radius: 16px; box-shadow: var(--shadow); padding: 16px; text-align: center; font-size: 14px; color: var(--mute); }
+.dice { display: flex; justify-content: center; gap: 8px; margin-bottom: 8px; }
+.dice b { width: 38px; height: 38px; border-radius: 9px; display: grid; place-items: center; font-size: 18px; background: var(--soft); color: var(--fg); }
+.dice b.g { background: var(--c); color: var(--c-fg); }
+.opt { display: block; width: 100%; text-align: left; padding: 15px 16px; margin: 10px 0; border-radius: 14px; background: var(--card); box-shadow: var(--shadow); border: 2px solid transparent; font-weight: 700; font-size: 17px; }
+.opt.ok { border-color: var(--c); background: var(--c-soft); }
+.opt.bad { border-color: #e03131; background: #fdecec; }
+.fb { border-radius: 14px; padding: 12px 14px; font-size: 15px; line-height: 1.45; background: var(--c-soft); display: none; }
+.lfoot { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 16px 22px; background: linear-gradient(transparent, var(--bg) 30%); }
+.go[disabled] { background: var(--lock); box-shadow: 0 4px 0 color-mix(in srgb, var(--lock) 70%, #000); cursor: default; }
+
+/* Ergebnis */
+.res { text-align: center; padding: 40px 24px 140px; }
+.res .big { font-size: 64px; }
+.res h1 { margin: 10px 0 4px; font-size: 30px; }
+.res .stars { font-size: 40px; color: var(--gold); letter-spacing: 4px; margin: 10px 0; }
+.res .boxes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 22px 0; }
+.res .boxes div { background: var(--card); box-shadow: var(--shadow); border-radius: 16px; padding: 12px 6px; }
+.res .boxes b { display: block; font-size: 22px; }
+.res .boxes span { font-size: 12px; color: var(--mute); font-weight: 700; }
+.goal { text-align: left; background: var(--card); box-shadow: var(--shadow); border-radius: 16px; padding: 14px; font-weight: 700; }
+.goal .pb { margin-top: 8px; height: 10px; }
+.sec2 { display: block; width: 100%; text-align: center; margin-top: 12px; padding: 12px; font-weight: 700; color: var(--mute); }
+</style>
+</head>
+<body>
+<div class="note" id="note">Entwurf 4.0 · klickbar · nicht die echte App</div>
+<div class="phone" id="phone"></div>
+<div class="dim" id="dim" onclick="closeSheet()"></div>
+<div class="sheet" id="sheet"><div class="grab"></div><div id="sheetIn"></div></div>
+
+<script>
+var C = {
+  title: "Wahrscheinlichkeit & Statistik",
+  mods: [
+    { lv: 1, t: "Zufall und Wahrscheinlichkeit", les: ["Was ist eine Wahrscheinlichkeit?", "Häufigkeit und das Gesetz der großen Zahlen", "Gegenereignis und „mindestens einmal“", "Prozent, Bruch, Chancen (Odds)"] },
+    { lv: 1, t: "Zählen ohne Abzählen", les: ["Die Produktregel", "Reihenfolgen: Permutationen", "Auswahl ohne Reihenfolge: n über k", "Das Geburtstagsparadoxon"] },
+    { lv: 2, t: "Mehrstufige Experimente", les: ["Baumdiagramm und Pfadregeln", "Ziehen mit und ohne Zurücklegen", "Unabhängigkeit", "Der Spielerfehlschluss und Serien"] }
+  ]
+};
+var done = 1; /* Beispiel: Lektion 1 ist geschafft, Lektion 2 ist dran */
+var phone = document.getElementById("phone");
+var stack = [];
+function go(f, arg) { stack.push([f, arg]); f(arg); try { history.pushState({ n: stack.length }, ""); } catch (e) {} }
+function back() { if (sheetOpen()) return closeSheet(); if (stack.length > 1) { stack.pop(); var t = stack[stack.length - 1]; t[0](t[1]); } }
+window.addEventListener("popstate", function () { back(); });
+function tabs() { return '<nav class="tabs"><span><i>▷</i>Spielen</span><span><i>📖</i>Lernen</span><span class="on"><i>🎓</i>Kurse</span><span><i>👤</i>Profil</span></nav>'; }
+
+/* 1 · Kurse-Tab */
+function kurse() {
+  var cs = [["∑", "Wahrscheinlichkeit & Statistik", 32, 3], ["⚡", "Batteriespeicher", 32, 0], ["🤖", "Künstliche Intelligenz", 32, 0], ["⚙", "DevOps", 24, 0], ["🚗", "Motorsteuergerät verstehen", 24, 0], ["🔌", "Fahrzeugdiagnose: OBD und UDS", 24, 0]];
+  phone.innerHTML = '<div class="scr"><header class="band"><h1>Kurse</h1><p>Fachwissen Schritt für Schritt</p></header>' +
+    '<section class="hero"><div class="k">Dein Kurs</div><div class="row"><div class="ring" style="--p:9">9%</div><div><h2>' + C.title + '</h2><div class="s">Modul 1 · Lektion 2 von 4</div></div></div>' +
+    '<button class="go" onclick="go(lektion)">▶ Weiter: Lektion 2</button>' +
+    '<button class="go2" onclick="alert(\'Hier startet direkt eine gemischte Wiederholung aus fälligen Karten und Fragen.\')">↻ Wiederholen <b>6 fällig</b></button></section>' +
+    '<h3 class="sec">Alle Kurse</h3><div class="chips"><span class="chip on">Alle</span><span class="chip">Mathematik</span><span class="chip">Energie</span><span class="chip">Informatik</span><span class="chip">Fahrzeugtechnik</span></div>' +
+    '<div class="grid">' + cs.map(function (c) { return '<button class="tile" onclick="go(pfad)"><span class="ic">' + c[0] + '</span><b>' + c[1] + '</b><span class="m">' + c[2] + ' Lektionen</span><div class="pb"><i style="width:' + Math.round(c[3] / c[2] * 100) + '%"></i></div></button>'; }).join("") + '</div></div>' + tabs();
+}
+
+/* 2 · Kurs = Pfad */
+function pfad() {
+  var h = '<div class="scr"><div class="top"><button class="icb" onclick="back()" aria-label="Zurück">‹</button><div class="t">' + C.title + '</div><button class="icb" onclick="menu()" aria-label="Menü">⋯</button></div>' +
+    '<div class="stats"><span>📘 1/32</span><span>⭐ 3</span><span>🔥 4 Tage</span></div>';
+  var n = 0, lvSeen = {};
+  C.mods.forEach(function (m, mi) {
+    h += '<div class="banner' + (m.lv === 2 ? " l2" : "") + '"><div class="k">' + (m.lv === 1 ? "Stufe 1 · Grundlagen" : "Stufe 2 · Fortgeschritten") + ' · Modul ' + (mi + 1) + '</div><b>' + m.t + '</b></div><div class="path">';
+    var items = m.les.map(function (t, i) { return { kind: "les", t: t, i: n++ }; });
+    items.push({ kind: "chest", t: "Karteikarten-Truhe" }); items.push({ kind: "boss", t: "Modultest" });
+    items.forEach(function (it, k) {
+      var x = Math.round(Math.sin(k * 1.1 + mi) * 70), side = x > 0 ? "l" : "r";
+      var st = it.kind === "les" ? (it.i < done ? "done" : it.i === done ? "cur" : "lock") : (mi === 0 ? "lock" : "lock");
+      var face = it.kind === "chest" ? "🎁" : it.kind === "boss" ? "👑" : st === "done" ? "✓" : st === "lock" ? "🔒" : (it.i + 1);
+      h += '<button class="node ' + st + ' ' + side + (it.kind !== "les" ? " " + it.kind : "") + '" style="transform:translateX(' + x + 'px)" onclick="station(' + mi + ',' + k + ',\'' + st + '\')">' +
+        (st === "cur" ? '<span class="tag">START</span>' : "") + '<span class="disc">' + face + '</span>' + (st === "done" ? '<span class="st">★★★</span>' : "") + '<span class="lbl">' + it.t + '</span></button>';
+    });
+    h += "</div>";
+  });
+  h += '<div class="final">🏆 Abschlussprüfung &amp; Zertifikat am Ende des Kurses</div></div>' + tabs();
+  phone.innerHTML = h;
+}
+function station(mi, k, st) {
+  var m = C.mods[mi], isLes = k < m.les.length, t = isLes ? m.les[k] : (k === m.les.length ? "Karteikarten-Truhe" : "Modultest");
+  var html = '<div class="k">Modul ' + (mi + 1) + (isLes ? " · Lektion " + (k + 1) : "") + '</div><h2>' + t + '</h2>';
+  if (st === "lock") {
+    html += '<div class="s">' + (isLes ? "Wird frei, sobald du die Station davor geschafft hast." : k === m.les.length ? "Öffnet sich nach allen Lektionen des Moduls: wiederhole die Begriffe als Karteikarten." : "Der Boss des Moduls: 10 Fragen, ab 80 % geschafft. Schaltet das nächste Modul frei.") + '</div><button class="go" disabled>🔒 Noch gesperrt</button>';
+  } else {
+    html += '<div class="s">' + (st === "done" ? "Schon geschafft. Du kannst sie jederzeit wiederholen." : "5 Minuten lesen, zwischendurch kurze Fragen.") + '</div>' +
+      '<div class="meta"><span>⏱ 5 Min.</span><span>❓ 4 Fragen</span><span>🃏 4 Karten</span>' + (st === "done" ? '<span>⭐ 3/3</span>' : "") + '</div>' +
+      '<button class="go" onclick="closeSheet();go(lektion)">' + (st === "done" ? "↻ Wiederholen" : "▶ Lektion starten") + '</button>';
+  }
+  openSheet(html);
+}
+function menu() {
+  openSheet('<div class="k">' + C.title + '</div><div class="menu">' +
+    '<button><span>A–Z</span>Glossar · 72 Begriffe</button><button><span>ℹ</span>Über den Kurs · Quellen · Stand 11/2026</button>' +
+    '<button><span>📖</span>Lektionen: ganz oder Schritt für Schritt</button><button><span>🏆</span>Zertifikat</button><button><span>↺</span>Kurs zurücksetzen</button></div>');
+}
+function openSheet(h) { document.getElementById("sheetIn").innerHTML = h; document.getElementById("sheet").classList.add("open"); document.getElementById("dim").classList.add("open"); }
+function closeSheet() { document.getElementById("sheet").classList.remove("open"); document.getElementById("dim").classList.remove("open"); }
+function sheetOpen() { return document.getElementById("sheet").classList.contains("open"); }
+
+/* 3 · Lektion im Vollbild */
+var STEPS = [
+  { k: "Lektion 2 · Teil 1 von 3", h: "Häufigkeit statt Rechnen", p: '<p>Nicht immer kann man eine Wahrscheinlichkeit ausrechnen. Dann hilft <span class="gl">Ausprobieren</span>: Man wiederholt ein Experiment oft und zählt, wie häufig ein Ergebnis eintritt.</p><p>Diese <span class="gl">relative Häufigkeit</span> ist Anzahl der Treffer geteilt durch Anzahl der Versuche.</p>' },
+  { k: "Lektion 2 · Teil 2 von 3", h: "Das Gesetz der großen Zahlen", p: '<p>Bei wenigen Würfen schwankt die Häufigkeit stark. Je öfter man würfelt, desto näher kommt sie der echten Wahrscheinlichkeit.</p><div class="fig"><div class="dice"><b>3</b><b class="g">6</b><b>1</b><b class="g">6</b><b>4</b><b>2</b></div>6 Würfe, 2 Sechsen: 33 %. Bei 6.000 Würfen wären es fast genau 16,7 %.</div>' },
+  { k: "Kurz-Check", h: "Was stimmt?", q: true }
+];
+var si = 0, answered = false;
+function lektion() { si = 0; answered = false; drawStep(); }
+function drawStep() {
+  var s = STEPS[si];
+  var bar = '<div class="lbar" style="--n:' + STEPS.length + '">' + STEPS.map(function (_, i) { return '<i class="' + (i <= si ? "on" : "") + '"></i>'; }).join("") + '</div>';
+  var body = '<div class="k">' + s.k + '</div><h2>' + s.h + '</h2>';
+  if (s.q) {
+    body += '<p>Du würfelst 10-mal und bekommst 4 Sechsen. Was folgt daraus?</p>' +
+      ['Der Würfel ist sicher gezinkt', 'Bei so wenigen Würfen ist das gut möglich', 'Die Wahrscheinlichkeit für eine 6 ist 40 %'].map(function (o, i) { return '<button class="opt" onclick="pick(this,' + (i === 1) + ')">' + o + '</button>'; }).join("") +
+      '<div class="fb" id="fb">Richtig. Bei 10 Würfen schwankt die Häufigkeit stark. Erst bei sehr vielen Würfen nähert sie sich 1/6.</div>';
+  } else body += s.p;
+  phone.innerHTML = '<div class="scr"><div class="lhead"><button class="icb" onclick="back()" aria-label="Lektion beenden">✕</button>' + bar + '</div><div class="lbody">' + body + '</div></div>' +
+    '<div class="lfoot"><button class="go" id="nx" onclick="nextStep()"' + (s.q && !answered ? " disabled" : "") + '>' + (si === STEPS.length - 1 ? "Abschließen" : "Weiter") + '</button></div>';
+}
+function pick(el, ok) {
+  if (answered) return; answered = true;
+  el.classList.add(ok ? "ok" : "bad");
+  if (!ok) [].forEach.call(document.querySelectorAll(".opt"), function (b, i) { if (i === 1) b.classList.add("ok"); });
+  var fb = document.getElementById("fb"); fb.style.display = "block"; if (!ok) fb.textContent = "Nicht ganz. " + fb.textContent.replace("Richtig. ", "");
+  document.getElementById("nx").disabled = false;
+}
+function nextStep() { if (si < STEPS.length - 1) { si++; drawStep(); document.querySelector(".scr").scrollTop = 0; } else { stack.pop(); go(ergebnis); } }
+
+/* 4 · Ergebnis */
+function ergebnis() {
+  phone.innerHTML = '<div class="scr"><div class="res"><div class="big">🎉</div><h1>Lektion geschafft!</h1><div class="s" style="color:var(--mute)">Häufigkeit und das Gesetz der großen Zahlen</div>' +
+    '<div class="stars">★★★</div><div class="boxes"><div><b>+30</b><span>Punkte</span></div><div><b>🔥 5</b><span>Tage Serie</span></div><div><b>100 %</b><span>richtig</span></div></div>' +
+    '<div class="goal">Tagesziel: 2 von 3 Lektionen<div class="pb"><i style="width:66%"></i></div></div></div></div>' +
+    '<div class="lfoot"><button class="go" onclick="done=2;stack.pop();go(lektion)">▶ Nächste Lektion</button><button class="sec2" onclick="done=2;stack.length=1;go(pfad)">Zum Pfad</button></div>';
+}
+
+go(kurse);
+</script>
+</body>
+</html>
