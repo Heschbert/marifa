@@ -5243,5 +5243,166 @@
   "src": "Brockhaus: Golfkrieg",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "1vr14z9",
+  "s": "Neuzeit (1450–1914)",
+  "q": "Welcher preußische König förderte den Kartoffelanbau und wurde „der Alte Fritz“ genannt?",
+  "a": [
+   "Friedrich II.",
+   "Friedrich Wilhelm I.",
+   "Wilhelm I.",
+   "Friedrich III."
+  ],
+  "w": [
+   "",
+   "Er war sein Vater und regierte vor ihm.",
+   "Er wurde 1871 deutscher Kaiser.",
+   "Er regierte 1888 nur 99 Tage."
+  ],
+  "e": "Er regierte von 1740 bis 1786 und wird auch „der Große“ genannt. Auf seinem Grab in Potsdam liegen bis heute Kartoffeln.",
+  "h": "Er wird auch „der Große“ genannt.",
+  "d": 1,
+  "src": "Brockhaus: Friedrich II. (Preußen)",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1xqt6a9",
+  "s": "Neuzeit (1450–1914)",
+  "q": "Was bedeutet der Name des Potsdamer Schlosses „Sanssouci“?",
+  "a": [
+   "Ohne Sorge",
+   "Schöne Aussicht",
+   "Haus des Königs",
+   "Sonnenhügel"
+  ],
+  "w": [
+   "",
+   "Das wäre „Bellevue“.",
+   "Das bedeutet es nicht.",
+   "Das bedeutet es nicht."
+  ],
+  "e": "Das Wort ist französisch. Der König sprach und schrieb lieber Französisch als Deutsch.",
+  "h": "Es ist französisch: „sans“ heißt „ohne“.",
+  "d": 2,
+  "src": "Stiftung Preußische Schlösser und Gärten",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "4542r4",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Mit welchem Land schloss die Bundesrepublik 1955 das erste Anwerbeabkommen für Gastarbeiter?",
+  "a": [
+   "Italien",
+   "Türkei",
+   "Griechenland",
+   "Jugoslawien"
+  ],
+  "w": [
+   "",
+   "Mit der Türkei folgte das Abkommen 1961.",
+   "Mit Griechenland folgte es 1960.",
+   "Mit Jugoslawien folgte es 1968."
+  ],
+  "e": "Die Wirtschaft brauchte Arbeitskräfte. Viele Angeworbene blieben dauerhaft in Deutschland.",
+  "h": "Ein südlicher Nachbar Österreichs.",
+  "d": 2,
+  "src": "bpb: Anwerbeabkommen",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "vxxgyi",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Wer sagte im Juni 1961: „Niemand hat die Absicht, eine Mauer zu errichten“?",
+  "a": [
+   "Walter Ulbricht",
+   "Erich Honecker",
+   "Nikita Chruschtschow",
+   "Konrad Adenauer"
+  ],
+  "w": [
+   "",
+   "Honecker organisierte den Mauerbau, sagte den Satz aber nicht.",
+   "Er war sowjetischer Parteichef.",
+   "Er war Bundeskanzler der Bundesrepublik."
+  ],
+  "e": "Er sagte es auf einer Pressekonferenz in Ost-Berlin. Knapp zwei Monate später, am 13. August 1961, begann der Mauerbau.",
+  "h": "Er trug einen markanten Spitzbart.",
+  "d": 2,
+  "src": "bpb: Mauerbau",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "n9hus6",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Wer stand von 1971 bis 1989 an der Spitze der SED in der DDR?",
+  "a": [
+   "Erich Honecker",
+   "Walter Ulbricht",
+   "Egon Krenz",
+   "Wilhelm Pieck"
+  ],
+  "w": [
+   "",
+   "Er war sein Vorgänger bis 1971.",
+   "Er war 1989 nur wenige Wochen sein Nachfolger.",
+   "Er war der erste und einzige Präsident der DDR."
+  ],
+  "e": "Er wurde im Oktober 1989 gestürzt. Er starb 1994 im Exil in Chile.",
+  "h": "Er wurde im Herbst 1989 abgesetzt.",
+  "d": 1,
+  "src": "bpb: Erich Honecker",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "4eb06j",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Woraus bestand die Karosserie des DDR-Autos Trabant?",
+  "a": [
+   "Kunststoff mit Baumwollfasern",
+   "Aluminium",
+   "Pappe",
+   "Holz"
+  ],
+  "w": [
+   "",
+   "Aluminium war in der DDR knapp.",
+   "Das ist ein Mythos. Es war ein harter Kunststoff.",
+   "Holz wurde nicht verwendet."
+  ],
+  "e": "Der Werkstoff hieß Duroplast. Stahlblech war knapp. Auf einen neuen Trabi wartete man oft über zehn Jahre.",
+  "h": "Spottname: „Rennpappe“.",
+  "d": 2,
+  "src": "Brockhaus: Trabant",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1ys85dj",
+  "s": "20. Jahrhundert & Gegenwart",
+  "q": "Welche Aufgabe hatte die Treuhandanstalt ab 1990?",
+  "a": [
+   "Die DDR-Betriebe zu privatisieren",
+   "Die Stasi-Akten zu verwalten",
+   "Die D-Mark in der DDR auszugeben",
+   "Die neuen Länder zu gründen"
+  ],
+  "w": [
+   "",
+   "Das machte die Stasi-Unterlagen-Behörde.",
+   "Das übernahm die Bundesbank.",
+   "Das geschah per Gesetz durch die Volkskammer."
+  ],
+  "e": "Rund 8.000 volkseigene Betriebe wurden verkauft, saniert oder geschlossen. Viele Menschen verloren ihre Arbeit, die Treuhand ist bis heute umstritten.",
+  "h": "Es ging um volkseigene Betriebe.",
+  "d": 2,
+  "src": "bpb: Treuhandanstalt",
+  "p": 1,
+  "rv": "2026-12-04"
  }
 ]
