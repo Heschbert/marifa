@@ -8,7 +8,7 @@
    Fortschritt: st.course[kursId] = { lessons, mods, final, qs, cards, chest, last, at }. Die IDs ändern sich nie. */
 (function () {
   "use strict";
-  var WF = window.WF, E = WF.engine, U = WF.util, esc = U.esc, ui = WF.ui, H = ui.H;
+  var WF = window.WF, E = WF.engine, U = WF.util, esc = U.esc, ui = WF.ui, H = ui.H, btn = ui.btn;
   function S() { return WF.store.data; }
   var PASS = 80, TEST_N = 15, FINAL_N = 20, SKIP_N = 10, CHEST_XP = 50;
   var C = WF.courses = { list: [], byId: {}, loaded: false };
@@ -173,21 +173,18 @@
   }
   function list() {
     ui.setView(function () { withCourses(list); });
-    var lc = lastCourse(), h = '<div class="c4tab">';
-    h += '<div class="c4top"><h1>Kurse</h1><span class="c4pill" title="Serie">🔥 ' + E.curStreak() + "</span>" + goalRing() + "</div>";
+    var lc = lastCourse(), h = ui.sechead("course", "Kurse", "Fachwissen Schritt für Schritt. Kurze Lektionen, Tests und am Ende ein Zertifikat.");
+    var g = E.consts.GOAL, stats = [["🔥 " + E.curStreak(), E.curStreak() === 1 ? "Tag" : "Tage"], [Math.min(dayCount(), g) + "/" + g, "heute"]];
     if (lc) {
-      var st = stations(lc), s = st.now;
-      h += '<section class="c4cur ' + wc(lc) + '"><span class="c4wm" aria-hidden="true">' + esc(icoOf(lc)) + '</span>' +
-        '<button class="c4curt" data-act="crs1" data-c="' + esc(lc.id) + '"><span class="k">Weiter im Kurs' + (s && s.m ? " · Modul " + (s.mi + 1) : "") + '</span><b>' + esc(lc.title) + '</b><span class="s">' +
-        (s ? (s.k === "les" ? "Lektion " + (st.list.filter(function (x) { return x.k === "les" && x.idx <= s.idx; }).length) + " von " + nLessons(lc) : esc(s.t)) : "Alles geschafft") + "</span></button>" +
-        miniPath(lc, st) + (s ? b3("c4run", esc(stLabel(s)), { c: lc.id, i: s.idx }, { cls: "inv" }) : b3("crs1", "Zum Kurs", { c: lc.id }, { cls: "inv" })) + "</section>";
-    } else {
-      h += '<section class="c4cur w-mathe"><span class="c4wm" aria-hidden="true">🎓</span><span class="k">Willkommen</span><b class="c4big">Lerne ein Fach Schritt für Schritt</b><span class="s">Kurze Lektionen, Fragen, Truhen und Tests. Such dir unten einen Kurs aus.</span></section>';
-    }
+      var st = stations(lc), s = st.now, nr = s && s.k === "les" ? st.list.filter(function (x) { return x.k === "les" && x.idx <= s.idx; }).length : 0;
+      h += ui.hub({ k: "Weiter in " + lc.title, t: s ? esc(s.t) : "Alles geschafft", sub: s && s.k === "les" ? "Lektion " + nr + " von " + nLessons(lc) + " · Modul " + (s.mi + 1) : "",
+        stats: stats.concat([[nDone(lc) + "/" + nLessons(lc), "Lektionen"]]), extra: miniPath(lc, st),
+        main: s ? { act: "c4run", label: "▶ " + stLabel(s), data: { c: lc.id, i: s.idx } } : { act: "crs1", label: "Zum Kurs", data: { c: lc.id } } });
+    } else h += ui.hub({ t: "Such dir unten einen Kurs aus", sub: "Jede Lektion dauert 3 bis 5 Minuten.", stats: stats });
     var facs = (C.idx.faculties || []).filter(function (f) { return C.list.some(function (c) { return c.fac === f.id; }); });
     var sel = S().settings.cfac4 || "";
     if (sel && !facs.some(function (f) { return f.id === sel; })) sel = "";
-    h += '<h3 class="c4sec">Alle Kurse</h3><div class="c4chips" role="group" aria-label="Fachbereich">' + [{ id: "", t: "Alle" }].concat(facs).map(function (f) {
+    h += '<h2>Alle Kurse</h2><div class="c4chips" role="group" aria-label="Fachbereich">' + [{ id: "", t: "Alle" }].concat(facs).map(function (f) {
       return '<button class="c4chip' + (f.id === sel ? " on" : "") + '" data-act="c4fac" data-v="' + esc(f.id) + '" aria-pressed="' + (f.id === sel) + '">' + esc(f.t) + "</button>";
     }).join("") + "</div>";
     h += '<div class="c4list">';
@@ -198,9 +195,9 @@
     });
     h += "</div>";
     var plan = C.idx.planned || [];
-    if (plan.length) h += '<h3 class="c4sec">Bald verfügbar</h3><div class="c4chips wrap">' + plan.map(function (x) { return '<span class="c4chip off" title="' + esc(x.sub || "") + '">' + esc(x.t) + "</span>"; }).join("") + "</div>";
-    h += "</div>" + sheetBox(lc || C.list[0]);
-    ui.show(h, "courses", "kurs");
+    if (plan.length) h += '<h2>Bald verfügbar</h2><div class="c4chips wrap">' + plan.map(function (x) { return '<span class="c4chip off" title="' + esc(x.sub || "") + '">' + esc(x.t) + "</span>"; }).join("") + "</div>";
+    h += sheetBox(lc || C.list[0]);
+    ui.show(h, "courses", "course");
   }
   H.c4fac = function (d) { S().settings.cfac4 = d.v; WF.store.save(); ui.refresh(); };
   function minutes(c) { var n = 0; c.modules.forEach(function (m) { (m.lessons || []).forEach(function (l) { n += l.min || 4; }); }); return n; }
@@ -250,7 +247,7 @@
     h += '<div class="c4trophy ' + (fin.done ? "done" : fin.now ? "now" : fin.av ? "open" : "lock") + '"><button class="disc" data-act="c4st" data-c="' + esc(cid) + '" data-i="' + fin.idx + '" aria-label="Abschlussprüfung">🏆</button><b>Abschlussprüfung</b><span class="small mute">' +
       (f && f.pass ? "Bestanden mit " + f.best + " % · Zertifikat erhalten" : FINAL_N + " Fragen · danach dein Zertifikat") + "</span></div>";
     h += "</div>" + sheetBox(c);
-    ui.show(h, "courses", "kurs");
+    ui.show(h, "courses", "course");
     var now = app().querySelector(".c4node.now"), sc = document.getElementById("scroller");
     if (now && sc && !ui.keepScrollNow) { var r0 = now.getBoundingClientRect(); if (r0.top > sc.clientHeight * 0.7) sc.scrollTop += r0.top - sc.clientHeight * 0.45; }
   }
@@ -395,10 +392,11 @@
       body = '<div class="k">' + (test() ? esc(R.cfg.title) : R.again[q.id] ? "Nochmal" : "Kurz-Check") + '</div><p class="q c4q">' + esc(q.q) + "</p>" + qBody(q);
     }
     var pct = Math.round(R.i / R.cards.length * 100), last = R.i === R.cards.length - 1;
-    var h = '<div class="c4l ' + wc(c) + '"><div class="c4lh"><button class="ghost c4x" data-act="c4quit" aria-label="Beenden">✕</button><div class="c4lbar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><i style="width:' + Math.max(4, pct) + '%"></i></div>' +
-      (test() ? '<span class="c4cnt">' + (R.i + 1) + "/" + R.cards.length + "</span>" : "") + '</div><div class="c4lb c4pop">' + body + "</div></div>" +
-      '<div class="c4foot ' + wc(c) + '" id="c4f"><div class="in"><div class="c4fb" id="c4fb" aria-live="polite"></div>' + b3("c4go", need ? "Prüfen" : last ? "Abschließen" : "Weiter", null, { off: need && q.t !== "num", id: "c4go" }) + "</div></div>";
-    ui.show(h, null, "kurs");
+    var tap = q && q.t === "mc";
+    var h = '<div class="c4l"><div class="topbar"><button class="ghost" data-act="c4quit">✕ Beenden</button><span class="chip">' + (R.i + 1) + " / " + R.cards.length + "</span></div>" + ui.bar(pct, "Fortschritt") +
+      '<div class="c4lb">' + body + '<div id="c4fb" aria-live="polite"></div></div>' +
+      '<div class="nextbar" id="c4nb"' + (tap ? " hidden" : "") + ">" + btn("c4go", need ? "Prüfen" : last ? "Abschließen" : "Weiter", { primary: true, off: need && q.t !== "num" }).replace("<button ", '<button id="c4go" ') + "</div></div>";
+    ui.show(h, null, "course");
     if (WF.kw) WF.kw.mount();
     var inp = document.getElementById("cnum");
     if (inp) { inp.addEventListener("keydown", function (e) { if (e.key === "Enter") H.c4go(); }); inp.addEventListener("input", calcShow); }
@@ -408,20 +406,20 @@
   function qBody(q) {
     q._p = null;
     if (q.t === "mc" || q.t === "multi") return (q.t === "multi" ? '<p class="small mute c4qh">Mehrere Antworten richtig. Wähle alle passenden.</p>' : "") +
-      '<div id="opts" role="group" aria-label="Antworten">' + perm(q).map(function (k) { return '<button class="c4o" data-act="c4pick" data-k="' + k + '" aria-pressed="false">' + esc(q.o[k]) + "</button>"; }).join("") + "</div>";
+      '<div id="opts" role="group" aria-label="Antworten">' + perm(q).map(function (k) { return '<button class="ans" data-act="c4pick" data-k="' + k + '" aria-pressed="false">' + esc(q.o[k]) + "</button>"; }).join("") + "</div>";
     if (q.t === "order") return '<p class="small mute c4qh">Tippe in der richtigen Reihenfolge an.</p><div id="copts" role="group" aria-label="Elemente">' +
-      perm(q).map(function (k) { return '<button class="c4o tl" data-act="c4pick" data-k="' + k + '"><span class="num" aria-hidden="true"></span><span>' + esc(q.o[k]) + "</span></button>"; }).join("") + "</div>";
+      perm(q).map(function (k) { return '<button class="ans tl" data-act="c4pick" data-k="' + k + '"><span class="num" aria-hidden="true"></span><span>' + esc(q.o[k]) + "</span></button>"; }).join("") + "</div>";
     return '<div class="numin"><input id="cnum" inputmode="none" autocomplete="off" placeholder="Zahl oder Rechnung" aria-label="Antwort in ' + esc(q.unit || "") + '"><span>' + esc(q.unit || "") + '</span></div><div class="calcres small mute" id="cres" aria-live="polite"></div>' + calcPad();
   }
   function cur() { var cd = R && R.cards[R.i]; return cd && cd.k === "q" ? cd.q : null; }
   H.c4pick = function (d, t) {
     var q = cur(); if (!q || R.done) return;
     var k = +d.k, i = R.sel.indexOf(k);
-    if (q.t === "mc") { R.sel = [k]; [].forEach.call(document.querySelectorAll("#opts .c4o"), function (b) { var on = b === t; b.classList.toggle("sel", on); b.setAttribute("aria-pressed", String(on)); }); }
+    if (q.t === "mc") return finish(k === q.a, [k]);
     else {
       if (i >= 0) R.sel.splice(i, 1); else R.sel.push(k);
       if (q.t === "multi") { t.classList.toggle("sel", i < 0); t.setAttribute("aria-pressed", String(i < 0)); }
-      else [].forEach.call(document.querySelectorAll("#copts .c4o"), function (b) { var p = R.sel.indexOf(+b.dataset.k); b.classList.toggle("sel", p >= 0); b.querySelector(".num").textContent = p >= 0 ? p + 1 : ""; });
+      else [].forEach.call(document.querySelectorAll("#copts .ans"), function (b) { var p = R.sel.indexOf(+b.dataset.k); b.classList.toggle("sel", p >= 0); b.querySelector(".num").textContent = p >= 0 ? p + 1 : ""; });
     }
     var go = document.getElementById("c4go"); if (go) go.disabled = q.t === "order" ? R.sel.length < q.o.length : !R.sel.length;
   };
@@ -508,12 +506,12 @@
     R.done = true;
     if (q.t === "mc" || q.t === "multi") {
       var right = q.t === "mc" ? [q.a] : q.a;
-      [].forEach.call(document.querySelectorAll("#opts .c4o"), function (b) {
+      [].forEach.call(document.querySelectorAll("#opts .ans"), function (b) {
         var k = +b.dataset.k, chosen = given.indexOf(k) >= 0, r = right.indexOf(k) >= 0; b.disabled = true; b.classList.remove("sel");
         b.classList.add(r ? "ok" : chosen ? "bad" : "dim");
       });
     } else if (q.t === "order") {
-      [].forEach.call(document.querySelectorAll("#copts .c4o"), function (b) { var k = +b.dataset.k; b.disabled = true; b.classList.add(given.indexOf(k) === k ? "ok" : "bad"); });
+      [].forEach.call(document.querySelectorAll("#copts .ans"), function (b) { var k = +b.dataset.k; b.disabled = true; b.classList.add(given.indexOf(k) === k ? "ok" : "bad"); });
     } else { var inp = document.getElementById("cnum"); inp.disabled = true; inp.classList.add(ok ? "ok" : "bad"); var pad = document.querySelector(".calc"); if (pad) pad.remove(); }
     /* Werten: nur der erste Versuch zählt. Eine schon geschaffte Lektion nochmal zu machen bringt weniger Punkte. */
     var gain = 0;
@@ -526,12 +524,12 @@
     if (!ok && (R.cfg.kind === "lesson" || R.cfg.kind === "fix") && !R.again[q.id]) { R.again[q.id] = 1; R.cards.push({ k: "q", q: q }); }
     WF.store.save();
     WF.emit("answered", { ok: ok, gain: gain, x: { retry: !firstTry, c: c.title, id: q.id }, course: true });
-    var f = document.getElementById("c4f"), fb = document.getElementById("c4fb"), go = document.getElementById("c4go");
-    f.classList.add(ok ? "ok" : "bad");
-    fb.innerHTML = "<b class=\"h\">" + (ok ? "Richtig!" : "Nicht ganz") + (gain ? ' <span class="xp">+' + gain + "</span>" : "") + "</b>" +
+    var fb = document.getElementById("c4fb"), go = document.getElementById("c4go"), nb = document.getElementById("c4nb");
+    fb.className = "fb " + (ok ? "ok" : "bad");
+    fb.innerHTML = "<b class=\"h\">" + (ok ? "Richtig" : "Nicht ganz") + (gain ? " · +" + gain + " XP" : "") + "</b>" +
       (ok ? "" : "<p>Richtig: <b>" + esc(rightText(q)) + "</b></p>") + (q.e ? "<p>" + esc(q.e) + "</p>" : "") + (ok ? "" : explainMore(c, q, given)) +
       '<p class="small c4rep"><button class="link" data-act="creport">Fehler melden</button></p>';
-    go.disabled = false; go.textContent = R.i + 1 >= R.cards.length ? "Abschließen" : "Weiter"; go.classList.add(ok ? "ok" : "bad");
+    nb.hidden = false; go.disabled = false; go.textContent = R.i + 1 >= R.cards.length ? "Abschließen" : "Weiter";
     try { go.focus({ preventScroll: true }); } catch (e) {}
   }
   H.creport = function (d, t) {
@@ -547,9 +545,9 @@
   };
 
   /* ---------- 4 · Ergebnis ---------- */
-  function boxes(xp, pct) {
-    return '<div class="c4boxes"><div class="b1"><span>Punkte</span><b>+' + xp + '</b></div><div class="b2"><span>Serie</span><b>🔥 ' + E.curStreak() + '</b></div><div class="b3x"><span>Richtig</span><b>' + pct + " %</b></div></div>";
-  }
+  function days(n) { return n + (n === 1 ? " Tag" : " Tage"); }
+  function chips(xp, pct) { return ["+" + xp + " XP", "🔥 " + days(E.curStreak()), pct + " % richtig"]; }
+  function starRow(n) { return '<div class="c4stars" aria-label="' + n + ' von 3 Sternen">' + [1, 2, 3].map(function (i) { return '<span class="' + (i <= n ? "on" : "") + '">★</span>'; }).join("") + "</div>"; }
   function nextUp(c, m) {
     var p = P(c.id), h = "";
     if (m && modOpen(m)) {
@@ -561,29 +559,28 @@
     h += '<div class="c4up"><span class="ic" aria-hidden="true">' + (n >= g ? "✅" : "🎯") + '</span><div class="t"><b>' + (n >= g ? "Tagesziel geschafft" : "Tagesziel: " + n + " von " + g + " Antworten") + '</b><span class="c4pb gold"><i style="width:' + Math.min(100, n / g * 100) + '%"></i></span></div></div>';
     return h;
   }
-  function nextBtn(c, fallback) {
+  function nextMain(c) {
     var s = stations(c).now;
-    return s ? b3("c4run", esc(s.k === "les" ? "Nächste Lektion" : stLabel(s)), { c: c.id, i: s.idx }) : b3("crs1", fallback || "Zum Pfad", { c: c.id });
+    return s ? { act: "c4run", label: s.k === "les" ? "Nächste Lektion" : stLabel(s), icon: s.k === "les" ? "▶" : face(s), data: { c: c.id, i: s.idx } } : { act: "crs1", label: "Zum Kurs", icon: "✓", data: { c: c.id } };
   }
+  function pathBtn(c) { return { act: "crs1", label: "Pfad", icon: "‹", data: { c: c.id } }; }
   function rEnd(aborted) {
     var k = R.cfg, c = k.c, p = P(c.id), n = Object.keys(R.first).length, total = aborted ? n : R.nq, pct = total ? Math.round(R.ok / total * 100) : 100, pass = pct >= PASS && !aborted;
-    var h = '<div class="c4res ' + wc(c) + '">', foot = "";
+    var h = "", bar = "";
     if (k.kind === "lesson") {
       p.lessons[k.lesson.id] = Math.max(p.lessons[k.lesson.id] || 0, pct); WF.store.save();
-      var s = stars(pct);
-      h += '<h1 class="c4pop">Lektion geschafft!</h1><p class="mute">' + esc(k.lesson.title) + '</p><div class="c4stars" aria-label="' + s + ' von 3 Sternen">' + [1, 2, 3].map(function (i) { return '<span class="' + (i <= s ? "on" : "") + '">★</span>'; }).join("") + "</div>" +
-        boxes(R.xp, pct) + nextUp(c, k.lesson.mod);
-      foot = nextBtn(c) + (R.wrong.length ? blink("c4fix", "Fehler nachüben (" + R.wrong.length + ")") : "") + blink("crs1", "Zum Pfad", { c: c.id }, "mute");
+      h = ui.endHero({ k: "Lektion geschafft", big: pct + " %", sub: esc(k.lesson.title), extra: starRow(stars(pct)), chips: chips(R.xp, pct) }) + nextUp(c, k.lesson.mod);
+      bar = ui.endBar(nextMain(c), [pathBtn(c)].concat(R.wrong.length ? [{ act: "c4fix", label: "Fehler", icon: "↻" }] : []));
     } else if (k.kind === "fix") {
-      h += '<h1 class="c4pop">Nachgeübt</h1><p class="mute">' + R.ok + " von " + total + " beim ersten Versuch richtig.</p>" + boxes(R.xp, pct) + nextUp(c, null);
-      foot = nextBtn(c) + blink("crs1", "Zum Pfad", { c: c.id }, "mute");
+      h = ui.endHero({ k: "Fehler nachgeübt", big: R.ok + " von " + total, sub: "beim ersten Versuch richtig", chips: chips(R.xp, pct) }) + nextUp(c, null);
+      bar = ui.endBar(nextMain(c), [pathBtn(c)]);
     } else {
       var msg = "";
       if (k.kind === "test") {
         var r = p.mods[k.mod.id] || (p.mods[k.mod.id] = { best: 0, pass: false }), firstPass = pass && !r.pass;
         if (!aborted) r.best = Math.max(r.best, pct);
         if (pass) r.pass = true;
-        if (firstPass) { E.addXP(50); R.xp += 50; WF.emit("celebrate", { icon: "👑", kind: "course", title: "Modul bestanden", sub: k.mod.title + " · +50 Punkte" }); }
+        if (firstPass) { E.addXP(50); R.xp += 50; WF.emit("celebrate", { icon: "👑", kind: "course", title: "Modul bestanden", sub: k.mod.title + " · +50 XP" }); }
         msg = pass ? "Das nächste Modul ist frei." : "Ab " + PASS + " % geht es weiter.";
       } else if (k.kind === "skip") {
         if (pass) { for (var i = 0; i < c.modules.length && c.modules[i] !== k.mod; i++) { var mm = c.modules[i]; if (ready(mm) && !modPassed(mm)) p.mods[mm.id] = { best: pct, pass: true, skip: true }; } }
@@ -591,23 +588,21 @@
       } else if (k.kind === "final") {
         var f = p.final, firstF = pass && !(f && f.pass);
         if (pass) p.final = { pass: true, best: Math.max(pct, (f && f.best) || 0), at: (f && f.pass && f.at) || U.today() };
-        if (firstF) { E.addXP(150); R.xp += 150; WF.emit("celebrate", { icon: "🎓", kind: "course", title: "Zertifikat erhalten", sub: c.title + " · +150 Punkte" }); }
+        if (firstF) { E.addXP(150); R.xp += 150; WF.emit("celebrate", { icon: "🎓", kind: "course", title: "Zertifikat erhalten", sub: c.title + " · +150 XP" }); }
         msg = pass ? "Dein Zertifikat steht im Profil und im Kursmenü." : "Ab " + PASS + " % gibt es das Zertifikat.";
       } else msg = "Was du falsch hattest, kommt bald wieder.";
       WF.store.save();
       var review = k.kind === "review";
-      h += '<h1 class="c4pop">' + (review ? "Wiederholt" : aborted ? "Abgebrochen" : pass ? "Bestanden!" : "Noch nicht geschafft") + '</h1><p class="mute">' + esc(k.title) + '</p><div class="c4score' + (pass || review ? " ok" : "") + '">' + pct + ' %</div><p class="mute">' + R.ok + " von " + total + " richtig. " + esc(msg) + "</p>" + boxes(R.xp, pct);
+      h = ui.endHero({ k: k.title, big: pct + " %", tone: review ? "" : pass ? "good" : "bad", sub: (review ? "" : aborted ? "Abgebrochen. " : pass ? "Bestanden. " : "Noch nicht bestanden. ") + R.ok + " von " + total + " richtig. " + esc(msg), chips: chips(R.xp, pct) });
       if (R.wrong.length) {
-        h += '<details class="card c4wrong"><summary><b>Zum Nachlesen</b> <span class="mute">(' + R.wrong.length + ")</span></summary>";
+        h += "<h2>Zum Nachlesen</h2><div class=\"card\">";
         R.wrong.forEach(function (q) { h += '<div class="wrong"><b>' + esc(q.q) + "</b><br>Richtig: " + esc(rightText(q)) + (q.e ? '<br><span class="mute">' + esc(q.e) + "</span>" : "") + "<br><span class=\"small mute\">Aus: " + esc(q.lesson.title) + "</span></div>"; });
-        h += "</details>";
+        h += "</div>";
       }
-      var again = k.kind === "test" ? b3("c4test", "Nochmal versuchen", { c: c.id, m: k.mod.id }) : k.kind === "final" ? b3("c4final", "Nochmal versuchen", { c: c.id }) : k.kind === "skip" ? b3("c4skipgo", "Nochmal versuchen", { c: c.id, m: k.mod.id }) : "";
-      foot = (pass || review || !again ? nextBtn(c) : again) + blink("crs1", "Zum Pfad", { c: c.id }, "mute");
+      var again = k.kind === "test" ? { act: "c4test", label: "Nochmal", icon: "↻", data: { c: c.id, m: k.mod.id } } : k.kind === "final" ? { act: "c4final", label: "Nochmal", icon: "↻", data: { c: c.id } } : k.kind === "skip" ? { act: "c4skipgo", label: "Nochmal", icon: "↻", data: { c: c.id, m: k.mod.id } } : null;
+      bar = ui.endBar(pass || review || !again ? nextMain(c) : again, [pathBtn(c)]);
     }
-    h += "</div>";
-    R.endFoot = true;
-    ui.show(h + '<div class="c4foot ' + wc(c) + '"><div class="in">' + foot + "</div></div>", null, "kurs");
+    ui.show('<div class="c4res">' + h + bar + "</div>", null, "course");
   }
   H.c4fix = function () { if (!R || !R.wrong.length) return; run({ c: R.c, kind: "fix", title: "Fehler nachüben", rep: true, cards: qCards(U.shuffle(R.wrong.slice())) }); };
   H.c4test = function (d) { withCourses(function () { startTest(d.c, d.m); }); };
@@ -628,16 +623,15 @@
     K = { cfg: cfg, list: items, i: 0, known: 0, again: {}, xp: 0 }; kShow();
   }
   function kShow() {
-    var k = K.list[K.i], c = K.cfg.c, pct = Math.round(K.i / K.list.length * 100);
-    var h = '<div class="c4l ' + wc(c) + '"><div class="c4lh"><button class="ghost c4x" data-act="ckquit" aria-label="Beenden">✕</button><div class="c4lbar"><i style="width:' + Math.max(4, pct) + '%"></i></div><span class="c4cnt">' + (K.i + 1) + "/" + K.list.length + "</span></div>" +
-      '<div class="c4lb c4pop"><div class="k">' + esc(K.cfg.title) + (K.again[k.id] ? " · nochmal" : "") + '</div><button class="c4flash" data-act="kflip" aria-live="polite"><span class="small mute">Begriff</span><b>' + esc(k.f) + '</b><span class="small mute">Antippen zum Umdrehen</span></button></div></div>' +
-      '<div class="c4foot ' + wc(c) + '" id="c4f"><div class="in c4two" id="kbtn">' + b3("kflip", "Umdrehen") + "</div></div>";
-    ui.show(h, null, "kurs");
+    var k = K.list[K.i];
+    var h = '<div class="topbar"><button class="ghost" data-act="ckquit">✕ Beenden</button><span class="chip">' + (K.i + 1) + " / " + K.list.length + "</span></div>" + ui.bar(K.i / K.list.length * 100, "Fortschritt") +
+      '<div class="qmeta">' + esc(K.cfg.title) + (K.again[k.id] ? " · nochmal" : "") + '</div><button class="flash" data-act="kflip" aria-live="polite"><span class="small mute">Begriff</span><b>' + esc(k.f) + '</b><span class="small mute">Antippen zum Umdrehen</span></button><div id="kbtn"></div>';
+    ui.show(h, null, "course");
   }
-  H.kflip = function () {
-    var k = K.list[K.i], t = document.querySelector(".c4flash"); if (!t || t.classList.contains("back")) return;
+  H.kflip = function (d, t) {
+    var k = K.list[K.i]; if (t.classList.contains("back")) return;
     t.classList.add("back"); t.innerHTML = '<span class="small mute">' + esc(k.f) + "</span><p>" + esc(k.b) + "</p>";
-    document.getElementById("kbtn").innerHTML = b3("kans", "Nochmal", { v: 0 }, { cls: "grey" }) + b3("kans", "Wusste ich", { v: 1 }, { cls: "ok" });
+    document.getElementById("kbtn").innerHTML = '<div class="grid2" style="margin-top:12px">' + btn("kans", "Nochmal", { data: { v: 0 } }) + btn("kans", "Wusste ich", { primary: true, data: { v: 1 } }) + "</div>";
   };
   H.kans = function (d) {
     var k = K.list[K.i], ok = d.v === "1", p = P(K.cfg.c.id);
@@ -648,14 +642,10 @@
   };
   H.ckquit = function () { kEnd(); };
   function kEnd() {
-    var k = K.cfg, c = k.c, p = P(c.id), total = K.list.length - Object.keys(K.again).length, done = K.i >= K.list.length, h = "";
-    if (k.chest && done) {
-      var ch = p.chest || (p.chest = {}), first = !ch[k.mod.id];
-      ch[k.mod.id] = 1; if (first) { E.addXP(CHEST_XP); K.xp += CHEST_XP; } WF.store.save();
-      h += '<div class="c4res ' + wc(c) + '"><div class="c4chest c4pop" aria-hidden="true">🎁</div><h1>' + (first ? "Truhe geöffnet!" : "Karten wiederholt") + '</h1><p class="mute">' + esc(k.mod.title) + "</p>";
-    } else h += '<div class="c4res ' + wc(c) + '"><h1 class="c4pop">Karteikarten</h1><p class="mute">' + esc(k.title) + "</p>";
-    h += boxes(K.xp, total ? Math.round(K.known / total * 100) : 0) + '<p class="mute small">' + K.known + " von " + total + " beim ersten Mal gewusst. Was du nicht wusstest, kommt bald wieder.</p>" + (k.mod ? nextUp(c, k.mod) : "") + "</div>";
-    ui.show(h + '<div class="c4foot ' + wc(c) + '"><div class="in">' + nextBtn(c) + blink("crs1", "Zum Pfad", { c: c.id }, "mute") + "</div></div>", null, "kurs");
+    var k = K.cfg, c = k.c, p = P(c.id), total = K.list.length - Object.keys(K.again).length, done = K.i >= K.list.length, first = false;
+    if (k.chest && done) { var ch = p.chest || (p.chest = {}); first = !ch[k.mod.id]; ch[k.mod.id] = 1; if (first) { E.addXP(CHEST_XP); K.xp += CHEST_XP; } WF.store.save(); }
+    var h = ui.endHero({ k: k.chest && done ? (first ? "🎁 Truhe geöffnet" : "Truhe") : "Karteikarten", big: K.known + " von " + total, sub: "beim ersten Mal gewusst. Was du nicht wusstest, kommt bald wieder.", chips: chips(K.xp, total ? Math.round(K.known / total * 100) : 0) }) + (k.mod ? nextUp(c, k.mod) : "");
+    ui.show('<div class="c4res">' + h + ui.endBar(nextMain(c), [pathBtn(c)]) + "</div>", null, "course");
   }
 
   /* ---------- Glossar: alle Karteikarten des Kurses A–Z, mit Suche ---------- */
@@ -664,7 +654,7 @@
     ui.setView(function () { withCourses(function () { gloss(cid, q); }); });
     var h = '<button class="ghost" data-act="crs1" data-c="' + esc(cid) + '">‹ ' + esc(c.title) + '</button><h1>Glossar</h1>' +
       '<input class="search" id="gq" data-input="cgq" data-c="' + esc(cid) + '" placeholder="Begriff suchen …" autocomplete="off" value="' + esc(q || "") + '"><div id="glist">' + glossList(c, q) + "</div>";
-    ui.show(h, "courses", "kurs");
+    ui.show(h, "courses", "course");
     var i = document.getElementById("gq"); if (i && q) { i.focus(); i.setSelectionRange(q.length, q.length); }
   }
   function glossList(c, q) {

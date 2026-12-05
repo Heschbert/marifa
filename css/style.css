@@ -1575,11 +1575,11 @@ body.ldr #opts .ans { background: linear-gradient(180deg, #2c5374, #22405a); bor
 body.ldr .ljok { border-color: #3e6a8c; background: rgba(255,255,255,.09); }
 
 /* ===================== Kurse 4.0 ===================== */
-.w-mathe { --k: #3b5bdb; --k-dk: #2b44a8; }
-.w-energie { --k: #e8590c; --k-dk: #b0440a; }
-.w-info { --k: #7048e8; --k-dk: #5233c0; }
-.w-auto { --k: #e03131; --k-dk: #a82424; }
-.w-mathe, .w-energie, .w-info, .w-auto { --k-soft: color-mix(in srgb, var(--k) 13%, var(--card)); --gold: #f5b301; --gold-dk: #c48f00; --lock: color-mix(in srgb, var(--mute) 28%, var(--card)); --lock-dk: color-mix(in srgb, var(--mute) 45%, var(--card)); }
+.w-mathe { --f: #3b5bdb; }
+.w-energie { --f: #e8590c; }
+.w-info { --f: #7048e8; }
+.w-auto { --f: #e03131; }
+body.course { --k: var(--course); --k-dk: color-mix(in srgb, var(--course) 72%, #000); --k-soft: color-mix(in srgb, var(--k) 13%, var(--card)); --gold: #f5b301; --gold-dk: #c48f00; --lock: color-mix(in srgb, var(--mute) 28%, var(--card)); --lock-dk: color-mix(in srgb, var(--mute) 45%, var(--card)); }
 body.kurs #tabs button[data-t=courses].on { color: var(--course); }
 .b3 { display: flex; width: 100%; align-items: center; justify-content: center; gap: 8px; border: 0; cursor: pointer; font: inherit; background: var(--k, var(--course)); color: #fff; font-weight: 800; font-size: 17px; padding: 15px; border-radius: 16px; box-shadow: 0 5px 0 var(--k-dk, #1f6b2f); transition: transform .06s, box-shadow .06s; margin-bottom: 5px; }
 .b3:active:not([disabled]) { transform: translateY(4px); box-shadow: 0 1px 0 var(--k-dk, #1f6b2f); }
@@ -1742,3 +1742,26 @@ body.kurs #tabs button[data-t=courses].on { color: var(--course); }
 .c4wrong { text-align: left; margin-top: 14px; } .c4wrong summary { cursor: pointer; }
 .c4world h2, .c4sheet h2, .c4lb h2 { display: block; text-transform: none; color: var(--fg); opacity: 1; font-weight: 800; letter-spacing: -.01em; }
 .c4world h2::before, .c4sheet h2::before, .c4lb h2::before { content: none; }
+
+/* 4.0.1: Kursbereich im Stil der übrigen Rubriken (Farbkopf, weiße Karten, flache Knöpfe, eine Farbe) */
+.b3 { border-radius: 14px; box-shadow: none; font-weight: 700; font-size: 16px; padding: 14px 16px; margin-bottom: 0; }
+.b3:active:not([disabled]) { transform: scale(.985); box-shadow: none; }
+.b3[disabled] { box-shadow: none; }
+.c4sheet .b3 + .c4bl, .c4sheet .b3 + .c4hint { margin-top: 6px; }
+.c4row .ic { background: var(--f, var(--k)); box-shadow: none; border-radius: 14px; width: 48px; height: 48px; }
+.c4ph { background: linear-gradient(135deg, #2b8a3e 0%, #0ca678 100%); box-shadow: 0 6px 20px rgba(0,0,0,.14); border-radius: 0 0 22px 22px; }
+.c4world { background: var(--card); box-shadow: var(--shadow); }
+.c4world.locked { background: var(--card); opacity: .8; }
+.c4world .row .c4pb { background: var(--soft); }
+.hub .c4mini { margin: 4px 0 14px; }
+.hub .c4mini .d { background: var(--soft); color: var(--mute); width: 36px; height: 36px; font-size: 15px; }
+.hub .c4mini .d.done { background: var(--gold); color: #3b2a00; }
+.hub .c4mini .d.now { background: var(--k); color: #fff; width: 44px; height: 44px; font-size: 18px; box-shadow: 0 0 0 4px var(--k-soft); }
+.hub .c4mini .ln { background: var(--soft); height: 4px; } .hub .c4mini .ln.done { background: var(--gold); }
+.c4l .c4lb { padding: 8px 0 24px; }
+.c4l .c4lb h2 { font-size: 23px; margin: 4px 0 12px; }
+.c4l .qmeta + .q, .c4l .c4q { font-size: 21px; }
+.c4l #c4fb:empty { display: none; }
+.c4res .c4stars { font-size: 40px; margin: 10px 0 0; }
+.c4res .c4up { margin-top: 10px; }
+body.course .b3:not(.bad) { color: var(--accent-fg); }
