@@ -1,6 +1,6 @@
 /* Interaktive Elemente für Kurslektionen (Animationen und Simulationen).
    In einer Lektion: "figs": [{ "after": <Absatz>, "w": "<name>", "cap": "<Bildunterschrift>" }].
-   Vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, ecublock, ecustate, crank, dtc, uds, iumpr, sae, lambda, pipe, slo.
+   Vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, ecublock, ecustate, crank, dtc, uds, iumpr, sae, lambda, pipe, slo, wurf, pendel, welle, ohm, brechung.
    Alles läuft lokal im Browser, ohne externe Bibliotheken. Bedienung über data-act / data-input (CSP-tauglich). */
 (function () {
   "use strict";
@@ -536,4 +536,109 @@
   H.kwslo = function (d) { ST[d.id].slo = +d.k; drawSlo(d.id); };
   H.kwslo5 = function (d) { ST[d.id].used += 5; drawSlo(d.id); }; H.kwslo30 = function (d) { ST[d.id].used += 30; drawSlo(d.id); };
   H.kwslor = function (d) { ST[d.id].used = 0; drawSlo(d.id); };
+
+  /* ---------- Physik: Wurfparabel ---------- */
+  function val(id, inp) { return +el(id).querySelector('[data-input="' + inp + '"]').value; }
+  W.wurf = function (id) {
+    el(id).innerHTML = range(id, "kwwa", 10, 80, 5, 45, "Winkel") + range(id, "kwwv", 5, 30, 1, 20, "Abwurfgeschwindigkeit") +
+      '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 150"></svg><div class="kwstat" id="' + id + '-s"></div>';
+    drawWurf(id);
+  };
+  function wpath(a, v) {
+    var g = 9.81, r = a * Math.PI / 180, vx = v * Math.cos(r), vy = v * Math.sin(r), T = 2 * vy / g, pts = [];
+    for (var i = 0; i <= 40; i++) { var t = T * i / 40; pts.push((10 + vx * t * 3).toFixed(1) + "," + (140 - (vy * t - g * t * t / 2) * 3).toFixed(1)); }
+    return { pts: pts.join(" "), R: vx * T, H: vy * vy / (2 * g), T: T };
+  }
+  function drawWurf(id) {
+    var a = val(id, "kwwa"), v = val(id, "kwwv"), w = wpath(a, v), ref = wpath(45, v);
+    el(id + "-kwwav").textContent = a + "°"; el(id + "-kwwvv").textContent = v + " m/s";
+    el(id + "-g").innerHTML = '<line x1="0" x2="300" y1="140" y2="140" class="kwbr"/>' + (a !== 45 ? '<polyline class="kwth" points="' + ref.pts + '"/>' : "") +
+      '<polyline class="kwline" points="' + w.pts + '"/><circle class="kwdot" r="4" cx="10" cy="140"/>';
+    el(id + "-s").innerHTML = "Weite <b>" + fmt(w.R, 1) + " m</b> · Gipfelhöhe <b>" + fmt(w.H, 1) + " m</b> · Flugzeit <b>" + fmt(w.T, 1) + " s</b>" +
+      (a !== 45 ? '<br><span class="small mute">Gestrichelt: 45° mit gleicher Geschwindigkeit (' + fmt(ref.R, 1) + " m)</span>" : "");
+  }
+  H.kwwa = function (i) { drawWurf(i.dataset.id); }; H.kwwv = function (i) { drawWurf(i.dataset.id); };
+
+  /* ---------- Physik: Fadenpendel ---------- */
+  W.pendel = function (id) {
+    ST[id] = { t0: performance.now() };
+    el(id).innerHTML = range(id, "kwpl", 0.1, 3, 0.1, 1, "Pendellänge") + '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 170"></svg><div class="kwstat" id="' + id + '-s"></div>';
+    H.kwpl(el(id).querySelector("input"));
+    (function tick() { var e = el(id); if (!e) return; drawPendel(id); requestAnimationFrame(tick); })();
+  };
+  H.kwpl = function (inp) {
+    var id = inp.dataset.id, L = +inp.value, S = ST[id];
+    S.L = L; S.T = 2 * Math.PI * Math.sqrt(L / 9.81); S.t0 = performance.now();
+    el(id + "-kwplv").textContent = fmt(L, 1) + " m";
+    el(id + "-s").innerHTML = "Schwingungsdauer Erde <b>" + fmt(S.T, 2) + " s</b> · Mond <b>" + fmt(2 * Math.PI * Math.sqrt(L / 1.62), 2) + " s</b>" +
+      '<br><span class="small mute">T = 2π · √(L ÷ g), unabhängig von der Masse</span>';
+  };
+  function drawPendel(id) {
+    var S = ST[id], t = (performance.now() - S.t0) / 1000, ph = 0.35 * Math.cos(2 * Math.PI * t / S.T), len = 20 + S.L / 3 * 130;
+    var x = 150 + len * Math.sin(ph), y = 10 + len * Math.cos(ph);
+    el(id + "-g").innerHTML = '<line x1="110" x2="190" y1="10" y2="10" class="kwbr"/><line x1="150" y1="10" x2="150" y2="' + (10 + len) + '" class="kwref"/>' +
+      '<line x1="150" y1="10" x2="' + x.toFixed(1) + '" y2="' + y.toFixed(1) + '" class="kwbr"/><circle class="kwdot" r="9" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '"/>';
+  }
+
+  /* ---------- Physik: Interferenz zweier Quellen ---------- */
+  W.welle = function (id) {
+    el(id).innerHTML = range(id, "kwid", 1, 6, 0.5, 3, "Abstand der Quellen (in Wellenlängen)") + range(id, "kwil", 8, 30, 1, 14, "Wellenlänge (Pixel)") +
+      '<canvas class="kwcan" id="' + id + '-c" width="240" height="160"></canvas>';
+    drawWelle(id);
+  };
+  function drawWelle(id) {
+    var d = val(id, "kwid"), lam = val(id, "kwil"), c = el(id + "-c"), g = c.getContext("2d"), W_ = c.width, H_ = c.height, im = g.createImageData(W_, H_);
+    el(id + "-kwidv").textContent = fmt(d, 1); el(id + "-kwilv").textContent = lam;
+    var ac = col("--accent", "#2b8a3e"), m = /^#([0-9a-f]{6})$/i.exec(ac), R = m ? parseInt(m[1].slice(0, 2), 16) : 43, G = m ? parseInt(m[1].slice(2, 4), 16) : 138, B = m ? parseInt(m[1].slice(4, 6), 16) : 62;
+    var s1 = W_ / 2 - d * lam / 2, s2 = W_ / 2 + d * lam / 2, k = 2 * Math.PI / lam;
+    for (var y = 0; y < H_; y++) for (var x = 0; x < W_; x++) {
+      var r1 = Math.hypot(x - s1, y + 2), r2 = Math.hypot(x - s2, y + 2), a1 = 1 / Math.sqrt(r1 + 8), a2 = 1 / Math.sqrt(r2 + 8);
+      var I = (a1 * a1 + a2 * a2 + 2 * a1 * a2 * Math.cos(k * (r1 - r2))) / (4 * a1 * a2), v = Math.max(0, Math.min(1, I)), o = (y * W_ + x) * 4;
+      im.data[o] = R; im.data[o + 1] = G; im.data[o + 2] = B; im.data[o + 3] = Math.round(v * 255);
+    }
+    g.clearRect(0, 0, W_, H_); g.putImageData(im, 0, 0);
+    g.fillStyle = col("--fg", "#111"); [s1, s2].forEach(function (sx) { g.beginPath(); g.arc(sx, 3, 3, 0, 2 * Math.PI); g.fill(); });
+  }
+  H.kwid = function (i) { drawWelle(i.dataset.id); }; H.kwil = function (i) { drawWelle(i.dataset.id); };
+
+  /* ---------- Physik: Ohmsches Gesetz ---------- */
+  W.ohm = function (id) {
+    el(id).innerHTML = range(id, "kwou", 0, 24, 1, 12, "Spannung U") + range(id, "kwor", 1, 100, 1, 10, "Widerstand R") +
+      '<div class="kwbig" id="' + id + '-p"></div><svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 40"></svg>';
+    drawOhm(id);
+  };
+  function drawOhm(id) {
+    var U = val(id, "kwou"), R = val(id, "kwor"), I = U / R, P = U * I;
+    el(id + "-kwouv").textContent = U + " V"; el(id + "-kworv").textContent = R + " Ω";
+    el(id + "-p").innerHTML = "I = " + fmt(I, I < 1 ? 3 : 2) + ' A<span class="small mute">Leistung P = U · I = ' + fmt(P, P < 10 ? 2 : 1) + " W · Strom I = U ÷ R</span>";
+    var f = Math.min(1, Math.sqrt(I / 24)), f2 = Math.min(1, Math.sqrt(P / 576));
+    el(id + "-g").innerHTML = '<text x="0" y="12" class="kwt">Strom</text><rect x="40" y="3" width="260" height="12" rx="6" class="kwtrack"/><rect x="40" y="3" width="' + (f * 260).toFixed(1) + '" height="12" rx="6" class="kwbar"/>' +
+      '<text x="0" y="34" class="kwt">Leistung</text><rect x="40" y="25" width="260" height="12" rx="6" class="kwtrack"/><rect x="40" y="25" width="' + (f2 * 260).toFixed(1) + '" height="12" rx="6" class="kwbar"/>';
+  }
+  H.kwou = function (i) { drawOhm(i.dataset.id); }; H.kwor = function (i) { drawOhm(i.dataset.id); };
+
+  /* ---------- Physik: Brechung und Totalreflexion ---------- */
+  W.brechung = function (id) {
+    ST[id] = { up: false };
+    el(id).innerHTML = '<div class="kwrow">' + b("kwbrd", "Luft → Wasser", id, true) + b("kwbru", "Wasser → Luft", id) + "</div>" + range(id, "kwba", 0, 85, 1, 40, "Einfallswinkel") +
+      '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 200"></svg><div class="kwstat" id="' + id + '-s"></div>';
+    drawBrech(id);
+  };
+  function drawBrech(id) {
+    var S = ST[id], a = val(id, "kwba"), n1 = S.up ? 1.33 : 1, n2 = S.up ? 1 : 1.33, r = a * Math.PI / 180, sb = n1 * Math.sin(r) / n2, tot = sb > 1;
+    el(id + "-kwbav").textContent = a + "°";
+    [].forEach.call(el(id).querySelectorAll(".kwrow button"), function (x, i) { x.classList.toggle("primary", (i === 1) === S.up); });
+    var cx = 150, cy = 100, L = 90, dir = 1;
+    var ix = cx - L * Math.sin(r), iy = cy - dir * L * Math.cos(r), rx = cx + L * Math.sin(r), ry = iy;
+    var h = '<rect x="0" y="' + (S.up ? 0 : 100) + '" width="300" height="100" class="kwarea"/><line x1="0" x2="300" y1="100" y2="100" class="kwbr"/><line x1="150" x2="150" y1="10" y2="190" class="kwref"/>' +
+      '<text x="6" y="' + (S.up ? 94 : 16) + '" class="kwt">' + (S.up ? "Wasser" : "Luft") + '</text><text x="6" y="' + (S.up ? 116 : 194) + '" class="kwt">' + (S.up ? "Luft" : "Wasser") + "</text>" +
+      '<line x1="' + ix.toFixed(1) + '" y1="' + iy.toFixed(1) + '" x2="150" y2="100" class="kwline"/>' +
+      '<line x1="150" y1="100" x2="' + rx.toFixed(1) + '" y2="' + ry.toFixed(1) + '" class="' + (tot ? "kwline" : "kwth") + '"/>';
+    var txt;
+    if (tot) txt = "<b>Totalreflexion</b>: Das Licht kann nicht austreten (Grenzwinkel ≈ 48,8°).";
+    else { var bb = Math.asin(sb), tx = cx + L * Math.sin(bb), ty = cy + dir * L * Math.cos(bb); h += '<line x1="150" y1="100" x2="' + tx.toFixed(1) + '" y2="' + ty.toFixed(1) + '" class="kwline"/>'; txt = "Gebrochen unter <b>" + fmt(bb * 180 / Math.PI, 1) + "°</b> zum Lot (" + (S.up ? "vom Lot weg" : "zum Lot hin") + ") · gestrichelt: reflektierter Anteil"; }
+    el(id + "-g").innerHTML = h; el(id + "-s").innerHTML = txt;
+  }
+  H.kwba = function (i) { drawBrech(i.dataset.id); };
+  H.kwbrd = function (d) { ST[d.id].up = false; drawBrech(d.id); }; H.kwbru = function (d) { ST[d.id].up = true; drawBrech(d.id); };
 })();

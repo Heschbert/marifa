@@ -9,7 +9,7 @@ Verbrennungsmotor, Vokabeln …) folgt derselben Struktur. Es ist kein Code nöt
 Kurs
  └ Stufen        1 Grundlagen · 2 Fortgeschritten · 3 Experte
    └ Module      je Modul ein Thema, endet mit Modultest (ab 80 %), schaltet das nächste Modul frei
-     └ Lektionen 3–5 Minuten: Lerntext → „Das Wichtigste“ → Quellen → Karteikarten → Übung
+     └ Lektionen ca. 8 Minuten: Ziel → Lernschritte mit Fragen dazwischen → „Das Wichtigste“ → Quellen → Karteikarten
  └ Abschlussprüfung (20 Fragen aus allen Modulen, ab 80 %) → Zertifikat im Profil
 ```
 
@@ -27,19 +27,44 @@ Module ohne Lektionen erscheinen als „In Vorbereitung“. So ist der ganze Leh
 
 - Kurs: `id`, `title`, `sub`, `audience`, `stand` (z. B. "11/2026"), `review` (wer hat fachlich geprüft), `levels`, `modules`.
 - Modul: `id`, `level`, `title`, `desc`, `lessons`.
-- Lektion: `vol` (optional, true = Regeln/Marktdaten, App zeigt Prüfalter), `id`, `title`, `min`, `body` (Absätze; "## " am Anfang = Zwischenüberschrift), `key` (Kernaussagen),
+- Lektion: `vol` (optional, true = Regeln/Marktdaten, App zeigt Prüfalter), `id`, `title`, `min`, `goal` (Lernziel, ein Satz, „Du kannst …“), `body` (Absätze; "## " am Anfang = Zwischenüberschrift), `key` (Kernaussagen),
   `src` (Quellen: `{ "n": Name, "u": Link }`), `cards` (`{ id, f: Vorderseite, b: Rückseite }`), `qs` (Fragen).
 - Fragen (`e` = Erklärung ist Pflicht):
   - `mc`: `o` Optionen, `a` Index der richtigen
   - `multi`: `o` Optionen, `a` Liste der richtigen Indizes (mindestens 2)
   - `order`: `o` in RICHTIGER Reihenfolge (die App mischt)
   - `num`: `a` Zahl, `unit` Einheit, `tol` erlaubte Abweichung
+  - `s` (optional): Nummer des Lernschritts, nach dem die Frage erscheint (Einleitung = 0, jede "## "-Überschrift +1). Fehlt `s`, verteilt die App die Fragen selbst.
 
 ## Bilder und Animationen
 
 `figs` in einer Lektion: `{ "after": <Absatz-Index>, "src": "img/…", "cap": "…" }` für ein Bild oder
 `{ "after": …, "w": "<name>", "cap": "…" }` für eine interaktive Animation aus `js/kurswidgets.js`
-(vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi).
+(vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, wurf, pendel, welle, ohm, brechung u. a.; Liste oben in der Datei).
+
+## Didaktischer Aufbau (Pflicht)
+
+Leitfrage für jede Lektion: Was soll man danach können, und wie vermittelt man das am besten?
+Der Kurs als Ganzes erzählt eine Geschichte mit rotem Faden (z. B. ein durchgehendes Projektbeispiel
+oder die historische Entwicklung eines Fachs).
+
+Jede Lektion (300–450 Wörter, 5 Fragen) folgt dieser Reihenfolge:
+
+1. **Ziel** (`goal`): ein Satz, was man danach kann.
+2. **Einstieg**: ein konkreter Fall, eine Geschichte oder ein Rätsel, kein Lexikonsatz.
+3. **Idee**: das Konzept in einfachen Worten, mit Bild oder Vergleich; Formeln nur mit Beispiel.
+4. **Beispiel**: durchgerechnet oder an einem echten Fall gezeigt.
+5. **Die Falle**: der typische Denkfehler oder Irrtum zum Thema.
+6. **Wie es weitergeht**: Brücke zur nächsten Lektion. Letzte Lektion eines Moduls: kurzer Rückblick.
+   Letzte Lektion des Kurses: „Rückblick auf den Kurs“ über alle Module und den roten Faden.
+
+Fragen stehen direkt nach dem Schritt, den sie prüfen (`s`), und fragen Verständnis und Anwendung ab,
+nicht Auswendiglernen. Mischung aus `mc`, `multi`, `num` (Rechnen) und `order`.
+
+Regeln für Antworten: Die richtige Antwort darf nicht auffällig oft die längste sein
+(`check-courses` meldet den Anteil; Zielwert unter 25 %). Falsche Antworten müssen plausibel sein.
+
+Stil: kurze Sätze, aktive Sprache, Fachbegriffe beim ersten Auftreten erklären, Fiktives als fiktiv kennzeichnen.
 
 ## IDs
 

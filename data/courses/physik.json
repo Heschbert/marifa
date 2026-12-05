@@ -1,0 +1,4100 @@
+{
+ "id": "physik",
+ "title": "Physik-Grundlagen",
+ "sub": "Wie die Natur funktioniert: von Bewegung und Energie über Wellen und Wärme bis zu Elektrizität und Licht, als Fundament für Relativität und Quantenphysik",
+ "audience": "Neugierige Erwachsene ohne Vorkenntnisse; Schulmathematik reicht",
+ "stand": "12/2026",
+ "version": 1,
+ "review": "Inhalte nach Standardlehrbüchern erstellt (u. a. Feynman Lectures, OpenStax University Physics). Physikalische Grundlagen ändern sich nicht, Beispielzahlen sind gerundet. Eine fachliche Prüfung durch eine externe Fachperson steht noch aus.",
+ "levels": [
+  {
+   "id": 1,
+   "title": "Grundlagen"
+  },
+  {
+   "id": 2,
+   "title": "Fortgeschritten"
+  },
+  {
+   "id": 3,
+   "title": "Experte"
+  }
+ ],
+ "modules": [
+  {
+   "id": "physik.m1",
+   "level": 1,
+   "title": "Bewegung beschreiben",
+   "desc": "Wie Physik denkt: Modelle, Einheiten, Größenordnungen und die Sprache der Bewegung – Geschwindigkeit, Beschleunigung und der freie Fall.",
+   "lessons": [
+    {
+     "id": "physik.m1.l1",
+     "title": "Was ist Physik?",
+     "min": 8,
+     "goal": "Du verstehst, was Physik von Meinung unterscheidet: Modelle, die man an Messungen prüft, und warum Einheiten dabei unverzichtbar sind.",
+     "body": [
+      "Nimm einen Stein und eine Feder und lass beide gleichzeitig fallen. Der Stein ist sofort unten, die Feder schwebt. Fast 2000 Jahre lang galt deshalb als selbstverständlich, was der griechische Philosoph Aristoteles lehrte: Schwere Dinge fallen schneller. 1971 ließ der Astronaut David Scott auf dem Mond einen Hammer und eine Falkenfeder gleichzeitig fallen. Beide schlugen im selben Moment auf. Was war hier falsch, die Beobachtung oder die Erklärung?",
+      "## Modelle, nicht Wahrheiten",
+      "Physik beschreibt die Natur mit Modellen: vereinfachten Bildern, die man in Mathematik fassen kann. Ein gutes Modell sagt etwas voraus, das man messen kann. Stimmt die Messung nicht, ist das Modell falsch oder hat seine Grenzen erreicht. Aristoteles hat sorgfältig beobachtet, aber nicht getrennt, was am Fallen das Wesentliche ist und was eine Störung: der Luftwiderstand.",
+      "Diese Trennung ist der Kern des physikalischen Denkens. Man stellt eine Frage, baut ein Modell, leitet eine Vorhersage ab und prüft sie mit einem Experiment. Ein Modell, das nicht scheitern kann, weil es zu allem passt, sagt nichts.",
+      "## Messen braucht Einheiten",
+      "Eine Zahl ohne Einheit ist in der Physik wertlos. „Das Auto fährt 30“ – 30 was? Weltweit gilt das Internationale Einheitensystem (SI) mit sieben Basiseinheiten, darunter Meter, Kilogramm, Sekunde und Ampere. Seit 2019 sind alle über feste Naturkonstanten definiert. Die Sekunde etwa über eine Schwingung im Cäsium-Atom, der Meter über die Lichtgeschwindigkeit.",
+      "## Die Falle: Einheiten mischen",
+      "1999 verglühte die NASA-Sonde Mars Climate Orbiter in der Marsatmosphäre. Ein Teil der Software lieferte Werte in amerikanischen Einheiten (Pfund-Sekunden), ein anderer erwartete metrische (Newton-Sekunden). Niemand prüfte die Einheit, die Sonde flog zu tief. Eine fehlende Einheit kostete eine Mission von mehreren hundert Millionen Dollar.",
+      "## Wie es weitergeht",
+      "Dieser Kurs erzählt die Geschichte der klassischen Physik: von Galilei und Newton über Energie, Wellen und Wärme bis zu Elektrizität und Licht. Am Ende steht ein Riss, durch den die Quantenphysik kommt. Zuerst aber ein Werkzeug, das Physiker ständig nutzen: das Abschätzen von Größenordnungen."
+     ],
+     "key": [
+      "Physik arbeitet mit Modellen, die prüfbare Vorhersagen machen.",
+      "Wesentliches von Störungen trennen: Der Luftwiderstand verdeckt, dass alles gleich schnell fällt.",
+      "Ohne Einheit ist eine Zahl wertlos; das SI hat sieben Basiseinheiten.",
+      "Seit 2019 sind alle SI-Einheiten über Naturkonstanten definiert."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "BIPM: Das Internationale Einheitensystem (SI-Broschüre, 9. Auflage)",
+       "u": "https://www.bipm.org/en/publications/si-brochure"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Modell",
+       "b": "Vereinfachtes, mathematisch gefasstes Bild der Natur, das prüfbare Vorhersagen macht.",
+       "id": "physik.m1.l1.k1"
+      },
+      {
+       "f": "SI",
+       "b": "Internationales Einheitensystem mit sieben Basiseinheiten, u. a. Meter, Kilogramm, Sekunde, Ampere.",
+       "id": "physik.m1.l1.k2"
+      },
+      {
+       "f": "Meter",
+       "b": "Strecke, die Licht im Vakuum in 1/299 792 458 Sekunde zurücklegt.",
+       "id": "physik.m1.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was zeichnet ein gutes physikalisches Modell aus?",
+       "o": [
+        "Es macht prüfbare Vorhersagen",
+        "Es passt zu jeder Beobachtung",
+        "Es ist möglichst kompliziert",
+        "Es stammt von einer Autorität"
+       ],
+       "a": 0,
+       "e": "Ein Modell ist nur so viel wert wie seine Vorhersagen, die an Messungen scheitern könnten.",
+       "s": 1,
+       "id": "physik.m1.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Warum fällt eine Feder auf der Erde langsamer als ein Stein?",
+       "o": [
+        "Wegen des Luftwiderstands",
+        "Weil sie leichter ist",
+        "Weil die Erde sie weniger anzieht",
+        "Weil Federn magnetisch sind"
+       ],
+       "a": 0,
+       "e": "Ohne Luft, wie auf dem Mond, fallen beide gleich schnell. Der Unterschied kommt von der Luft.",
+       "s": 1,
+       "id": "physik.m1.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Wie ist der Meter heute definiert?",
+       "o": [
+        "Über die Lichtgeschwindigkeit",
+        "Über einen Metallstab in Paris",
+        "Über den Umfang der Erde",
+        "Über die Länge eines Pendels"
+       ],
+       "a": 0,
+       "e": "Der Meter ist die Strecke, die Licht im Vakuum in einem festgelegten Bruchteil einer Sekunde zurücklegt.",
+       "s": 2,
+       "id": "physik.m1.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum ging der Mars Climate Orbiter 1999 verloren?",
+       "o": [
+        "Zwei Programmteile nutzten verschiedene Einheiten",
+        "Ein Meteorit traf die Sonde",
+        "Die Batterien waren leer",
+        "Der Mars hatte an dieser Stelle keine Atmosphäre"
+       ],
+       "a": 0,
+       "e": "Pfund-Sekunden und Newton-Sekunden wurden verwechselt. Die Bahn wurde falsch berechnet.",
+       "s": 3,
+       "id": "physik.m1.l1.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Welche gehören zu den SI-Basiseinheiten?",
+       "o": [
+        "Meter",
+        "Kilogramm",
+        "Sekunde",
+        "Kilowattstunde"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Die Kilowattstunde ist eine abgeleitete Energieeinheit. Basiseinheiten sind unter anderem Meter, Kilogramm, Sekunde und Ampere.",
+       "s": 3,
+       "id": "physik.m1.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m1.l2",
+     "title": "Größenordnungen und Abschätzen",
+     "min": 8,
+     "goal": "Du kannst mit Zehnerpotenzen umgehen und eine Größe in wenigen Schritten grob, aber brauchbar abschätzen.",
+     "body": [
+      "Der Physiker Enrico Fermi stellte seinen Studenten gern Fragen wie diese: Wie viele Klavierstimmer gibt es in Chicago? Keiner wusste es. Doch mit ein paar vernünftigen Annahmen kamen sie auf eine Zahl, die erstaunlich nah an der Wirklichkeit lag. Diese Kunst des Abschätzens ist eines der mächtigsten Werkzeuge der Physik.",
+      "## Zehnerpotenzen",
+      "Die Natur umspannt riesige Bereiche. Ein Atom ist etwa 10⁻¹⁰ Meter groß, also ein Zehnmilliardstel Meter. Die Erde hat einen Radius von etwa 6,4 · 10⁶ Metern. Das beobachtbare Universum ist rund 10²⁶ Meter groß. Mit Zehnerpotenzen bleiben solche Zahlen handhabbar: 10³ ist tausend, 10⁶ eine Million, 10⁻³ ein Tausendstel.",
+      "## Die Fermi-Methode",
+      "Ein Beispiel: Wie viele Liter Wasser trinken alle Menschen in Deutschland an einem Tag? Rund 84 Millionen Menschen, jeder etwa 2 Liter. Macht rund 170 Millionen Liter. Die genaue Zahl kennt niemand, aber die Größenordnung stimmt fast sicher: eher hundert Millionen als zehn Millionen oder eine Milliarde.",
+      "Der Trick: Eine schwierige Frage in einfache Teilfragen zerlegen, jede grob schätzen und multiplizieren. Fehler in den Teilschätzungen gleichen sich oft teilweise aus, weil man mal zu hoch, mal zu tief liegt.",
+      "## Die Falle: falsche Genauigkeit",
+      "Wer bei einer Abschätzung „172.483.000 Liter“ hinschreibt, täuscht eine Genauigkeit vor, die es nicht gibt. Die Annahmen waren grob, also ist es das Ergebnis auch. Ehrlich ist: „rund 200 Millionen Liter“ oder „etwa 10⁸ Liter“. Diese Haltung gilt in der ganzen Physik: Ein Ergebnis ist nur so genau wie seine ungenaueste Zutat.",
+      "## Wie es weitergeht",
+      "Mit Einheiten und Größenordnungen im Gepäck können wir beschreiben, worum es in der Mechanik geht: Bewegung. Was genau sind Geschwindigkeit und Beschleunigung?"
+     ],
+     "key": [
+      "Zehnerpotenzen machen riesige und winzige Zahlen handhabbar.",
+      "Fermi-Methode: in schätzbare Teilfragen zerlegen und multiplizieren.",
+      "Ein Ergebnis ist nur so genau wie seine ungenaueste Zutat.",
+      "Abschätzungen ehrlich runden: eine oder zwei gültige Ziffern."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Größenordnung",
+       "b": "Grobe Größe einer Zahl, ausgedrückt als Zehnerpotenz.",
+       "id": "physik.m1.l2.k1"
+      },
+      {
+       "f": "Fermi-Abschätzung",
+       "b": "Schätzung durch Zerlegen in einfache, grob schätzbare Teilfragen.",
+       "id": "physik.m1.l2.k2"
+      },
+      {
+       "f": "Gültige Ziffern",
+       "b": "Ziffern eines Ergebnisses, die tatsächlich etwas aussagen.",
+       "id": "physik.m1.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was bedeutet 10⁻³?",
+       "o": [
+        "Ein Tausendstel",
+        "Minus tausend",
+        "Dreitausend",
+        "Ein Drittel"
+       ],
+       "a": 0,
+       "e": "Eine negative Hochzahl heißt Kehrwert: 10⁻³ = 1/1000.",
+       "s": 1,
+       "id": "physik.m1.l2.q1"
+      },
+      {
+       "t": "num",
+       "q": "Wie viele Größenordnungen (Zehnerpotenzen) liegen zwischen einem Atom (10⁻¹⁰ m) und der Erde (etwa 10⁷ m)?",
+       "a": 17,
+       "unit": "",
+       "tol": 0,
+       "e": "Von 10⁻¹⁰ bis 10⁷ sind es 7 − (−10) = 17 Zehnerpotenzen.",
+       "s": 1,
+       "id": "physik.m1.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was ist der Kern der Fermi-Methode?",
+       "o": [
+        "Eine Frage in schätzbare Teile zerlegen",
+        "Die genaue Antwort in einer Tabelle nachschlagen",
+        "Nur exakte Werte verwenden",
+        "Möglichst große Zahlen wählen"
+       ],
+       "a": 0,
+       "e": "Viele grobe Teilschätzungen ergeben zusammen eine brauchbare Größenordnung.",
+       "s": 2,
+       "id": "physik.m1.l2.q3"
+      },
+      {
+       "t": "num",
+       "q": "Ein Herz schlägt etwa 70-mal pro Minute. Wie viele Schläge sind das ungefähr an einem Tag (in Tausend)?",
+       "a": 100,
+       "unit": "Tausend",
+       "tol": 5,
+       "e": "70 × 60 × 24 ≈ 100.800, also rund 100 Tausend.",
+       "s": 2,
+       "id": "physik.m1.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Du schätzt grob und erhältst 4.738.291. Wie gibst du das Ergebnis am ehrlichsten an?",
+       "o": [
+        "Etwa 5 Millionen",
+        "Genau 4.738.291",
+        "4.738.291,00",
+        "Unendlich viele"
+       ],
+       "a": 0,
+       "e": "Ein Ergebnis aus groben Annahmen verdient nur eine oder zwei gültige Ziffern.",
+       "s": 3,
+       "id": "physik.m1.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m1.l3",
+     "title": "Geschwindigkeit und Beschleunigung",
+     "min": 9,
+     "goal": "Du kannst Geschwindigkeit und Beschleunigung unterscheiden, sie berechnen und erkennst, dass auch eine Kurve eine Beschleunigung ist.",
+     "body": [
+      "Ein Elektroauto beschleunigt in 3 Sekunden von 0 auf 100 km/h. Ein Regionalzug braucht dafür eine halbe Minute. Am Ende fahren beide 100 km/h. Was unterscheidet sie? Nicht die Geschwindigkeit, sondern wie schnell sie sich ändert. Genau diesen Unterschied hat Galileo Galilei um 1600 als Erster klar gefasst.",
+      "## Geschwindigkeit",
+      "Geschwindigkeit ist Strecke pro Zeit: v = s ÷ t. Die SI-Einheit ist Meter pro Sekunde (m/s). Zum Umrechnen: 1 m/s sind 3,6 km/h. Ein Fußgänger geht etwa 1,4 m/s, also rund 5 km/h.",
+      "Wichtig: Geschwindigkeit hat eine Richtung. 50 km/h nach Norden ist eine andere Geschwindigkeit als 50 km/h nach Süden. Größen mit Betrag und Richtung heißen Vektoren.",
+      "## Beschleunigung",
+      "Beschleunigung ist die Änderung der Geschwindigkeit pro Zeit: a = Δv ÷ t. Das Δ (Delta) steht für „Änderung“. Die Einheit ist Meter pro Sekunde pro Sekunde, also m/s². Das Elektroauto ändert seine Geschwindigkeit um rund 28 m/s in 3 Sekunden, das sind etwa 9 m/s². Der Zug schafft knapp 1 m/s².",
+      "## Die Falle: Beschleunigung heißt nicht schneller werden",
+      "Im Alltag heißt „beschleunigen“ schneller werden. In der Physik ist jede Änderung der Geschwindigkeit eine Beschleunigung: schneller werden, langsamer werden und auch die Richtung ändern. Ein Auto, das mit konstanten 50 km/h durch eine Kurve fährt, wird beschleunigt, denn seine Richtung ändert sich. Genau diese Einsicht brauchen wir später, um zu verstehen, warum der Mond um die Erde kreist.",
+      "## Wie es weitergeht",
+      "Galilei untersuchte die wichtigste Beschleunigung von allen: die, mit der Dinge fallen. Sein Ergebnis hätte Aristoteles verblüfft."
+     ],
+     "key": [
+      "Geschwindigkeit v = Strecke ÷ Zeit, 1 m/s = 3,6 km/h.",
+      "Geschwindigkeit ist ein Vektor: Betrag und Richtung.",
+      "Beschleunigung a = Geschwindigkeitsänderung ÷ Zeit, Einheit m/s².",
+      "Jede Änderung von Tempo oder Richtung ist eine Beschleunigung, auch eine Kurve."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+       "n": "LEIFIphysik: Physik-Lernplattform (Joachim Herz Stiftung)",
+       "u": "https://www.leifiphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Geschwindigkeit",
+       "b": "Strecke pro Zeit, mit Richtung; Einheit m/s.",
+       "id": "physik.m1.l3.k1"
+      },
+      {
+       "f": "Beschleunigung",
+       "b": "Änderung der Geschwindigkeit pro Zeit; Einheit m/s².",
+       "id": "physik.m1.l3.k2"
+      },
+      {
+       "f": "Vektor",
+       "b": "Größe mit Betrag und Richtung, etwa Geschwindigkeit oder Kraft.",
+       "id": "physik.m1.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Ein Auto fährt 108 km/h. Wie viele Meter pro Sekunde sind das?",
+       "a": 30,
+       "unit": "m/s",
+       "tol": 0,
+       "e": "108 ÷ 3,6 = 30 m/s.",
+       "s": 1,
+       "id": "physik.m1.l3.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was unterscheidet einen Vektor von einer einfachen Zahl?",
+       "o": [
+        "Er hat auch eine Richtung",
+        "Er ist immer positiv und ganzzahlig",
+        "Er hat keine Einheit",
+        "Er ist immer größer"
+       ],
+       "a": 0,
+       "e": "Ein Vektor hat Betrag und Richtung, etwa 50 km/h nach Norden.",
+       "s": 1,
+       "id": "physik.m1.l3.q2"
+      },
+      {
+       "t": "num",
+       "q": "Ein Radfahrer steigert seine Geschwindigkeit in 4 Sekunden von 2 m/s auf 6 m/s. Wie groß ist seine Beschleunigung in m/s²?",
+       "a": 1,
+       "unit": "m/s²",
+       "tol": 0,
+       "e": "a = Δv ÷ t = (6 − 2) ÷ 4 = 1 m/s².",
+       "s": 2,
+       "id": "physik.m1.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Auto fährt mit konstanten 50 km/h durch eine Kurve. Wird es beschleunigt?",
+       "o": [
+        "Ja, die Richtung ändert sich",
+        "Nein, das Tempo bleibt gleich",
+        "Nur wenn es bremst",
+        "Nur bergauf"
+       ],
+       "a": 0,
+       "e": "Geschwindigkeit ist ein Vektor. Ändert sich die Richtung, ändert sich die Geschwindigkeit.",
+       "s": 3,
+       "id": "physik.m1.l3.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Vorgänge sind physikalisch Beschleunigungen?",
+       "o": [
+        "Anfahren an der Ampel",
+        "Bremsen vor der Ampel",
+        "Gleichmäßige Kurvenfahrt",
+        "Geradeausfahrt mit konstantem Tempo"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Nur bei gleichem Tempo und gleicher Richtung ist die Beschleunigung null.",
+       "s": 3,
+       "id": "physik.m1.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m1.l4",
+     "title": "Freier Fall und Wurf",
+     "min": 9,
+     "goal": "Du verstehst, dass ohne Luftwiderstand alles gleich schnell fällt, kannst Fallzeiten abschätzen und siehst, warum ein Wurf eine Parabel ist.",
+     "body": [
+      "Galilei soll Kugeln vom Schiefen Turm von Pisa geworfen haben. Ob das stimmt, ist unter Historikern umstritten. Sicher ist: Er rollte Kugeln geneigte Rinnen hinab und maß die Zeiten. So verlangsamte er den Fall, bis er ihn mit damaligen Uhren messen konnte. Sein Ergebnis widersprach Aristoteles und begründete die moderne Physik.",
+      "## Alles fällt gleich",
+      "Ohne Luftwiderstand fallen alle Körper mit derselben Beschleunigung, egal wie schwer sie sind. An der Erdoberfläche beträgt diese Fallbeschleunigung g ≈ 9,81 m/s². Jede Sekunde wird ein fallender Körper also um knapp 10 m/s schneller: nach 1 Sekunde 9,8 m/s, nach 2 Sekunden 19,6 m/s.",
+      "## Die Strecke wächst quadratisch",
+      "Weil die Geschwindigkeit stetig wächst, legt ein fallender Körper in jeder Sekunde mehr Strecke zurück als in der vorigen. Die Fallstrecke ist s = ½ · g · t². In 1 Sekunde fällt er rund 5 Meter, in 2 Sekunden rund 20 Meter, in 3 Sekunden rund 45 Meter. Doppelte Zeit heißt vierfache Strecke.",
+      "## Der Wurf: zwei Bewegungen in einer",
+      "Wirft man einen Ball schräg nach oben, passieren zwei Dinge gleichzeitig und unabhängig voneinander. Waagerecht fliegt der Ball (ohne Luft) mit konstanter Geschwindigkeit. Senkrecht wird er wie beim freien Fall gebremst und wieder beschleunigt. Zusammen ergibt das eine Parabel. Ohne Luftwiderstand fliegt ein Ball bei 45° Abwurfwinkel am weitesten.",
+      "## Die Falle: die waagerechte Kugel",
+      "Eine Kugel wird waagerecht von einem Tisch gestoßen, eine zweite im selben Moment einfach fallen gelassen. Welche ist zuerst am Boden? Intuitiv die fallengelassene. Tatsächlich landen beide gleichzeitig, denn die senkrechte Bewegung weiß nichts von der waagerechten. Mit Luftwiderstand weicht das Ergebnis leicht ab, das Prinzip bleibt.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 1 hat die Sprache der Bewegung gelegt: Modelle, Einheiten, Größenordnungen, Geschwindigkeit, Beschleunigung und Fall. Doch warum bewegen sich Dinge überhaupt so? Was verursacht eine Beschleunigung? Die Antwort gab Isaac Newton, und sie ist Thema von Modul 2."
+     ],
+     "key": [
+      "Ohne Luftwiderstand fallen alle Körper gleich schnell, g ≈ 9,81 m/s².",
+      "Geschwindigkeit beim Fall: v = g · t.",
+      "Fallstrecke: s = ½ · g · t²; doppelte Zeit, vierfache Strecke.",
+      "Ein Wurf ist eine Parabel: waagerecht konstant, senkrecht freier Fall.",
+      "Waagerechte und senkrechte Bewegung sind unabhängig."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Fallbeschleunigung g",
+       "b": "Beschleunigung beim freien Fall an der Erdoberfläche, etwa 9,81 m/s².",
+       "id": "physik.m1.l4.k1"
+      },
+      {
+       "f": "Freier Fall",
+       "b": "Fall ohne Luftwiderstand; alle Körper fallen gleich schnell.",
+       "id": "physik.m1.l4.k2"
+      },
+      {
+       "f": "Wurfparabel",
+       "b": "Bahn eines geworfenen Körpers ohne Luftwiderstand.",
+       "id": "physik.m1.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Eine Bowlingkugel und ein Tennisball fallen im Vakuum. Was passiert?",
+       "o": [
+        "Beide kommen gleichzeitig an",
+        "Die Bowlingkugel ist zuerst unten",
+        "Der Tennisball ist zuerst unten",
+        "Beide schweben"
+       ],
+       "a": 0,
+       "e": "Ohne Luft haben alle Körper dieselbe Fallbeschleunigung g.",
+       "s": 1,
+       "id": "physik.m1.l4.q1"
+      },
+      {
+       "t": "num",
+       "q": "Ein Stein fällt ohne Luftwiderstand. Wie schnell ist er nach 3 Sekunden in m/s (mit g ≈ 10 m/s²)?",
+       "a": 30,
+       "unit": "m/s",
+       "tol": 0.5,
+       "e": "v = g · t = 10 × 3 = 30 m/s.",
+       "s": 1,
+       "id": "physik.m1.l4.q2"
+      },
+      {
+       "t": "num",
+       "q": "Wie weit fällt ein Körper ohne Luftwiderstand in 4 Sekunden (mit g ≈ 10 m/s²)? Antwort in Metern.",
+       "a": 80,
+       "unit": "m",
+       "tol": 1,
+       "e": "s = ½ · 10 · 4² = 5 · 16 = 80 m.",
+       "s": 2,
+       "id": "physik.m1.l4.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Eine Kugel rollt waagerecht vom Tisch, eine zweite fällt im selben Moment senkrecht. Welche landet zuerst (ohne Luftwiderstand)?",
+       "o": [
+        "Beide gleichzeitig",
+        "Die fallende Kugel",
+        "Die waagerechte Kugel",
+        "Das hängt vom Gewicht ab"
+       ],
+       "a": 0,
+       "e": "Waagerechte und senkrechte Bewegung sind unabhängig. Die Fallzeit hängt nur von der Höhe ab.",
+       "s": 4,
+       "id": "physik.m1.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Bei welchem Abwurfwinkel fliegt ein Ball ohne Luftwiderstand am weitesten?",
+       "o": [
+        "45°",
+        "30°",
+        "60°",
+        "90° senkrecht nach oben"
+       ],
+       "a": 0,
+       "e": "Bei 45° teilen sich waagerechte und senkrechte Geschwindigkeit optimal auf.",
+       "s": 4,
+       "id": "physik.m1.l4.q5"
+      }
+     ],
+     "figs": [
+      {
+       "w": "wurf",
+       "cap": "Ändere Winkel und Abwurfgeschwindigkeit und beobachte die Flugbahn (ohne Luftwiderstand).",
+       "after": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "physik.m2",
+   "level": 1,
+   "title": "Kräfte: Newtons Gesetze",
+   "desc": "Warum sich Dinge bewegen: Trägheit, Kraft und Beschleunigung, actio und reactio und die Gravitation, die Äpfel und Mond gleichermaßen lenkt.",
+   "lessons": [
+    {
+     "id": "physik.m2.l1",
+     "title": "Trägheit: das erste Newtonsche Gesetz",
+     "min": 8,
+     "goal": "Du verstehst, dass Bewegung keine Kraft braucht, sondern nur eine Änderung der Bewegung.",
+     "body": [
+      "Schieb ein Buch über den Tisch und lass los: Es bleibt nach kurzer Strecke liegen. Für Aristoteles war das der Beweis, dass alles, was sich bewegt, einen ständigen Antrieb braucht. Doch dann müsste ein Puck auf glattem Eis genauso schnell stehen bleiben. Er gleitet aber viel weiter. Was ist hier los?",
+      "## Das Trägheitsgesetz",
+      "Isaac Newton formulierte 1687, aufbauend auf Galilei: Ein Körper bleibt in Ruhe oder in gleichförmiger, geradliniger Bewegung, solange keine Kraft auf ihn wirkt. Diese Eigenschaft heißt Trägheit. Das Buch bleibt nicht stehen, weil ihm der Antrieb fehlt, sondern weil die Reibung es bremst. Ohne Reibung würde es ewig weitergleiten.",
+      "## Trägheit im Alltag",
+      "Wenn ein Bus scharf bremst, kippst du nach vorn. Keine Kraft schiebt dich nach vorn: Dein Körper will sich einfach weiter bewegen, während der Bus langsamer wird. Der Sicherheitsgurt liefert die Kraft, die dich mit abbremst. Im Weltraum, wo kaum Reibung herrscht, fliegen Raumsonden wie Voyager seit Jahrzehnten ohne Antrieb weiter.",
+      "## Die Falle: Bewegung braucht Kraft",
+      "Unsere Alltagserfahrung ist voller Reibung, deshalb fühlt sich Aristoteles richtig an. Selbst Studierende antworten in Tests oft, dass auf einen nach oben geworfenen Ball „eine Kraft nach oben“ wirkt. Falsch: Nach dem Loslassen wirkt nur die Schwerkraft nach unten (und etwas Luftwiderstand). Der Ball steigt nur noch, weil er seine Geschwindigkeit nach oben behält, bis die Schwerkraft sie aufgezehrt hat.",
+      "## Wie es weitergeht",
+      "Wenn keine Kraft die Bewegung ändert – was genau passiert, wenn doch eine wirkt? Das beantwortet Newtons berühmteste Gleichung."
+     ],
+     "key": [
+      "Ohne Kraft bleibt ein Körper in Ruhe oder in gleichförmiger, geradliniger Bewegung.",
+      "Bewegung braucht keine Kraft, nur ihre Änderung.",
+      "Im Alltag verdeckt Reibung die Trägheit.",
+      "Auf einen steigenden Ball wirkt keine Kraft nach oben."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Trägheit",
+       "b": "Bestreben eines Körpers, seinen Bewegungszustand beizubehalten.",
+       "id": "physik.m2.l1.k1"
+      },
+      {
+       "f": "Erstes Newtonsches Gesetz",
+       "b": "Ohne Kraft bleibt ein Körper in Ruhe oder gleichförmig geradlinig in Bewegung.",
+       "id": "physik.m2.l1.k2"
+      },
+      {
+       "f": "Reibung",
+       "b": "Kraft, die eine Bewegung zwischen sich berührenden Flächen bremst.",
+       "id": "physik.m2.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was sagt das erste Newtonsche Gesetz?",
+       "o": [
+        "Ohne Kraft ändert sich die Bewegung nicht",
+        "Jede Bewegung braucht dauerhaft eine antreibende Kraft",
+        "Alle Körper kommen von selbst zur Ruhe",
+        "Schwere Körper bewegen sich schneller"
+       ],
+       "a": 0,
+       "e": "Ohne Kraft bleibt ein Körper in Ruhe oder bewegt sich gleichförmig geradeaus weiter.",
+       "s": 1,
+       "id": "physik.m2.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Warum bleibt ein über den Tisch geschobenes Buch liegen?",
+       "o": [
+        "Die Reibung bremst es",
+        "Ihm geht die Kraft aus",
+        "Die Schwerkraft zieht es zurück",
+        "Bücher haben keine Trägheit"
+       ],
+       "a": 0,
+       "e": "Bewegung braucht keinen Antrieb. Die Reibung ist eine Kraft, die die Bewegung ändert.",
+       "s": 1,
+       "id": "physik.m2.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Bus bremst scharf, du kippst nach vorn. Was ist die richtige Erklärung?",
+       "o": [
+        "Dein Körper bewegt sich weiter, der Bus nicht",
+        "Eine Kraft drückt dich beim Bremsen nach vorn",
+        "Der Bus zieht dich nach vorn",
+        "Die Luft schiebt dich"
+       ],
+       "a": 0,
+       "e": "Trägheit: Dein Körper behält seine Bewegung, bis eine Kraft, etwa der Gurt, sie ändert.",
+       "s": 2,
+       "id": "physik.m2.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Ball wurde nach oben geworfen und steigt noch. Welche Kraft wirkt jetzt (ohne Luftwiderstand)?",
+       "o": [
+        "Nur die Schwerkraft nach unten",
+        "Eine Kraft nach oben",
+        "Gar keine Kraft",
+        "Eine Kraft nach oben und eine nach unten"
+       ],
+       "a": 0,
+       "e": "Nach dem Loslassen gibt es keine Kraft nach oben mehr. Der Ball steigt nur wegen seiner Trägheit.",
+       "s": 3,
+       "id": "physik.m2.l1.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Wo zeigt sich Trägheit?",
+       "o": [
+        "Kippen beim Bremsen im Bus",
+        "Raumsonden fliegen ohne Antrieb weiter",
+        "Tischdecke unter dem Geschirr wegziehen",
+        "Ein Apfel fällt vom Baum"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Der fallende Apfel zeigt die Schwerkraft. Die anderen Beispiele zeigen, dass Körper ihren Bewegungszustand behalten.",
+       "s": 3,
+       "id": "physik.m2.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m2.l2",
+     "title": "Kraft ist Masse mal Beschleunigung",
+     "min": 9,
+     "goal": "Du kannst mit F = m · a rechnen und verstehst den Unterschied zwischen Masse und Gewicht.",
+     "body": [
+      "Schieb einen leeren Einkaufswagen an, dann einen vollen. Mit derselben Kraft kommt der leere viel schneller in Fahrt. Diese Erfahrung steckt in der wohl wichtigsten Gleichung der klassischen Physik.",
+      "## Das zweite Newtonsche Gesetz",
+      "Eine Kraft beschleunigt einen Körper, und zwar umso stärker, je größer die Kraft und je kleiner die Masse ist: F = m · a. Die Einheit der Kraft ist das Newton (N): 1 N beschleunigt 1 kg mit 1 m/s². Zum Gefühl: Eine Tafel Schokolade (100 g) drückt mit etwa 1 N auf deine Hand.",
+      "## Masse und Gewicht",
+      "Im Alltag sagen wir „Ich wiege 70 Kilo“. Physikalisch ist das ungenau. Die Masse (in kg) misst, wie träge ein Körper ist und wie viel Materie er enthält. Sie ist überall gleich. Die Gewichtskraft ist die Kraft, mit der die Schwerkraft an ihm zieht: F = m · g. Auf der Erde sind das bei 70 kg rund 690 N. Auf dem Mond, wo g nur etwa ein Sechstel beträgt, wären es etwa 115 N – bei derselben Masse.",
+      "## Warum alles gleich schnell fällt",
+      "Jetzt lässt sich Galileis Rätsel lösen. Ein doppelt so schwerer Stein wird doppelt so stark angezogen. Er ist aber auch doppelt so träge. Beides hebt sich auf: a = F ÷ m = (m · g) ÷ m = g. Die Masse kürzt sich heraus. Deshalb fallen ohne Luft alle Körper gleich schnell.",
+      "## Die Falle: Kilogramm als Kraft",
+      "Wer „Die Kiste wiegt 20 kg“ sagt, meint ihre Masse. Wer ausrechnen will, wie stark ein Regal belastet wird, braucht aber die Kraft: rund 200 N. Wer Kilogramm und Newton verwechselt, liegt um den Faktor 10 daneben.",
+      "## Wie es weitergeht",
+      "Wenn du gegen eine Wand drückst, drückt die Wand zurück. Das klingt banal, ist aber Newtons drittes Gesetz, und es erklärt, wie Raketen fliegen."
+     ],
+     "key": [
+      "F = m · a; 1 N beschleunigt 1 kg mit 1 m/s².",
+      "Masse (kg) ist überall gleich, Gewichtskraft (N) = m · g hängt vom Ort ab.",
+      "Alles fällt gleich schnell, weil sich die Masse herauskürzt.",
+      "Kilogramm ist keine Krafteinheit: 1 kg wiegt auf der Erde etwa 10 N."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Zweites Newtonsches Gesetz",
+       "b": "F = m · a: Kraft gleich Masse mal Beschleunigung.",
+       "id": "physik.m2.l2.k1"
+      },
+      {
+       "f": "Newton (N)",
+       "b": "Einheit der Kraft: 1 N = 1 kg · m/s².",
+       "id": "physik.m2.l2.k2"
+      },
+      {
+       "f": "Masse",
+       "b": "Maß für Trägheit und Materiemenge, Einheit kg, überall gleich.",
+       "id": "physik.m2.l2.k3"
+      },
+      {
+       "f": "Gewichtskraft",
+       "b": "Kraft der Schwerkraft auf einen Körper: F = m · g.",
+       "id": "physik.m2.l2.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Welche Kraft in Newton braucht man, um ein Auto von 1.200 kg mit 2 m/s² zu beschleunigen?",
+       "a": 2400,
+       "unit": "N",
+       "tol": 0,
+       "e": "F = m · a = 1.200 kg × 2 m/s² = 2.400 N.",
+       "s": 1,
+       "id": "physik.m2.l2.q1"
+      },
+      {
+       "t": "num",
+       "q": "Eine Kraft von 50 N wirkt auf einen Körper von 10 kg. Wie groß ist die Beschleunigung in m/s²?",
+       "a": 5,
+       "unit": "m/s²",
+       "tol": 0,
+       "e": "a = F ÷ m = 50 ÷ 10 = 5 m/s².",
+       "s": 1,
+       "id": "physik.m2.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Astronaut fliegt von der Erde zum Mond. Was ändert sich?",
+       "o": [
+        "Seine Gewichtskraft",
+        "Seine Masse",
+        "Beides",
+        "Nichts von beidem"
+       ],
+       "a": 0,
+       "e": "Die Masse bleibt gleich. Die Gewichtskraft hängt von g ab, und g ist auf dem Mond kleiner.",
+       "s": 2,
+       "id": "physik.m2.l2.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum fällt ein schwerer Stein nicht schneller als ein leichter?",
+       "o": [
+        "Mehr Anziehung, aber auch mehr Trägheit",
+        "Schwere Körper werden von der Erde gar nicht angezogen",
+        "Die Luft gleicht es immer aus",
+        "Weil g von der Masse abhängt"
+       ],
+       "a": 0,
+       "e": "Doppelte Masse heißt doppelte Kraft, aber auch doppelte Trägheit. Die Beschleunigung bleibt g.",
+       "s": 3,
+       "id": "physik.m2.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Eine Kiste hat 20 kg Masse. Mit welcher Kraft drückt sie ungefähr auf das Regal?",
+       "o": [
+        "Rund 200 N",
+        "20 N",
+        "2 N",
+        "20 kg"
+       ],
+       "a": 0,
+       "e": "F = m · g = 20 kg × 9,81 m/s² ≈ 200 N. Kilogramm ist keine Krafteinheit.",
+       "s": 4,
+       "id": "physik.m2.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m2.l3",
+     "title": "Actio und Reactio",
+     "min": 8,
+     "goal": "Du verstehst, dass Kräfte immer paarweise auftreten, und kannst damit Raketen, Schwimmen und Gehen erklären.",
+     "body": [
+      "1920 spottete die New York Times über den Raketenpionier Robert Goddard: Eine Rakete könne im Vakuum nicht fliegen, denn dort gebe es nichts, wogegen sie sich abstoßen könne. 1969, am Tag nach dem Start von Apollo 11 zum Mond, druckte die Zeitung eine Korrektur. Was hatte sie nicht verstanden?",
+      "## Das dritte Newtonsche Gesetz",
+      "Übt ein Körper A eine Kraft auf einen Körper B aus, übt B eine gleich große, entgegengesetzte Kraft auf A aus. Kurz: actio gleich reactio. Kräfte gibt es nie allein, immer nur als Paar zwischen zwei Körpern.",
+      "## Wie eine Rakete fliegt",
+      "Eine Rakete stößt sich nicht an der Luft ab. Sie stößt heiße Gase mit großer Geschwindigkeit nach hinten aus. Dafür muss sie eine Kraft auf die Gase ausüben. Nach dem dritten Gesetz üben die Gase eine gleich große Kraft auf die Rakete aus, nach vorn. Das funktioniert im Vakuum sogar besser, weil keine Luft bremst.",
+      "## Gehen, Schwimmen, Rudern",
+      "Beim Gehen drückt dein Fuß den Boden nach hinten, der Boden drückt dich nach vorn. Auf Glatteis klappt das nicht, weil der Fuß keine Kraft auf den Boden übertragen kann. Beim Schwimmen drückst du Wasser nach hinten, das Wasser dich nach vorn.",
+      "## Die Falle: Warum bewegt sich dann überhaupt etwas?",
+      "Wenn sich alle Kräfte paarweise aufheben, wie kann sich dann etwas bewegen? Der Denkfehler: Die beiden Kräfte eines Paares wirken auf verschiedene Körper. Die Kraft der Gase wirkt auf die Rakete, die Kraft der Rakete auf die Gase. Sie heben sich nicht auf, weil man sie nicht am selben Körper zusammenzählen darf. Und wenn ein Lkw und ein Fahrrad zusammenstoßen, wirken auf beide gleich große Kräfte. Das Fahrrad wird nur viel stärker beschleunigt, weil seine Masse kleiner ist.",
+      "## Wie es weitergeht",
+      "Eine Kraft fehlt noch: die, mit der die Erde den Apfel anzieht. Newton erkannte, dass es dieselbe Kraft ist, die den Mond auf seiner Bahn hält."
+     ],
+     "key": [
+      "Kräfte treten immer paarweise auf: actio gleich reactio.",
+      "Die Kräfte eines Paares wirken auf verschiedene Körper und heben sich daher nicht auf.",
+      "Raketen stoßen sich an ihren eigenen Gasen ab, auch im Vakuum.",
+      "Gleiche Kraft, verschiedene Masse: Der leichtere Körper wird stärker beschleunigt."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+       "n": "LEIFIphysik: Physik-Lernplattform (Joachim Herz Stiftung)",
+       "u": "https://www.leifiphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Drittes Newtonsches Gesetz",
+       "b": "Actio gleich reactio: Übt A auf B eine Kraft aus, übt B eine gleich große, entgegengesetzte auf A aus.",
+       "id": "physik.m2.l3.k1"
+      },
+      {
+       "f": "Rückstoß",
+       "b": "Bewegung durch das Ausstoßen von Masse in die Gegenrichtung.",
+       "id": "physik.m2.l3.k2"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was sagt das dritte Newtonsche Gesetz?",
+       "o": [
+        "Kräfte treten immer paarweise auf",
+        "Jede Kraft wird mit der Zeit schwächer",
+        "Große Körper üben mehr Kraft aus",
+        "Kräfte wirken nur bei Berührung"
+       ],
+       "a": 0,
+       "e": "Drückt A auf B, drückt B gleich stark und entgegengesetzt auf A.",
+       "s": 1,
+       "id": "physik.m2.l3.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Wogegen stößt sich eine Rakete im Weltraum ab?",
+       "o": [
+        "Gegen ihre eigenen ausgestoßenen Gase",
+        "Gegen die Luft",
+        "Gegen das Vakuum, das sie umgibt und zurückdrückt",
+        "Gegen die Erde"
+       ],
+       "a": 0,
+       "e": "Die Rakete drückt die Gase nach hinten, die Gase drücken die Rakete nach vorn.",
+       "s": 2,
+       "id": "physik.m2.l3.q2"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Vorgänge erklärt actio gleich reactio?",
+       "o": [
+        "Raketenantrieb",
+        "Gehen auf dem Boden",
+        "Rückstoß eines Gewehrs",
+        "Ein Puck gleitet weiter"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Der gleitende Puck zeigt Trägheit. Die anderen beruhen auf Kraftpaaren.",
+       "s": 3,
+       "id": "physik.m2.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum heben sich die Kräfte eines actio-reactio-Paares nicht auf?",
+       "o": [
+        "Sie wirken auf verschiedene Körper",
+        "Sie sind in Wahrheit unterschiedlich groß",
+        "Eine wirkt immer später",
+        "Sie heben sich doch auf"
+       ],
+       "a": 0,
+       "e": "Aufheben können sich nur Kräfte, die am selben Körper angreifen.",
+       "s": 4,
+       "id": "physik.m2.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Lkw und ein Fahrrad stoßen zusammen. Auf welches Fahrzeug wirkt die größere Kraft?",
+       "o": [
+        "Auf beide gleich groß",
+        "Auf das Fahrrad",
+        "Auf den Lkw",
+        "Auf keines"
+       ],
+       "a": 0,
+       "e": "Die Kräfte sind gleich. Das Fahrrad wird stärker beschleunigt, weil seine Masse kleiner ist (a = F ÷ m).",
+       "s": 4,
+       "id": "physik.m2.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m2.l4",
+     "title": "Gravitation: Warum fällt der Mond nicht herunter?",
+     "min": 9,
+     "goal": "Du verstehst Newtons Gravitationsgesetz und warum ein Satellit ständig fällt, ohne je aufzuschlagen.",
+     "body": [
+      "Ein Apfel fällt vom Baum. Der Mond hängt seit Milliarden Jahren am Himmel. Für die Menschen vor Newton waren das zwei völlig verschiedene Welten: hier unten die Erde mit ihren Regeln, dort oben der Himmel mit anderen. Newtons große Idee war, dass es dieselbe Kraft ist.",
+      "## Das Gravitationsgesetz",
+      "Je zwei Massen ziehen sich an. Die Kraft wächst mit beiden Massen und nimmt mit dem Quadrat des Abstands ab: F = G · m₁ · m₂ ÷ r². G ist die Gravitationskonstante, eine sehr kleine Zahl. Deshalb spürt man die Anziehung zwischen zwei Menschen nicht, wohl aber die der riesigen Erde.",
+      "## Der Mond fällt ständig",
+      "Newton stellte sich eine Kanone auf einem sehr hohen Berg vor. Schießt sie die Kugel langsam, fällt sie in der Nähe herunter. Schneller, fällt sie weiter entfernt. Ist sie schnell genug, krümmt sich die Erdoberfläche unter ihr genauso stark weg, wie die Kugel fällt. Dann fällt die Kugel ständig, schlägt aber nie auf. Sie umkreist die Erde. Genau das tut der Mond.",
+      "## Die Falle: Schwerelosigkeit",
+      "Astronauten auf der Raumstation ISS schweben. Viele glauben, dort oben gebe es keine Schwerkraft. Die ISS fliegt aber nur rund 400 Kilometer hoch. Dort ist die Schwerkraft noch etwa 90 % so stark wie am Boden. Die Astronauten schweben, weil sie gemeinsam mit der Station ständig um die Erde fallen. Alles fällt gleich schnell, also bewegt sich nichts relativ zueinander.",
+      "## Rückblick und wie es weitergeht",
+      "Mit drei Gesetzen und dem Gravitationsgesetz konnte Newton Planetenbahnen, Gezeiten und fallende Äpfel erklären. Das war die erste große Vereinheitlichung der Physik. Doch Kräfte zu verfolgen, ist oft mühsam. Modul 3 zeigt ein Werkzeug, das vieles einfacher macht: die Energie."
+     ],
+     "key": [
+      "Gravitation: F = G · m₁ · m₂ ÷ r², Kraft nimmt mit dem Quadrat des Abstands ab.",
+      "Dieselbe Kraft lässt Äpfel fallen und hält den Mond auf seiner Bahn.",
+      "Eine Umlaufbahn ist ein ständiger Fall, der die Erde verfehlt.",
+      "In der ISS wirkt etwa 90 % der Schwerkraft; Schweben heißt gemeinsames Fallen."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+       "n": "NIST: CODATA-Werte der Naturkonstanten",
+       "u": "https://physics.nist.gov/cuu/Constants/index.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Gravitationsgesetz",
+       "b": "F = G · m₁ · m₂ ÷ r²: Massen ziehen sich an, umgekehrt proportional zum Abstandsquadrat.",
+       "id": "physik.m2.l4.k1"
+      },
+      {
+       "f": "Gravitationskonstante G",
+       "b": "Naturkonstante, etwa 6,67 · 10⁻¹¹ N·m²/kg².",
+       "id": "physik.m2.l4.k2"
+      },
+      {
+       "f": "Umlaufbahn",
+       "b": "Bahn, auf der ein Körper ständig fällt, die Erde aber verfehlt.",
+       "id": "physik.m2.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Wie ändert sich die Gravitationskraft, wenn sich der Abstand verdoppelt?",
+       "o": [
+        "Sie sinkt auf ein Viertel",
+        "Sie halbiert sich genau",
+        "Sie verdoppelt sich",
+        "Sie bleibt gleich"
+       ],
+       "a": 0,
+       "e": "Die Kraft nimmt mit dem Quadrat des Abstands ab: doppelter Abstand, ein Viertel der Kraft.",
+       "s": 1,
+       "id": "physik.m2.l4.q1"
+      },
+      {
+       "t": "num",
+       "q": "Der Abstand zwischen zwei Körpern verdreifacht sich. Auf welchen Bruchteil sinkt die Gravitationskraft? Gib den Nenner an (1/x).",
+       "a": 9,
+       "unit": "",
+       "tol": 0,
+       "e": "Kraft ∝ 1/r²: dreifacher Abstand, 1/9 der Kraft.",
+       "s": 1,
+       "id": "physik.m2.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum fällt der Mond nicht auf die Erde?",
+       "o": [
+        "Er fällt ständig, verfehlt die Erde aber",
+        "Im Weltraum gibt es überhaupt keine Schwerkraft",
+        "Er wird von der Sonne gehalten",
+        "Er ist zu leicht"
+       ],
+       "a": 0,
+       "e": "Seine seitliche Geschwindigkeit ist so groß, dass er beim Fallen ständig an der Erde vorbeifällt.",
+       "s": 2,
+       "id": "physik.m2.l4.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum schweben Astronauten in der ISS?",
+       "o": [
+        "Sie fallen gemeinsam mit der Station",
+        "Dort oben gibt es keine Schwerkraft mehr",
+        "Die Station hat Magnete",
+        "Die Luft trägt sie"
+       ],
+       "a": 0,
+       "e": "In 400 km Höhe wirkt noch etwa 90 % der Schwerkraft. Station und Astronauten fallen gemeinsam.",
+       "s": 3,
+       "id": "physik.m2.l4.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Wofür ist dieselbe Gravitation verantwortlich?",
+       "o": [
+        "Fallende Äpfel",
+        "Die Mondbahn",
+        "Die Gezeiten",
+        "Das Schweben in der ISS, weil sie fehlt"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Auch in der ISS wirkt die Gravitation. Die Gezeiten entstehen durch die Anziehung von Mond und Sonne.",
+       "s": 3,
+       "id": "physik.m2.l4.q5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "physik.m3",
+   "level": 1,
+   "title": "Energie und Impuls",
+   "desc": "Die mächtigsten Werkzeuge der Physik: Energie, die nie verloren geht, Leistung, die sagt, wie schnell sie fließt, und Impuls, der Stöße erklärt.",
+   "lessons": [
+    {
+     "id": "physik.m3.l1",
+     "title": "Arbeit und Energie",
+     "min": 9,
+     "goal": "Du verstehst, was Energie physikalisch ist, und kannst Lage- und Bewegungsenergie berechnen.",
+     "body": [
+      "Ein Kind schiebt mit voller Kraft gegen eine Hauswand, bis es schwitzt. Physikalisch hat es dabei keine Arbeit verrichtet. Das klingt ungerecht, zeigt aber, wie genau die Physik ihre Begriffe nimmt. Und es führt zu einer der wichtigsten Größen überhaupt: der Energie.",
+      "## Arbeit",
+      "Physikalische Arbeit wird verrichtet, wenn eine Kraft einen Körper ein Stück entlang ihrer Richtung bewegt: W = F · s. Die Einheit ist das Joule (J): 1 J ist die Arbeit, wenn 1 Newton über 1 Meter wirkt. Bewegt sich die Wand nicht, ist die Strecke null, und damit auch die Arbeit an der Wand. Das Kind wird trotzdem müde, weil seine Muskeln intern Energie umsetzen.",
+      "## Energie ist gespeicherte Arbeit",
+      "Energie ist die Fähigkeit, Arbeit zu verrichten. Wer eine Kiste hochhebt, steckt Arbeit hinein. Diese Arbeit ist nicht weg: Sie steckt als Lageenergie in der Kiste, und fällt sie herunter, wird sie wieder frei. Die Lageenergie ist E = m · g · h.",
+      "Ein bewegter Körper hat Bewegungsenergie (kinetische Energie): E = ½ · m · v². Das Quadrat ist entscheidend. Doppelte Geschwindigkeit heißt vierfache Energie.",
+      "## Die Falle: doppelt so schnell, viermal so gefährlich",
+      "Ein Auto mit 100 km/h hat nicht doppelt, sondern viermal so viel Bewegungsenergie wie mit 50 km/h. Beim Bremsen muss diese Energie in Wärme umgewandelt werden. Deshalb ist der Bremsweg (bei gleicher Bremskraft) viermal so lang, und ein Aufprall bei 100 km/h ist viel mehr als doppelt so verheerend wie bei 50.",
+      "## Wie es weitergeht",
+      "Die Kiste fällt, Lageenergie wird zu Bewegungsenergie, beim Aufprall zu Wärme und Schall. Verschwindet dabei je etwas? Die Antwort ist eines der tiefsten Prinzipien der Physik."
+     ],
+     "key": [
+      "Arbeit W = Kraft × Weg in Kraftrichtung, Einheit Joule.",
+      "Ohne Weg keine Arbeit, auch wenn man sich anstrengt.",
+      "Lageenergie E = m · g · h, Bewegungsenergie E = ½ · m · v².",
+      "Doppelte Geschwindigkeit heißt vierfache Bewegungsenergie."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Arbeit",
+       "b": "W = F · s: Kraft mal Weg in Kraftrichtung, Einheit Joule.",
+       "id": "physik.m3.l1.k1"
+      },
+      {
+       "f": "Joule (J)",
+       "b": "Einheit von Arbeit und Energie: 1 J = 1 N · m.",
+       "id": "physik.m3.l1.k2"
+      },
+      {
+       "f": "Lageenergie",
+       "b": "Energie durch Höhe im Schwerefeld: E = m · g · h.",
+       "id": "physik.m3.l1.k3"
+      },
+      {
+       "f": "Bewegungsenergie",
+       "b": "Kinetische Energie: E = ½ · m · v².",
+       "id": "physik.m3.l1.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Ein Kind drückt eine Minute lang gegen eine Wand, die sich nicht bewegt. Wie viel Arbeit verrichtet es an der Wand?",
+       "o": [
+        "Keine",
+        "Sehr viel",
+        "Genau 1 Joule",
+        "Das hängt von der Kraft ab"
+       ],
+       "a": 0,
+       "e": "Ohne Weg keine Arbeit: W = F · s, und s ist null.",
+       "s": 1,
+       "id": "physik.m3.l1.q1"
+      },
+      {
+       "t": "num",
+       "q": "Du hebst eine Kiste mit 200 N Gewichtskraft 1,5 Meter hoch. Wie viel Arbeit in Joule verrichtest du?",
+       "a": 300,
+       "unit": "J",
+       "tol": 0,
+       "e": "W = F · s = 200 N × 1,5 m = 300 J.",
+       "s": 1,
+       "id": "physik.m3.l1.q2"
+      },
+      {
+       "t": "num",
+       "q": "Ein Auto (1.000 kg) fährt 20 m/s. Wie groß ist seine Bewegungsenergie in Kilojoule?",
+       "a": 200,
+       "unit": "kJ",
+       "tol": 0,
+       "e": "E = ½ · 1.000 · 20² = 200.000 J = 200 kJ.",
+       "s": 2,
+       "id": "physik.m3.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Auto beschleunigt von 50 auf 100 km/h. Wie ändert sich seine Bewegungsenergie?",
+       "o": [
+        "Sie vervierfacht sich",
+        "Sie verdoppelt sich",
+        "Sie bleibt gleich",
+        "Sie verdreifacht sich"
+       ],
+       "a": 0,
+       "e": "E wächst mit v²: doppelte Geschwindigkeit, vierfache Energie.",
+       "s": 3,
+       "id": "physik.m3.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Warum ist der Bremsweg bei doppelter Geschwindigkeit etwa viermal so lang?",
+       "o": [
+        "Die Bewegungsenergie ist viermal so groß",
+        "Die Bremsen werden heiß und dadurch viel schwächer",
+        "Die Reaktionszeit verdoppelt sich",
+        "Die Reifen haften schlechter"
+       ],
+       "a": 0,
+       "e": "Bei gleicher Bremskraft ist der Bremsweg proportional zur Energie, also zu v².",
+       "s": 3,
+       "id": "physik.m3.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m3.l2",
+     "title": "Energieerhaltung",
+     "min": 9,
+     "goal": "Du verstehst, dass Energie nie entsteht oder vergeht, sondern nur umgewandelt wird, und kannst damit Aufgaben ohne Kräfte lösen.",
+     "body": [
+      "Feynman erklärte die Energieerhaltung mit einem Kind, das 28 Bauklötze hat. Die Mutter zählt jeden Abend: immer 28. Mal sind es scheinbar weniger, doch dann liegen welche unter dem Teppich oder im Badewasser. Die Mutter lernt, wo sie suchen muss. Mit Energie ist es genauso: Sie verschwindet nie, sie versteckt sich nur in neuen Formen.",
+      "## Der Erhaltungssatz",
+      "Energie kann weder erzeugt noch vernichtet werden. Sie wird nur von einer Form in eine andere umgewandelt: Lageenergie in Bewegungsenergie, Bewegungsenergie in Wärme, chemische Energie in elektrische. In einem abgeschlossenen System bleibt die Summe immer gleich. Bis heute hat man keine einzige Ausnahme gefunden.",
+      "## Ein Werkzeug, das Kräfte erspart",
+      "Ein Stein fällt aus 20 Metern Höhe. Wie schnell ist er unten? Mit Kräften und Beschleunigung ist das eine kleine Rechnung. Mit Energie geht es eleganter: Die Lageenergie oben, m · g · h, wird vollständig zu Bewegungsenergie unten, ½ · m · v². Die Masse kürzt sich, es bleibt v = √(2 · g · h) = √(2 · 10 · 20) = 20 m/s. Das Schöne: Es ist egal, ob der Stein senkrecht fällt oder eine reibungsfreie Rutsche hinuntergleitet. Unten ist er gleich schnell.",
+      "## Wohin verschwindet sie scheinbar?",
+      "Ein Pendel schwingt irgendwann aus. Ein rollender Ball bleibt liegen. Ist die Energie weg? Nein: Sie ist zu Wärme geworden, durch Reibung in der Aufhängung, am Boden und in der Luft. Diese Wärme ist schwer wiederzugewinnen, aber sie ist da. Wie in Feynmans Kinderzimmer muss man nur wissen, wo man suchen muss.",
+      "## Die Falle: das Perpetuum mobile",
+      "Seit Jahrhunderten bauen Erfinder Maschinen, die ewig laufen und dabei Arbeit liefern sollen: ein Perpetuum mobile. Die Energieerhaltung verbietet das. Eine Maschine kann nicht mehr Energie abgeben, als hineingesteckt wird. Patentämter wie das US-Patentamt verlangen für solche Erfindungen deshalb ein funktionierendes Modell.",
+      "## Wie es weitergeht",
+      "Energie sagt, wie viel Arbeit möglich ist. Oft wollen wir aber wissen, wie schnell sie fließt. Das ist die Leistung, und mit ihr lässt sich auch die Stromrechnung verstehen."
+     ],
+     "key": [
+      "Energie wird nie erzeugt oder vernichtet, nur umgewandelt.",
+      "Mit Energieerhaltung lassen sich viele Aufgaben ohne Kräfte lösen: v = √(2gh).",
+      "Scheinbar verschwundene Energie ist meist zu Wärme geworden.",
+      "Ein Perpetuum mobile ist unmöglich."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Energieerhaltung",
+       "b": "In einem abgeschlossenen System bleibt die Gesamtenergie konstant.",
+       "id": "physik.m3.l2.k1"
+      },
+      {
+       "f": "Perpetuum mobile",
+       "b": "Hypothetische Maschine, die ohne Energiezufuhr dauerhaft Arbeit leistet – unmöglich.",
+       "id": "physik.m3.l2.k2"
+      },
+      {
+       "f": "Abgeschlossenes System",
+       "b": "System, mit dem keine Energie ausgetauscht wird.",
+       "id": "physik.m3.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was sagt der Energieerhaltungssatz?",
+       "o": [
+        "Energie wird nur umgewandelt",
+        "Energie nimmt mit der Zeit ab",
+        "Energie entsteht durch Bewegung",
+        "Energie ist immer Wärme"
+       ],
+       "a": 0,
+       "e": "In einem abgeschlossenen System bleibt die Gesamtenergie gleich; sie wechselt nur die Form.",
+       "s": 1,
+       "id": "physik.m3.l2.q1"
+      },
+      {
+       "t": "num",
+       "q": "Ein Stein fällt ohne Luftwiderstand aus 5 m Höhe. Wie schnell ist er unten in m/s (g ≈ 10 m/s²)?",
+       "a": 10,
+       "unit": "m/s",
+       "tol": 0.2,
+       "e": "v = √(2 · g · h) = √(2 · 10 · 5) = √100 = 10 m/s.",
+       "s": 2,
+       "id": "physik.m3.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Zwei reibungsfreie Rutschen gleicher Höhe, eine steil, eine flach. Wie schnell sind die Kinder unten?",
+       "o": [
+        "Gleich schnell",
+        "Auf der steilen schneller",
+        "Auf der flachen schneller",
+        "Das hängt vom Gewicht ab"
+       ],
+       "a": 0,
+       "e": "Nur die Höhe zählt: Dieselbe Lageenergie wird zu derselben Bewegungsenergie.",
+       "s": 2,
+       "id": "physik.m3.l2.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum kann ein Perpetuum mobile, das dauerhaft Arbeit liefert, nicht funktionieren?",
+       "o": [
+        "Es würde Energie aus dem Nichts erzeugen",
+        "Die verwendeten Materialien sind immer zu schwer",
+        "Es fehlt die richtige Form",
+        "Es wäre zu laut"
+       ],
+       "a": 0,
+       "e": "Arbeit ohne Energiezufuhr würde den Energieerhaltungssatz verletzen.",
+       "s": 4,
+       "id": "physik.m3.l2.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Wo steckt die Energie eines ausschwingenden Pendels am Ende?",
+       "o": [
+        "Wärme in der Aufhängung",
+        "Wärme in der umgebenden Luft",
+        "Sie ist vernichtet",
+        "Sie wurde zu Masse"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Reibung wandelt die Schwingungsenergie in Wärme um. Vernichtet wird sie nicht.",
+       "s": 4,
+       "id": "physik.m3.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m3.l3",
+     "title": "Leistung: Wie schnell Energie fließt",
+     "min": 8,
+     "goal": "Du kannst Leistung und Energie unterscheiden, mit Watt und Kilowattstunden rechnen und Energiemengen im Alltag einordnen.",
+     "body": [
+      "Zwei Menschen steigen dieselbe Treppe hinauf, gleich schwer. Der eine joggt, der andere schlendert. Beide haben am Ende dieselbe Energie in Lageenergie umgesetzt. Trotzdem ist der Jogger außer Atem. Der Unterschied ist die Leistung.",
+      "## Leistung",
+      "Leistung ist Energie pro Zeit: P = E ÷ t. Die Einheit ist das Watt (W): 1 W ist 1 Joule pro Sekunde. Ein Mensch kann dauerhaft etwa 100 W leisten, ein trainierter Radprofi über eine Stunde rund 400 W. Ein Wasserkocher zieht etwa 2.000 W, ein großes Kraftwerk über eine Milliarde Watt.",
+      "## Die Kilowattstunde",
+      "Auf der Stromrechnung steht nicht Joule, sondern Kilowattstunden (kWh). Eine kWh ist die Energie, die bei 1.000 W Leistung in einer Stunde fließt. Das sind 1.000 W × 3.600 s = 3,6 Millionen Joule. Ein Wasserkocher mit 2.000 W braucht in einer halben Stunde also 1 kWh.",
+      "## Energie im Alltag einordnen",
+      "Mit diesen Einheiten lassen sich Größenordnungen vergleichen. Die Nahrung eines Tages, etwa 2.000 Kilokalorien, entspricht rund 8,4 Millionen Joule oder 2,3 kWh. Ein Liter Benzin enthält chemische Energie von rund 9 kWh. Ein Mensch, der einen ganzen Tag lang hart körperlich arbeitet, leistet vielleicht 1 kWh mechanische Arbeit. Fossile Energie ist unglaublich konzentriert.",
+      "## Die Falle: kW und kWh verwechseln",
+      "„Mein Speicher hat 10 kW“ und „mein Speicher hat 10 kWh“ sind zwei völlig verschiedene Aussagen. Kilowatt ist Leistung, also wie schnell. Kilowattstunde ist Energie, also wie viel. Die beiden verhalten sich wie Liter pro Minute und Liter.",
+      "## Wie es weitergeht",
+      "Energie ist nicht die einzige Größe, die erhalten bleibt. Wenn zwei Billardkugeln zusammenstoßen, gibt es noch eine zweite: den Impuls."
+     ],
+     "key": [
+      "Leistung P = Energie ÷ Zeit, Einheit Watt (J/s).",
+      "1 kWh = 3,6 Millionen Joule.",
+      "Ein Mensch leistet dauerhaft etwa 100 W; ein Liter Benzin enthält rund 9 kWh.",
+      "kW ist Leistung (wie schnell), kWh ist Energie (wie viel)."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+       "n": "BIPM: Das Internationale Einheitensystem (SI-Broschüre, 9. Auflage)",
+       "u": "https://www.bipm.org/en/publications/si-brochure"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Leistung",
+       "b": "Energie pro Zeit, P = E ÷ t, Einheit Watt.",
+       "id": "physik.m3.l3.k1"
+      },
+      {
+       "f": "Watt (W)",
+       "b": "Einheit der Leistung: 1 W = 1 J/s.",
+       "id": "physik.m3.l3.k2"
+      },
+      {
+       "f": "Kilowattstunde (kWh)",
+       "b": "Energieeinheit: 1 kW über 1 h = 3,6 Millionen J.",
+       "id": "physik.m3.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Ein Mensch (700 N) steigt in 10 Sekunden eine 3 m hohe Treppe hinauf. Welche Leistung bringt er in Watt auf?",
+       "a": 210,
+       "unit": "W",
+       "tol": 0,
+       "e": "Energie = 700 N × 3 m = 2.100 J. Leistung = 2.100 J ÷ 10 s = 210 W.",
+       "s": 1,
+       "id": "physik.m3.l3.q1"
+      },
+      {
+       "t": "num",
+       "q": "Ein Gerät mit 500 W läuft 4 Stunden. Wie viele Kilowattstunden verbraucht es?",
+       "a": 2,
+       "unit": "kWh",
+       "tol": 0,
+       "e": "0,5 kW × 4 h = 2 kWh.",
+       "s": 2,
+       "id": "physik.m3.l3.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Wie viele Joule sind eine Kilowattstunde?",
+       "o": [
+        "3,6 Millionen",
+        "1.000",
+        "3.600",
+        "60.000"
+       ],
+       "a": 0,
+       "e": "1.000 W × 3.600 s = 3.600.000 J.",
+       "s": 2,
+       "id": "physik.m3.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Etwa wie viel chemische Energie enthält ein Liter Benzin?",
+       "o": [
+        "Rund 9 kWh",
+        "Rund 0,1 kWh",
+        "Rund 1.000 kWh",
+        "Rund 9 Joule"
+       ],
+       "a": 0,
+       "e": "Rund 9 kWh – so viel, wie ein Mensch an mehreren Tagen harter Arbeit leistet.",
+       "s": 3,
+       "id": "physik.m3.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was ist richtig?",
+       "o": [
+        "kW misst Leistung, kWh misst Energie",
+        "kW und kWh sind dasselbe",
+        "kWh misst die Leistung pro Stunde und kW die Energie",
+        "kW misst Energie pro Jahr"
+       ],
+       "a": 0,
+       "e": "Kilowatt sagt, wie schnell Energie fließt, Kilowattstunde, wie viel insgesamt geflossen ist.",
+       "s": 4,
+       "id": "physik.m3.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m3.l4",
+     "title": "Impuls und Stöße",
+     "min": 9,
+     "goal": "Du verstehst den Impuls als zweite Erhaltungsgröße und kannst damit Stöße, Rückstoß und Airbags erklären.",
+     "body": [
+      "Beim Billard trifft die weiße Kugel frontal eine ruhende rote. Die weiße bleibt wie angenagelt stehen, die rote rollt mit derselben Geschwindigkeit weiter. Als hätte die weiße Kugel ihre Bewegung einfach weitergereicht. Genau das hat sie getan.",
+      "## Impuls",
+      "Der Impuls ist Masse mal Geschwindigkeit: p = m · v. Er hat wie die Geschwindigkeit eine Richtung. Ein langsamer Lkw kann denselben Impuls haben wie eine schnelle Gewehrkugel. In einem abgeschlossenen System bleibt der Gesamtimpuls immer erhalten, egal wie heftig die Körper zusammenstoßen.",
+      "## Elastisch und unelastisch",
+      "Bei einem elastischen Stoß bleibt auch die Bewegungsenergie erhalten, wie näherungsweise bei Billardkugeln. Bei einem unelastischen Stoß wird ein Teil der Bewegungsenergie in Wärme und Verformung umgewandelt, wie bei einem Autounfall. Der Impuls bleibt aber auch dann erhalten.",
+      "## Kraft und Zeit: Warum Airbags funktionieren",
+      "Eine Kraft ändert den Impuls, und zwar umso mehr, je länger sie wirkt: Kraft × Zeit = Impulsänderung. Bei einem Unfall muss der Impuls deines Körpers auf null. Das ist nicht zu ändern. Aber man kann die Zeit verlängern, in der das geschieht. Ein Airbag, eine Knautschzone oder ein weicher Boden strecken das Abbremsen auf eine längere Zeit. Dieselbe Impulsänderung braucht dann eine viel kleinere Kraft.",
+      "## Die Falle: Energie und Impuls verwechseln",
+      "Beide werden aus Masse und Geschwindigkeit berechnet, beide bleiben erhalten. Doch der Impuls bleibt bei jedem Stoß erhalten, die Bewegungsenergie nur bei elastischen. Und der Impuls hat eine Richtung, die Energie nicht. Zwei gleich schwere Kugeln, die mit gleichem Tempo aufeinander zurasen, haben zusammen den Impuls null, aber viel Bewegungsenergie.",
+      "## Rückblick und wie es weitergeht",
+      "Energie und Impuls sind die großen Erhaltungsgrößen der Mechanik. Sie gelten auch dort, wo Newtons Gesetze später versagen, in der Relativität und in der Quantenphysik. Modul 4 wendet sich nun Bewegungen zu, die sich wiederholen: Schwingungen und Wellen."
+     ],
+     "key": [
+      "Impuls p = m · v, mit Richtung.",
+      "Der Gesamtimpuls bleibt bei jedem Stoß erhalten.",
+      "Elastisch: auch Bewegungsenergie erhalten; unelastisch: Teil wird Wärme.",
+      "Kraft × Zeit = Impulsänderung: längere Bremszeit, kleinere Kraft (Airbag)."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Impuls",
+       "b": "p = m · v: Masse mal Geschwindigkeit, mit Richtung.",
+       "id": "physik.m3.l4.k1"
+      },
+      {
+       "f": "Impulserhaltung",
+       "b": "In einem abgeschlossenen System bleibt der Gesamtimpuls konstant.",
+       "id": "physik.m3.l4.k2"
+      },
+      {
+       "f": "Elastischer Stoß",
+       "b": "Stoß, bei dem auch die Bewegungsenergie erhalten bleibt.",
+       "id": "physik.m3.l4.k3"
+      },
+      {
+       "f": "Kraftstoß",
+       "b": "Kraft × Zeit; entspricht der Impulsänderung.",
+       "id": "physik.m3.l4.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Welchen Impuls hat ein Ball von 0,5 kg, der mit 8 m/s fliegt? Antwort in kg·m/s.",
+       "a": 4,
+       "unit": "kg·m/s",
+       "tol": 0,
+       "e": "p = m · v = 0,5 × 8 = 4 kg·m/s.",
+       "s": 1,
+       "id": "physik.m3.l4.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was bleibt bei jedem Stoß in einem abgeschlossenen System erhalten?",
+       "o": [
+        "Der Gesamtimpuls",
+        "Die Geschwindigkeit jedes Körpers",
+        "Die Bewegungsenergie immer",
+        "Die Form der Körper"
+       ],
+       "a": 0,
+       "e": "Der Gesamtimpuls bleibt immer erhalten. Bewegungsenergie nur bei elastischen Stößen.",
+       "s": 1,
+       "id": "physik.m3.l4.q2"
+      },
+      {
+       "t": "num",
+       "q": "Ein Wagen (2 kg, 3 m/s) stößt auf einen ruhenden Wagen (1 kg). Beide kleben zusammen. Wie schnell fahren sie danach in m/s?",
+       "a": 2,
+       "unit": "m/s",
+       "tol": 0,
+       "e": "Impuls vorher: 2 × 3 = 6. Nachher: 3 kg × v = 6, also v = 2 m/s.",
+       "s": 2,
+       "id": "physik.m3.l4.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum schützt ein Airbag?",
+       "o": [
+        "Er verlängert die Bremszeit, senkt so die Kraft",
+        "Er verringert den Impuls des Körpers auf der Stelle",
+        "Er erhöht die Masse des Fahrers",
+        "Er hebt die Trägheit auf"
+       ],
+       "a": 0,
+       "e": "Die Impulsänderung ist festgelegt. Längere Zeit bedeutet kleinere Kraft.",
+       "s": 3,
+       "id": "physik.m3.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Zwei gleiche Kugeln rasen mit gleichem Tempo frontal aufeinander zu. Wie groß ist ihr Gesamtimpuls?",
+       "o": [
+        "Null",
+        "Doppelt so groß wie einer",
+        "Unendlich",
+        "Er ist nicht definiert"
+       ],
+       "a": 0,
+       "e": "Die Impulse haben entgegengesetzte Richtung und heben sich auf. Die Bewegungsenergie ist trotzdem groß.",
+       "s": 4,
+       "id": "physik.m3.l4.q5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "physik.m4",
+   "level": 2,
+   "title": "Schwingungen und Wellen",
+   "desc": "Bewegungen, die sich wiederholen: Pendel und Resonanz, Wellen und ihre Eigenschaften, Schall und das seltsame Verhalten, wenn sich Wellen überlagern.",
+   "lessons": [
+    {
+     "id": "physik.m4.l1",
+     "title": "Schwingungen und Resonanz",
+     "min": 9,
+     "goal": "Du verstehst, was eine Schwingung ausmacht, wovon die Schwingungsdauer eines Pendels abhängt und warum Resonanz Brücken zerstören kann.",
+     "body": [
+      "1583 soll der junge Galilei im Dom von Pisa einen schwingenden Kronleuchter beobachtet haben. Mit seinem Puls als Uhr bemerkte er: Egal ob der Leuchter weit oder wenig ausschwang, jede Schwingung dauerte gleich lang. Aus dieser Beobachtung wurde später die Pendeluhr, für fast 300 Jahre die genaueste Uhr der Welt.",
+      "## Was eine Schwingung ist",
+      "Eine Schwingung ist eine Bewegung, die sich regelmäßig um eine Ruhelage wiederholt. Eine rückstellende Kraft zieht den Körper zurück, seine Trägheit trägt ihn über die Ruhelage hinaus. Dabei wechselt die Energie ständig zwischen Lage- und Bewegungsenergie. Die Dauer einer vollen Schwingung heißt Periode T, die Zahl der Schwingungen pro Sekunde Frequenz f = 1 ÷ T, gemessen in Hertz (Hz).",
+      "## Das Fadenpendel",
+      "Für kleine Ausschläge hängt die Periode eines Pendels nur von seiner Länge und von g ab: T = 2π · √(L ÷ g). Nicht von der Masse, und kaum von der Weite des Ausschlags, genau wie Galilei beobachtet hatte. Ein Pendel von etwa einem Meter Länge braucht rund 2 Sekunden für eine volle Schwingung.",
+      "## Resonanz",
+      "Jedes schwingfähige System hat eine Eigenfrequenz, mit der es von selbst schwingt. Stößt man es im Takt dieser Frequenz immer wieder an, wächst die Schwingung mit jedem Stoß. Das ist Resonanz. Jedes Kind auf einer Schaukel nutzt sie: kleine Schübe im richtigen Moment, und die Schaukel fliegt hoch.",
+      "## Die Falle: kleine Kräfte, große Wirkung",
+      "Resonanz kann gefährlich werden. 2000 begann die neue Millennium Bridge in London bei der Eröffnung seitlich zu schwanken. Die Fußgänger passten ihren Schritt unbewusst an das Schwanken an und verstärkten es so. Die Brücke wurde nach zwei Tagen gesperrt und mit Dämpfern nachgerüstet. Ingenieure müssen deshalb immer prüfen, ob eine Eigenfrequenz ihres Bauwerks angeregt werden kann.",
+      "## Wie es weitergeht",
+      "Eine Schwingung bleibt an ihrem Ort. Doch wenn schwingende Teilchen ihre Nachbarn anstoßen, wandert die Bewegung weiter, ohne dass die Teilchen mitwandern. Das ist eine Welle."
+     ],
+     "key": [
+      "Schwingung: Wiederholung um eine Ruhelage, Energie pendelt zwischen Lage und Bewegung.",
+      "Frequenz f = 1 ÷ Periode T, Einheit Hertz.",
+      "Fadenpendel: T = 2π · √(L ÷ g), unabhängig von der Masse.",
+      "Resonanz: Anregung mit der Eigenfrequenz schaukelt die Schwingung auf."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+       "n": "LEIFIphysik: Physik-Lernplattform (Joachim Herz Stiftung)",
+       "u": "https://www.leifiphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Periode",
+       "b": "Dauer einer vollen Schwingung, T.",
+       "id": "physik.m4.l1.k1"
+      },
+      {
+       "f": "Frequenz",
+       "b": "Schwingungen pro Sekunde, f = 1/T, Einheit Hertz (Hz).",
+       "id": "physik.m4.l1.k2"
+      },
+      {
+       "f": "Eigenfrequenz",
+       "b": "Frequenz, mit der ein System von selbst schwingt.",
+       "id": "physik.m4.l1.k3"
+      },
+      {
+       "f": "Resonanz",
+       "b": "Starkes Aufschaukeln bei Anregung mit der Eigenfrequenz.",
+       "id": "physik.m4.l1.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Ein Pendel braucht 0,5 Sekunden für eine volle Schwingung. Wie groß ist seine Frequenz in Hertz?",
+       "a": 2,
+       "unit": "Hz",
+       "tol": 0,
+       "e": "f = 1 ÷ T = 1 ÷ 0,5 s = 2 Hz.",
+       "s": 1,
+       "id": "physik.m4.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Wovon hängt die Schwingungsdauer eines Fadenpendels (bei kleinem Ausschlag) ab?",
+       "o": [
+        "Von Länge und Fallbeschleunigung",
+        "Von der Masse des angehängten Gewichts",
+        "Von der Weite des Ausschlags",
+        "Von der Farbe des Fadens"
+       ],
+       "a": 0,
+       "e": "T = 2π · √(L ÷ g). Die Masse kürzt sich heraus, wie beim freien Fall.",
+       "s": 2,
+       "id": "physik.m4.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Pendel wird viermal so lang. Wie ändert sich seine Schwingungsdauer?",
+       "o": [
+        "Sie verdoppelt sich",
+        "Sie vervierfacht sich",
+        "Sie halbiert sich",
+        "Sie bleibt gleich"
+       ],
+       "a": 0,
+       "e": "T wächst mit der Wurzel der Länge: √4 = 2.",
+       "s": 2,
+       "id": "physik.m4.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum schwankte die Millennium Bridge in London im Jahr 2000?",
+       "o": [
+        "Fußgänger regten ihre Eigenfrequenz an",
+        "Ein Sturm drückte sie mit Wucht zur Seite",
+        "Das Fundament war gebrochen",
+        "Ein Schiff hatte sie gerammt"
+       ],
+       "a": 0,
+       "e": "Die Schritte vieler Menschen gerieten in Resonanz mit der Brücke und schaukelten sie auf.",
+       "s": 4,
+       "id": "physik.m4.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Wie schaukelt man ein Kind auf der Schaukel am wirksamsten hoch?",
+       "o": [
+        "Im Takt der Eigenfrequenz anstoßen",
+        "Möglichst schnell und unregelmäßig schubsen",
+        "Einmal sehr kräftig stoßen",
+        "Die Ketten verkürzen und warten"
+       ],
+       "a": 0,
+       "e": "Kleine Stöße im Takt der Eigenfrequenz addieren sich: Resonanz.",
+       "s": 4,
+       "id": "physik.m4.l1.q5"
+      }
+     ],
+     "figs": [
+      {
+       "w": "pendel",
+       "cap": "Ändere die Länge des Pendels und vergleiche die Schwingungsdauer auf Erde und Mond.",
+       "after": 4
+      }
+     ]
+    },
+    {
+     "id": "physik.m4.l2",
+     "title": "Wellen",
+     "min": 9,
+     "goal": "Du verstehst, was bei einer Welle wandert und was nicht, und kannst mit der Wellengleichung c = λ · f rechnen.",
+     "body": [
+      "Im Stadion steht eine Zuschauerreihe nach der anderen auf und setzt sich wieder. Eine La-Ola-Welle rast um das ganze Rund. Doch kein einziger Zuschauer hat seinen Platz verlassen. Was wandert hier eigentlich?",
+      "## Was eine Welle ist",
+      "Eine Welle ist eine Störung, die sich ausbreitet und dabei Energie transportiert, aber keine Materie. Jedes Teilchen schwingt nur an seinem Platz und stößt seinen Nachbarn an. So wandert die Bewegung weiter. Ein Korken auf dem See hüpft auf und ab, wenn eine Welle vorbeizieht, aber er reist nicht mit ihr ans Ufer.",
+      "## Längs und quer",
+      "Bei einer Transversalwelle (Querwelle) schwingen die Teilchen quer zur Ausbreitungsrichtung, wie bei einem geschüttelten Seil. Bei einer Longitudinalwelle (Längswelle) schwingen sie in Ausbreitungsrichtung hin und her, wie bei einer angestoßenen Spiralfeder. Schall in Luft ist eine Längswelle.",
+      "## Die Wellengleichung",
+      "Jede Welle hat eine Wellenlänge λ (Lambda), den Abstand von Berg zu Berg, und eine Frequenz f. Daraus folgt ihre Ausbreitungsgeschwindigkeit: c = λ · f. In jeder Schwingung rückt die Welle um eine Wellenlänge vor, und es gibt f Schwingungen pro Sekunde. Diese einfache Gleichung gilt für Wasserwellen, Schall und Licht gleichermaßen.",
+      "## Die Falle: Die Frequenz bestimmt das Medium nicht",
+      "Läuft eine Welle von einem Medium in ein anderes, etwa Schall von Luft in Wasser, ändert sich ihre Geschwindigkeit. Die Frequenz bleibt aber gleich, denn sie wird von der Quelle vorgegeben. Also ändert sich die Wellenlänge. Ein Ton klingt unter Wasser nicht höher, obwohl Schall dort über viermal so schnell ist.",
+      "## Wie es weitergeht",
+      "Die bekannteste Welle unseres Alltags hören wir ständig: Schall. Die nächste Lektion zeigt, was Tonhöhe, Lautstärke und Dezibel physikalisch bedeuten."
+     ],
+     "key": [
+      "Eine Welle transportiert Energie, keine Materie.",
+      "Querwelle: Schwingung quer; Längswelle: Schwingung in Ausbreitungsrichtung.",
+      "Wellengleichung: c = λ · f.",
+      "Beim Übergang in ein anderes Medium bleibt die Frequenz, die Wellenlänge ändert sich."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Welle",
+       "b": "Sich ausbreitende Störung, die Energie, aber keine Materie transportiert.",
+       "id": "physik.m4.l2.k1"
+      },
+      {
+       "f": "Wellenlänge λ",
+       "b": "Abstand zweier benachbarter Wellenberge.",
+       "id": "physik.m4.l2.k2"
+      },
+      {
+       "f": "Wellengleichung",
+       "b": "c = λ · f: Geschwindigkeit = Wellenlänge × Frequenz.",
+       "id": "physik.m4.l2.k3"
+      },
+      {
+       "f": "Longitudinalwelle",
+       "b": "Längswelle: Teilchen schwingen in Ausbreitungsrichtung, etwa Schall.",
+       "id": "physik.m4.l2.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was transportiert eine Welle?",
+       "o": [
+        "Energie, aber keine Materie",
+        "Materie, aber keine Energie",
+        "Materie und Energie",
+        "Weder noch"
+       ],
+       "a": 0,
+       "e": "Die Teilchen schwingen am Ort. Weiter wandert nur die Störung mit ihrer Energie.",
+       "s": 1,
+       "id": "physik.m4.l2.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Welche Art Welle ist Schall in der Luft?",
+       "o": [
+        "Eine Längswelle",
+        "Eine Querwelle",
+        "Gar keine Welle",
+        "Eine stehende Welle"
+       ],
+       "a": 0,
+       "e": "Die Luftteilchen schwingen in Ausbreitungsrichtung hin und her: Verdichtung und Verdünnung.",
+       "s": 2,
+       "id": "physik.m4.l2.q2"
+      },
+      {
+       "t": "num",
+       "q": "Eine Schallwelle hat 340 Hz Frequenz, Schall ist 340 m/s schnell. Wie lang ist die Welle in Metern?",
+       "a": 1,
+       "unit": "m",
+       "tol": 0,
+       "e": "λ = c ÷ f = 340 ÷ 340 = 1 m.",
+       "s": 3,
+       "id": "physik.m4.l2.q3"
+      },
+      {
+       "t": "num",
+       "q": "Ein Radiosender sendet bei 100 MHz. Radiowellen sind 300.000 km/s schnell. Wie lang ist die Welle in Metern?",
+       "a": 3,
+       "unit": "m",
+       "tol": 0,
+       "e": "λ = c ÷ f = 3 · 10⁸ m/s ÷ 10⁸ Hz = 3 m.",
+       "s": 3,
+       "id": "physik.m4.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Schall geht von Luft in Wasser über, wo er schneller ist. Was bleibt gleich?",
+       "o": [
+        "Die Frequenz",
+        "Die Wellenlänge",
+        "Die Geschwindigkeit",
+        "Gar nichts"
+       ],
+       "a": 0,
+       "e": "Die Quelle gibt die Frequenz vor. Bei höherer Geschwindigkeit wird die Welle länger.",
+       "s": 4,
+       "id": "physik.m4.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m4.l3",
+     "title": "Schall",
+     "min": 8,
+     "goal": "Du verstehst, was Tonhöhe und Lautstärke physikalisch sind, wie die Dezibel-Skala funktioniert und was der Doppler-Effekt ist.",
+     "body": [
+      "Ein Gewitter. Du siehst den Blitz und zählst: einundzwanzig, zweiundzwanzig, dreiundzwanzig – dann kracht der Donner. Das Gewitter ist etwa einen Kilometer entfernt. Diese Faustregel funktioniert, weil Licht fast sofort ankommt, Schall aber gemächlich reist.",
+      "## Schall ist eine Druckwelle",
+      "Schall ist eine Längswelle: Eine Lautsprechermembran drückt die Luft zusammen und lässt sie wieder auseinander. Diese Verdichtungen wandern mit rund 340 m/s durch die Luft. Im Vakuum gibt es keinen Schall, weil nichts da ist, was schwingen könnte. Explosionen in Weltraumfilmen sind physikalisch lautlos.",
+      "## Tonhöhe und Lautstärke",
+      "Die Tonhöhe ist die Frequenz. Der Kammerton a hat 440 Hz. Eine Oktave höher bedeutet doppelte Frequenz. Menschen hören etwa von 20 Hz bis 20.000 Hz, mit dem Alter sinkt die obere Grenze. Die Lautstärke hängt von der Stärke der Druckschwankungen ab.",
+      "## Dezibel",
+      "Unser Ohr umfasst einen riesigen Bereich: Der lauteste erträgliche Schall trägt etwa eine Billion Mal so viel Energie wie der leiseste hörbare. Deshalb misst man in Dezibel (dB), einer logarithmischen Skala. Plus 10 dB bedeutet zehnfache Schallintensität. Das Ohr empfindet das ungefähr als doppelt so laut. Ab etwa 85 dB über längere Zeit droht Gehörschaden.",
+      "## Die Falle: der Doppler-Effekt",
+      "Ein Krankenwagen fährt mit Sirene vorbei. Beim Heranfahren klingt sie höher, beim Wegfahren tiefer. Die Sirene ändert ihren Ton nicht. Doch beim Heranfahren holt der Wagen seine eigenen Wellen ein, sie kommen gestaucht an, mit höherer Frequenz. Beim Wegfahren werden sie gedehnt. Dieser Doppler-Effekt gilt auch für Licht. Mit ihm entdeckten Astronomen, dass sich fast alle Galaxien von uns entfernen.",
+      "## Wie es weitergeht",
+      "Wenn zwei Wellen am selben Ort zusammentreffen, passiert etwas, das Teilchen nie tun würden: Sie können sich gegenseitig auslöschen. Dieses Verhalten wird später zum Schlüssel für die Quantenphysik."
+     ],
+     "key": [
+      "Schall ist eine Druckwelle, etwa 340 m/s in Luft; im Vakuum gibt es keinen Schall.",
+      "Tonhöhe = Frequenz; eine Oktave höher = doppelte Frequenz.",
+      "Dezibel ist logarithmisch: +10 dB = zehnfache Intensität.",
+      "Doppler-Effekt: bewegte Quelle, veränderte Frequenz beim Hörer."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 1 (Mechanik, Wellen, Wärme), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+       "n": "HyperPhysics, Georgia State University",
+       "u": "http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Schallgeschwindigkeit",
+       "b": "In Luft bei 20 °C etwa 343 m/s; Faustregel 3 Sekunden pro Kilometer.",
+       "id": "physik.m4.l3.k1"
+      },
+      {
+       "f": "Dezibel (dB)",
+       "b": "Logarithmisches Maß: +10 dB bedeutet zehnfache Schallintensität.",
+       "id": "physik.m4.l3.k2"
+      },
+      {
+       "f": "Doppler-Effekt",
+       "b": "Frequenzänderung durch Bewegung von Quelle oder Beobachter.",
+       "id": "physik.m4.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Zwischen Blitz und Donner vergehen 6 Sekunden. Wie weit ist das Gewitter etwa in Kilometern (Schall ≈ 340 m/s)?",
+       "a": 2,
+       "unit": "km",
+       "tol": 0.15,
+       "e": "6 s × 340 m/s ≈ 2.040 m, also rund 2 km. Faustregel: 3 Sekunden pro Kilometer.",
+       "s": 1,
+       "id": "physik.m4.l3.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Warum hört man im Weltraum keine Explosion?",
+       "o": [
+        "Ohne Luft gibt es nichts, das schwingt",
+        "Der Schall ist dort viel zu schnell zum Hören",
+        "Explosionen sind dort zu klein",
+        "Die Ohren funktionieren dort nicht"
+       ],
+       "a": 0,
+       "e": "Schall braucht ein Medium. Im Vakuum kann er sich nicht ausbreiten.",
+       "s": 1,
+       "id": "physik.m4.l3.q2"
+      },
+      {
+       "t": "num",
+       "q": "Der Kammerton a hat 440 Hz. Welche Frequenz hat das a eine Oktave höher in Hertz?",
+       "a": 880,
+       "unit": "Hz",
+       "tol": 0,
+       "e": "Eine Oktave höher heißt doppelte Frequenz: 2 × 440 = 880 Hz.",
+       "s": 2,
+       "id": "physik.m4.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Geräusch steigt von 60 dB auf 80 dB. Wie ändert sich die Schallintensität?",
+       "o": [
+        "Sie verhundertfacht sich",
+        "Sie steigt um ein Drittel",
+        "Sie verdoppelt sich",
+        "Sie steigt um 20 %"
+       ],
+       "a": 0,
+       "e": "Jede 10 dB bedeuten Faktor 10: Zweimal 10 dB sind Faktor 100.",
+       "s": 3,
+       "id": "physik.m4.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Warum klingt eine vorbeifahrende Sirene erst höher, dann tiefer?",
+       "o": [
+        "Die Wellen werden gestaucht, dann gedehnt",
+        "Der Fahrer verstellt beim Vorbeifahren den Ton",
+        "Der Wind trägt den Schall",
+        "Das Ohr ermüdet"
+       ],
+       "a": 0,
+       "e": "Die Bewegung der Quelle ändert die Frequenz, die beim Hörer ankommt: Doppler-Effekt.",
+       "s": 4,
+       "id": "physik.m4.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m4.l4",
+     "title": "Interferenz: Wenn Wellen sich überlagern",
+     "min": 9,
+     "goal": "Du verstehst, wie Wellen sich verstärken und auslöschen können, und weißt, warum der Doppelspalt Licht als Welle entlarvt.",
+     "body": [
+      "Ein Kopfhörer mit Geräuschunterdrückung macht das Brummen im Flugzeug leise. Er tut das nicht, indem er etwas dämpft, sondern indem er selbst Schall hinzufügt. Mehr Schall ergibt weniger Lärm. Wie kann das sein?",
+      "## Überlagerung",
+      "Treffen zwei Wellen am selben Ort zusammen, addieren sich ihre Auslenkungen einfach. Treffen Berg auf Berg, entsteht ein doppelt so hoher Berg: konstruktive Interferenz. Trifft Berg auf Tal, heben sie sich auf: destruktive Interferenz. Der Kopfhörer misst das Brummen und erzeugt genau die Gegenwelle, Tal gegen Berg. Was übrig bleibt, ist Stille.",
+      "## Zwei Quellen, ein Muster",
+      "Zwei Steine fallen nebeneinander ins Wasser. Ihre Kreiswellen überlagern sich. An manchen Stellen treffen immer Berg auf Berg, dort schaukelt das Wasser stark. An anderen trifft immer Berg auf Tal, dort bleibt es ruhig. Es entsteht ein festes Muster aus Streifen: ein Interferenzmuster. Ob an einer Stelle Verstärkung oder Auslöschung herrscht, hängt davon ab, ob die Wege von den beiden Quellen sich um ganze oder halbe Wellenlängen unterscheiden.",
+      "## Youngs Doppelspalt",
+      "Um 1801 schickte der englische Gelehrte Thomas Young Licht durch zwei schmale, eng benachbarte Spalte. Wäre Licht ein Strom kleiner Kügelchen, wie Newton gedacht hatte, sähe man auf dem Schirm zwei helle Streifen. Young sah aber viele helle und dunkle Streifen: ein Interferenzmuster. Licht plus Licht konnte Dunkelheit ergeben. Das ging nur, wenn Licht eine Welle ist.",
+      "## Die Falle: Interferenz ist überall – wenn man hinsieht",
+      "Seifenblasen und Ölflecken schillern bunt, obwohl sie farblos sind. Das Licht wird an der Ober- und Unterseite der dünnen Schicht reflektiert, und je nach Dicke verstärken sich manche Farben und andere löschen sich aus. Interferenz ist kein Laborkuriosum. Man übersieht sie nur leicht.",
+      "## Rückblick und wie es weitergeht",
+      "Schwingungen, Wellen, Schall und Interferenz: Du kennst jetzt die Sprache der Wellen. Merk dir besonders den Doppelspalt. Rund hundert Jahre nach Young schickte man einzelne Lichtteilchen hindurch, und es entstand trotzdem ein Interferenzmuster. Das ist das Tor zur Quantenphysik. Vorher aber wenden wir uns in Modul 5 der Wärme zu."
+     ],
+     "key": [
+      "Wellen überlagern sich durch Addition ihrer Auslenkungen.",
+      "Berg auf Berg: Verstärkung; Berg auf Tal: Auslöschung.",
+      "Halbe Wellenlänge Wegunterschied: Auslöschung; ganze: Verstärkung.",
+      "Youngs Doppelspalt (um 1801) zeigte: Licht ist eine Welle."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Interferenz",
+       "b": "Überlagerung von Wellen mit Verstärkung oder Auslöschung.",
+       "id": "physik.m4.l4.k1"
+      },
+      {
+       "f": "Konstruktive Interferenz",
+       "b": "Berg trifft Berg: Die Welle wird verstärkt.",
+       "id": "physik.m4.l4.k2"
+      },
+      {
+       "f": "Destruktive Interferenz",
+       "b": "Berg trifft Tal: Die Wellen löschen sich aus.",
+       "id": "physik.m4.l4.k3"
+      },
+      {
+       "f": "Doppelspalt",
+       "b": "Versuch von Young: Licht durch zwei Spalte erzeugt ein Streifenmuster.",
+       "id": "physik.m4.l4.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was passiert, wenn ein Wellenberg auf ein gleich großes Wellental trifft?",
+       "o": [
+        "Sie löschen sich aus",
+        "Es entsteht ein doppelter Berg",
+        "Die Wellen prallen ab",
+        "Die Frequenz verdoppelt sich"
+       ],
+       "a": 0,
+       "e": "Berg und Tal addieren sich zu null: destruktive Interferenz.",
+       "s": 1,
+       "id": "physik.m4.l4.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Wie funktioniert aktive Geräuschunterdrückung?",
+       "o": [
+        "Sie erzeugt eine Gegenwelle",
+        "Sie dämpft mit dickem Schaumstoff",
+        "Sie macht die Musik lauter",
+        "Sie filtert die Luft"
+       ],
+       "a": 0,
+       "e": "Der Kopfhörer erzeugt eine Welle, deren Täler auf die Berge des Lärms treffen.",
+       "s": 1,
+       "id": "physik.m4.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Wann löschen sich die Wellen zweier Quellen an einem Punkt aus?",
+       "o": [
+        "Bei einem Wegunterschied von einer halben Wellenlänge",
+        "Bei gleich langen Wegen",
+        "Bei einem Wegunterschied von einer ganzen Wellenlänge",
+        "Nie, Wellen addieren sich immer"
+       ],
+       "a": 0,
+       "e": "Ein halber Wellenlängenunterschied bringt Berg auf Tal. Eine ganze Wellenlänge bringt wieder Berg auf Berg.",
+       "s": 2,
+       "id": "physik.m4.l4.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Was bewies Youngs Doppelspaltversuch um 1801?",
+       "o": [
+        "Licht verhält sich wie eine Welle",
+        "Licht besteht aus kleinen Kügelchen",
+        "Licht ist unendlich schnell",
+        "Licht braucht kein Medium"
+       ],
+       "a": 0,
+       "e": "Nur Wellen können sich gegenseitig auslöschen und ein Streifenmuster erzeugen.",
+       "s": 3,
+       "id": "physik.m4.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Warum schillern Seifenblasen bunt?",
+       "o": [
+        "Licht interferiert an der dünnen Haut",
+        "Die Seife enthält winzige bunte Farbstoffe",
+        "Die Luft darin ist gefärbt",
+        "Sie spiegeln den Regenbogen"
+       ],
+       "a": 0,
+       "e": "Reflexionen an Ober- und Unterseite überlagern sich; je nach Dicke werden andere Farben verstärkt.",
+       "s": 4,
+       "id": "physik.m4.l4.q5"
+      }
+     ],
+     "figs": [
+      {
+       "w": "welle",
+       "cap": "Zwei Quellen senden Wellen aus. Ändere Abstand und Wellenlänge und beobachte die hellen und dunklen Streifen.",
+       "after": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "physik.m5",
+   "level": 2,
+   "title": "Wärme und Entropie",
+   "desc": "Was Temperatur wirklich ist, wie Wärme wandert, warum keine Maschine Wärme vollständig in Arbeit verwandeln kann und warum die Zeit nur in eine Richtung läuft.",
+   "lessons": [
+    {
+     "id": "physik.m5.l1",
+     "title": "Temperatur und Teilchen",
+     "min": 9,
+     "goal": "Du verstehst Temperatur als Bewegung von Teilchen, kennst die Kelvin-Skala und den absoluten Nullpunkt.",
+     "body": [
+      "1827 betrachtete der Botaniker Robert Brown Pollenkörner im Wasser unter dem Mikroskop. Winzige Teilchen darin zitterten ruhelos hin und her, ohne erkennbaren Grund. Erst 1905 erklärte Albert Einstein dieses Zittern: Die Teilchen werden ständig von unsichtbaren Wassermolekülen angestoßen. Das war einer der überzeugendsten Belege dafür, dass es Atome wirklich gibt.",
+      "## Wärme ist Bewegung",
+      "Alle Stoffe bestehen aus Teilchen, die sich ständig bewegen: In Gasen fliegen sie frei herum, in Flüssigkeiten gleiten sie aneinander vorbei, in Festkörpern zittern sie um feste Plätze. Die Temperatur ist ein Maß für die mittlere Bewegungsenergie dieser Teilchen. Heißer heißt: Die Teilchen bewegen sich im Mittel schneller.",
+      "## Der absolute Nullpunkt",
+      "Kühlt man einen Stoff ab, werden die Teilchen immer langsamer. Es gibt eine Grenze, unter die man nicht kommen kann: den absoluten Nullpunkt bei −273,15 °C. Darauf baut die Kelvin-Skala auf: 0 K ist der absolute Nullpunkt, ein Kelvin-Schritt ist so groß wie ein Grad Celsius. Wasser gefriert bei 273,15 K. Negative Kelvin-Temperaturen gibt es im üblichen Sinn nicht.",
+      "## Wärme und Temperatur sind nicht dasselbe",
+      "Temperatur sagt, wie heftig sich die Teilchen bewegen. Wärme ist die Energie, die wegen eines Temperaturunterschieds von einem Körper zum anderen fließt. Eine Badewanne mit 40 °C enthält viel mehr Wärmeenergie als eine Tasse mit 80 °C, einfach weil sie viel mehr Wasser enthält. Die Tasse ist aber heißer.",
+      "## Die Falle: Kälte als Stoff",
+      "Wir sagen „Mach die Tür zu, die Kälte kommt rein“. Physikalisch gibt es keine Kälte, die fließt, nur Wärme. Wärme fließt von selbst immer vom wärmeren zum kälteren Körper. Bei offener Tür strömt die Wärme hinaus. Ein Kühlschrank erzeugt keine Kälte, sondern pumpt Wärme aus seinem Inneren nach außen. Deshalb ist seine Rückseite warm.",
+      "## Wie es weitergeht",
+      "Wärme fließt vom Warmen zum Kalten. Aber auf welchen Wegen? Davon hängt ab, warum sich Metall kälter anfühlt als Holz und warum die Sonne uns wärmt, obwohl dazwischen fast leerer Raum liegt."
+     ],
+     "key": [
+      "Temperatur ist ein Maß für die mittlere Bewegungsenergie der Teilchen.",
+      "Absoluter Nullpunkt: 0 K = −273,15 °C; K = °C + 273,15.",
+      "Wärme ist fließende Energie, Temperatur ein Zustand.",
+      "Es gibt keine fließende Kälte; Wärme fließt von warm nach kalt."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 2 (Thermodynamik, Elektrizität, Magnetismus), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-2"
+      },
+      {
+       "n": "BIPM: Das Internationale Einheitensystem (SI-Broschüre, 9. Auflage)",
+       "u": "https://www.bipm.org/en/publications/si-brochure"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Temperatur",
+       "b": "Maß für die mittlere Bewegungsenergie der Teilchen.",
+       "id": "physik.m5.l1.k1"
+      },
+      {
+       "f": "Absoluter Nullpunkt",
+       "b": "Tiefste mögliche Temperatur: 0 K = −273,15 °C.",
+       "id": "physik.m5.l1.k2"
+      },
+      {
+       "f": "Wärme",
+       "b": "Energie, die wegen eines Temperaturunterschieds fließt.",
+       "id": "physik.m5.l1.k3"
+      },
+      {
+       "f": "Brownsche Bewegung",
+       "b": "Zittern kleiner Teilchen durch Stöße von Molekülen; 1905 von Einstein erklärt.",
+       "id": "physik.m5.l1.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was misst die Temperatur auf der Ebene der Teilchen?",
+       "o": [
+        "Ihre mittlere Bewegungsenergie",
+        "Ihre Anzahl in einem Kubikmeter",
+        "Ihre Größe",
+        "Ihre Farbe"
+       ],
+       "a": 0,
+       "e": "Je höher die Temperatur, desto heftiger bewegen sich die Teilchen im Mittel.",
+       "s": 1,
+       "id": "physik.m5.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was erklärte Einstein 1905 mit der Brownschen Bewegung?",
+       "o": [
+        "Das Zittern durch Stöße von Molekülen",
+        "Die Geschwindigkeit des Lichts im Wasser",
+        "Die Schwerkraft",
+        "Den Magnetismus"
+       ],
+       "a": 0,
+       "e": "Die Pollenteilchen werden von unsichtbaren Wassermolekülen angestoßen – ein Beleg für Atome.",
+       "s": 1,
+       "id": "physik.m5.l1.q2"
+      },
+      {
+       "t": "num",
+       "q": "Wie viel Kelvin sind 27 °C (gerundet auf ganze Kelvin)?",
+       "a": 300,
+       "unit": "K",
+       "tol": 1,
+       "e": "T in K = T in °C + 273,15 ≈ 27 + 273 = 300 K.",
+       "s": 2,
+       "id": "physik.m5.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Was enthält mehr innere Energie: eine Tasse Tee bei 80 °C oder eine volle Badewanne bei 40 °C?",
+       "o": [
+        "Die Badewanne",
+        "Die Tasse",
+        "Beide gleich viel",
+        "Das lässt sich nicht sagen"
+       ],
+       "a": 0,
+       "e": "Die Wanne ist kühler, enthält aber wegen der viel größeren Wassermenge viel mehr Energie.",
+       "s": 3,
+       "id": "physik.m5.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Warum ist die Rückseite eines Kühlschranks warm?",
+       "o": [
+        "Er pumpt Wärme aus dem Inneren nach außen",
+        "Der Motor ist defekt",
+        "Er erzeugt Kälte und Wärme gleichzeitig im Motor",
+        "Die Küche wärmt ihn auf"
+       ],
+       "a": 0,
+       "e": "Ein Kühlschrank ist eine Wärmepumpe. Die Wärme aus dem Inneren gibt er hinten an die Küche ab.",
+       "s": 4,
+       "id": "physik.m5.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m5.l2",
+     "title": "Wie Wärme wandert",
+     "min": 8,
+     "goal": "Du kennst die drei Wege der Wärmeübertragung und kannst damit Alltagsphänomene wie kalte Fliesen und Thermoskannen erklären.",
+     "body": [
+      "Morgens barfuß im Bad: Die Fliesen fühlen sich eiskalt an, die Badematte daneben angenehm. Dabei haben beide die gleiche Temperatur wie der ganze Raum. Dein Fuß misst nicht die Temperatur. Er misst, wie schnell er Wärme verliert.",
+      "## Wärmeleitung",
+      "Bei der Wärmeleitung geben schnelle Teilchen ihre Bewegung an langsamere Nachbarn weiter, Stoß für Stoß. Metalle und Stein leiten Wärme gut, Luft, Holz und Wolle schlecht. Die Fliese zieht die Wärme schnell aus deinem Fuß, die Matte kaum. Deshalb fühlt sich die Fliese kälter an.",
+      "## Konvektion",
+      "Bei der Konvektion trägt eine strömende Flüssigkeit oder ein Gas die Wärme mit sich. Warme Luft ist weniger dicht und steigt auf, kühlere sinkt nach. So verteilt ein Heizkörper die Wärme im Raum, und so entstehen Winde und Meeresströmungen. Daunenjacken und Doppelfenster wärmen, weil sie Luft einschließen, die sich kaum bewegen kann. Ruhende Luft leitet schlecht.",
+      "## Wärmestrahlung",
+      "Jeder Körper strahlt Energie als elektromagnetische Strahlung ab, und zwar umso mehr, je heißer er ist. Bei Raumtemperatur ist das unsichtbares Infrarot, bei einer glühenden Herdplatte rotes Licht, bei der Sonne vor allem sichtbares Licht. Strahlung braucht kein Medium. Nur so kann die Wärme der Sonne durch das fast leere All zu uns gelangen.",
+      "## Die Thermoskanne: alle drei auf einmal blockiert",
+      "Eine Thermoskanne hat zwei Wände mit einem Vakuum dazwischen. Ohne Teilchen gibt es dort weder Leitung noch Konvektion. Die Wände sind innen verspiegelt, damit die Wärmestrahlung zurückgeworfen wird. So bleibt Tee stundenlang heiß und Limonade kalt.",
+      "## Die Falle: die warme Decke",
+      "„Die Decke wärmt“ – nein. Eine Decke erzeugt keine Wärme, sie bremst nur den Wärmeverlust deines Körpers. Wickelt man einen Eisblock in eine Decke, schmilzt er langsamer, nicht schneller. Isolation verlangsamt den Wärmefluss in beide Richtungen.",
+      "## Wie es weitergeht",
+      "Wärme fließt von selbst nur vom Warmen zum Kalten. Kann man diesen Fluss nutzen, um Arbeit zu verrichten? Ja, das tun Dampfmaschinen und Kraftwerke. Aber nie vollständig, wie die Hauptsätze der Thermodynamik zeigen."
+     ],
+     "key": [
+      "Wärmeleitung: Stoß für Stoß durch das Material; Metall gut, Luft schlecht.",
+      "Konvektion: strömende Flüssigkeit oder Gas trägt die Wärme.",
+      "Wärmestrahlung: braucht kein Medium, so kommt Sonnenwärme zu uns.",
+      "Isolation bremst den Wärmefluss, erzeugt aber keine Wärme."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 2 (Thermodynamik, Elektrizität, Magnetismus), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-2"
+      },
+      {
+       "n": "LEIFIphysik: Physik-Lernplattform (Joachim Herz Stiftung)",
+       "u": "https://www.leifiphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Wärmeleitung",
+       "b": "Weitergabe von Wärme durch Stöße benachbarter Teilchen.",
+       "id": "physik.m5.l2.k1"
+      },
+      {
+       "f": "Konvektion",
+       "b": "Wärmetransport durch strömende Flüssigkeiten oder Gase.",
+       "id": "physik.m5.l2.k2"
+      },
+      {
+       "f": "Wärmestrahlung",
+       "b": "Abgabe von Energie als elektromagnetische Strahlung, auch durchs Vakuum.",
+       "id": "physik.m5.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Fliese und Badematte haben dieselbe Temperatur. Warum fühlt sich die Fliese kälter an?",
+       "o": [
+        "Sie leitet Wärme schneller ab",
+        "Sie ist tatsächlich einige Grad kälter",
+        "Sie ist schwerer",
+        "Sie reflektiert mehr Licht"
+       ],
+       "a": 0,
+       "e": "Der Fuß spürt den Wärmeverlust, nicht die Temperatur. Stein leitet besser als Stoff.",
+       "s": 1,
+       "id": "physik.m5.l2.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Warum isoliert eine Daunenjacke gut?",
+       "o": [
+        "Sie hält ruhende Luft fest",
+        "Daunen erzeugen Wärme",
+        "Federn leiten Wärme gut",
+        "Sie reflektiert Sonnenlicht"
+       ],
+       "a": 0,
+       "e": "Ruhende, eingeschlossene Luft leitet Wärme schlecht und kann keine Konvektion bilden.",
+       "s": 2,
+       "id": "physik.m5.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Auf welchem Weg erreicht die Wärme der Sonne die Erde?",
+       "o": [
+        "Durch Strahlung",
+        "Durch Wärmeleitung",
+        "Durch Konvektion",
+        "Durch Schall"
+       ],
+       "a": 0,
+       "e": "Im fast leeren Weltraum gibt es nichts zu leiten oder zu strömen. Nur Strahlung kommt durch.",
+       "s": 3,
+       "id": "physik.m5.l2.q3"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Wärmewege blockiert das Vakuum einer Thermoskanne?",
+       "o": [
+        "Wärmeleitung",
+        "Konvektion",
+        "Wärmestrahlung",
+        "Keinen"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Ohne Teilchen keine Leitung und keine Strömung. Gegen Strahlung hilft die Verspiegelung.",
+       "s": 4,
+       "id": "physik.m5.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Eisblock wird in eine Wolldecke gewickelt. Was passiert?",
+       "o": [
+        "Er schmilzt langsamer",
+        "Er schmilzt schneller",
+        "Er schmilzt genauso schnell",
+        "Er wird wärmer als die Luft"
+       ],
+       "a": 0,
+       "e": "Die Decke bremst den Wärmefluss aus der warmen Luft zum Eis.",
+       "s": 5,
+       "id": "physik.m5.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m5.l3",
+     "title": "Wärmekraftmaschinen und die Hauptsätze",
+     "min": 9,
+     "goal": "Du verstehst die beiden ersten Hauptsätze der Thermodynamik und warum keine Wärmekraftmaschine einen Wirkungsgrad von 100 % erreichen kann.",
+     "body": [
+      "Um 1824 fragte sich der junge französische Ingenieur Sadi Carnot, wie gut Dampfmaschinen überhaupt werden können. Sie trieben die Industrialisierung an, verschwendeten aber den größten Teil ihrer Kohle. Lag das nur an schlechter Konstruktion? Carnots Antwort war verblüffend: Selbst eine perfekte Maschine muss einen Teil der Wärme verschwenden.",
+      "## Der erste Hauptsatz",
+      "Der erste Hauptsatz der Thermodynamik ist die Energieerhaltung, angewendet auf Wärme: Die Energie eines Systems ändert sich nur, wenn Wärme zu- oder abfließt oder Arbeit verrichtet wird. Wärme ist also eine Form von Energie, und sie lässt sich in Arbeit umwandeln und umgekehrt. Das zeigte James Joule in den 1840er-Jahren mit sorgfältigen Messungen.",
+      "## Wie eine Wärmekraftmaschine arbeitet",
+      "Eine Wärmekraftmaschine – Dampfmaschine, Automotor, Kraftwerk – nimmt Wärme aus einer heißen Quelle auf, wandelt einen Teil in Arbeit um und gibt den Rest an eine kalte Umgebung ab. Ohne den Abfluss in die Kälte geht es nicht. Wärme leistet nur Arbeit, während sie von heiß nach kalt fließt, so wie Wasser ein Mühlrad nur antreibt, während es herabfällt.",
+      "## Der zweite Hauptsatz und Carnots Grenze",
+      "Der zweite Hauptsatz sagt: Wärme fließt von selbst nur vom Warmen zum Kalten, und keine periodisch arbeitende Maschine kann Wärme vollständig in Arbeit umwandeln. Carnot berechnete die Obergrenze für den Wirkungsgrad: η = 1 − T_kalt ÷ T_heiß, mit Temperaturen in Kelvin. Je größer der Temperaturunterschied, desto besser.",
+      "## Die Falle: Abwärme als Konstruktionsfehler",
+      "Moderne Kohlekraftwerke wandeln nur etwa 40 % der Brennstoffenergie in Strom um, Automotoren oft noch weniger. Der Rest geht als Wärme an Kühltürme und Auspuff. Das ist zum großen Teil kein Fehler der Ingenieure, sondern Carnots Grenze. Elektromotoren wandeln dagegen über 90 % der elektrischen Energie in Bewegung um, weil sie keine Wärmekraftmaschinen sind.",
+      "## Wie es weitergeht",
+      "Hinter dem zweiten Hauptsatz steckt ein tieferer Begriff, der erklärt, warum ein Glas zerbricht, aber nie von selbst wieder ganz wird: die Entropie."
+     ],
+     "key": [
+      "Erster Hauptsatz: Energieerhaltung einschließlich Wärme.",
+      "Wärmekraftmaschinen brauchen eine heiße und eine kalte Seite.",
+      "Zweiter Hauptsatz: Wärme lässt sich nie vollständig in Arbeit wandeln.",
+      "Carnot-Wirkungsgrad: η = 1 − T_kalt ÷ T_heiß (in Kelvin)."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 2 (Thermodynamik, Elektrizität, Magnetismus), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-2"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Erster Hauptsatz",
+       "b": "Die Energie bleibt erhalten; Wärme und Arbeit sind Energieformen.",
+       "id": "physik.m5.l3.k1"
+      },
+      {
+       "f": "Zweiter Hauptsatz",
+       "b": "Wärme fließt von selbst nur von warm nach kalt; keine Maschine wandelt sie vollständig in Arbeit.",
+       "id": "physik.m5.l3.k2"
+      },
+      {
+       "f": "Carnot-Wirkungsgrad",
+       "b": "Obergrenze η = 1 − T_kalt ÷ T_heiß für jede Wärmekraftmaschine.",
+       "id": "physik.m5.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was besagt der erste Hauptsatz der Thermodynamik?",
+       "o": [
+        "Energie bleibt erhalten, auch mit Wärme",
+        "Wärme fließt von selbst von kalt nach warm",
+        "Der absolute Nullpunkt ist erreichbar",
+        "Wärme ist keine Energie"
+       ],
+       "a": 0,
+       "e": "Wärme und Arbeit sind Formen von Energie. Zusammen bleibt die Energie erhalten.",
+       "s": 1,
+       "id": "physik.m5.l3.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Warum braucht jede Wärmekraftmaschine eine kalte Seite?",
+       "o": [
+        "Wärme leistet nur Arbeit, wenn sie zum Kalten fließt",
+        "Damit die Maschine bei der Arbeit nicht sofort schmilzt",
+        "Weil Kälte Energie liefert",
+        "Das ist nur bei alten Maschinen so"
+       ],
+       "a": 0,
+       "e": "Wie Wasser, das ein Mühlrad nur beim Herabfallen antreibt, braucht Wärme ein Gefälle.",
+       "s": 2,
+       "id": "physik.m5.l3.q2"
+      },
+      {
+       "t": "num",
+       "q": "Eine ideale Maschine arbeitet zwischen 600 K und 300 K. Wie hoch ist ihr maximaler Wirkungsgrad in Prozent?",
+       "a": 50,
+       "unit": "%",
+       "tol": 0,
+       "e": "η = 1 − 300 ÷ 600 = 0,5 = 50 %.",
+       "s": 3,
+       "id": "physik.m5.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Wie lässt sich der maximale Wirkungsgrad einer Wärmekraftmaschine erhöhen?",
+       "o": [
+        "Heiße Seite heißer, kalte kälter",
+        "Den Motor schwerer bauen",
+        "Mehr Brennstoff verbrennen",
+        "Die Maschine langsamer laufen lassen"
+       ],
+       "a": 0,
+       "e": "η = 1 − T_kalt ÷ T_heiß: Ein größerer Temperaturunterschied erhöht die Obergrenze.",
+       "s": 3,
+       "id": "physik.m5.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Warum hat ein Elektromotor einen viel höheren Wirkungsgrad als ein Verbrennungsmotor?",
+       "o": [
+        "Er ist keine Wärmekraftmaschine",
+        "Er ist viel kleiner und leichter gebaut",
+        "Strom ist kostenlos",
+        "Er läuft immer kühler"
+       ],
+       "a": 0,
+       "e": "Carnots Grenze gilt für Maschinen, die Wärme in Arbeit wandeln. Der Elektromotor wandelt Strom direkt um.",
+       "s": 4,
+       "id": "physik.m5.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m5.l4",
+     "title": "Entropie und der Pfeil der Zeit",
+     "min": 9,
+     "goal": "Du verstehst Entropie als Maß für die Zahl der möglichen Anordnungen und warum sie erklärt, dass die Zeit eine Richtung hat.",
+     "body": [
+      "Spiel ein Video rückwärts ab: Ein Glas springt vom Boden auf den Tisch und setzt sich aus Scherben zusammen. Ein Tropfen Milch entmischt sich aus dem Kaffee. Jeder erkennt sofort, dass da etwas nicht stimmt. Dabei verbieten Newtons Gesetze keinen dieser Vorgänge. Woher weiß die Natur, welche Richtung die Zeit hat?",
+      "## Abzählen statt Verbieten",
+      "Stell dir eine Kiste mit 100 Münzen vor, alle mit Kopf nach oben. Schüttle sie. Danach liegen fast sicher etwa 50 Köpfe und 50 Zahlen oben. Es ist nicht verboten, dass wieder alle 100 Köpfe oben liegen. Aber es gibt nur eine einzige Anordnung mit 100 Köpfen und eine riesige Zahl von Anordnungen mit etwa 50 Köpfen. Die Unordnung siegt nicht, weil ein Gesetz sie erzwingt, sondern weil es so viel mehr Möglichkeiten für sie gibt.",
+      "## Entropie",
+      "Die Entropie misst, wie viele mikroskopische Anordnungen zu einem Zustand passen, den wir von außen sehen. Ein Glas hat eine sehr bestimmte Anordnung seiner Atome, also wenig Entropie. Die Scherben auf dem Boden, die Wärme des Aufpralls und die bewegten Luftmoleküle können auf unzählige Weisen angeordnet sein: viel Entropie. Ludwig Boltzmann fasste das im 19. Jahrhundert in eine Formel, die heute auf seinem Grabstein in Wien steht.",
+      "## Der zweite Hauptsatz, neu gelesen",
+      "In einem abgeschlossenen System nimmt die Entropie nicht ab. Praktisch heißt das: Systeme entwickeln sich zu Zuständen mit mehr Möglichkeiten. Wärme fließt vom Warmen zum Kalten, weil die gleichmäßig verteilte Energie viel mehr Anordnungen hat. Milch mischt sich in den Kaffee, aber entmischt sich nicht. Das ist der Pfeil der Zeit.",
+      "## Die Falle: Leben widerspricht der Entropie",
+      "Ein Baum baut aus Luft und Wasser hochgeordnete Strukturen. Widerspricht das dem zweiten Hauptsatz? Nein. Er gilt nur für abgeschlossene Systeme. Ein Baum nimmt Sonnenlicht auf und gibt Wärme ab. Die Entropie der Umgebung steigt dabei mehr, als die des Baumes sinkt. Ordnung kann lokal entstehen, wenn sie anderswo mit mehr Unordnung bezahlt wird. Ein Kühlschrank tut nichts anderes.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 5 hat Wärme als Teilchenbewegung entlarvt, ihre Wege gezeigt, die Grenzen von Wärmekraftmaschinen erklärt und mit der Entropie die Richtung der Zeit begründet. Nun wenden wir uns einer Kraft zu, die viel stärker ist als die Schwerkraft und unsere ganze Technik antreibt: der Elektrizität."
+     ],
+     "key": [
+      "Entropie zählt, wie viele mikroskopische Anordnungen zu einem Zustand passen.",
+      "Unordnung siegt, weil es viel mehr ungeordnete Anordnungen gibt.",
+      "In einem abgeschlossenen System nimmt die Entropie nicht ab: Pfeil der Zeit.",
+      "Lokale Ordnung, etwa Leben, ist möglich, wenn die Umgebung mehr Entropie erhält."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 2 (Thermodynamik, Elektrizität, Magnetismus), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-2"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Entropie",
+       "b": "Maß für die Zahl mikroskopischer Anordnungen, die zu einem Zustand passen.",
+       "id": "physik.m5.l4.k1"
+      },
+      {
+       "f": "Pfeil der Zeit",
+       "b": "Die Richtung der Zeit, gegeben durch die Zunahme der Entropie.",
+       "id": "physik.m5.l4.k2"
+      },
+      {
+       "f": "Abgeschlossenes System",
+       "b": "System ohne Austausch von Energie und Materie mit der Umgebung.",
+       "id": "physik.m5.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Warum liegen nach dem Schütteln fast nie alle 100 Münzen auf Kopf?",
+       "o": [
+        "Dafür gibt es nur eine von sehr vielen Lagen",
+        "Ein Naturgesetz verbietet diese Anordnung ausdrücklich",
+        "Kopf ist schwerer als Zahl",
+        "Münzen drehen sich immer um"
+       ],
+       "a": 0,
+       "e": "Es ist nicht verboten, aber unvorstellbar unwahrscheinlich: eine Anordnung gegen Billionen.",
+       "s": 1,
+       "id": "physik.m5.l4.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was misst die Entropie?",
+       "o": [
+        "Die Zahl passender Anordnungen",
+        "Die Temperatur eines Körpers in Kelvin",
+        "Die Masse eines Körpers",
+        "Die Geschwindigkeit der Zeit"
+       ],
+       "a": 0,
+       "e": "Je mehr mikroskopische Anordnungen zu einem sichtbaren Zustand passen, desto größer die Entropie.",
+       "s": 2,
+       "id": "physik.m5.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum mischt sich Milch in Kaffee, aber nicht wieder heraus?",
+       "o": [
+        "Gemischt gibt es viel mehr Anordnungen",
+        "Milch ist schwerer als Kaffee und sinkt ab",
+        "Kaffee zieht Milch an",
+        "Die Wärme verbietet das Entmischen"
+       ],
+       "a": 0,
+       "e": "Der gemischte Zustand hat überwältigend viel mehr mikroskopische Möglichkeiten.",
+       "s": 3,
+       "id": "physik.m5.l4.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum verletzt ein wachsender Baum den zweiten Hauptsatz nicht?",
+       "o": [
+        "Er ist kein abgeschlossenes System",
+        "Bäume sind von Naturgesetzen ausgenommen",
+        "Er hat keine Entropie",
+        "Der zweite Hauptsatz gilt nur für Gase"
+       ],
+       "a": 0,
+       "e": "Er nimmt Sonnenenergie auf und erhöht die Entropie der Umgebung stärker, als er seine eigene senkt.",
+       "s": 4,
+       "id": "physik.m5.l4.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Vorgänge zeigen den Pfeil der Zeit?",
+       "o": [
+        "Ein Glas zerbricht",
+        "Wärme fließt vom Tee in die Luft",
+        "Ein Duft verteilt sich im Raum",
+        "Ein reibungsfreies Pendel schwingt"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Ein ideales Pendel sähe rückwärts genauso aus. Die anderen Vorgänge laufen nur in eine Richtung.",
+       "s": 4,
+       "id": "physik.m5.l4.q5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "physik.m6",
+   "level": 2,
+   "title": "Elektrizität",
+   "desc": "Ladung und elektrische Kraft, Strom, Spannung und Widerstand, elektrische Leistung im Haushalt und der Begriff des Feldes.",
+   "lessons": [
+    {
+     "id": "physik.m6.l1",
+     "title": "Ladung und elektrische Kraft",
+     "min": 9,
+     "goal": "Du verstehst, was elektrische Ladung ist, wie Ladungen sich anziehen und abstoßen und wie stark die elektrische Kraft im Vergleich zur Schwerkraft ist.",
+     "body": [
+      "Reib einen Luftballon an deinen Haaren und halt ihn an die Wand: Er bleibt kleben. Die Haare stehen zu Berge. Schon die alten Griechen kannten den Effekt von geriebenem Bernstein, griechisch elektron. Daher hat die Elektrizität ihren Namen.",
+      "## Zwei Sorten Ladung",
+      "Es gibt positive und negative elektrische Ladung. Gleiche Ladungen stoßen sich ab, ungleiche ziehen sich an. Atome bestehen aus einem positiv geladenen Kern und negativ geladenen Elektronen. Normalerweise gleichen sich beide aus. Beim Reiben gehen Elektronen von den Haaren auf den Ballon über. Der Ballon wird negativ, die Haare positiv – und jedes Haar stößt die anderen ab.",
+      "## Die Ladung ist erhalten und gequantelt",
+      "Ladung kann man nicht erzeugen oder vernichten, nur verschieben. Und es gibt eine kleinste Portion: die Elementarladung e ≈ 1,6 · 10⁻¹⁹ Coulomb, die Ladung eines Protons oder (negativ) eines Elektrons. Jede freie Ladung ist ein ganzzahliges Vielfaches davon. Die Einheit Coulomb (C) entspricht der Ladung von rund 6 · 10¹⁸ Elektronen.",
+      "## Das Coulomb-Gesetz",
+      "Die Kraft zwischen zwei Ladungen folgt einem Gesetz, das Newtons Gravitation zum Verwechseln ähnlich sieht: F = k · q₁ · q₂ ÷ r². Sie wächst mit beiden Ladungen und sinkt mit dem Quadrat des Abstands. Der Unterschied: Die elektrische Kraft kann anziehen und abstoßen.",
+      "## Die Falle: Warum spüren wir sie kaum?",
+      "Die elektrische Kraft zwischen einem Proton und einem Elektron ist rund 10³⁹-mal stärker als ihre Gravitation. Trotzdem spüren wir im Alltag vor allem die Schwerkraft. Der Grund: Materie ist fast perfekt neutral. Positive und negative Ladungen heben sich auf, und große Körper ziehen deshalb elektrisch kaum. Masse dagegen ist immer positiv, die Schwerkraft addiert sich nur. Dass du nicht durch den Boden fällst, liegt übrigens an der elektrischen Abstoßung der Elektronen in Fuß und Boden.",
+      "## Wie es weitergeht",
+      "Ruhende Ladungen kleben Ballons an Wände. Fließende Ladungen treiben unsere ganze Technik an. Was genau sind Strom, Spannung und Widerstand?"
+     ],
+     "key": [
+      "Es gibt positive und negative Ladung; gleiche stoßen sich ab, ungleiche ziehen sich an.",
+      "Ladung ist erhalten und gequantelt: Elementarladung e ≈ 1,6 · 10⁻¹⁹ C.",
+      "Coulomb-Gesetz: F = k · q₁ · q₂ ÷ r².",
+      "Elektrische Kraft ist viel stärker als Gravitation, aber Materie ist fast neutral."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band II (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/II_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 2 (Thermodynamik, Elektrizität, Magnetismus), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-2"
+      },
+      {
+       "n": "NIST: CODATA-Werte der Naturkonstanten",
+       "u": "https://physics.nist.gov/cuu/Constants/index.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Elektrische Ladung",
+       "b": "Eigenschaft von Teilchen, positiv oder negativ; Einheit Coulomb.",
+       "id": "physik.m6.l1.k1"
+      },
+      {
+       "f": "Elementarladung",
+       "b": "Kleinste freie Ladung, e ≈ 1,602 · 10⁻¹⁹ C.",
+       "id": "physik.m6.l1.k2"
+      },
+      {
+       "f": "Coulomb-Gesetz",
+       "b": "F = k · q₁ · q₂ ÷ r²: Kraft zwischen zwei Ladungen.",
+       "id": "physik.m6.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Warum stehen die Haare nach dem Reiben mit einem Ballon ab?",
+       "o": [
+        "Sie sind gleich geladen und stoßen sich ab",
+        "Sie werden vom Ballon dauerhaft magnetisiert",
+        "Sie werden warm und dehnen sich aus",
+        "Sie verlieren ihre Masse"
+       ],
+       "a": 0,
+       "e": "Alle Haare haben Elektronen abgegeben, sind also positiv und stoßen sich gegenseitig ab.",
+       "s": 1,
+       "id": "physik.m6.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was bedeutet es, dass Ladung gequantelt ist?",
+       "o": [
+        "Es gibt eine kleinste Ladungsportion",
+        "Ladung ist immer positiv",
+        "Ladung kann verschwinden",
+        "Ladung ist beliebig fein unendlich teilbar"
+       ],
+       "a": 0,
+       "e": "Jede freie Ladung ist ein ganzzahliges Vielfaches der Elementarladung.",
+       "s": 2,
+       "id": "physik.m6.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Der Abstand zweier Ladungen halbiert sich. Wie ändert sich die Kraft?",
+       "o": [
+        "Sie vervierfacht sich",
+        "Sie verdoppelt sich",
+        "Sie halbiert sich",
+        "Sie bleibt gleich"
+       ],
+       "a": 0,
+       "e": "Kraft ∝ 1/r²: halber Abstand, vierfache Kraft.",
+       "s": 3,
+       "id": "physik.m6.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum dominiert im Alltag die Schwerkraft, obwohl die elektrische Kraft viel stärker ist?",
+       "o": [
+        "Materie ist fast perfekt neutral",
+        "Elektrische Kraft wirkt nur im Labor",
+        "Die Schwerkraft ist eigentlich stärker",
+        "Elektrische Kraft braucht Metall"
+       ],
+       "a": 0,
+       "e": "Positive und negative Ladungen heben sich in großen Körpern fast vollständig auf.",
+       "s": 4,
+       "id": "physik.m6.l1.q4"
+      },
+      {
+       "t": "num",
+       "q": "Wie viele Elektronen fehlen einem Körper ungefähr, der eine Ladung von +1,6 · 10⁻¹⁸ C trägt?",
+       "a": 10,
+       "unit": "",
+       "tol": 0,
+       "e": "1,6 · 10⁻¹⁸ C ÷ 1,6 · 10⁻¹⁹ C = 10 Elektronen.",
+       "s": 4,
+       "id": "physik.m6.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m6.l2",
+     "title": "Strom, Spannung und Widerstand",
+     "min": 9,
+     "goal": "Du kannst Strom, Spannung und Widerstand anschaulich unterscheiden und mit dem Ohmschen Gesetz rechnen.",
+     "body": [
+      "Ein Vogel sitzt seelenruhig auf einer Hochspannungsleitung mit 110.000 Volt. Ein Mensch, der dieselbe Leitung vom Boden aus berührt, stirbt. Die Spannung ist dieselbe. Was ist anders?",
+      "## Das Wasserbild",
+      "Elektrizität lässt sich gut mit Wasser in Rohren vergleichen. Die Spannung U (in Volt) ist wie der Druckunterschied zwischen zwei Punkten: Sie treibt die Ladungen an. Der Strom I (in Ampere) ist wie die Menge Wasser, die pro Sekunde durch das Rohr fließt: wie viel Ladung pro Sekunde. Der Widerstand R (in Ohm) ist wie ein enges Rohr: Er bremst den Fluss.",
+      "## Das Ohmsche Gesetz",
+      "Für viele Leiter gilt: Der Strom ist proportional zur Spannung, U = R · I. Doppelte Spannung, doppelter Strom. Größerer Widerstand, kleinerer Strom. Eine Glühbirne an 230 Volt mit 1 Ampere Stromstärke hat einen Widerstand von 230 Ohm.",
+      "## Was wirklich gefährlich ist",
+      "Gefährlich ist nicht die Spannung allein, sondern der Strom, der durch den Körper fließt. Schon wenige Hundertstel Ampere durch das Herz können tödlich sein. Der Vogel berührt nur eine Leitung. Zwischen seinen Füßen gibt es praktisch keinen Spannungsunterschied, also fließt kein Strom durch ihn. Der Mensch am Boden überbrückt dagegen den Unterschied zwischen Leitung und Erde.",
+      "## Die Falle: Strom wird verbraucht",
+      "Viele glauben, eine Lampe „verbraucht“ Strom, sodass hinter ihr weniger ankommt. Falsch: Durch einen einfachen Stromkreis fließt überall derselbe Strom. Was die Lampe umsetzt, ist Energie, nicht Ladung. Die Ladungen kommen alle zurück, nur mit weniger Energie. Auf der Stromrechnung steht deshalb auch nicht Ampere, sondern Kilowattstunden.",
+      "## Wie es weitergeht",
+      "Strom und Spannung zusammen bestimmen, wie viel Energie ein Gerät pro Sekunde umsetzt. Damit lässt sich die Stromrechnung verstehen, und warum Hochspannungsleitungen so hohe Spannungen nutzen."
+     ],
+     "key": [
+      "Spannung (V) treibt, Strom (A) fließt, Widerstand (Ω) bremst.",
+      "Ohmsches Gesetz: U = R · I.",
+      "Gefährlich ist der Strom durch den Körper, nicht die Spannung allein.",
+      "Strom wird nicht verbraucht: Im einfachen Kreis fließt überall derselbe Strom."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 2 (Thermodynamik, Elektrizität, Magnetismus), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-2"
+      },
+      {
+       "n": "LEIFIphysik: Physik-Lernplattform (Joachim Herz Stiftung)",
+       "u": "https://www.leifiphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Spannung",
+       "b": "Antrieb für Ladungen, wie ein Druckunterschied; Einheit Volt (V).",
+       "id": "physik.m6.l2.k1"
+      },
+      {
+       "f": "Stromstärke",
+       "b": "Ladung pro Sekunde; Einheit Ampere (A).",
+       "id": "physik.m6.l2.k2"
+      },
+      {
+       "f": "Widerstand",
+       "b": "Hemmung des Stromflusses; Einheit Ohm (Ω).",
+       "id": "physik.m6.l2.k3"
+      },
+      {
+       "f": "Ohmsches Gesetz",
+       "b": "U = R · I.",
+       "id": "physik.m6.l2.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was entspricht im Wasserbild der elektrischen Spannung?",
+       "o": [
+        "Der Druckunterschied",
+        "Die Wassermenge pro Sekunde",
+        "Die Rohrlänge",
+        "Die Wassertemperatur"
+       ],
+       "a": 0,
+       "e": "Die Spannung treibt den Strom an wie ein Druckunterschied das Wasser.",
+       "s": 1,
+       "id": "physik.m6.l2.q1"
+      },
+      {
+       "t": "num",
+       "q": "An einem Widerstand von 100 Ω liegen 12 V. Wie groß ist der Strom in Ampere?",
+       "a": 0.12,
+       "unit": "A",
+       "tol": 0.005,
+       "e": "I = U ÷ R = 12 ÷ 100 = 0,12 A.",
+       "s": 2,
+       "id": "physik.m6.l2.q2"
+      },
+      {
+       "t": "num",
+       "q": "Durch ein Gerät fließen 2 A bei 230 V. Wie groß ist sein Widerstand in Ohm?",
+       "a": 115,
+       "unit": "Ω",
+       "tol": 0,
+       "e": "R = U ÷ I = 230 ÷ 2 = 115 Ω.",
+       "s": 2,
+       "id": "physik.m6.l2.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum überlebt ein Vogel auf einer Hochspannungsleitung?",
+       "o": [
+        "Zwischen seinen Füßen ist kaum Spannung",
+        "Vögel leiten keinen Strom",
+        "Seine Federn isolieren ihn vollständig vom Draht",
+        "Hochspannung ist ungefährlich"
+       ],
+       "a": 0,
+       "e": "Strom fließt nur bei einem Spannungsunterschied. Beide Füße liegen auf demselben Potenzial.",
+       "s": 3,
+       "id": "physik.m6.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "In einem einfachen Stromkreis fließen vor der Lampe 0,5 A. Wie viel fließt hinter ihr?",
+       "o": [
+        "Ebenfalls 0,5 A",
+        "Weniger als 0,5 A",
+        "Mehr als 0,5 A",
+        "Gar nichts mehr"
+       ],
+       "a": 0,
+       "e": "Die Lampe setzt Energie um, keine Ladung. Der Strom ist im ganzen Kreis gleich.",
+       "s": 4,
+       "id": "physik.m6.l2.q5"
+      }
+     ],
+     "figs": [
+      {
+       "w": "ohm",
+       "cap": "Stelle Spannung und Widerstand ein und beobachte Strom und Leistung.",
+       "after": 4
+      }
+     ]
+    },
+    {
+     "id": "physik.m6.l3",
+     "title": "Elektrische Leistung und das Stromnetz",
+     "min": 8,
+     "goal": "Du kannst die Leistung elektrischer Geräte berechnen und verstehst, warum Strom über weite Strecken mit Hochspannung übertragen wird.",
+     "body": [
+      "Ein Föhn hat 2.000 Watt, ein Handy-Ladegerät 20 Watt, eine LED-Lampe 8 Watt. Diese Zahlen auf den Typenschildern sagen dir, wie viel du für den Betrieb bezahlst. Und sie verraten, warum die Stromnetze der Welt mit Hunderttausenden Volt arbeiten.",
+      "## Leistung ist Spannung mal Strom",
+      "Die elektrische Leistung ist P = U · I. Ein Föhn mit 2.000 W an 230 V zieht also knapp 9 Ampere. Die Energie ergibt sich aus Leistung mal Zeit, wie in Modul 3. Läuft der Föhn eine Viertelstunde, verbraucht er 0,5 kWh.",
+      "## Wärme im Draht",
+      "Jeder Draht hat einen Widerstand. Fließt Strom hindurch, wird er warm. Die Verlustleistung ist P = R · I². Das Quadrat ist entscheidend: Doppelter Strom heißt vierfache Wärme im Draht. Genau das nutzen Toaster und Heizlüfter. In Leitungen ist es dagegen Verschwendung.",
+      "## Warum Hochspannung",
+      "Ein Kraftwerk soll eine bestimmte Leistung über Hunderte Kilometer transportieren. Da P = U · I, kann man dieselbe Leistung mit hoher Spannung und kleinem Strom oder mit kleiner Spannung und großem Strom übertragen. Weil die Verluste mit I² wachsen, wählt man hohe Spannung: Zehnfache Spannung heißt ein Zehntel Strom und nur ein Hundertstel der Verluste. Deshalb laufen Überlandleitungen in Deutschland mit bis zu 380.000 Volt.",
+      "## Die Falle: hohe Spannung gleich hoher Verbrauch",
+      "Ein Gerät an 230 V verbraucht nicht automatisch mehr als eines an 12 V. Entscheidend ist die Leistung, also Spannung mal Strom. Ein 12-V-Autokühlschrank mit 5 A zieht 60 W, eine LED-Lampe an 230 V nur 8 W.",
+      "## Wie es weitergeht",
+      "Bisher haben wir über Kräfte zwischen Ladungen gesprochen. Doch wie spürt eine Ladung eine andere, die einen Meter entfernt ist, ohne sie zu berühren? Die Antwort ist eines der wichtigsten Konzepte der Physik: das Feld."
+     ],
+     "key": [
+      "Elektrische Leistung P = U · I.",
+      "Energie = Leistung × Zeit, gemessen in kWh.",
+      "Verlust im Draht: P = R · I², wächst mit dem Quadrat des Stroms.",
+      "Hochspannung senkt den Strom und damit die Leitungsverluste stark."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 2 (Thermodynamik, Elektrizität, Magnetismus), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-2"
+      },
+      {
+       "n": "LEIFIphysik: Physik-Lernplattform (Joachim Herz Stiftung)",
+       "u": "https://www.leifiphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Elektrische Leistung",
+       "b": "P = U · I, Einheit Watt.",
+       "id": "physik.m6.l3.k1"
+      },
+      {
+       "f": "Joulesche Wärme",
+       "b": "Verlustleistung im Leiter, P = R · I².",
+       "id": "physik.m6.l3.k2"
+      },
+      {
+       "f": "Hochspannungsübertragung",
+       "b": "Transport bei hoher Spannung und kleinem Strom, um Verluste zu senken.",
+       "id": "physik.m6.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Ein Wasserkocher zieht an 230 V einen Strom von 10 A. Welche Leistung hat er in Watt?",
+       "a": 2300,
+       "unit": "W",
+       "tol": 0,
+       "e": "P = U · I = 230 × 10 = 2.300 W.",
+       "s": 1,
+       "id": "physik.m6.l3.q1"
+      },
+      {
+       "t": "num",
+       "q": "Eine LED-Lampe mit 10 W leuchtet 100 Stunden. Wie viele Kilowattstunden verbraucht sie?",
+       "a": 1,
+       "unit": "kWh",
+       "tol": 0,
+       "e": "10 W × 100 h = 1.000 Wh = 1 kWh.",
+       "s": 1,
+       "id": "physik.m6.l3.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Der Strom durch eine Leitung verdoppelt sich. Wie ändert sich die Wärme, die im Draht entsteht?",
+       "o": [
+        "Sie vervierfacht sich",
+        "Sie verdoppelt sich",
+        "Sie halbiert sich",
+        "Sie bleibt gleich"
+       ],
+       "a": 0,
+       "e": "Verlust = R · I²: doppelter Strom, vierfacher Verlust.",
+       "s": 2,
+       "id": "physik.m6.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum überträgt man Strom über weite Strecken mit Hochspannung?",
+       "o": [
+        "Kleinerer Strom bedeutet viel weniger Verluste",
+        "Hochspannung ist viel billiger zu erzeugen als Niederspannung",
+        "Hohe Spannung fließt schneller",
+        "Damit Vögel nicht landen"
+       ],
+       "a": 0,
+       "e": "Gleiche Leistung bei höherer Spannung braucht weniger Strom, und die Verluste sinken mit I².",
+       "s": 3,
+       "id": "physik.m6.l3.q4"
+      },
+      {
+       "t": "num",
+       "q": "Die Übertragungsspannung wird verzehnfacht, die Leistung bleibt gleich. Auf welchen Bruchteil sinken die Leitungsverluste? Gib den Nenner an (1/x).",
+       "a": 100,
+       "unit": "",
+       "tol": 0,
+       "e": "Strom sinkt auf 1/10, Verluste ∝ I² auf 1/100.",
+       "s": 3,
+       "id": "physik.m6.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m6.l4",
+     "title": "Das Feld: Kraft ohne Berührung",
+     "min": 9,
+     "goal": "Du verstehst das Feldkonzept und warum es mehr ist als ein Rechentrick.",
+     "body": [
+      "Newton selbst war unwohl mit seiner Gravitation. Wie sollte die Sonne an der Erde ziehen, über 150 Millionen Kilometer leeren Raum hinweg, ohne etwas dazwischen? Er nannte die Vorstellung einer solchen Fernwirkung absurd. Zwei Jahrhunderte später fand der Experimentalphysiker Michael Faraday eine Antwort, die die Physik bis heute prägt.",
+      "## Faradays Kraftlinien",
+      "Faraday streute Eisenfeilspäne um einen Magneten und sah, wie sie sich zu Linien ordneten. Er stellte sich vor, dass jede Ladung und jeder Magnet den Raum um sich herum verändert. Diesen veränderten Raum nennen wir Feld. Eine zweite Ladung spürt nicht direkt die erste, sondern das Feld an ihrem eigenen Ort.",
+      "## Das elektrische Feld",
+      "Das elektrische Feld gibt an jedem Punkt an, welche Kraft eine Ladung dort pro Coulomb erfahren würde: E = F ÷ q. Man zeichnet es mit Feldlinien, die von positiven zu negativen Ladungen laufen. Wo die Linien dicht liegen, ist das Feld stark. Auch die Gravitation lässt sich so als Feld beschreiben: g ist die Stärke des Schwerefelds der Erde, rund 9,81 Newton pro Kilogramm.",
+      "## Warum das Feld real ist",
+      "Lange konnte man das Feld für einen bloßen Rechentrick halten. Doch bewegt man eine Ladung plötzlich, spürt eine entfernte Ladung das nicht sofort. Die Änderung breitet sich mit endlicher Geschwindigkeit aus, und in der Zwischenzeit steckt Energie im Feld selbst. Das Feld trägt Energie und Impuls. Es ist so real wie ein Stein. Wie schnell sich solche Änderungen ausbreiten, wird in Modul 7 zu einer großen Überraschung führen.",
+      "## Die Falle: Feldlinien als Fäden",
+      "Feldlinien sind ein Bild, keine Fäden im Raum. Das Feld ist überall vorhanden, auch zwischen den gezeichneten Linien. Ebenso wenig sind die Ketten aus Eisenspänen das Feld selbst. Sie zeigen nur, wie sich die Späne im Feld ausrichten.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 6 hat die Elektrizität von der Ladung bis zum Feld entwickelt: Kräfte, Strom, Spannung, Leistung und das Feld als Träger der Kraft. Doch ein bewegter Magnet kann Strom erzeugen, und ein Strom wirkt wie ein Magnet. Modul 7 zeigt, wie Elektrizität und Magnetismus zusammengehören und warum daraus das Licht entsteht."
+     ],
+     "key": [
+      "Feld: Eine Ladung verändert den Raum, andere Ladungen reagieren auf das Feld vor Ort.",
+      "Elektrische Feldstärke E = F ÷ q, Feldlinien von plus nach minus.",
+      "Dichte Feldlinien bedeuten ein starkes Feld.",
+      "Felder tragen Energie; Änderungen breiten sich mit endlicher Geschwindigkeit aus."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band II (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/II_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 2 (Thermodynamik, Elektrizität, Magnetismus), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-2"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Feld",
+       "b": "Eigenschaft des Raumes, die an jedem Punkt eine Kraft auf Ladungen oder Massen bestimmt.",
+       "id": "physik.m6.l4.k1"
+      },
+      {
+       "f": "Elektrische Feldstärke",
+       "b": "Kraft pro Ladung: E = F ÷ q, Einheit N/C.",
+       "id": "physik.m6.l4.k2"
+      },
+      {
+       "f": "Feldlinien",
+       "b": "Zeichenhilfe für Richtung und Stärke eines Feldes.",
+       "id": "physik.m6.l4.k3"
+      },
+      {
+       "f": "Michael Faraday",
+       "b": "Experimentalphysiker des 19. Jh., führte das Feldkonzept ein.",
+       "id": "physik.m6.l4.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Wie erklärt das Feldkonzept die Kraft zwischen zwei entfernten Ladungen?",
+       "o": [
+        "Jede Ladung spürt das Feld an ihrem Ort",
+        "Die Ladungen berühren sich unsichtbar über Fäden",
+        "Kleine Teilchen fliegen hin und her",
+        "Es gibt keine Erklärung"
+       ],
+       "a": 0,
+       "e": "Die erste Ladung erzeugt ein Feld im Raum. Die zweite reagiert auf das Feld dort, wo sie ist.",
+       "s": 1,
+       "id": "physik.m6.l4.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was bedeuten dicht liegende Feldlinien?",
+       "o": [
+        "Dort ist das Feld stark",
+        "Dort ist das Feld schwach",
+        "Dort gibt es keine Ladung",
+        "Dort ist es besonders heiß"
+       ],
+       "a": 0,
+       "e": "Die Dichte der Feldlinien zeigt die Stärke des Feldes.",
+       "s": 2,
+       "id": "physik.m6.l4.q2"
+      },
+      {
+       "t": "num",
+       "q": "An einem Ort hat das elektrische Feld die Stärke 500 N/C. Welche Kraft in Newton spürt dort eine Ladung von 0,01 C?",
+       "a": 5,
+       "unit": "N",
+       "tol": 0,
+       "e": "F = q · E = 0,01 × 500 = 5 N.",
+       "s": 2,
+       "id": "physik.m6.l4.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Woran zeigt sich, dass das Feld mehr ist als ein Rechentrick?",
+       "o": [
+        "Es trägt Energie und Änderungen brauchen Zeit",
+        "Man kann es überall mit bloßem Auge direkt sehen",
+        "Es existiert nur um Magnete",
+        "Es ist immer gleich stark"
+       ],
+       "a": 0,
+       "e": "Ein Feld speichert Energie, und Störungen breiten sich mit endlicher Geschwindigkeit aus.",
+       "s": 3,
+       "id": "physik.m6.l4.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Was gilt für Feldlinien?",
+       "o": [
+        "Sie zeigen Richtung und Stärke des Feldes",
+        "Sie laufen von plus nach minus",
+        "Zwischen den Linien gibt es kein Feld",
+        "Sie sind materielle Fäden"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Feldlinien sind ein Zeichenhilfsmittel. Das Feld existiert auch zwischen ihnen.",
+       "s": 4,
+       "id": "physik.m6.l4.q5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "physik.m7",
+   "level": 3,
+   "title": "Magnetismus und Elektromagnetismus",
+   "desc": "Wie Elektrizität und Magnetismus zusammengehören: Magnetfelder, Induktion, Generatoren und Transformatoren und Maxwells Entdeckung, dass Licht eine elektromagnetische Welle ist.",
+   "lessons": [
+    {
+     "id": "physik.m7.l1",
+     "title": "Magnete und Ströme",
+     "min": 9,
+     "goal": "Du verstehst, dass Magnetismus aus bewegten Ladungen entsteht, und kennst die Kraft auf Ströme im Magnetfeld als Prinzip des Elektromotors.",
+     "body": [
+      "1820 bereitete der dänische Physiker Hans Christian Ørsted eine Vorlesung vor. Auf dem Tisch lag ein Draht, daneben ein Kompass. Als er Strom durch den Draht schickte, zuckte die Kompassnadel. Ein elektrischer Strom bewegte einen Magneten. Damit war bewiesen, dass Elektrizität und Magnetismus zusammenhängen.",
+      "## Magnetfelder",
+      "Jeder Magnet hat einen Nord- und einen Südpol. Gleiche Pole stoßen sich ab, ungleiche ziehen sich an. Um den Magneten herum liegt ein Magnetfeld. Seine Feldlinien laufen außen vom Nord- zum Südpol. Auch die Erde ist ein Magnet: Deshalb richtet sich eine Kompassnadel aus. Kurioserweise liegt in der Nähe des geografischen Nordpols ein magnetischer Südpol, denn er zieht den Nordpol der Nadel an.",
+      "## Ströme erzeugen Magnetfelder",
+      "Ørsteds Entdeckung gilt allgemein: Jeder elektrische Strom ist von einem Magnetfeld umgeben, das ihn ringförmig umschließt. Wickelt man den Draht zu einer Spule, addieren sich die Felder der Windungen, und die Spule wirkt wie ein Stabmagnet, der sich ein- und ausschalten lässt: ein Elektromagnet. Auch Dauermagnete beruhen letztlich auf bewegten Ladungen, nämlich auf einer Eigenschaft der Elektronen in ihren Atomen.",
+      "## Die Kraft auf einen Strom",
+      "Umgekehrt spürt ein Strom in einem Magnetfeld eine Kraft, und zwar quer zum Strom und quer zum Feld. Das ist das Prinzip des Elektromotors: Eine Spule wird von Strom durchflossen, sitzt in einem Magnetfeld und wird gedreht. Lautsprecher funktionieren genauso. Dort bewegt der wechselnde Strom eine Spule und mit ihr die Membran.",
+      "## Die Falle: Magnetismus als eigene Kraft",
+      "Es liegt nahe, Magnetismus für eine eigenständige Naturkraft zu halten, neben der Elektrizität. Tatsächlich sind beide zwei Seiten derselben Medaille. Magnetfelder entstehen durch bewegte Ladungen und wirken auf bewegte Ladungen. Wie eng beide zusammengehören, zeigt sich vollständig erst, wenn man die Relativitätstheorie kennt.",
+      "## Wie es weitergeht",
+      "Wenn Strom ein Magnetfeld erzeugt – kann dann ein Magnetfeld Strom erzeugen? Faraday suchte zehn Jahre lang nach diesem Effekt. Als er ihn fand, legte er den Grundstein für unsere gesamte Stromversorgung."
+     ],
+     "key": [
+      "Gleiche Magnetpole stoßen sich ab, ungleiche ziehen sich an.",
+      "Jeder elektrische Strom erzeugt ein Magnetfeld (Ørsted 1820).",
+      "Eine stromdurchflossene Spule wirkt als Elektromagnet.",
+      "Ein Strom im Magnetfeld erfährt eine Kraft: Prinzip von Motor und Lautsprecher."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band II (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/II_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 2 (Thermodynamik, Elektrizität, Magnetismus), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-2"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Magnetfeld",
+       "b": "Feld um Magnete und Ströme, Feldlinien außen von Nord nach Süd.",
+       "id": "physik.m7.l1.k1"
+      },
+      {
+       "f": "Elektromagnet",
+       "b": "Stromdurchflossene Spule, die wie ein schaltbarer Magnet wirkt.",
+       "id": "physik.m7.l1.k2"
+      },
+      {
+       "f": "Ørsted-Versuch",
+       "b": "1820: Ein Strom lenkt eine Kompassnadel ab.",
+       "id": "physik.m7.l1.k3"
+      },
+      {
+       "f": "Elektromotor",
+       "b": "Wandelt elektrische Energie über die Kraft auf Ströme im Magnetfeld in Bewegung.",
+       "id": "physik.m7.l1.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Warum zeigt der Nordpol einer Kompassnadel nach Norden?",
+       "o": [
+        "Dort liegt ein magnetischer Südpol",
+        "Dort liegt ein magnetischer Nordpol",
+        "Die Sonne zieht ihn an",
+        "Weil Eisen im Norden liegt"
+       ],
+       "a": 0,
+       "e": "Ungleiche Pole ziehen sich an. Nahe dem geografischen Nordpol liegt der magnetische Südpol der Erde.",
+       "s": 1,
+       "id": "physik.m7.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was entdeckte Ørsted 1820?",
+       "o": [
+        "Ein Strom lenkt eine Kompassnadel ab",
+        "Magnete erzeugen Licht",
+        "Strom fließt nur in Metallen",
+        "Die Erde ist ein riesiger Stabmagnet aus Eisen"
+       ],
+       "a": 0,
+       "e": "Strom erzeugt ein Magnetfeld. Das war die erste Verbindung von Elektrizität und Magnetismus.",
+       "s": 2,
+       "id": "physik.m7.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was ist ein Elektromagnet?",
+       "o": [
+        "Eine stromdurchflossene Spule",
+        "Ein besonders starker Dauermagnet",
+        "Ein geladener Luftballon",
+        "Ein Magnet aus Kupfer"
+       ],
+       "a": 0,
+       "e": "Die Felder der Windungen addieren sich, die Spule wirkt wie ein schaltbarer Magnet.",
+       "s": 2,
+       "id": "physik.m7.l1.q3"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Geräte nutzen die Kraft auf einen Strom im Magnetfeld?",
+       "o": [
+        "Elektromotor",
+        "Lautsprecher",
+        "Festplatten-Lesekopf-Antrieb",
+        "Glühbirne"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Motor, Lautsprecher und viele Stellantriebe nutzen diese Kraft. Eine Glühbirne nutzt nur die Wärme im Draht.",
+       "s": 3,
+       "id": "physik.m7.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Woraus entstehen Magnetfelder letztlich?",
+       "o": [
+        "Aus bewegten Ladungen",
+        "Aus ruhenden Massen",
+        "Aus Wärme",
+        "Aus Licht allein"
+       ],
+       "a": 0,
+       "e": "Ströme und die Elektronen in Atomen sind die Quellen aller Magnetfelder.",
+       "s": 4,
+       "id": "physik.m7.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m7.l2",
+     "title": "Induktion: Generator und Transformator",
+     "min": 9,
+     "goal": "Du verstehst das Induktionsgesetz und kannst damit erklären, wie Generatoren Strom erzeugen und Transformatoren Spannungen umwandeln.",
+     "body": [
+      "1831 bewegte Michael Faraday einen Magneten in eine Drahtspule hinein. Ein empfindliches Messgerät zeigte einen kurzen Stromstoß. Hielt er den Magneten still, floss nichts. Zog er ihn heraus, floss wieder Strom, diesmal in die andere Richtung. Ein Politiker soll ihn gefragt haben, wozu das gut sei. Faraday soll geantwortet haben, eines Tages werde man es besteuern. Ob die Anekdote stimmt, ist unsicher. Die Vorhersage stimmte.",
+      "## Das Induktionsgesetz",
+      "Ändert sich das Magnetfeld, das eine Leiterschleife durchsetzt, entsteht in ihr eine Spannung. Entscheidend ist die Änderung: Ein ruhender Magnet in einer ruhenden Spule erzeugt nichts. Je schneller sich das Feld ändert und je mehr Windungen die Spule hat, desto größer die induzierte Spannung.",
+      "## Der Generator",
+      "In einem Generator dreht sich eine Spule in einem Magnetfeld, oder ein Magnet dreht sich in Spulen. Das Feld durch die Spule ändert sich ständig, und es entsteht eine Spannung, die regelmäßig die Richtung wechselt: Wechselstrom. Fast aller Strom der Welt entsteht so, ob in Kohle-, Gas-, Wasser-, Wind- oder Kernkraftwerken. Nur die Kraft, die die Turbine dreht, ist jeweils eine andere. Eine große Ausnahme sind Solarzellen.",
+      "## Der Transformator",
+      "Ein Transformator besteht aus zwei Spulen auf einem gemeinsamen Eisenkern. Wechselstrom in der ersten Spule erzeugt ein wechselndes Magnetfeld, das in der zweiten Spule eine Spannung induziert. Das Verhältnis der Spannungen entspricht dem Verhältnis der Windungszahlen. So wird aus 380.000 Volt der Überlandleitung schrittweise die Spannung an deiner Steckdose. Mit Gleichstrom funktioniert ein Transformator nicht, weil sich das Feld nicht ändert.",
+      "## Die Falle: Der Trafo schafft Energie",
+      "Ein Transformator kann die Spannung erhöhen. Erzeugt er damit Energie? Nein. Steigt die Spannung, sinkt der Strom im gleichen Verhältnis, die Leistung P = U · I bleibt gleich, abzüglich kleiner Verluste. Ein Transformator verschiebt nur das Verhältnis von Spannung und Strom.",
+      "## Wie es weitergeht",
+      "Ein sich änderndes Magnetfeld erzeugt ein elektrisches Feld. James Clerk Maxwell vermutete, dass auch das Umgekehrte gilt. Daraus folgte eine der größten Entdeckungen der Physikgeschichte."
+     ],
+     "key": [
+      "Induktion: Ein sich änderndes Magnetfeld erzeugt eine Spannung.",
+      "Mehr Windungen und schnellere Änderung erhöhen die Spannung.",
+      "Generatoren erzeugen fast allen Strom der Welt durch Drehung im Magnetfeld.",
+      "Transformator: U₂ ÷ U₁ = N₂ ÷ N₁; Leistung bleibt gleich, funktioniert nur mit Wechselstrom."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band II (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/II_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 2 (Thermodynamik, Elektrizität, Magnetismus), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-2"
+      },
+      {
+       "n": "LEIFIphysik: Physik-Lernplattform (Joachim Herz Stiftung)",
+       "u": "https://www.leifiphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Induktion",
+       "b": "Entstehung einer Spannung durch ein sich änderndes Magnetfeld (Faraday 1831).",
+       "id": "physik.m7.l2.k1"
+      },
+      {
+       "f": "Generator",
+       "b": "Wandelt Drehbewegung durch Induktion in elektrische Energie um.",
+       "id": "physik.m7.l2.k2"
+      },
+      {
+       "f": "Wechselstrom",
+       "b": "Strom, der regelmäßig die Richtung wechselt; in Europa 50 Hz.",
+       "id": "physik.m7.l2.k3"
+      },
+      {
+       "f": "Transformator",
+       "b": "Zwei Spulen auf einem Eisenkern; wandelt Wechselspannungen im Verhältnis der Windungszahlen.",
+       "id": "physik.m7.l2.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Wann entsteht in einer Spule eine Induktionsspannung?",
+       "o": [
+        "Wenn sich das Magnetfeld ändert",
+        "Wenn ein starker Magnet ruht",
+        "Nur bei sehr kaltem Draht",
+        "Immer, wenn Metall in der Nähe ist"
+       ],
+       "a": 0,
+       "e": "Nicht das Feld selbst, sondern seine Änderung induziert eine Spannung.",
+       "s": 1,
+       "id": "physik.m7.l2.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Wie lässt sich die induzierte Spannung vergrößern?",
+       "o": [
+        "Schnellere Änderung und mehr Windungen",
+        "Den Magneten möglichst lange ruhig stillhalten",
+        "Dünneren Draht verwenden",
+        "Die Spule erwärmen"
+       ],
+       "a": 0,
+       "e": "Die Spannung wächst mit der Änderungsgeschwindigkeit und der Windungszahl.",
+       "s": 1,
+       "id": "physik.m7.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was haben Wind-, Wasser- und Kohlekraftwerke gemeinsam?",
+       "o": [
+        "Sie drehen einen Generator",
+        "Sie nutzen Solarzellen",
+        "Sie verbrennen Brennstoff",
+        "Sie erzeugen ausschließlich Gleichstrom"
+       ],
+       "a": 0,
+       "e": "Alle wandeln Drehbewegung über Induktion in Strom um. Nur der Antrieb unterscheidet sich.",
+       "s": 2,
+       "id": "physik.m7.l2.q3"
+      },
+      {
+       "t": "num",
+       "q": "Ein Transformator hat 1.000 Windungen auf der Eingangsseite und 50 auf der Ausgangsseite. Am Eingang liegen 230 V. Wie groß ist die Ausgangsspannung in Volt?",
+       "a": 11.5,
+       "unit": "V",
+       "tol": 0.1,
+       "e": "U₂ = U₁ · N₂ ÷ N₁ = 230 × 50 ÷ 1.000 = 11,5 V.",
+       "s": 3,
+       "id": "physik.m7.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Transformator verzehnfacht die Spannung. Was passiert mit dem Strom (verlustfrei)?",
+       "o": [
+        "Er sinkt auf ein Zehntel",
+        "Er verzehnfacht sich auch",
+        "Er bleibt gleich",
+        "Er wird null"
+       ],
+       "a": 0,
+       "e": "Die Leistung bleibt gleich. Zehnfache Spannung, ein Zehntel Strom.",
+       "s": 4,
+       "id": "physik.m7.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m7.l3",
+     "title": "Maxwell: Licht ist eine elektromagnetische Welle",
+     "min": 9,
+     "goal": "Du verstehst, wie Maxwell aus den Gesetzen von Elektrizität und Magnetismus die Lichtgeschwindigkeit berechnete und was eine elektromagnetische Welle ist.",
+     "body": [
+      "1864 saß James Clerk Maxwell über seinen Gleichungen. Er hatte alles zusammengefasst, was man über Elektrizität und Magnetismus wusste, und eine Lücke geschlossen. Dann rechnete er aus, wie schnell sich eine elektromagnetische Störung ausbreiten müsste. Heraus kam eine Zahl, die er kannte: die Geschwindigkeit des Lichts.",
+      "## Felder, die sich gegenseitig erzeugen",
+      "Faraday hatte gezeigt: Ein sich änderndes Magnetfeld erzeugt ein elektrisches Feld. Maxwell erkannte: Auch ein sich änderndes elektrisches Feld erzeugt ein Magnetfeld. Zusammen ergibt das eine Kette. Ein wechselndes elektrisches Feld erzeugt ein wechselndes Magnetfeld, das wieder ein elektrisches erzeugt, und so weiter. Diese Kette braucht keine Ladungen und keinen Draht mehr. Sie löst sich ab und wandert durch den Raum: eine elektromagnetische Welle.",
+      "## Die Lichtgeschwindigkeit",
+      "Aus seinen Gleichungen berechnete Maxwell die Geschwindigkeit dieser Wellen allein aus zwei Konstanten, die man aus Labormessungen mit Ladungen und Magneten kannte. Das Ergebnis lag bei rund 300.000 Kilometern pro Sekunde, genau der gemessenen Lichtgeschwindigkeit. Maxwell schloss: Licht ist eine elektromagnetische Welle. Optik, Elektrizität und Magnetismus waren auf einen Schlag eine einzige Theorie.",
+      "## Hertz macht die Wellen sichtbar",
+      "Maxwell sagte voraus, dass es solche Wellen auch mit viel größerer Wellenlänge geben müsste. 1886 bis 1888 erzeugte Heinrich Hertz in Karlsruhe mit Funken elektromagnetische Wellen und wies sie in einigen Metern Entfernung nach. Er zeigte, dass sie sich wie Licht verhalten: Sie werden reflektiert, gebrochen und können interferieren. Hertz soll seine Entdeckung für praktisch nutzlos gehalten haben. Wenige Jahre später funkten die ersten Sender.",
+      "## Die Falle: Die Welle in welchem Stoff?",
+      "Schall schwingt in Luft, Wasserwellen im Wasser. Worin schwingt Licht? Die Physiker des 19. Jahrhunderts nahmen einen unsichtbaren Stoff an, der den ganzen Raum füllt: den Äther. 1887 versuchten Albert Michelson und Edward Morley, die Bewegung der Erde durch diesen Äther zu messen. Sie fanden nichts. Dieses Nullergebnis war einer der Risse in der klassischen Physik, die später zur Relativitätstheorie führten. Elektromagnetische Wellen brauchen kein Medium. Die Felder selbst schwingen.",
+      "## Wie es weitergeht",
+      "Wenn Licht eine elektromagnetische Welle ist, dann sind es auch Radiowellen, Röntgenstrahlen und Wärmestrahlung, nur mit anderer Wellenlänge. Die nächste Lektion breitet das ganze Spektrum aus."
+     ],
+     "key": [
+      "Ein sich änderndes elektrisches Feld erzeugt ein Magnetfeld und umgekehrt.",
+      "So entsteht eine elektromagnetische Welle, die kein Medium braucht.",
+      "Maxwell berechnete ihre Geschwindigkeit: Lichtgeschwindigkeit, rund 300.000 km/s.",
+      "Licht ist eine elektromagnetische Welle; Hertz wies solche Wellen 1886–1888 nach.",
+      "Der Äther wurde nicht gefunden (Michelson und Morley 1887)."
+     ],
+     "src": [
+      {
+       "n": "Maxwell (1865): A Dynamical Theory of the Electromagnetic Field, Philosophical Transactions 155",
+       "u": "https://doi.org/10.1098/rstl.1865.0008"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band II (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/II_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 2 (Thermodynamik, Elektrizität, Magnetismus), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-2"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Elektromagnetische Welle",
+       "b": "Sich ausbreitende Kette wechselnder elektrischer und magnetischer Felder.",
+       "id": "physik.m7.l3.k1"
+      },
+      {
+       "f": "Maxwell-Gleichungen",
+       "b": "Vier Grundgleichungen von Elektrizität und Magnetismus, 1860er-Jahre.",
+       "id": "physik.m7.l3.k2"
+      },
+      {
+       "f": "Lichtgeschwindigkeit c",
+       "b": "Genau 299.792.458 m/s im Vakuum.",
+       "id": "physik.m7.l3.k3"
+      },
+      {
+       "f": "Äther",
+       "b": "Hypothetisches Medium für Licht; durch Michelson und Morley widerlegt.",
+       "id": "physik.m7.l3.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was hält eine elektromagnetische Welle in Gang?",
+       "o": [
+        "Wechselnde Felder erzeugen sich gegenseitig",
+        "Ein Draht, der sie führt",
+        "Luft, in der sie schwingt",
+        "Ständig neue Ladungen, die mit ihr mitfliegen"
+       ],
+       "a": 0,
+       "e": "Elektrisches und magnetisches Feld erzeugen sich wechselseitig und tragen sich durch den Raum.",
+       "s": 1,
+       "id": "physik.m7.l3.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was folgerte Maxwell aus seiner berechneten Wellengeschwindigkeit?",
+       "o": [
+        "Licht ist eine elektromagnetische Welle",
+        "Licht ist ein Teilchenstrom",
+        "Strom fließt im Draht mit Lichtgeschwindigkeit",
+        "Magnete erzeugen Licht"
+       ],
+       "a": 0,
+       "e": "Die berechnete Geschwindigkeit stimmte mit der gemessenen Lichtgeschwindigkeit überein.",
+       "s": 2,
+       "id": "physik.m7.l3.q2"
+      },
+      {
+       "t": "num",
+       "q": "Wie viele Sekunden braucht Licht ungefähr für die 150 Millionen Kilometer von der Sonne zur Erde (c ≈ 300.000 km/s)?",
+       "a": 500,
+       "unit": "s",
+       "tol": 5,
+       "e": "150.000.000 km ÷ 300.000 km/s = 500 s, also gut 8 Minuten.",
+       "s": 2,
+       "id": "physik.m7.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Was zeigte Heinrich Hertz in den 1880er-Jahren?",
+       "o": [
+        "Elektromagnetische Wellen gibt es wirklich",
+        "Licht besteht aus Teilchen",
+        "Schall ist in Wirklichkeit schneller als Licht",
+        "Strom erzeugt Wärme"
+       ],
+       "a": 0,
+       "e": "Hertz erzeugte und empfing elektromagnetische Wellen und bestätigte damit Maxwells Vorhersage.",
+       "s": 3,
+       "id": "physik.m7.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was fanden Michelson und Morley 1887 bei der Suche nach dem Äther?",
+       "o": [
+        "Keine Spur von ihm",
+        "Einen sehr dünnen Äther",
+        "Einen Äther nur um die Erde",
+        "Einen Äther aus Wasserstoff"
+       ],
+       "a": 0,
+       "e": "Ihr Nullergebnis zeigte, dass Licht kein Medium braucht, und wurde ein Wegbereiter der Relativität.",
+       "s": 4,
+       "id": "physik.m7.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m7.l4",
+     "title": "Das elektromagnetische Spektrum",
+     "min": 8,
+     "goal": "Du kannst die Bereiche des elektromagnetischen Spektrums ordnen und verstehst, was sie gemeinsam haben und was sie unterscheidet.",
+     "body": [
+      "Dein Handy, die Mikrowelle, eine Wärmebildkamera, der Regenbogen, ein Sonnenbrand und ein Röntgenbild. Sechs völlig verschiedene Dinge. Und doch beruhen sie auf derselben Physik: elektromagnetischen Wellen. Sie unterscheiden sich nur in einer einzigen Zahl.",
+      "## Ein Spektrum, viele Namen",
+      "Alle elektromagnetischen Wellen sind im Vakuum gleich schnell, mit Lichtgeschwindigkeit. Sie unterscheiden sich nur in Wellenlänge und Frequenz, verknüpft durch c = λ · f. Von langen zu kurzen Wellen: Radiowellen (Meter bis Kilometer), Mikrowellen (Zentimeter), Infrarot, sichtbares Licht (etwa 400 bis 700 Nanometer), Ultraviolett, Röntgenstrahlung und Gammastrahlung.",
+      "## Das schmale Fenster des Sehens",
+      "Unsere Augen sehen nur einen winzigen Ausschnitt, von etwa 400 Nanometern (violett) bis 700 Nanometern (rot). Das ist kein Zufall: Die Sonne strahlt in diesem Bereich besonders stark, und die Atmosphäre ist dafür durchsichtig. Bienen sehen auch Ultraviolett, Schlangen spüren Infrarot.",
+      "## Energie und Gefahr",
+      "Kurzwellige Strahlung kann Moleküle aufbrechen. Ultraviolettes Licht verursacht Sonnenbrand und kann das Erbgut der Hautzellen schädigen. Röntgen- und Gammastrahlung sind ionisierend: Sie schlagen Elektronen aus Atomen heraus. Langwellige Strahlung wie Radio- und Mikrowellen kann das nicht. Sie erwärmt höchstens. Warum genau die Wellenlänge entscheidet und nicht die Helligkeit, konnte die klassische Physik nicht erklären. Das wird in Modul 8 zum Rätsel.",
+      "## Die Falle: Mikrowellen machen Essen radioaktiv",
+      "Ein verbreiteter Irrtum. Mikrowellen sind nicht ionisierend. Sie bringen Wassermoleküle zum Schwingen und erwärmen so das Essen. Danach ist nichts darin, was strahlt. Ebenso wenig strahlt ein Handy radioaktiv. Ob eine Strahlung gefährlich ist, hängt von ihrer Art und Stärke ab, nicht vom Wort „Strahlung“.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 7 hat Elektrizität und Magnetismus vereint: Ströme erzeugen Magnetfelder, wechselnde Magnetfelder erzeugen Ströme, und zusammen ergeben sie Licht und das ganze Spektrum. Ende des 19. Jahrhunderts schien die Physik fast vollendet. Das letzte Modul zeigt, wie das Licht seine Geheimnisse preisgibt und wo diese stolze Theorie Risse bekam."
+     ],
+     "key": [
+      "Alle elektromagnetischen Wellen sind im Vakuum gleich schnell.",
+      "Sie unterscheiden sich nur in Wellenlänge und Frequenz: c = λ · f.",
+      "Spektrum von lang nach kurz: Radio, Mikrowelle, Infrarot, sichtbar, UV, Röntgen, Gamma.",
+      "Sichtbares Licht: etwa 400 nm (violett) bis 700 nm (rot).",
+      "Nur kurzwellige Strahlung (Röntgen, Gamma) ist ionisierend."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "HyperPhysics, Georgia State University",
+       "u": "http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Elektromagnetisches Spektrum",
+       "b": "Gesamtheit elektromagnetischer Wellen, von Radio bis Gamma.",
+       "id": "physik.m7.l4.k1"
+      },
+      {
+       "f": "Sichtbares Licht",
+       "b": "Wellenlängen von etwa 400 bis 700 Nanometern.",
+       "id": "physik.m7.l4.k2"
+      },
+      {
+       "f": "Ionisierende Strahlung",
+       "b": "Strahlung, die Elektronen aus Atomen schlägt, etwa Röntgen und Gamma.",
+       "id": "physik.m7.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "order",
+       "q": "Ordne die Strahlungsarten nach ihrer Wellenlänge, von lang nach kurz.",
+       "o": [
+        "Radiowellen",
+        "Mikrowellen",
+        "Infrarot",
+        "Sichtbares Licht",
+        "Ultraviolett",
+        "Röntgenstrahlung"
+       ],
+       "e": "Von lang nach kurz: Radio, Mikrowelle, Infrarot, sichtbar, UV, Röntgen, Gamma.",
+       "s": 1,
+       "id": "physik.m7.l4.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Worin unterscheiden sich Radiowellen und Röntgenstrahlen grundsätzlich?",
+       "o": [
+        "In Wellenlänge und Frequenz",
+        "In ihrer Geschwindigkeit im Vakuum",
+        "Nur Röntgen ist elektromagnetisch",
+        "Radiowellen brauchen Luft"
+       ],
+       "a": 0,
+       "e": "Beide sind elektromagnetische Wellen gleicher Geschwindigkeit, nur mit sehr verschiedener Wellenlänge.",
+       "s": 1,
+       "id": "physik.m7.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Welche Farbe hat die längste Wellenlänge im sichtbaren Licht?",
+       "o": [
+        "Rot",
+        "Violett",
+        "Grün",
+        "Blau"
+       ],
+       "a": 0,
+       "e": "Rot liegt bei etwa 700 nm, Violett bei etwa 400 nm.",
+       "s": 2,
+       "id": "physik.m7.l4.q3"
+      },
+      {
+       "t": "num",
+       "q": "Grünes Licht hat etwa 500 nm Wellenlänge. Wie groß ist seine Frequenz in 10¹⁴ Hz (c = 3 · 10⁸ m/s)?",
+       "a": 6,
+       "unit": "· 10¹⁴ Hz",
+       "tol": 0.1,
+       "e": "f = c ÷ λ = 3 · 10⁸ ÷ 5 · 10⁻⁷ = 6 · 10¹⁴ Hz.",
+       "s": 2,
+       "id": "physik.m7.l4.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Strahlungsarten sind ionisierend?",
+       "o": [
+        "Röntgenstrahlung",
+        "Gammastrahlung",
+        "Radiowellen",
+        "Infrarot"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Nur kurzwellige, energiereiche Strahlung kann Elektronen aus Atomen schlagen.",
+       "s": 3,
+       "id": "physik.m7.l4.q5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "physik.m8",
+   "level": 3,
+   "title": "Licht und die Grenzen der klassischen Physik",
+   "desc": "Reflexion, Brechung und Linsen, Farben und Spektren – und die Experimente, an denen die klassische Physik um 1900 scheiterte.",
+   "lessons": [
+    {
+     "id": "physik.m8.l1",
+     "title": "Reflexion und Brechung",
+     "min": 9,
+     "goal": "Du kennst das Reflexions- und das Brechungsgesetz und kannst damit Spiegel, geknickte Strohhalme und Glasfasern erklären.",
+     "body": [
+      "Stell einen Strohhalm in ein Glas Wasser: Er sieht an der Wasseroberfläche geknickt aus. Natürlich ist er gerade. Das Licht, das von ihm zu deinem Auge kommt, ist abgeknickt. Warum?",
+      "## Reflexion",
+      "Trifft Licht auf eine glatte Fläche, wird es zurückgeworfen. Dabei gilt das Reflexionsgesetz: Einfallswinkel gleich Ausfallswinkel, beide gemessen zum Lot, der Senkrechten auf der Fläche. Deshalb siehst du in einem Spiegel ein scharfes Bild. Eine raue Fläche wie Papier wirft das Licht dagegen in alle Richtungen: Sie streut es.",
+      "## Brechung",
+      "Licht ist in Glas oder Wasser langsamer als in Luft. In Wasser hat es nur etwa drei Viertel seiner Vakuumgeschwindigkeit. Trifft es schräg auf die Grenzfläche, wird es deshalb abgeknickt, gebrochen: beim Übergang ins langsamere Medium zum Lot hin. Ein Bild dazu: Ein Wagen rollt schräg vom Asphalt auf eine Wiese. Das Rad, das zuerst ins Gras kommt, wird zuerst gebremst, und der Wagen schwenkt.",
+      "## Totalreflexion",
+      "Geht Licht umgekehrt aus dem Wasser in die Luft, wird es vom Lot weg gebrochen. Ist der Winkel zu flach, kann es gar nicht mehr austreten und wird vollständig zurückgeworfen: Totalreflexion. Bei Wasser geschieht das ab etwa 49° zum Lot. Glasfasern nutzen genau das. Das Licht wird an der Wand der Faser immer wieder total reflektiert und kann so Tausende Kilometer zurücklegen. Fast der gesamte Internetverkehr zwischen den Kontinenten läuft so.",
+      "## Die Falle: Der Fisch ist woanders",
+      "Wer mit dem Speer nach einem Fisch sticht, zielt dorthin, wo er ihn sieht, und verfehlt ihn. Weil das Licht an der Oberfläche gebrochen wird, erscheint der Fisch höher, als er ist. Erfahrene Fischer zielen tiefer. Unser Gehirn nimmt stillschweigend an, dass Licht immer geradeaus läuft.",
+      "## Wie es weitergeht",
+      "Brechung lässt sich gezielt nutzen: Eine gewölbte Glasfläche lenkt alle Strahlen auf einen Punkt. So funktionieren Lupen, Brillen, Kameras und unser eigenes Auge."
+     ],
+     "key": [
+      "Reflexionsgesetz: Einfallswinkel gleich Ausfallswinkel.",
+      "Brechung: Licht ist in Wasser und Glas langsamer und knickt beim Eintritt zum Lot hin.",
+      "Totalreflexion: Ab einem Grenzwinkel kann Licht nicht ins dünnere Medium austreten.",
+      "Glasfasern leiten Licht durch Totalreflexion."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "LEIFIphysik: Physik-Lernplattform (Joachim Herz Stiftung)",
+       "u": "https://www.leifiphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Reflexionsgesetz",
+       "b": "Einfallswinkel gleich Ausfallswinkel, gemessen zum Lot.",
+       "id": "physik.m8.l1.k1"
+      },
+      {
+       "f": "Brechung",
+       "b": "Richtungsänderung des Lichts beim Übergang in ein Medium mit anderer Lichtgeschwindigkeit.",
+       "id": "physik.m8.l1.k2"
+      },
+      {
+       "f": "Brechungsindex",
+       "b": "Verhältnis der Vakuumlichtgeschwindigkeit zur Lichtgeschwindigkeit im Stoff, Wasser ≈ 1,33.",
+       "id": "physik.m8.l1.k3"
+      },
+      {
+       "f": "Totalreflexion",
+       "b": "Vollständige Reflexion beim Übergang ins dünnere Medium oberhalb des Grenzwinkels.",
+       "id": "physik.m8.l1.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Licht fällt unter 30° zum Lot auf einen Spiegel. Unter welchem Winkel wird es reflektiert?",
+       "o": [
+        "30°",
+        "60°",
+        "90°",
+        "150°"
+       ],
+       "a": 0,
+       "e": "Einfallswinkel gleich Ausfallswinkel.",
+       "s": 1,
+       "id": "physik.m8.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Wie wird Licht gebrochen, wenn es schräg von Luft in Wasser übergeht?",
+       "o": [
+        "Zum Lot hin",
+        "Vom Lot weg",
+        "Gar nicht",
+        "Es wird vollständig zurückgeworfen"
+       ],
+       "a": 0,
+       "e": "Im langsameren Medium knickt der Strahl zum Lot hin.",
+       "s": 2,
+       "id": "physik.m8.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum wird Licht an der Grenze zwischen Luft und Wasser gebrochen?",
+       "o": [
+        "Es ist in Wasser langsamer",
+        "Wasser zieht Licht an",
+        "Licht wird im Wasser schwerer",
+        "Die Farbe ändert sich"
+       ],
+       "a": 0,
+       "e": "Die Geschwindigkeitsänderung an der schrägen Grenze lenkt den Strahl ab.",
+       "s": 2,
+       "id": "physik.m8.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum bleibt Licht in einer Glasfaser gefangen?",
+       "o": [
+        "Durch Totalreflexion an der Wand",
+        "Die Faser ist innen mit Silber verspiegelt",
+        "Glas absorbiert alles Licht",
+        "Das Licht ist zu schwach"
+       ],
+       "a": 0,
+       "e": "Trifft das Licht flach genug auf die Wand, kann es nicht austreten und wird vollständig reflektiert.",
+       "s": 3,
+       "id": "physik.m8.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Warum erscheint ein Fisch im Wasser höher, als er wirklich ist?",
+       "o": [
+        "Das Licht wird an der Oberfläche gebrochen",
+        "Wasser vergrößert alle Dinge",
+        "Fische schwimmen immer nach oben",
+        "Das Auge sieht durch das Wasser hindurch nur unscharf"
+       ],
+       "a": 0,
+       "e": "Das Gehirn verlängert den gebrochenen Strahl geradlinig und verortet den Fisch zu hoch.",
+       "s": 4,
+       "id": "physik.m8.l1.q5"
+      }
+     ],
+     "figs": [
+      {
+       "w": "brechung",
+       "cap": "Ändere den Einfallswinkel: Beim Übergang ins Wasser knickt der Strahl zum Lot hin. Von unten kommend gibt es ab einem Grenzwinkel Totalreflexion.",
+       "after": 4
+      }
+     ]
+    },
+    {
+     "id": "physik.m8.l2",
+     "title": "Linsen, Auge und Farben",
+     "min": 9,
+     "goal": "Du verstehst, wie Linsen Bilder erzeugen, wie Brillen Fehlsichtigkeit ausgleichen und woher die Farben des Regenbogens kommen.",
+     "body": [
+      "1666 verdunkelte der junge Isaac Newton sein Zimmer, ließ durch ein Loch im Fensterladen einen Sonnenstrahl fallen und stellte ein Glasprisma hinein. An der Wand erschien ein farbiges Band, von Rot bis Violett. Mit einem zweiten Prisma zeigte er, dass sich die Farben wieder zu weißem Licht vereinen lassen. Weißes Licht ist nicht rein. Es ist eine Mischung.",
+      "## Sammellinsen",
+      "Eine Sammellinse ist in der Mitte dicker als am Rand. Durch Brechung lenkt sie parallel einfallende Strahlen auf einen Punkt, den Brennpunkt. Der Abstand zur Linse heißt Brennweite. Eine Sammellinse kann ein Bild auf einen Schirm werfen, wie in einer Kamera oder einem Projektor, oder als Lupe ein vergrößertes Bild zeigen.",
+      "## Das Auge",
+      "Unser Auge ist eine Kamera mit verstellbarer Linse. Hornhaut und Linse bündeln das Licht auf die Netzhaut. Für nahe Dinge wölbt ein Muskel die Linse stärker. Bei Kurzsichtigkeit ist der Augapfel meist zu lang, das scharfe Bild entsteht vor der Netzhaut. Eine Zerstreuungslinse (in der Mitte dünner) gleicht das aus. Bei Weitsichtigkeit hilft eine Sammellinse. Die Stärke von Brillengläsern wird in Dioptrien angegeben, dem Kehrwert der Brennweite in Metern.",
+      "## Farben und Spektren",
+      "Glas bricht kurzwelliges Licht etwas stärker als langwelliges. Violett wird also stärker abgelenkt als Rot. So zerlegt ein Prisma weißes Licht in seine Farben. Im Regenbogen spielen Millionen Wassertropfen dieselbe Rolle. Glühende Gase zerlegt man ebenso. Dabei zeigt sich etwas Merkwürdiges: Heißer Wasserstoff leuchtet nicht in allen Farben, sondern nur in ganz bestimmten, scharfen Linien. Jedes Element hat sein eigenes Linienmuster, wie einen Fingerabdruck.",
+      "## Die Falle: die Linien als Nebensache",
+      "Die Spektrallinien der Elemente waren im 19. Jahrhundert enorm nützlich. Mit ihnen fand man Helium zuerst in der Sonne, bevor man es auf der Erde entdeckte. Doch niemand konnte erklären, warum Atome nur ganz bestimmte Farben aussenden. Nach der klassischen Physik hätten sie in allen Farben leuchten müssen. Diese scheinbare Nebensache war in Wahrheit ein erster Hinweis auf die Quantenwelt.",
+      "## Wie es weitergeht",
+      "Die Spektrallinien waren nicht das einzige Rätsel. Ein Experiment mit Licht und Metall stellte die Wellennatur des Lichts selbst infrage, die seit Young und Maxwell als bewiesen galt."
+     ],
+     "key": [
+      "Sammellinsen bündeln Licht im Brennpunkt; Brechkraft in Dioptrien = 1 ÷ Brennweite (m).",
+      "Kurzsichtigkeit: Zerstreuungslinse; Weitsichtigkeit: Sammellinse.",
+      "Weißes Licht ist ein Farbgemisch; ein Prisma zerlegt es, weil jede Farbe anders gebrochen wird.",
+      "Jedes Element sendet nur bestimmte Spektrallinien aus – klassisch unerklärlich."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "HyperPhysics, Georgia State University",
+       "u": "http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Brennweite",
+       "b": "Abstand von der Linse zum Brennpunkt.",
+       "id": "physik.m8.l2.k1"
+      },
+      {
+       "f": "Dioptrie",
+       "b": "Einheit der Brechkraft: Kehrwert der Brennweite in Metern.",
+       "id": "physik.m8.l2.k2"
+      },
+      {
+       "f": "Dispersion",
+       "b": "Abhängigkeit der Brechung von der Wellenlänge; zerlegt Licht in Farben.",
+       "id": "physik.m8.l2.k3"
+      },
+      {
+       "f": "Spektrallinien",
+       "b": "Scharfe Farblinien, die ein Element beim Leuchten aussendet.",
+       "id": "physik.m8.l2.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was macht eine Sammellinse mit parallel einfallendem Licht?",
+       "o": [
+        "Sie bündelt es im Brennpunkt",
+        "Sie streut es in alle Richtungen",
+        "Sie färbt es rot",
+        "Sie wirft es zurück"
+       ],
+       "a": 0,
+       "e": "Die Brechung an den gewölbten Flächen lenkt alle parallelen Strahlen auf den Brennpunkt.",
+       "s": 1,
+       "id": "physik.m8.l2.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Welche Linse hilft bei Kurzsichtigkeit?",
+       "o": [
+        "Eine Zerstreuungslinse",
+        "Eine Sammellinse",
+        "Ein Prisma",
+        "Ein flaches Glas"
+       ],
+       "a": 0,
+       "e": "Das Bild entsteht zu früh, vor der Netzhaut. Eine Zerstreuungslinse verschiebt es nach hinten.",
+       "s": 2,
+       "id": "physik.m8.l2.q2"
+      },
+      {
+       "t": "num",
+       "q": "Eine Linse hat eine Brennweite von 0,5 m. Wie viele Dioptrien hat sie?",
+       "a": 2,
+       "unit": "dpt",
+       "tol": 0,
+       "e": "Brechkraft = 1 ÷ Brennweite = 1 ÷ 0,5 m = 2 Dioptrien.",
+       "s": 2,
+       "id": "physik.m8.l2.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum zerlegt ein Prisma weißes Licht in Farben?",
+       "o": [
+        "Jede Farbe wird verschieden stark gebrochen",
+        "Das Prisma färbt das durchgehende Licht farbig ein",
+        "Weißes Licht ist eine einzige Farbe",
+        "Das Prisma erzeugt neues Licht"
+       ],
+       "a": 0,
+       "e": "Kurzwelliges Licht wird stärker gebrochen als langwelliges. So fächern die Farben auf.",
+       "s": 3,
+       "id": "physik.m8.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was konnte die klassische Physik an den Spektrallinien nicht erklären?",
+       "o": [
+        "Warum nur bestimmte Farben auftreten",
+        "Warum Licht an Glasflächen gebrochen wird",
+        "Warum Glas durchsichtig ist",
+        "Warum die Sonne leuchtet"
+       ],
+       "a": 0,
+       "e": "Klassisch hätten Atome in allen Farben leuchten müssen. Die scharfen Linien blieben ein Rätsel.",
+       "s": 4,
+       "id": "physik.m8.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m8.l3",
+     "title": "Der Photoeffekt: Licht als Teilchen",
+     "min": 9,
+     "goal": "Du verstehst, welches Experiment die Wellentheorie des Lichts erschütterte und wie Einstein es 1905 mit Lichtquanten erklärte.",
+     "body": [
+      "Um 1900 schien die Physik fast fertig. Newtons Mechanik, die Thermodynamik und Maxwells Elektrodynamik erklärten fast alles. Es gab nur noch ein paar kleine Ungereimtheiten. Eine davon betraf ein unscheinbares Experiment: Licht schlägt Elektronen aus einem Metall. Aus diesem Detail wurde eine Revolution.",
+      "## Das Experiment",
+      "Beleuchtet man eine Metallplatte, etwa aus Zink, mit ultraviolettem Licht, treten Elektronen aus. Das heißt Photoeffekt. Nach der Wellentheorie sollte gelten: Helleres Licht ist eine stärkere Welle, schüttelt die Elektronen heftiger und schlägt sie schneller heraus. Und auch schwaches Licht müsste nach einer Weile genug Energie gesammelt haben.",
+      "Die Messungen zeigten etwas ganz anderes. Unterhalb einer bestimmten Frequenz tritt überhaupt kein Elektron aus, egal wie hell das Licht ist. Rotes Licht kann noch so stark sein, es passiert nichts. Oberhalb dieser Grenze treten sofort Elektronen aus, auch bei schwachem Licht. Und ihre Energie hängt nur von der Frequenz ab, nicht von der Helligkeit. Mehr Helligkeit bedeutet nur mehr Elektronen.",
+      "## Einsteins Lichtquanten",
+      "1905 schlug der 26-jährige Patentprüfer Albert Einstein eine kühne Erklärung vor. Licht besteht aus einzelnen Energiepaketen, Lichtquanten, heute Photonen genannt. Jedes trägt die Energie E = h · f, wobei h eine winzige Naturkonstante ist, das Plancksche Wirkungsquantum. Ein Photon gibt seine ganze Energie an ein einzelnes Elektron ab. Reicht die Energie eines Photons nicht, um das Elektron zu befreien, hilft es nichts, mehr Photonen zu schicken. Jedes einzelne ist zu schwach.",
+      "## Welle oder Teilchen?",
+      "Jetzt stand die Physik vor einem Rätsel. Youngs Doppelspalt und Maxwells Theorie bewiesen: Licht ist eine Welle. Der Photoeffekt bewies: Licht kommt in Teilchen. Beides stimmt. Für die Erklärung des Photoeffekts, nicht für die Relativitätstheorie, erhielt Einstein 1921 den Nobelpreis für Physik (verliehen 1922). Die Lösung des Rätsels hieß Quantenmechanik.",
+      "## Die Falle: Einstein und die Relativität",
+      "Fast jeder verbindet Einstein mit der Relativitätstheorie. Doch er selbst nannte seine Arbeit über die Lichtquanten von 1905 die „sehr revolutionäre“. Sie war ein Gründungsdokument der Quantenphysik, die er später selbst skeptisch betrachtete.",
+      "## Wie es weitergeht",
+      "Der Photoeffekt war nicht der einzige Riss. Die letzte Lektion versammelt alle Risse der klassischen Physik, blickt auf den ganzen Kurs zurück und zeigt, wohin die Reise weitergeht."
+     ],
+     "key": [
+      "Photoeffekt: Licht löst Elektronen aus Metall, aber nur oberhalb einer Grenzfrequenz.",
+      "Die Elektronenenergie hängt von der Frequenz ab, die Zahl der Elektronen von der Helligkeit.",
+      "Einstein 1905: Licht besteht aus Photonen mit E = h · f.",
+      "Licht zeigt Wellen- und Teilcheneigenschaften.",
+      "Einsteins Nobelpreis (1921) galt dem Photoeffekt."
+     ],
+     "src": [
+      {
+       "n": "Einstein (1905): Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt, Annalen der Physik 17",
+       "u": "https://doi.org/10.1002/andp.19053220607"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "NIST: CODATA-Werte der Naturkonstanten",
+       "u": "https://physics.nist.gov/cuu/Constants/index.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Photoeffekt",
+       "b": "Herauslösen von Elektronen aus Metall durch Licht oberhalb einer Grenzfrequenz.",
+       "id": "physik.m8.l3.k1"
+      },
+      {
+       "f": "Photon",
+       "b": "Lichtquant: Energiepaket des Lichts mit E = h · f.",
+       "id": "physik.m8.l3.k2"
+      },
+      {
+       "f": "Plancksches Wirkungsquantum h",
+       "b": "Naturkonstante, h ≈ 6,626 · 10⁻³⁴ J·s.",
+       "id": "physik.m8.l3.k3"
+      },
+      {
+       "f": "Grenzfrequenz",
+       "b": "Mindestfrequenz, ab der Licht Elektronen aus einem Metall löst.",
+       "id": "physik.m8.l3.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was beobachtet man beim Photoeffekt mit sehr hellem rotem Licht auf Zink?",
+       "o": [
+        "Es treten keine Elektronen aus",
+        "Es treten sehr viele schnelle Elektronen aus",
+        "Das Metall schmilzt sofort",
+        "Es treten erst nach Stunden Elektronen aus"
+       ],
+       "a": 0,
+       "e": "Unterhalb der Grenzfrequenz löst auch sehr helles Licht keine Elektronen.",
+       "s": 1,
+       "id": "physik.m8.l3.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Wovon hängt die Energie der herausgelösten Elektronen ab?",
+       "o": [
+        "Von der Frequenz des Lichts",
+        "Von der Helligkeit des Lichts",
+        "Von der Dauer der Beleuchtung",
+        "Von der Größe der Platte"
+       ],
+       "a": 0,
+       "e": "Helligkeit ändert nur die Zahl der Elektronen, die Frequenz ihre Energie.",
+       "s": 1,
+       "id": "physik.m8.l3.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum löst helles rotes Licht keine Elektronen aus Zink?",
+       "o": [
+        "Jedes einzelne Photon ist zu energiearm",
+        "Rotes Licht ist zu langsam",
+        "Rotes Licht hat zu wenige Wellen",
+        "Zink reflektiert rotes Licht grundsätzlich vollständig"
+       ],
+       "a": 0,
+       "e": "Ein Elektron bekommt die Energie nur eines Photons. Rote Photonen haben zu wenig, egal wie viele es sind.",
+       "s": 2,
+       "id": "physik.m8.l3.q3"
+      },
+      {
+       "t": "num",
+       "q": "Die Frequenz des Lichts verdoppelt sich. Um welchen Faktor wächst die Energie eines einzelnen Photons?",
+       "a": 2,
+       "unit": "",
+       "tol": 0,
+       "e": "E = h · f: doppelte Frequenz, doppelte Photonenenergie.",
+       "s": 2,
+       "id": "physik.m8.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Wofür erhielt Einstein den Nobelpreis für Physik?",
+       "o": [
+        "Für die Erklärung des Photoeffekts",
+        "Für die spezielle Relativitätstheorie",
+        "Für E = mc²",
+        "Für die Atombombe"
+       ],
+       "a": 0,
+       "e": "Der Nobelpreis 1921 nannte ausdrücklich das Gesetz des photoelektrischen Effekts.",
+       "s": 3,
+       "id": "physik.m8.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "physik.m8.l4",
+     "title": "Die Risse der klassischen Physik",
+     "min": 9,
+     "goal": "Du kennst die großen ungelösten Probleme der Physik um 1900 und überblickst den roten Faden des ganzen Kurses.",
+     "body": [
+      "Im April 1900 hielt der britische Physiker Lord Kelvin einen berühmten Vortrag. Er sprach von zwei „Wolken“ am sonst klaren Himmel der Physik: dem fehlenden Äther und der rätselhaften Verteilung von Wärmeenergie. Aus der ersten Wolke wurde die Relativitätstheorie, aus der zweiten die Quantenphysik. Kelvin hatte die Größe der Wolken gewaltig unterschätzt.",
+      "## Riss 1: Licht ohne Äther",
+      "Michelson und Morley fanden keinen Äther. Die Lichtgeschwindigkeit schien für jeden Beobachter gleich zu sein, egal wie schnell er sich bewegt. Nach Newtons Mechanik ist das unmöglich: Wer einem Lichtstrahl hinterherfliegt, müsste ihn langsamer sehen. 1905 löste Einstein das Rätsel mit der speziellen Relativitätstheorie. Dafür mussten Raum und Zeit selbst neu gedacht werden.",
+      "## Riss 2: Das Leuchten heißer Körper",
+      "Jeder heiße Körper strahlt. Die klassische Physik sagte voraus, dass er bei kurzen Wellenlängen unbegrenzt viel Energie abstrahlen müsste, die sogenannte Ultraviolett-Katastrophe. Das ist offensichtlich falsch, sonst würde jeder Ofen tödliche Strahlung aussenden. Im Dezember 1900 fand Max Planck eine Formel, die die Messungen perfekt traf. Dazu musste er annehmen, dass Energie nur in Portionen h · f abgegeben wird. Er selbst hielt das zunächst für einen Rechentrick.",
+      "## Riss 3: Stabile Atome und scharfe Linien",
+      "Um 1911 zeigte Ernest Rutherford, dass Atome einen winzigen Kern haben, um den Elektronen kreisen. Nach Maxwells Theorie müsste ein kreisendes Elektron ständig Strahlung abgeben, Energie verlieren und in Bruchteilen einer Sekunde in den Kern stürzen. Atome wären instabil. Und die scharfen Spektrallinien aus Lektion 2 ließen sich ebenfalls nicht erklären. Die klassische Physik konnte nicht einmal sagen, warum es feste Materie gibt.",
+      "## Rückblick auf den Kurs",
+      "Erinnere dich an den Anfang: Ein Hammer und eine Feder fallen auf dem Mond gleich schnell. Von dort aus bist du der Geschichte der klassischen Physik gefolgt. Du hast Bewegung beschreiben gelernt (Modul 1), ihre Ursache in Newtons Gesetzen und der Gravitation gefunden (Modul 2) und mit Energie und Impuls die großen Erhaltungsgrößen kennengelernt (Modul 3). Du weißt, wie Wellen sich überlagern (Modul 4), was Wärme und Entropie sind (Modul 5), wie Ladungen, Ströme und Felder wirken (Modul 6) und wie Maxwell daraus das Licht erklärte (Modul 7). Und du hast gesehen, wo diese großartige Theorie an ihre Grenzen stieß (Modul 8).",
+      "Der rote Faden: Physik ist die Kunst, mit wenigen Prinzipien viel zu erklären, und den Mut zu haben, sie aufzugeben, wenn ein Experiment widerspricht. Die klassische Physik ist dabei nicht falsch geworden. Sie gilt weiterhin, in ihrem Bereich: für Dinge, die nicht zu klein, nicht zu schnell und nicht zu schwer sind.",
+      "## Wie es weitergeht",
+      "Zwei Wege führen von hier weiter. Die Relativitätstheorie zeigt, was mit Raum und Zeit bei hohen Geschwindigkeiten und starker Schwerkraft passiert. Die Quantenphysik zeigt, was im ganz Kleinen geschieht, und beginnt genau dort, wo dieser Kurs aufhört: beim Doppelspalt, durch den man einzelne Photonen schickt."
+     ],
+     "key": [
+      "Um 1900 gab es Risse: kein Äther, Strahlung heißer Körper, Photoeffekt, instabile Atome.",
+      "Aus dem Äther-Rätsel wurde die Relativitätstheorie (Einstein 1905).",
+      "Aus Plancks Energieportionen (1900) wurde die Quantenphysik.",
+      "Die klassische Physik gilt weiter: nicht zu klein, nicht zu schnell, nicht zu schwer."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Einstein (1905): Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt, Annalen der Physik 17",
+       "u": "https://doi.org/10.1002/andp.19053220607"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Ultraviolett-Katastrophe",
+       "b": "Falsche klassische Vorhersage unbegrenzter kurzwelliger Strahlung heißer Körper.",
+       "id": "physik.m8.l4.k1"
+      },
+      {
+       "f": "Plancksche Quantenhypothese",
+       "b": "1900: Energie wird in Portionen h · f abgegeben.",
+       "id": "physik.m8.l4.k2"
+      },
+      {
+       "f": "Rutherfordsches Atommodell",
+       "b": "Winziger Kern mit Elektronen darum; klassisch instabil.",
+       "id": "physik.m8.l4.k3"
+      },
+      {
+       "f": "Klassische Physik",
+       "b": "Mechanik, Thermodynamik und Elektrodynamik vor Relativität und Quantenphysik.",
+       "id": "physik.m8.l4.k4"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Welches Rätsel führte zur Relativitätstheorie?",
+       "o": [
+        "Die Lichtgeschwindigkeit ist für alle gleich",
+        "Licht wird beim Übergang in Wasser gebrochen",
+        "Wärme fließt von warm nach kalt",
+        "Ströme erzeugen Magnetfelder"
+       ],
+       "a": 0,
+       "e": "Dass Licht für jeden Beobachter gleich schnell ist, passt nicht zu Newtons Raum und Zeit.",
+       "s": 1,
+       "id": "physik.m8.l4.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was nahm Max Planck 1900 an, um die Strahlung heißer Körper zu erklären?",
+       "o": [
+        "Energie wird in Portionen abgegeben",
+        "Licht ist unendlich schnell",
+        "Es gibt einen Äther",
+        "Wärme ist ein eigener, unsichtbarer Stoff"
+       ],
+       "a": 0,
+       "e": "Mit Energieportionen h · f traf seine Formel die Messungen. Das war die Geburt der Quantenphysik.",
+       "s": 2,
+       "id": "physik.m8.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum wären Atome nach der klassischen Physik instabil?",
+       "o": [
+        "Kreisende Elektronen würden strahlen, abstürzen",
+        "Die Kerne würden durch ihre Ladung sofort zerplatzen",
+        "Atome hätten keine Masse",
+        "Elektronen würden sich abstoßen"
+       ],
+       "a": 0,
+       "e": "Ein beschleunigtes, kreisendes Elektron müsste nach Maxwell Energie abstrahlen und in den Kern fallen.",
+       "s": 3,
+       "id": "physik.m8.l4.q3"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Probleme konnte die klassische Physik um 1900 nicht lösen?",
+       "o": [
+        "Fehlender Äther",
+        "Strahlung heißer Körper",
+        "Photoeffekt",
+        "Fallende Äpfel"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Fallende Äpfel erklärt Newton bestens. Die anderen führten zu Relativität und Quantenphysik.",
+       "s": 3,
+       "id": "physik.m8.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was gilt für die klassische Physik nach Relativität und Quantenphysik?",
+       "o": [
+        "Sie gilt weiterhin in ihrem Bereich",
+        "Sie ist vollständig widerlegt und falsch",
+        "Sie gilt nur noch auf dem Mond",
+        "Sie wurde verboten"
+       ],
+       "a": 0,
+       "e": "Für Alltagsgrößen und -geschwindigkeiten liefert sie weiterhin hervorragende Ergebnisse.",
+       "s": 4,
+       "id": "physik.m8.l4.q5"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

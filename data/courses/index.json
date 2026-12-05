@@ -1,6 +1,12 @@
 {
  "faculties": [
   {
+   "id": "physik",
+   "t": "Physik",
+   "ico": "⚛",
+   "sub": "Wie die Natur funktioniert"
+  },
+  {
    "id": "mathe",
    "t": "Mathematik",
    "ico": "∑",
@@ -20,6 +26,12 @@
   }
  ],
  "courses": [
+  {
+   "id": "physik",
+   "file": "physik.json",
+   "fac": "physik",
+   "ico": "⚛"
+  },
   {
    "id": "wkeit",
    "file": "wkeit.json",
