@@ -3181,5 +3181,238 @@
   "src": "Brockhaus: Xylophon",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "q6s0ed",
+  "s": "Musik",
+  "q": "Welcher Komponist schrieb „Carmina Burana“ mit dem berühmten Chor „O Fortuna“?",
+  "a": [
+   "Carl Orff",
+   "Richard Strauss",
+   "Gustav Mahler",
+   "Igor Strawinsky"
+  ],
+  "w": [
+   "",
+   "Strauss schrieb etwa „Also sprach Zarathustra“.",
+   "Mahler ist vor allem für Sinfonien bekannt.",
+   "Strawinsky schrieb „Le Sacre du printemps“."
+  ],
+  "e": "Das Werk von 1937 vertont mittelalterliche Lieder, die in einem Kloster in Benediktbeuern gefunden wurden. „O Fortuna“ läuft oft in Filmen und Werbung.",
+  "h": "Ein Münchner Komponist und Musikpädagoge.",
+  "d": 2,
+  "src": "Brockhaus: Carl Orff",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "d5br0l",
+  "s": "Musik",
+  "q": "Von wem stammt das Wiegenlied „Guten Abend, gut’ Nacht“?",
+  "a": [
+   "Johannes Brahms",
+   "Franz Schubert",
+   "Robert Schumann",
+   "Felix Mendelssohn Bartholdy"
+  ],
+  "w": [
+   "",
+   "Schubert schrieb ebenfalls ein bekanntes „Wiegenlied“, aber nicht dieses.",
+   "Schumann schrieb es nicht.",
+   "Mendelssohn schrieb es nicht."
+  ],
+  "e": "Der Komponist veröffentlichte es 1868 zur Geburt eines Kindes einer Freundin. Es heißt auch „Brahms’ Wiegenlied“.",
+  "h": "Ein Hamburger Komponist der Romantik.",
+  "d": 2,
+  "src": "Brockhaus: Johannes Brahms",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1yindfb",
+  "s": "Musik",
+  "q": "Aus welchem Land stammt die Rockband AC/DC?",
+  "a": [
+   "Australien",
+   "USA",
+   "Großbritannien",
+   "Kanada"
+  ],
+  "w": [
+   "",
+   "Sie ist keine US-Band.",
+   "Die Gründer wurden zwar in Schottland geboren, die Band entstand aber woanders.",
+   "Sie ist keine kanadische Band."
+  ],
+  "e": "Die Band wurde 1973 in Sydney gegründet. Gitarrist Angus Young tritt in Schuluniform auf.",
+  "h": "Gegründet in Sydney.",
+  "d": 1,
+  "src": "Brockhaus: AC/DC",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "pccwwt",
+  "s": "Musik",
+  "q": "Wodurch war das französische Elektro-Duo Daft Punk optisch bekannt?",
+  "a": [
+   "Durch Roboterhelme",
+   "Durch Clownsmasken",
+   "Durch weiße Perücken",
+   "Durch Tiermasken"
+  ],
+  "w": [
+   "",
+   "Das waren eher andere Bands.",
+   "Das passt nicht.",
+   "Das passt nicht."
+  ],
+  "e": "Die beiden zeigten ihre Gesichter fast nie. Bekannte Songs sind „Get Lucky“ und „One More Time“. 2021 lösten sie sich auf.",
+  "h": "Sie wirkten wie Maschinen.",
+  "d": 2,
+  "src": "Brockhaus: Daft Punk",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "hzrmdq",
+  "s": "Musik",
+  "q": "Mit welchem Lied landete Helene Fischer 2013 einen Dauerhit?",
+  "a": [
+   "Atemlos durch die Nacht",
+   "Ein Stern, der deinen Namen trägt",
+   "Ich will keine Schokolade",
+   "Verdammt, ich lieb’ dich"
+  ],
+  "w": [
+   "",
+   "Das sangen DJ Ötzi und Nik P.",
+   "Das sang Trude Herr.",
+   "Das sang Matthias Reim."
+  ],
+  "e": "Das Lied lief jahrelang auf Partys und war lange in den deutschen Charts.",
+  "h": "Der Titel beginnt mit „A“.",
+  "d": 1,
+  "src": "Offizielle Deutsche Charts",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "14ofbe3",
+  "s": "Musik",
+  "q": "Aus welchem Land stammt die K-Pop-Band BTS?",
+  "a": [
+   "Südkorea",
+   "Japan",
+   "China",
+   "Thailand"
+  ],
+  "w": [
+   "",
+   "J-Pop wäre Japan.",
+   "C-Pop wäre China.",
+   "Thailand ist nicht ihr Heimatland."
+  ],
+  "e": "„K“ steht für Korea. BTS war die erste K-Pop-Gruppe mit einem Nummer-eins-Hit in den US-Charts („Dynamite“, 2020).",
+  "h": "Das „K“ verrät es.",
+  "d": 1,
+  "src": "Billboard",
+  "p": 1,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "18c2qir",
+  "s": "Musik",
+  "q": "Welcher Sänger erfand die Kunstfigur „Ziggy Stardust“?",
+  "a": [
+   "David Bowie",
+   "Elton John",
+   "Freddie Mercury",
+   "Mick Jagger"
+  ],
+  "w": [
+   "",
+   "Elton John war für Kostüme bekannt, aber nicht für diese Figur.",
+   "Mercury sang bei Queen.",
+   "Jagger singt bei den Rolling Stones."
+  ],
+  "e": "Er lebte Ende der 1970er in Berlin und nahm dort Alben wie „Heroes“ auf. Er starb 2016.",
+  "h": "Er lebte eine Zeit lang in Berlin-Schöneberg.",
+  "d": 2,
+  "src": "Brockhaus: David Bowie",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "1mr9dnz",
+  "s": "Musik",
+  "q": "Welcher Country-Sänger wurde „The Man in Black“ genannt?",
+  "a": [
+   "Johnny Cash",
+   "Elvis Presley",
+   "Willie Nelson",
+   "Bob Dylan"
+  ],
+  "w": [
+   "",
+   "Elvis wurde „The King“ genannt.",
+   "Willie Nelson ist für Zöpfe und Bandana bekannt.",
+   "Dylan ist eher Folk-Sänger."
+  ],
+  "e": "Er trug fast immer Schwarz, nach eigener Aussage aus Solidarität mit Armen und Gefangenen. Berühmt ist sein Konzert im Gefängnis Folsom (1968).",
+  "h": "Er spielte Konzerte in Gefängnissen.",
+  "d": 2,
+  "src": "Brockhaus: Johnny Cash",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "17g805d",
+  "s": "Musik",
+  "q": "Wofür ist der Name Stradivari berühmt?",
+  "a": [
+   "Für besonders wertvolle Geigen",
+   "Für Opernhäuser in Italien",
+   "Für Notendruck",
+   "Für Klaviere"
+  ],
+  "w": [
+   "",
+   "Er baute keine Opernhäuser.",
+   "Er druckte keine Noten.",
+   "Bekannte Klavierbauer sind etwa Steinway."
+  ],
+  "e": "Antonio Stradivari baute um 1700 in Cremona Geigen, Bratschen und Celli. Gut erhaltene Instrumente kosten heute Millionen.",
+  "h": "Sie kommen aus Cremona.",
+  "d": 1,
+  "src": "Brockhaus: Stradivari",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "iy1mt8",
+  "s": "Musik",
+  "q": "Wie erzeugt ein Akkordeon seinen Ton?",
+  "a": [
+   "Ein Balg bläst Luft durch Metallzungen",
+   "Hämmer schlagen auf Saiten",
+   "Man zupft gespannte Saiten",
+   "Man schlägt auf Metallstäbe"
+  ],
+  "w": [
+   "",
+   "Das ist das Prinzip des Klaviers.",
+   "Das ist das Prinzip von Gitarre oder Harfe.",
+   "Das ist das Prinzip des Glockenspiels."
+  ],
+  "e": "Beim Auseinanderziehen und Zusammendrücken des Balgs strömt Luft durch schwingende Zungen. Die Mundharmonika funktioniert ähnlich.",
+  "h": "Man zieht und drückt es.",
+  "d": 2,
+  "src": "Brockhaus: Akkordeon",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
