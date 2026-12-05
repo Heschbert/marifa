@@ -1,5 +1,5 @@
 {
-"src": "Koordinaten: eigene Zusammenstellung (Wikipedia/UNESCO), auf die Karte projiziert. Neue Weltwunder: New7Wonders 2007.",
+"src": "Koordinaten: eigene Zusammenstellung, auf die Karte projiziert. Listen: New7Wonders (2007), New7Wonders of Nature (2011), ASCE Seven Wonders of the Modern World (1994), antike Liste nach Antipatros von Sidon. Symbole: eigene Zeichnungen.",
 "w": [
 {
 "n": "Chichén Itzá",
@@ -8,7 +8,8 @@
 "r": "Nord- & Mittelamerika",
 "x": 258.9,
 "y": 193.4,
-"i": "Maya-Stadt auf Yucatán mit der Stufenpyramide El Castillo, Blütezeit etwa 600 bis 1200."
+"i": "Maya-Stadt auf Yucatán mit der Stufenpyramide El Castillo, Blütezeit etwa 600 bis 1200.",
+"ico": "M3 20h18M5 20v-3h14v3M7 17v-3h10v3M9 14v-3h6v3M10.5 11V8h3v3"
 },
 {
 "n": "Kolosseum",
@@ -17,7 +18,8 @@
 "r": "Europa",
 "x": 531.7,
 "y": 124.9,
-"i": "Größtes Amphitheater des Römischen Reichs in Rom, eröffnet 80 n. Chr."
+"i": "Größtes Amphitheater des Römischen Reichs in Rom, eröffnet 80 n. Chr.",
+"ico": "M3 20V9l18-2v13M3 20h18M3 14h18M6 20v-3a1.5 1.5 0 0 1 3 0v3M10.5 20v-3a1.5 1.5 0 0 1 3 0v3M15 20v-3a1.5 1.5 0 0 1 3 0v3M6.5 12.5v-2M10.5 12.3v-2.2M14.5 12v-2.4M18 11.8V9.2"
 },
 {
 "n": "Christus der Erlöser",
@@ -26,7 +28,8 @@
 "r": "Südamerika",
 "x": 382.9,
 "y": 333.9,
-"i": "Statue auf dem Corcovado über Rio de Janeiro, 30 m hoch, eingeweiht 1931."
+"i": "Statue auf dem Corcovado über Rio de Janeiro, 30 m hoch, eingeweiht 1931.",
+"ico": "M12 3a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3M3 8h18M10 8l-1 11h6l-1-11M8 21h8"
 },
 {
 "n": "Machu Picchu",
@@ -35,7 +38,8 @@
 "r": "Südamerika",
 "x": 300.1,
 "y": 302.3,
-"i": "Inka-Stadt in den Anden, um 1450 gebaut, 1911 international bekannt geworden."
+"i": "Inka-Stadt in den Anden, um 1450 gebaut, 1911 international bekannt geworden.",
+"ico": "M2 20l5-8 3 3 5-10 7 15zM6 18h5M8 15.5h3"
 },
 {
 "n": "Petra",
@@ -44,7 +48,8 @@
 "r": "Asien",
 "x": 594.2,
 "y": 162.2,
-"i": "Felsenstadt der Nabatäer, Fassaden direkt aus dem Sandstein gehauen."
+"i": "Felsenstadt der Nabatäer, Fassaden direkt aus dem Sandstein gehauen.",
+"ico": "M3 21V4h18v17M3 21h18M7 21v-7M17 21v-7M10 21v-4h4v4M6 12h12M8 12V9h8v3M12 9V7M6 9l2-2M18 9l-2-2"
 },
 {
 "n": "Taj Mahal",
@@ -53,7 +58,8 @@
 "r": "Asien",
 "x": 709.2,
 "y": 172.4,
-"i": "Grabmal aus weißem Marmor in Agra, erbaut ab 1632 für Mumtaz Mahal."
+"i": "Grabmal aus weißem Marmor in Agra, erbaut ab 1632 für Mumtaz Mahal.",
+"ico": "M8 20v-6h8v6M8 14c0-3 2-4 4-6 2 2 4 3 4 6M12 8V6M4.5 20V10M19.5 20V10M3 20h18M11 20v-3h2v3"
 },
 {
 "n": "Chinesische Mauer",
@@ -62,7 +68,8 @@
 "r": "Asien",
 "x": 796.8,
 "y": 129.8,
-"i": "Tausende Kilometer lang. Der Punkt zeigt den bekannten Abschnitt Badaling bei Peking."
+"i": "Tausende Kilometer lang. Der Punkt zeigt den bekannten Abschnitt Badaling bei Peking.",
+"ico": "M2 20l5-3 5 2 5-4 5 2M2 15.5l5-3 5 2 5-4 5 2M2 15.5V20M22 13.5v4.5M15.5 10.5V6h1.2v1.2h1.3V6h1.3v1.2h1.2V6H21v4.5"
 },
 {
 "n": "Pyramiden von Gizeh",
@@ -71,7 +78,8 @@
 "r": "Afrika",
 "x": 582.8,
 "y": 163.3,
-"i": "Einziges erhaltenes antikes Weltwunder, um 2500 v. Chr. Seit 2007 Ehrentitel bei den neuen Weltwundern."
+"i": "Einziges erhaltenes antikes Weltwunder, um 2500 v. Chr. Seit 2007 Ehrentitel bei den neuen Weltwundern.",
+"ico": "M2 20l7-12 7 12zM13.5 15.7 16 11.5l6 8.5M2 20h20M9 8l-1.5 12"
 },
 {
 "n": "Leuchtturm von Alexandria",
@@ -80,7 +88,8 @@
 "r": "Afrika",
 "x": 579.2,
 "y": 159.3,
-"i": "Auf der Insel Pharos, um 280 v. Chr., durch Erdbeben im Mittelalter zerstört."
+"i": "Auf der Insel Pharos, um 280 v. Chr., durch Erdbeben im Mittelalter zerstört.",
+"ico": "M8.5 21 10 10h4l1.5 11M6 21h12M10 10V8h4v2M11 8V6h2v2M12 2.5c1 1 1 2 0 3-1-1-1-2 0-3M7 4l2 1M17 4l-2 1"
 },
 {
 "n": "Hängende Gärten von Babylon",
@@ -89,7 +98,8 @@
 "r": "Asien",
 "x": 617.2,
 "y": 155.1,
-"i": "Antikes Weltwunder. Ob und wo es sie gab, ist bis heute unsicher; der Punkt zeigt Babylon."
+"i": "Antikes Weltwunder. Ob und wo es sie gab, ist bis heute unsicher; der Punkt zeigt Babylon.",
+"ico": "M3 20h18M5 20v-4h14v4M7 16v-4h10v4M9 12V9h6v3M6 16c0-1.5 1-2.5 2.5-2.5M15.5 12c0-1.5 1-2.5 2.5-2.5M12 9c0-2 1-3 2.5-3"
 },
 {
 "n": "Tempel der Artemis",
@@ -98,7 +108,8 @@
 "r": "Asien",
 "x": 570.7,
 "y": 137.6,
-"i": "Riesiger Tempel in Ephesos, mehrfach zerstört, heute steht nur eine Säule."
+"i": "Riesiger Tempel in Ephesos, mehrfach zerstört, heute steht nur eine Säule.",
+"ico": "M3 9l9-5 9 5zM3 20h18M4 11h16M6 11v8M10 11v8M14 11v8M18 11v8"
 },
 {
 "n": "Mausoleum von Halikarnassos",
@@ -107,7 +118,8 @@
 "r": "Asien",
 "x": 571.1,
 "y": 140.5,
-"i": "Grabmal des Königs Mausolos im heutigen Bodrum, daher das Wort „Mausoleum“. Zerstört."
+"i": "Grabmal des Königs Mausolos im heutigen Bodrum, daher das Wort „Mausoleum“. Zerstört.",
+"ico": "M4 20h16M5 20v-5h14v5M7 15v-4M10.3 15v-4M13.7 15v-4M17 15v-4M5 11h14M6 11l6-5 6 5M11 6V4h2v2"
 },
 {
 "n": "Koloss von Rhodos",
@@ -116,7 +128,8 @@
 "r": "Europa",
 "x": 573.4,
 "y": 142.4,
-"i": "Bronzestatue des Sonnengotts Helios, stand nur etwa 60 Jahre, ein Erdbeben warf sie um."
+"i": "Bronzestatue des Sonnengotts Helios, stand nur etwa 60 Jahre, ein Erdbeben warf sie um.",
+"ico": "M11 4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3M11 7.5V15M11 15l-3 5M11 15l3 5M11 9.5l4.5-5M15.5 4.5l.8-2M11 9.5 8 12.5M6 21h11"
 },
 {
 "n": "Zeusstatue von Olympia",
@@ -125,259 +138,157 @@
 "r": "Europa",
 "x": 556.0,
 "y": 138.6,
-"i": "Sitzende Statue aus Gold und Elfenbein im Zeustempel von Olympia. Verloren."
+"i": "Sitzende Statue aus Gold und Elfenbein im Zeustempel von Olympia. Verloren.",
+"ico": "M11 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4M11 7.5V14h4.5v6M11 14H6M11 10l4.5-1M18 3v18M6 21V9M4 21h16"
 },
 {
-"n": "Akropolis",
-"t": "welterbe",
-"a": "GR",
-"r": "Europa",
-"x": 561.3,
-"y": 137.5,
-"i": "Burgberg von Athen mit dem Parthenon, 5. Jh. v. Chr."
+"n": "Amazonas",
+"t": "natur",
+"a": "BR",
+"r": "Südamerika",
+"x": 333.4,
+"y": 270.0,
+"i": "Größter Regenwald der Erde, der Amazonas ist der wasserreichste Fluss. Der Punkt liegt bei Manaus.",
+"ico": "M12 3a5 5 0 0 1 4.6 7H7.4A5 5 0 0 1 12 3M12 10v6M2 18c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M2 21c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"
 },
 {
-"n": "Stonehenge",
-"t": "welterbe",
-"a": "GB",
-"r": "Europa",
-"x": 495.6,
-"y": 95.7,
-"i": "Steinkreis in Südengland, gebaut etwa 3000 bis 1500 v. Chr."
-},
-{
-"n": "Alhambra",
-"t": "welterbe",
-"a": "ES",
-"r": "Europa",
-"x": 490.7,
-"y": 140.1,
-"i": "Maurische Palastburg in Granada, vor allem 13. und 14. Jh."
-},
-{
-"n": "Sagrada Família",
-"t": "welterbe",
-"a": "ES",
-"r": "Europa",
-"x": 505.5,
-"y": 126.5,
-"i": "Kirche von Antoni Gaudí in Barcelona, seit 1882 im Bau."
-},
-{
-"n": "Mont-Saint-Michel",
-"t": "welterbe",
-"a": "FR",
-"r": "Europa",
-"x": 496.3,
-"y": 103.6,
-"i": "Klosterinsel im Wattenmeer der Normandie, bei Flut vom Meer umgeben."
-},
-{
-"n": "Kölner Dom",
-"t": "welterbe",
-"a": "DE",
-"r": "Europa",
-"x": 516.8,
-"y": 96.4,
-"i": "Gotische Kathedrale, Baubeginn 1248, fertig erst 1880."
-},
-{
-"n": "Pompeji",
-"t": "welterbe",
-"a": "IT",
-"r": "Europa",
-"x": 537.0,
-"y": 128.6,
-"i": "Römische Stadt, 79 n. Chr. unter der Asche des Vesuvs begraben."
-},
-{
-"n": "Abu Simbel",
-"t": "welterbe",
-"a": "EG",
-"r": "Afrika",
-"x": 585.8,
-"y": 188.1,
-"i": "Felsentempel von Ramses II. am Nil, in den 1960ern wegen des Stausees versetzt."
-},
-{
-"n": "Karnak",
-"t": "welterbe",
-"a": "EG",
-"r": "Afrika",
-"x": 587.9,
-"y": 177.1,
-"i": "Riesige Tempelanlage bei Luxor, über rund 2000 Jahre ausgebaut."
-},
-{
-"n": "Lalibela",
-"t": "welterbe",
-"a": "ET",
-"r": "Afrika",
-"x": 607.7,
-"y": 221.3,
-"i": "Kirchen aus dem Fels gehauen, um 1200, bis heute genutzt."
-},
-{
-"n": "Groß-Simbabwe",
-"t": "welterbe",
-"a": "ZW",
-"r": "Afrika",
-"x": 584.3,
-"y": 325.2,
-"i": "Steinstadt aus dem 11. bis 15. Jh., gab dem Land Simbabwe den Namen."
-},
-{
-"n": "Große Moschee von Djenné",
-"t": "welterbe",
-"a": "ML",
-"r": "Afrika",
-"x": 487.5,
-"y": 215.3,
-"i": "Größter Lehmbau der Welt, wird jedes Jahr neu verputzt."
-},
-{
-"n": "Angkor Wat",
-"t": "welterbe",
-"a": "KH",
+"n": "Halong-Bucht",
+"t": "natur",
+"a": "VN",
 "r": "Asien",
-"x": 786.1,
-"y": 216.9,
-"i": "Größte Tempelanlage der Welt, 12. Jh., Wahrzeichen Kambodschas."
+"x": 791.6,
+"y": 192.7,
+"i": "Fast 2000 Kalksteininseln ragen im Golf von Tonkin aus dem Meer.",
+"ico": "M4 17V10c0-2 3-2 3 0v7M9.5 17V6c0-2 3-2 3 0v11M15 17v-5c0-2 3-2 3 0v5M2 21c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"
 },
 {
-"n": "Borobudur",
-"t": "welterbe",
+"n": "Iguazú-Fälle",
+"t": "natur",
+"a": "AR",
+"r": "Südamerika",
+"x": 353.5,
+"y": 342.8,
+"i": "Rund 275 Wasserfälle an der Grenze von Argentinien und Brasilien.",
+"ico": "M2 7h20M5 7v9M9 7v11M13 7v9M17 7v11M20 7v8M2 4h20M2 21c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0",
+"ax": [
+"BR"
+]
+},
+{
+"n": "Jeju",
+"t": "natur",
+"a": "KR",
+"r": "Asien",
+"x": 832.8,
+"y": 152.4,
+"i": "Vulkaninsel vor Südkorea mit dem Hallasan, dem höchsten Berg des Landes.",
+"ico": "M3 18l6-8h6l6 8M9 10c1.5 1 4.5 1 6 0M12 7V5M10 6l-1-1.5M14 6l1-1.5M2 21c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"
+},
+{
+"n": "Komodo",
+"t": "natur",
 "a": "ID",
 "r": "Asien",
-"x": 805.3,
-"y": 284.5,
-"i": "Buddhistischer Stufentempel auf Java, um 800."
+"x": 830.8,
+"y": 287.5,
+"i": "Inseln in Indonesien, Heimat des Komodowarans, der größten lebenden Echse.",
+"ico": "M2 10c0 2.5 2.5 4 6 4h8l2-1h2.5c.8 0 1.5-.5 1.5-1s-.7-1-1.5-1H18l-2-1h-4c-2 0-3 1-4 2M9 14l-1.5 3M15 14l1.5 3M10 11.5 8.5 9M15 10.5l1.5-2M2 21c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"
 },
 {
-"n": "Terrakotta-Armee",
-"t": "welterbe",
-"a": "CN",
+"n": "Unterirdischer Fluss von Puerto Princesa",
+"t": "natur",
+"a": "PH",
 "r": "Asien",
-"x": 786.3,
-"y": 149.1,
-"i": "Tausende Tonfiguren im Grab des ersten Kaisers Chinas bei Xi’an, um 210 v. Chr."
+"x": 828.8,
+"y": 227.3,
+"i": "Ein Fluss fließt rund 8 km durch eine Höhle auf Palawan und mündet direkt ins Meer.",
+"ico": "M3 21V12a9 8 0 0 1 18 0v9M7 21v-6a5 4 0 0 1 10 0v6M8 18.5c1.3-1 2.7-1 4 0s2.7 1 4 0"
 },
 {
-"n": "Persepolis",
-"t": "welterbe",
-"a": "IR",
-"r": "Asien",
-"x": 640.7,
-"y": 163.5,
-"i": "Residenz der persischen Großkönige, ab etwa 518 v. Chr."
+"n": "Tafelberg",
+"t": "natur",
+"a": "ZA",
+"r": "Afrika",
+"x": 548.3,
+"y": 369.5,
+"i": "Flacher Berg über Kapstadt, gut 1000 m hoch.",
+"ico": "M2 18l5-8h10l5 8M7 10h10M5 14h3M16 14h3M2 21c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"
 },
 {
-"n": "Bagan",
-"t": "welterbe",
-"a": "MM",
-"r": "Asien",
-"x": 758.0,
-"y": 191.8,
-"i": "Ebene mit über 2000 erhaltenen buddhistischen Tempeln, 11. bis 13. Jh."
+"n": "Eurotunnel",
+"t": "modern",
+"a": "GB",
+"r": "Europa",
+"x": 503.6,
+"y": 96.2,
+"i": "Eisenbahntunnel unter dem Ärmelkanal, rund 50 km lang, eröffnet 1994.",
+"ico": "M3 20v-8a9 9 0 0 1 18 0v8M3 20h18M6.5 20v-5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v5M8.5 16h7",
+"ax": [
+"FR"
+]
 },
 {
-"n": "Teotihuacán",
-"t": "welterbe",
-"a": "MX",
+"n": "CN Tower",
+"t": "modern",
+"a": "CA",
 "r": "Nord- & Mittelamerika",
-"x": 230.4,
-"y": 196.6,
-"i": "Große Stadt bei Mexiko-Stadt mit der Sonnenpyramide, Blüte etwa 100 bis 550."
+"x": 300.0,
+"y": 119.3,
+"i": "Fernsehturm in Toronto, 553 m, bis 2007 das höchste freistehende Bauwerk der Welt.",
+"ico": "M12 2v5M10 7h4l-.5 5h-3zM8.5 12h7M11 12l-1.5 9M13 12l1.5 9M7 21h10"
 },
 {
-"n": "Tikal",
-"t": "welterbe",
-"a": "GT",
-"r": "Nord- & Mittelamerika",
-"x": 254.5,
-"y": 204.6,
-"i": "Maya-Stadt im Regenwald mit hohen Tempelpyramiden."
-},
-{
-"n": "Freiheitsstatue",
-"t": "welterbe",
+"n": "Empire State Building",
+"t": "modern",
 "a": "US",
 "r": "Nord- & Mittelamerika",
-"x": 310.8,
-"y": 128.8,
-"i": "Geschenk Frankreichs an die USA, steht seit 1886 im Hafen von New York."
+"x": 311.0,
+"y": 128.6,
+"i": "Wolkenkratzer in New York, 1931 in gut einem Jahr gebaut, 381 m hoch (ohne Antenne).",
+"ico": "M12 2v3M11 5h2v3M9.5 8h5v4M8 12h8v9M6 21h12M10 14v5M14 14v5"
 },
 {
-"n": "Mesa Verde",
-"t": "welterbe",
+"n": "Golden Gate Bridge",
+"t": "modern",
 "a": "US",
 "r": "Nord- & Mittelamerika",
-"x": 218.7,
-"y": 140.1,
-"i": "Felsensiedlungen der Ancestral Puebloans unter Felsüberhängen, 12. und 13. Jh."
+"x": 183.3,
+"y": 138.0,
+"i": "Hängebrücke in San Francisco, eröffnet 1937, damals die längste Hängebrücke der Welt.",
+"ico": "M2 15h20M6 19V5M18 19V5M6 5c3 7 9 7 12 0M6 5c-1 4-2.5 8-4 10M18 5c1 4 2.5 8 4 10M9 9.5V15M12 10.5V15M15 9.5V15M2 21c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"
 },
 {
-"n": "Moai der Osterinsel",
-"t": "welterbe",
-"a": "CL",
+"n": "Itaipú-Staudamm",
+"t": "modern",
+"a": "BR",
 "r": "Südamerika",
-"x": 207.0,
-"y": 347.4,
-"i": "Fast 1000 Steinfiguren auf Rapa Nui, mitten im Pazifik, gehört zu Chile."
+"x": 353.0,
+"y": 341.9,
+"i": "Wasserkraftwerk am Paraná, gemeinsam von Brasilien und Paraguay betrieben, eins der größten der Welt.",
+"ico": "M2 8h20M4 8l2 13h12l2-13M8 11v7M12 11v7M16 11v7M3 5c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0",
+"ax": [
+"PY"
+]
 },
 {
-"n": "Nazca-Linien",
-"t": "welterbe",
-"a": "PE",
-"r": "Südamerika",
-"x": 293.4,
-"y": 307.4,
-"i": "Riesige Scharrbilder in der Wüste, ganz erkennbar nur aus der Luft."
+"n": "Deltawerke",
+"t": "modern",
+"a": "NL",
+"r": "Europa",
+"x": 509.0,
+"y": 94.2,
+"i": "Dämme und Sturmflutwehre in den Niederlanden, gebaut nach der Flutkatastrophe von 1953.",
+"ico": "M2 11h20M5 7v11M10 7v11M14 7v11M19 7v11M5 7h5M14 7h5M2 21c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"
 },
 {
-"n": "Tiwanaku",
-"t": "welterbe",
-"a": "BO",
-"r": "Südamerika",
-"x": 311.7,
-"y": 313.3,
-"i": "Zentrum einer Andenkultur nahe dem Titicacasee, etwa 500 bis 1000."
-},
-{
-"n": "Uluru",
-"t": "welterbe",
-"a": "AU",
-"r": "Ozeanien",
-"x": 853.0,
-"y": 341.7,
-"i": "Roter Inselberg im Zentrum Australiens, heilige Stätte der Anangu."
-},
-{
-"n": "Opernhaus Sydney",
-"t": "welterbe",
-"a": "AU",
-"r": "Ozeanien",
-"x": 897.0,
-"y": 369.2,
-"i": "Gebäude mit den Segel-Dächern, eröffnet 1973."
-},
-{
-"n": "Nan Madol",
-"t": "welterbe",
-"a": "FM",
-"r": "Ozeanien",
-"x": 938.9,
-"y": 238.0,
-"i": "Ruinenstadt auf künstlichen Inseln vor Pohnpei, Mikronesien."
-},
-{
-"n": "Tongariro",
-"t": "welterbe",
-"a": "NZ",
-"r": "Ozeanien",
-"x": 951.5,
-"y": 386.4,
-"i": "Vulkane, die den Māori heilig sind, erster Nationalpark Neuseelands."
+"n": "Panamakanal",
+"t": "modern",
+"a": "PA",
+"r": "Nord- & Mittelamerika",
+"x": 279.5,
+"y": 230.8,
+"i": "Verbindet Atlantik und Pazifik, eröffnet 1914. Schleusen heben die Schiffe auf den Stausee und wieder hinunter.",
+"ico": "M3 21V10M21 21V10M3 17h18M6.5 14h10l-1.5 3H8zM10 14v-3h2.5v3M3 21h18"
 }
 ]
 }
