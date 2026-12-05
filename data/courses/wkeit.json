@@ -1231,18 +1231,33 @@
     {
      "id": "wkeit.m4.l1",
      "title": "Bedingte Wahrscheinlichkeit und Vierfeldertafel",
-     "min": 6,
+     "min": 8,
      "body": [
-      "P(A | B) ist die Wahrscheinlichkeit für A, wenn man schon weiß, dass B eingetreten ist. Man liest: „A unter der Bedingung B“. Man betrachtet nur noch die Fälle, in denen B gilt, und fragt, wie viele davon auch A sind: P(A | B) = P(A und B) ÷ P(B).",
-      "## Die Vierfeldertafel",
-      "Bei zwei Merkmalen hilft eine Tabelle mit vier Feldern. Beispiel: Von 1.000 Personen sind 300 Raucher. 60 Raucher und 40 Nichtraucher haben chronischen Husten. P(Husten | Raucher) = 60/300 = 20 %. P(Husten | Nichtraucher) = 40/700 ≈ 5,7 %.",
-      "## Die Richtung ist entscheidend",
-      "P(Husten | Raucher) ist etwas anderes als P(Raucher | Husten). Von den 100 Hustenden rauchen 60, also P(Raucher | Husten) = 60 %. Die beiden Richtungen zu verwechseln, ist einer der häufigsten Fehler überhaupt, auch in Medizin und vor Gericht."
+      "Fast alle Profi-Basketballer sind größer als 1,90 Meter. Heißt das, dass fast jeder, der größer als 1,90 Meter ist, Profi-Basketball spielt?",
+      "Natürlich nicht. Es gibt Millionen große Menschen, aber nur ein paar Hundert Profis. Trotzdem steckt in dieser albernen Frage einer der folgenreichsten Denkfehler der Statistik. Er passiert in Arztpraxen, in Zeitungen und vor Gericht. Nach dieser Lektion erkennst du ihn sofort.",
+      "## Die Bedingung macht die Welt kleiner",
+      "Für „Wie wahrscheinlich ist A, wenn ich schon weiß, dass B gilt?“ schreibt man P(A | B). Der senkrechte Strich bedeutet „unter der Bedingung“.",
+      "Der Kern ist einfach: Die Bedingung schneidet die Welt zu. Du schaust nur noch auf die Fälle, in denen B gilt, und fragst, welcher Anteil davon auch A ist. Alles andere fällt weg.",
+      "Bei den Basketballern betrachtet P(groß | Profi) nur Profis, und fast alle sind groß. P(Profi | groß) betrachtet nur große Menschen, und fast keiner davon ist Profi. Gleiche Merkmale, andere Welt, völlig anderes Ergebnis.",
+      "## Ein Spamfilter rechnet",
+      "Ein Postfach enthält 1.000 E-Mails, 200 davon sind Spam. Das Wort „Gewinn“ steht in 120 Spam-Mails und in 30 normalen Mails. Eine Vierfeldertafel sortiert das: Jede Mail ist Spam oder nicht und enthält „Gewinn“ oder nicht.",
+      "Erste Frage: Welcher Anteil der Spam-Mails enthält „Gewinn“? Die Welt ist jetzt nur die grüne Spalte, also 200 Mails. Davon enthalten 120 das Wort: P(Gewinn | Spam) = 120 ÷ 200 = 60 %.",
+      "Zweite Frage: Welcher Anteil der Mails mit „Gewinn“ ist Spam? Jetzt ist die Welt die blaue Zeile mit 150 Mails. Davon sind 120 Spam: P(Spam | Gewinn) = 120 ÷ 150 = 80 %.",
+      "Genau diese zweite Zahl braucht der Filter. Er sieht das Wort und muss entscheiden, ob die Mail Spam ist.",
+      "## Die Formel dahinter",
+      "Statt mit Anzahlen kannst du auch mit Wahrscheinlichkeiten rechnen. Es kommt dasselbe heraus: P(A | B) = P(A und B) ÷ P(B). Im Beispiel: 0,12 ÷ 0,15 = 0,8.",
+      "Lies die Formel als Bild: Oben steht der Teil, der beides erfüllt. Unten steht die ganze neue Welt.",
+      "## Die Falle: die Richtung",
+      "P(A | B) und P(B | A) sind fast nie gleich. Sie zu verwechseln, ist der häufigste Fehler mit Wahrscheinlichkeiten. Vor Gericht hat er sogar einen eigenen Namen: Fehlschluss des Anklägers.",
+      "Ein Beispiel: Eine Blutspur passt nur zu 1 von 10.000 Menschen. Der Ankläger sagt: „Die Wahrscheinlichkeit, dass der Angeklagte unschuldig ist, beträgt 1 zu 10.000.“ Das ist falsch. 1 zu 10.000 ist P(Spur passt | unschuldig). Gefragt ist aber P(unschuldig | Spur passt). In einer Stadt mit einer Million Menschen passt die Spur zu etwa 100 Personen. Ohne weitere Beweise ist der Angeklagte nur einer von ihnen.",
+      "Frag dich deshalb bei jeder Prozentzahl: Wer ist hier die ganze Welt? Es ist immer die Gruppe hinter dem Strich.",
+      "## Wie es weitergeht",
+      "Oft kennt man nur eine Richtung. Ein Testhersteller weiß, wie oft sein Test bei Kranken anschlägt. Du willst aber wissen, ob du nach einem positiven Ergebnis wirklich krank bist. Wie man die Richtung sauber umdreht, zeigt die nächste Lektion: der Satz von Bayes."
      ],
      "key": [
+      "P(A | B): Nur die Fälle mit B zählen, davon der Anteil mit A.",
       "P(A | B) = P(A und B) ÷ P(B).",
-      "Vierfeldertafel: zwei Merkmale, vier Kombinationen.",
-      "P(A | B) ≠ P(B | A): Richtung immer prüfen."
+      "P(A | B) und P(B | A) sind fast nie gleich. Frag immer: Wer ist die ganze Welt?"
      ],
      "src": [
       {
@@ -1267,57 +1282,69 @@
      ],
      "qs": [
       {
+       "t": "mc",
+       "q": "Was bedeutet P(Regen | Wolken)?",
+       "o": [
+        "Chance auf Regen, wenn es wolkig ist",
+        "Chance auf Wolken, wenn es regnet",
+        "Chance, dass es wolkig ist und regnet",
+        "Chance auf Regen an einem beliebigen Tag"
+       ],
+       "a": 0,
+       "e": "Hinter dem Strich steht die Bedingung. Die Welt sind nur die wolkigen Tage, gefragt ist der Anteil mit Regen.",
+       "id": "wkeit.m4.l1.q6"
+      },
+      {
        "t": "num",
-       "q": "Von 200 Schülern spielen 80 ein Instrument, davon 30 Klavier. Wie groß ist P(Klavier | Instrument) in Prozent?",
-       "a": 37.5,
+       "q": "Im Postfach aus der Lektion: Wie groß ist P(kein „Gewinn“ | Spam) in Prozent?",
+       "a": 40,
+       "unit": "%",
+       "tol": 0.5,
+       "e": "Welt = Spalte Spam mit 200 Mails. 80 davon ohne „Gewinn“: 80 ÷ 200 = 40 %.",
+       "id": "wkeit.m4.l1.q7"
+      },
+      {
+       "t": "num",
+       "q": "In einer Klasse mit 30 Kindern tragen 12 eine Brille. 8 der Brillenträger sind Mädchen. Wie groß ist P(Mädchen | Brille) in Prozent?",
+       "a": 66.7,
        "unit": "%",
        "tol": 0.2,
-       "e": "30 ÷ 80 = 0,375.",
-       "id": "wkeit.m4.l1.q1"
+       "e": "Welt = die 12 Brillenträger. Davon 8 Mädchen: 8 ÷ 12 ≈ 66,7 %. Die 30 Kinder spielen keine Rolle.",
+       "id": "wkeit.m4.l1.q8"
       },
       {
        "t": "mc",
-       "q": "„90 % der Autounfälle passieren in der Nähe des Wohnorts.“ Was folgt daraus?",
+       "q": "P(A und B) = 0,1 und P(B) = 0,4. Wie groß ist P(A | B)?",
        "o": [
-        "Nicht unbedingt mehr Gefahr",
-        "Dass Fahren in der Nähe des Wohnorts besonders gefährlich ist",
-        "Dass man weit weg fahren sollte",
-        "Dass Ortskundige schlechter fahren"
+        "0,25",
+        "0,04",
+        "0,4",
+        "0,5"
        ],
        "a": 0,
-       "e": "Man fährt dort einfach viel mehr. Gefragt wäre das Risiko pro Kilometer, nicht der Anteil der Unfälle.",
-       "id": "wkeit.m4.l1.q2"
+       "e": "0,1 ÷ 0,4 = 0,25. Oben der Teil mit beidem, unten die neue Welt B.",
+       "id": "wkeit.m4.l1.q9"
       },
       {
        "t": "mc",
-       "q": "Was ist P(Raucher | Husten) im Beispiel der Lektion?",
+       "q": "Eine Spur passt zu 1 von 10.000 Unschuldigen. Welche Wahrscheinlichkeit ist das?",
        "o": [
-        "60 %",
-        "20 %",
-        "30 %",
-        "5,7 %"
+        "P(passt | unschuldig)",
+        "P(unschuldig | passt)",
+        "P(schuldig | passt)",
+        "P(passt und schuldig)"
        ],
        "a": 0,
-       "e": "60 von 100 Hustenden rauchen.",
-       "id": "wkeit.m4.l1.q3"
-      },
+       "e": "Die Welt sind die Unschuldigen, gefragt ist der Anteil, zu dem die Spur passt. Die Umkehrung wäre der Fehlschluss des Anklägers.",
+       "id": "wkeit.m4.l1.q10"
+      }
+     ],
+     "goal": "Du kannst bedingte Wahrscheinlichkeiten aus einer Tabelle ablesen und merkst sofort, wenn jemand die Richtung vertauscht.",
+     "figs": [
       {
-       "t": "num",
-       "q": "Von 1.000 Personen sind 300 Raucher. Wie groß ist P(Raucher) in Prozent?",
-       "a": 30,
-       "unit": "%",
-       "tol": 0.1,
-       "e": "300 ÷ 1.000 = 0,3.",
-       "id": "wkeit.m4.l1.q4"
-      },
-      {
-       "t": "num",
-       "q": "In einer Firma sind 40 % der Beschäftigten Frauen. 10 % aller Beschäftigten sind Frauen in Führungspositionen. Wie groß ist P(Führung | Frau) in Prozent?",
-       "a": 25,
-       "e": "P(Führung | Frau) = P(Frau und Führung) ÷ P(Frau) = 0,10 ÷ 0,40 = 25 %.",
-       "tol": 0.5,
-       "unit": "%",
-       "id": "wkeit.m4.l1.q5"
+       "src": "img/kurs/wkeit-vierfelder.svg",
+       "cap": "Die Bedingung bestimmt, welche Spalte oder Zeile die ganze Welt ist.",
+       "after": 7
       }
      ]
     },

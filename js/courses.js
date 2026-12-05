@@ -319,7 +319,7 @@
       var idx = cd.idx, first = l.body[idx[0]] || "", head = first.indexOf("## ") === 0 ? first.slice(3) : cd.n === 0 ? l.title : "", rest = head && first.indexOf("## ") === 0 ? idx.slice(1) : idx;
       var fi = {}; (l.figs || []).forEach(function (f) { (fi[f.after] = fi[f.after] || []).push(f); });
       R.terms = R.terms || glossTerms(c, l); R.used = R.used || {};
-      body = '<div class="k">' + (cd.n === 0 ? "Modul " + (c.modules.indexOf(l.mod) + 1) + " · " + esc(l.mod.title) : "Weiter geht’s") + "</div><h2>" + esc(head || l.title) + "</h2>" + (cd.n === 0 ? volNote(c, l) : "");
+      body = '<div class="k">' + (cd.n === 0 ? "Modul " + (c.modules.indexOf(l.mod) + 1) + " · " + esc(l.mod.title) : "Weiter geht’s") + "</div><h2>" + esc(head || l.title) + "</h2>" + (cd.n === 0 ? volNote(c, l) + (l.goal ? '<p class="c4goal"><b>Ziel</b> ' + esc(l.goal) + "</p>" : "") : "");
       if (head && first.indexOf("## ") === 0) (fi[idx[0]] || []).forEach(function (f) { body += figHtml(f); });
       rest.forEach(function (i) { body += "<p>" + markTerms(esc(l.body[i]), R.terms, R.used, c.id) + "</p>"; (fi[i] || []).forEach(function (f) { body += figHtml(f); }); });
     } else if (cd.k === "key") {

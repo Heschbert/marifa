@@ -1805,3 +1805,7 @@ body.course .b3:not(.bad) { color: var(--accent-fg); }
 .c4fin.open { border-style: solid; border-color: var(--course); background: var(--course-soft); }
 .c4fin.done { border-style: solid; border-color: var(--gold, #f5b301); }
 .c4reset.sure { color: var(--bad); font-weight: 700; }
+
+/* 4.4: Lernziel am Lektionsanfang */
+.c4goal { margin: 0 0 14px; padding: 10px 12px; border-radius: 12px; background: var(--accent-soft); font-size: 14px; }
+.c4goal b { display: block; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; opacity: .7; }
