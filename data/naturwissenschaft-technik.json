@@ -5064,5 +5064,120 @@
   "src": "Brockhaus: Sonar",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "gz7hea",
+  "s": "Physik & Astronomie",
+  "q": "Was ist eine Sternschnuppe?",
+  "a": [
+   "Ein verglühendes Staubteilchen",
+   "Ein vom Himmel fallender Stern",
+   "Ein abstürzender Satellit",
+   "Ein Blitz in großer Höhe"
+  ],
+  "w": [
+   "",
+   "Sterne fallen nicht, sie sind riesige, ferne Sonnen.",
+   "Satelliten verglühen viel seltener.",
+   "Blitze entstehen in Gewitterwolken."
+  ],
+  "e": "Meist sind die Teilchen nur so groß wie ein Sandkorn. Sie treffen mit hoher Geschwindigkeit auf die Luft und bringen sie zum Leuchten. Im August sind es besonders viele (Perseiden).",
+  "h": "Meist so klein wie ein Sandkorn.",
+  "d": 1,
+  "src": "DLR: Sternschnuppen",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1hf8ifr",
+  "s": "Physik & Astronomie",
+  "q": "Warum gibt es Schaltjahre?",
+  "a": [
+   "Ein Erdumlauf dauert etwa 365,25 Tage",
+   "Der Mond bremst die Erde jedes Jahr ab",
+   "Der Februar wäre sonst zu kurz für 4 Wochen",
+   "Die Sonne wandert jedes Jahr ein Stück"
+  ],
+  "w": [
+   "",
+   "Die Abbremsung durch den Mond ist winzig und nicht der Grund.",
+   "Februar hat auch ohne Schalttag genau vier Wochen.",
+   "Das ist nicht der Grund."
+  ],
+  "e": "Alle vier Jahre gleicht ein 29. Februar den Viertel-Tag aus. Volle Jahrhunderte sind nur Schaltjahre, wenn sie durch 400 teilbar sind, wie 2000.",
+  "h": "Es geht um einen Viertel-Tag.",
+  "d": 1,
+  "src": "PTB: Schaltjahr",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1egnbu6",
+  "s": "Physik & Astronomie",
+  "q": "Warum schwimmt Eis auf Wasser?",
+  "a": [
+   "Eis hat eine geringere Dichte als Wasser",
+   "Im Eis sind immer Luftblasen",
+   "Eis ist leichter, weil es kalt ist",
+   "Wasser drückt Kälte nach oben"
+  ],
+  "w": [
+   "",
+   "Auch blasenfreies Eis schwimmt.",
+   "Bei fast allen anderen Stoffen ist der kalte Feststoff schwerer.",
+   "So funktioniert Auftrieb nicht."
+  ],
+  "e": "Beim Gefrieren ordnen sich die Moleküle in einem lockeren Gitter an. Wasser ist bei etwa 4 °C am dichtesten. Deshalb frieren Seen von oben zu und Fische überleben am Grund.",
+  "h": "Wasser dehnt sich beim Gefrieren aus.",
+  "d": 2,
+  "src": "Brockhaus: Anomalie des Wassers",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "3v770j",
+  "s": "Erde & Klima",
+  "q": "Zwischen Blitz und Donner vergehen 9 Sekunden. Wie weit ist das Gewitter ungefähr entfernt?",
+  "a": [
+   "3 km",
+   "9 km",
+   "1 km",
+   "30 km"
+  ],
+  "w": [
+   "",
+   "Man muss die Sekunden durch 3 teilen.",
+   "Das wäre bei 3 Sekunden.",
+   "Das ist viel zu weit."
+  ],
+  "e": "Schall legt in Luft etwa 1 km in 3 Sekunden zurück, Licht kommt praktisch sofort an. Unter etwa 10 km Abstand besteht Blitzgefahr.",
+  "h": "Schall ist viel langsamer als Licht.",
+  "d": 1,
+  "src": "DWD: Gewitter",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "afp8fc",
+  "s": "Erde & Klima",
+  "q": "Warum ist Meerwasser salzig?",
+  "a": [
+   "Flüsse lösen Salze aus Gestein",
+   "Fische scheiden ständig Salz aus",
+   "Salz regnet aus der Meeresluft",
+   "Salz entsteht im Meer aus Sand"
+  ],
+  "w": [
+   "",
+   "Fische sind nicht die Quelle.",
+   "Regen ist fast salzfrei.",
+   "Sand ist meist Quarz, kein Salz."
+  ],
+  "e": "Wasser verdunstet, die Salze bleiben zurück und reichern sich über Jahrmillionen an. Auch heiße Quellen am Meeresgrund tragen bei. Im Schnitt enthält ein Liter etwa 35 g Salz.",
+  "h": "Verdunstung spielt eine Rolle.",
+  "d": 2,
+  "src": "NOAA: Why is the ocean salty?",
+  "p": 1,
+  "rv": "2026-12-04"
  }
 ]
