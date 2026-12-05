@@ -4880,5 +4880,189 @@
   "src": "Microsoft: news.microsoft.com",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "1mr0jvk",
+  "s": "Technik & IT",
+  "q": "Wie erwärmt eine Mikrowelle das Essen?",
+  "a": [
+   "Sie bringt Wassermoleküle in Bewegung",
+   "Sie heizt die Luft im Gerät auf",
+   "Sie macht das Essen radioaktiv",
+   "Sie erhitzt den Teller, der das Essen wärmt"
+  ],
+  "w": [
+   "",
+   "Die Luft bleibt fast kalt, deshalb wird nichts knusprig.",
+   "Mikrowellen sind keine radioaktive Strahlung.",
+   "Der Teller wird meist nur über das heiße Essen warm."
+  ],
+  "e": "Die Wellen mit etwa 2,45 GHz lassen vor allem Wassermoleküle schwingen. Die Reibung erzeugt Wärme.",
+  "h": "Was enthält fast jedes Essen?",
+  "d": 1,
+  "src": "BfS: Mikrowellengeräte",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "uffe0m",
+  "s": "Technik & IT",
+  "q": "Welcher Deutsche führte 1861 einen frühen Fernsprechapparat vor?",
+  "a": [
+   "Philipp Reis",
+   "Werner von Siemens",
+   "Heinrich Hertz",
+   "Konrad Zuse"
+  ],
+  "w": [
+   "",
+   "Siemens baute den Zeigertelegrafen und den Dynamo.",
+   "Hertz wies elektromagnetische Wellen nach.",
+   "Zuse baute Computer im 20. Jahrhundert."
+  ],
+  "e": "Sein Gerät übertrug Töne, Sprache aber nur schlecht. Den ersten Satz soll „Das Pferd frisst keinen Gurkensalat“ gelautet haben. Das Patent auf das Telefon erhielt 1876 Alexander Graham Bell.",
+  "h": "Ein Lehrer aus Hessen.",
+  "d": 2,
+  "src": "Deutsches Museum: Philipp Reis",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "zh6u6a",
+  "s": "Technik & IT",
+  "q": "Was sind Cookies im Webbrowser?",
+  "a": [
+   "Kleine Dateien mit Daten zu Websitebesuchen",
+   "Schadprogramme, die Passwörter stehlen",
+   "Werbebanner am Bildschirmrand",
+   "Kopien ganzer Webseiten für offline"
+  ],
+  "w": [
+   "",
+   "Cookies sind keine Programme.",
+   "Werbung kann Cookies nutzen, ist aber selbst keiner.",
+   "Das ist der Cache."
+  ],
+  "e": "Sie speichern etwa Logins oder Warenkörbe. Tracking-Cookies verfolgen Nutzer über Seiten hinweg, deshalb braucht es in der EU meist eine Einwilligung.",
+  "h": "Sie werden von Webseiten auf deinem Gerät abgelegt.",
+  "d": 1,
+  "src": "BSI: Cookies",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1ejooow",
+  "s": "Technik & IT",
+  "q": "Wodurch schwebt eine Magnetschwebebahn wie der Transrapid über der Strecke?",
+  "a": [
+   "Durch Magnetfelder",
+   "Durch ein Luftpolster",
+   "Durch Druckluftdüsen",
+   "Durch Rotoren unter dem Zug"
+  ],
+  "w": [
+   "",
+   "Das ist das Prinzip des Luftkissenboots.",
+   "Das wird nicht genutzt.",
+   "Das wäre ein Hubschrauber-Prinzip."
+  ],
+  "e": "Elektromagnete heben den Zug an und treiben ihn an. In Shanghai fährt seit 2004 eine Strecke mit deutscher Transrapid-Technik.",
+  "h": "Der Name verrät es fast.",
+  "d": 1,
+  "src": "Brockhaus: Magnetschwebebahn",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "qprt1",
+  "s": "Technik & IT",
+  "q": "Was löst einen Airbag im Auto aus?",
+  "a": [
+   "Sensoren messen eine starke Abbremsung",
+   "Der Fahrer drückt einen Knopf",
+   "Ein Kontakt in der Stoßstange bricht",
+   "Der Sicherheitsgurt reißt"
+  ],
+  "w": [
+   "",
+   "Er löst automatisch aus.",
+   "Er reagiert auf Verzögerung, nicht auf einen Bruch.",
+   "Der Gurt reißt bei Unfällen normalerweise nicht."
+  ],
+  "e": "Ein Gasgenerator bläst den Sack in wenigen Hundertstelsekunden auf. Ohne Gurt kann der Airbag selbst gefährlich werden.",
+  "h": "Es geht um den Aufprall.",
+  "d": 2,
+  "src": "ADAC: Airbag",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "12xixb0",
+  "s": "Technik & IT",
+  "q": "Welcher Autohersteller führte 1959 den Dreipunkt-Sicherheitsgurt ein und gab das Patent frei?",
+  "a": [
+   "Volvo",
+   "Mercedes-Benz",
+   "Ford",
+   "Volkswagen"
+  ],
+  "w": [
+   "",
+   "Mercedes entwickelte die Knautschzone, aber nicht diesen Gurt.",
+   "Ford war es nicht.",
+   "Volkswagen war es nicht."
+  ],
+  "e": "Ingenieur Nils Bohlin entwickelte ihn. Volvo ließ alle Hersteller den Gurt kostenlos nutzen.",
+  "h": "Eine schwedische Marke.",
+  "d": 2,
+  "src": "Volvo Cars: 3-point safety belt",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1wmu33z",
+  "s": "Technik & IT",
+  "q": "Wurde die Antihaft-Beschichtung Teflon für die Raumfahrt erfunden?",
+  "a": [
+   "Nein, sie wurde 1938 zufällig entdeckt",
+   "Ja, für die Apollo-Missionen",
+   "Ja, für die ersten Satelliten",
+   "Nein, sie stammt aus dem Mittelalter"
+  ],
+  "w": [
+   "",
+   "Teflon gab es lange vor Apollo.",
+   "Teflon gab es lange vor den ersten Satelliten.",
+   "Kunststoffe wie Teflon gab es im Mittelalter nicht."
+  ],
+  "e": "Der Chemiker Roy Plunkett fand den Stoff PTFE bei Versuchen mit Kühlmitteln. Die Raumfahrt nutzte ihn später, erfunden hat sie ihn nicht.",
+  "h": "Es war ein Zufallsfund.",
+  "d": 2,
+  "src": "American Chemical Society: Teflon",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "pvp8co",
+  "s": "Technik & IT",
+  "q": "Womit ortet ein Sonar Objekte unter Wasser?",
+  "a": [
+   "Mit Schallwellen",
+   "Mit Funkwellen",
+   "Mit Laserlicht",
+   "Mit Magnetfeldern"
+  ],
+  "w": [
+   "",
+   "Funkwellen nutzt das Radar, sie reichen im Wasser kaum weit.",
+   "Licht wird im Wasser schnell geschluckt.",
+   "Magnetfelder nutzt man eher zur Suche nach Metall."
+  ],
+  "e": "Aus der Laufzeit des Echos berechnet man die Entfernung. Delfine und Fledermäuse nutzen dasselbe Prinzip.",
+  "h": "Delfine machen es ähnlich.",
+  "d": 1,
+  "src": "Brockhaus: Sonar",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
