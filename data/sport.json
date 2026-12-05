@@ -3114,5 +3114,167 @@
   "src": "Brockhaus: Boxen",
   "p": 1,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "1ip97gi",
+  "s": "Fußball",
+  "q": "Wie muss ein Einwurf im Fußball ausgeführt werden?",
+  "a": [
+   "Mit beiden Händen über den Kopf",
+   "Mit einer Hand von unten",
+   "Mit dem Fuß von der Linie",
+   "Mit beiden Händen von der Brust"
+  ],
+  "w": [
+   "",
+   "Einhändig ist es ein Regelverstoß.",
+   "Das wäre ein Einstoß, den es nur im Futsal gibt.",
+   "Der Ball muss hinter und über den Kopf geführt werden."
+  ],
+  "e": "Beide Füße müssen dabei den Boden berühren, auf oder hinter der Seitenlinie. Sonst bekommt der Gegner den Einwurf.",
+  "h": "Beide Füße bleiben am Boden.",
+  "d": 1,
+  "src": "IFAB, Regel 15",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "8w82fw",
+  "s": "Fußball",
+  "q": "Wann ist ein Tor im Fußball gültig, was die Torlinie betrifft?",
+  "a": [
+   "Wenn der Ball sie vollständig überquert hat",
+   "Wenn der Ball sie berührt",
+   "Wenn die Hälfte des Balls drüber ist",
+   "Wenn der Torwart den Ball hinter ihr fängt"
+  ],
+  "w": [
+   "",
+   "Berühren reicht nicht.",
+   "Die Hälfte reicht nicht.",
+   "Auch dann muss der Ball ganz hinter der Linie sein."
+  ],
+  "e": "Seit 2012 ist Torlinientechnik erlaubt, die das per Signal an die Uhr des Schiedsrichters meldet.",
+  "h": "Es kommt auf den ganzen Ball an.",
+  "d": 1,
+  "src": "IFAB, Regel 10",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "fd8ifg",
+  "s": "Fußball",
+  "q": "Wie viele Schützen hat jede Mannschaft im Elfmeterschießen zunächst?",
+  "a": [
+   "5",
+   "3",
+   "11",
+   "7"
+  ],
+  "w": [
+   "",
+   "So wenige sind es nur in manchen Jugendwettbewerben.",
+   "Alle elf kommen erst dran, wenn es lange unentschieden bleibt.",
+   "Sieben sind es nicht."
+  ],
+  "e": "Steht es danach unentschieden, geht es einzeln weiter, bis eine Mannschaft vorn liegt.",
+  "h": "Es sind weniger als die Hälfte der Spieler.",
+  "d": 1,
+  "src": "IFAB, Regel 10",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "5vn2jz",
+  "s": "Fußball",
+  "q": "Wie oft wurde die deutsche Männer-Nationalmannschaft Europameister?",
+  "a": [
+   "3-mal",
+   "2-mal",
+   "4-mal",
+   "1-mal"
+  ],
+  "w": [
+   "",
+   "Es waren mehr.",
+   "Es waren weniger.",
+   "Es waren mehr."
+  ],
+  "e": "1972, 1980 und 1996. Rekordhalter ist Spanien mit vier Titeln (Stand 2026).",
+  "h": "Der letzte Titel war 1996 in England.",
+  "d": 2,
+  "src": "UEFA",
+  "p": 1,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "8qb7cp",
+  "s": "Fußball",
+  "q": "Wie entschied Oliver Bierhoff das EM-Finale 1996 gegen Tschechien?",
+  "a": [
+   "Mit einem Golden Goal",
+   "Mit einem Elfmeter",
+   "Mit einem Fallrückzieher in der 90. Minute",
+   "Mit einem direkten Eckball"
+  ],
+  "w": [
+   "",
+   "Es gab kein Elfmeterschießen.",
+   "Sein Tor fiel in der Verlängerung.",
+   "Er traf aus dem Spiel heraus."
+  ],
+  "e": "Das erste Tor in der Verlängerung beendete das Spiel sofort. Die Regel wurde 2004 wieder abgeschafft.",
+  "h": "Das Spiel war damit sofort vorbei.",
+  "d": 2,
+  "src": "UEFA: EURO 1996",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "13a0j89",
+  "s": "Fußball",
+  "q": "Wo fand 1991 die erste offizielle Frauen-Fußball-WM statt?",
+  "a": [
+   "China",
+   "USA",
+   "Deutschland",
+   "Schweden"
+  ],
+  "w": [
+   "",
+   "Die USA gewannen das Turnier, Gastgeber waren sie erst 1999.",
+   "Deutschland war 2011 Gastgeber.",
+   "Schweden war 1995 Gastgeber."
+  ],
+  "e": "Sieger wurden die USA. Die Spiele dauerten damals nur 2 × 40 Minuten.",
+  "h": "Ein Land in Asien.",
+  "d": 2,
+  "src": "FIFA",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1wt6v2d",
+  "s": "Fußball",
+  "q": "Was gilt bei einem indirekten Freistoß?",
+  "a": [
+   "Ein Tor zählt nur, wenn noch jemand den Ball berührt",
+   "Der Ball muss zurück zum Torwart gespielt werden",
+   "Er wird immer vom Elfmeterpunkt ausgeführt",
+   "Die Mauer darf nur aus zwei Spielern bestehen"
+  ],
+  "w": [
+   "",
+   "Das ist nicht vorgeschrieben.",
+   "Er wird am Ort des Vergehens ausgeführt.",
+   "Eine solche Regel gibt es nicht."
+  ],
+  "e": "Der Schiedsrichter zeigt ihn mit erhobenem Arm an. Es gibt ihn etwa bei gefährlichem Spiel oder Rückpass zum Torwart, der ihn aufnimmt.",
+  "h": "Der Schiedsrichter hebt den Arm.",
+  "d": 2,
+  "src": "IFAB, Regel 13",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
