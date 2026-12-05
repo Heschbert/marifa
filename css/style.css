@@ -1809,3 +1809,12 @@ body.course .b3:not(.bad) { color: var(--accent-fg); }
 /* 4.4: Lernziel am Lektionsanfang */
 .c4goal { margin: 0 0 14px; padding: 10px 12px; border-radius: 12px; background: var(--accent-soft); font-size: 14px; }
 .c4goal b { display: block; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; opacity: .7; }
+/* Karte: Weltwunder (goldene Plakette mit Säulen-Symbol) */
+.kwon { fill: #f5b100; stroke: #fff; stroke-width: 2; vector-effect: non-scaling-stroke; filter: drop-shadow(0 1px 1px rgba(0,0,0,.35)); }
+.kwico { pointer-events: none; }
+.kwinfo { font-size: 13px; line-height: 1.35; color: var(--mute, #666); margin: 2px 0 0; }
+.klist li:has(.kwinfo) { flex-wrap: wrap; grid-column: 1 / -1; }
+.klist li .kwinfo { flex-basis: 100%; }
+.kwt { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 99px; margin-right: 4px; background: #fff3c4; color: #8a6200; }
+.kwt.antik { background: #eee4d8; color: #6b4f2a; }
+.kwt.welterbe { background: #dbeafe; color: #1e4f9c; }

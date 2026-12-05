@@ -1,4 +1,4 @@
-/* Karte: Länder, Hauptstädte, Flüsse und Gebirge lernen und abfragen, je Kontinent.
+/* Karte: Länder, Hauptstädte, Flüsse, Gebirge und Weltwunder lernen und abfragen, je Kontinent.
    Zwei Wege:
    - Lernen: Länder und Hauptstädte in bekannten Regionen (z. B. Nordafrika, Sahel), große bzw. bekannte zuerst, je bis zu 7 Orte;
      Flüsse und Gebirge in räumlich zusammenhängenden Teilen. Beim Üben kommen bis zu zwei früher gelernte Orte zur Wiederholung dazu.
@@ -12,13 +12,17 @@
   var WF = window.WF, E = WF.engine, D = WF.data, U = WF.util, esc = U.esc, ui = WF.ui, H = ui.H, btn = ui.btn;
   function S() { return WF.store.data; }
   var MAP = null, G = null, NAMES = null;
-  var KINDS = [["land", "Länder"], ["cap", "Hauptstädte"], ["river", "Flüsse"], ["mt", "Gebirge"]];
+  var KINDS = [["land", "Länder"], ["cap", "Hauptstädte"], ["river", "Flüsse"], ["mt", "Gebirge"], ["wonder", "Weltwunder"]];
+  /* Punkt-Orte (Hauptstädte, Weltwunder): Antwort per Abstand in km statt per Fläche */
+  function isPt(k) { return k === "cap" || k === "wonder"; }
+  var WTYP = { neu: "Neues Weltwunder (2007)", antik: "Antikes Weltwunder", welterbe: "UNESCO-Welterbe" }, WORD = ["neu", "antik", "welterbe"];
   var PACK = 7;
   function cfg() { var s = S().settings; s.map = s.map || {}; var m = s.map; m.k = m.k || "land"; m.r = m.r || "Europa"; m.mode = m.mode || "learn"; return m; }
   function prog() { return S().mapL || (S().mapL = {}); }
   function load() {
     if (MAP) return Promise.resolve(MAP);
-    return fetch("data/karte.json").then(function (r) { if (!r.ok) throw new Error("karte.json " + r.status); return r.json(); }).then(function (j) { MAP = j; colorize(); return j; });
+    function get(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }); }
+    return Promise.all([get("data/karte.json"), get("data/wunder.json")]).then(function (a) { MAP = a[0]; MAP.wo = a[1].w; colorize(); return MAP; });
   }
   var EXTRA = { EH: "Westsahara", PS: "Palästinensische Gebiete", TW: "Taiwan", XK: "Kosovo", GL: "Grönland", PR: "Puerto Rico", FK: "Falklandinseln", NC: "Neukaledonien",
     TF: "Französische Süd- und Antarktisgebiete", AQ: "Antarktis", SJ: "Spitzbergen" };
@@ -41,6 +45,8 @@
       });
     } else if (k === "cap") {
       MAP.caps.forEach(function (x) { if (region === "Welt" || x.r === region) out.push({ k: k, id: x.a, n: x.n, land: x.l, a: x.a, r: x.r, x: x.x, y: x.y, b: [x.x, x.y, x.x, x.y] }); });
+    } else if (k === "wonder") {
+      MAP.wo.forEach(function (x) { if (region === "Welt" || x.r === region) out.push({ k: k, id: x.n, n: x.n, land: nameOf(x.a), a: x.a, r: x.r, x: x.x, y: x.y, b: [x.x, x.y, x.x, x.y], t: x.t, i: x.i }); });
     } else {
       (k === "river" ? MAP.rv : MAP.mt).forEach(function (x) { if (region === "Welt" || x.r.indexOf(region) >= 0) out.push({ k: k, id: x.n, n: x.n, r: region === "Welt" ? x.r[0] : region, b: x.b, l: x.l || [] }); });
     }
@@ -97,6 +103,14 @@
   function packs(k, region) {
     var all = items(k, region);
     if (k === "land" || k === "cap") return groupPacks(all, region);
+    /* Weltwunder: weltweit erst die neuen, dann die antiken, dann Welterbe je Erdteil; in einem Erdteil alles zusammen (Bekanntes zuerst) */
+    if (k === "wonder") {
+      var byT = function (a, b) { return WORD.indexOf(a.t) - WORD.indexOf(b.t); };
+      if (region !== "Welt") return named(all.sort(byT), "Weltwunder");
+      var out = named(all.filter(function (x) { return x.t === "neu"; }), "Neue Sieben (2007)").concat(named(all.filter(function (x) { return x.t === "antik"; }), "Antike Sieben"));
+      regionNames().forEach(function (r) { var l = all.filter(function (x) { return x.t === "welterbe" && x.r === r; }); if (l.length) out = out.concat(named(l, "Welterbe " + (RLAB[r] || r))); });
+      return out;
+    }
     /* Flüsse und Gebirge: räumlich zusammenhängende Teile */
     return split(all.sort(function (a, b) { return a.id < b.id ? -1 : 1; })).map(function (p, i) {
       p.sort(function (a, b) { return center(a)[1] - center(b)[1] || center(a)[0] - center(b)[0]; }); p.name = "Teil " + (i + 1); return p;
@@ -174,7 +188,7 @@
     var vb = o.vb, P = ppuOf(vb), fs = 13 / P, h = '<svg class="kmap" id="kmap" viewBox="' + vb.map(function (v) { return v.toFixed(1); }).join(" ") + '" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Karte">';
     h += '<rect x="' + (vb[0] - 50) + '" y="' + (vb[1] - 50) + '" width="' + (vb[2] + 100) + '" height="' + (vb[3] + 100) + '" class="ksea"/>';
     var tint = {}, small = "";
-    if (o.hint >= 2 && o.target) (o.target.k === "land" ? (MAP.c[o.target.id].nb || []) : o.target.k === "cap" ? [o.target.a] : o.target.l || []).forEach(function (c) { tint[c] = 1; });
+    if (o.hint >= 2 && o.target) (o.target.k === "land" ? (MAP.c[o.target.id].nb || []) : isPt(o.target.k) ? [o.target.a] : o.target.l || []).forEach(function (c) { tint[c] = 1; });
     Object.keys(MAP.c).forEach(function (c) {
       var m = MAP.c[c]; if (!hits(m.b, o.lim || vb)) return;
       var cls = "kc c" + (MAP.col ? MAP.col[c] : 0) + (o.focus && o.focus[c] ? " foc" : "") + (tint[c] ? " tint" : "") + (o.show && o.show[c] ? " " + o.show[c] : "");
@@ -195,6 +209,11 @@
     });
     if (o.k === "cap" && o.dots) o.dots.forEach(function (d) {
       h += '<circle class="kdot ' + (d.cls || "") + '" data-px="6" cx="' + d.x + '" cy="' + d.y + '" r="' + (6 / P).toFixed(2) + '"/>';
+    });
+    /* Weltwunder: goldene Plakette mit Säulen-Symbol statt Stadtpunkt */
+    if (o.k === "wonder" && o.dots) o.dots.forEach(function (d) {
+      h += '<circle class="kwon ' + (d.cls || "") + '" data-px="9" cx="' + d.x + '" cy="' + d.y + '" r="' + (9 / P).toFixed(2) + '"/>' +
+        '<text class="kwico" x="' + d.x + '" y="' + d.y + '" font-size="' + (11 / P).toFixed(2) + '" data-px="11" text-anchor="middle" dominant-baseline="central">🏛</text>';
     });
     /* Tipp 1: Kreis um den Bereich, Mittelpunkt leicht versetzt */
     if (o.hint >= 1 && o.target && o.ring) h += '<circle class="khint" cx="' + o.ring[0].toFixed(1) + '" cy="' + o.ring[1].toFixed(1) + '" r="' + o.ring[2].toFixed(1) + '"/>';
@@ -218,20 +237,22 @@
     return h + "</svg>";
   }
   function labelFor(it, cls, s) {
-    if (it.k === "cap") return { x: it.x, y: it.y - 14 / ppuOf(G && G.vb ? G.vb : [0, 0, 100, 100]), t: it.n, cls: cls, s: s };
+    if (isPt(it.k)) return { x: it.x, y: it.y - (it.k === "wonder" ? 18 : 14) / ppuOf(G && G.vb ? G.vb : [0, 0, 100, 100]), t: it.n, cls: cls, s: s };
     var c = center(it); return { x: c[0], y: c[1], t: it.k === "land" ? nameOf(it.id) : it.n, cls: cls, s: s };
   }
   function flag(a2) { return a2 ? '<img class="kflag" src="img/flags/' + a2.toLowerCase() + '.svg" alt="">' : ""; }
   function promptOf(it) {
     if (it.k === "land") return flag(it.a) + "<span>Wo liegt <b>" + esc(it.n) + "</b>?</span>";
     if (it.k === "cap") return flag(it.a) + "<span>Wo liegt <b>" + esc(it.n) + '</b>? <span class="mute">(' + esc(it.land) + ")</span></span>";
+    if (it.k === "wonder") return '<span>Wo liegt <b>' + esc(it.n) + "</b>?</span>";
     if (it.k === "river") return "<span>Wo fließt der Fluss <b>" + esc(it.n) + "</b>?</span>";
     return "<span>Wo liegt das Gebirge <b>" + esc(it.n) + "</b>?</span>";
   }
-  function howTo(k) { return k === "cap" ? "Tippe dorthin, wo die Stadt liegt." : k === "land" ? "Tippe auf das Land." : k === "river" ? "Tippe auf eine blaue Linie." : "Tippe auf eine braune Fläche."; }
+  function howTo(k) { return k === "cap" ? "Tippe dorthin, wo die Stadt liegt." : k === "wonder" ? "Tippe dorthin, wo es liegt." : k === "land" ? "Tippe auf das Land." : k === "river" ? "Tippe auf eine blaue Linie." : "Tippe auf eine braune Fläche."; }
   function hintText(it) {
     if (it.k === "land") { var nb = (MAP.c[it.id].nb || []).map(nameOf).filter(Boolean); return nb.length ? "Nachbarn: " + nb.join(", ") : "Ein Inselstaat ohne Landgrenzen."; }
     if (it.k === "cap") return "Die Stadt liegt in " + it.land + " (eingefärbt).";
+    if (it.k === "wonder") return "Es liegt in " + it.land + " (eingefärbt).";
     var l = (it.l || []).map(nameOf).filter(Boolean);
     return l.length ? (it.k === "river" ? "Fließt u. a. durch: " : "Liegt u. a. in: ") + l.join(", ") : "";
   }
@@ -343,13 +364,13 @@
   /* ---------- Lernen: Teil ansehen ---------- */
   H.kexp = function (d) {
     var c = cfg(), P = packs(c.k, c.r), p = P[+d.p]; if (!p) return;
-    var vb = fit(bboxOf(p), c.k === "cap" ? 90 : 70);
+    var vb = fit(bboxOf(p), isPt(c.k) ? 90 : 70);
     G = {}; setBase(vb);
     var focus = {}, show = {};
-    p.forEach(function (it) { if (it.k !== "cap") show[it.id] = "lbl"; else focus[it.a] = 1; });
-    var mapH = draw({ vb: vb, lim: G.lim, k: c.k, focus: focus, show: show, dots: c.k === "cap" ? p.map(function (it) { return { x: it.x, y: it.y, cls: "ok" }; }) : null,
+    p.forEach(function (it) { if (!isPt(it.k)) show[it.id] = "lbl"; else focus[it.a] = 1; });
+    var mapH = draw({ vb: vb, lim: G.lim, k: c.k, focus: focus, show: show, dots: isPt(c.k) ? p.map(function (it) { return { x: it.x, y: it.y, cls: "ok" }; }) : null,
       labels: p.map(function (it) { return labelFor(it, "ok", 0.95); }) });
-    var list = p.map(function (it) { return '<li>' + flag(it.a) + "<b>" + esc(it.n) + "</b>" + (it.k === "cap" ? ' <span class="mute">' + esc(it.land) + "</span>" : "") + (sure(it) ? ' <span class="okc">✓</span>' : "") + "</li>"; }).join("");
+    var list = p.map(function (it) { return '<li>' + flag(it.a) + "<b>" + esc(it.n) + "</b>" + (isPt(it.k) ? ' <span class="mute">' + esc(it.land) + "</span>" : "") + (sure(it) ? ' <span class="okc">✓</span>' : "") + (it.k === "wonder" ? '<div class="kwinfo"><span class="kwt ' + it.t + '">' + WTYP[it.t] + "</span> " + esc(it.i) + "</div>" : "") + "</li>"; }).join("");
     showPage('<div class="topbar"><button class="ghost" data-act="kstart">‹ Übersicht</button><span class="chip">' + esc(p.name) + "</span></div>" +
       '<p class="kq">Schau dir die Lage an. Danach übst du.</p>' + mapBox(mapH) + '<ul class="klist">' + list + "</ul>" +
       '<div class="nextbar">' + btn("kprac", "Jetzt üben", { primary: true, data: { p: d.p } }) + "</div>", null);
@@ -364,7 +385,7 @@
     rev.forEach(function (it) { it.rev = 1; });
     var queue = U.shuffle(p.slice()).concat(rev);
     G = { mode: "learn", pack: +d.p, k: c.k, queue: queue, first: {}, done: 0, total: queue.length, score: 0, xp: 0, pool: p, r: c.r };
-    setBase(fit(bboxOf(p.concat(rev)), c.k === "cap" ? 90 : 70));
+    setBase(fit(bboxOf(p.concat(rev)), isPt(c.k) ? 90 : 70));
     ask();
   };
   H.kquiz = function () {
@@ -383,24 +404,24 @@
     if (G.revealed) { G.vb = G.base.slice(); G.lim = G.revealed.lim; G.revealed = null; }   /* nach einer Lösungsansicht zurück zum gewohnten Ausschnitt */
     if (G.mode === "quiz") {
       /* Länder, Flüsse, Gebirge: fester Ausschnitt des Erdteils, die Karte springt nicht. Hauptstädte: Umgebung der Stadt. */
-      var nb = it.k === "cap" ? around(it.b, it.r === "Europa" ? 80 : 150) : fit(REG[it.r] || REG.Welt, 60, 1.02);
-      if (it.k === "cap" || !G.base || nb.join() !== G.base.join()) setBase(nb);
+      var nb = isPt(it.k) ? around(it.b, it.r === "Europa" ? 80 : 150) : fit(REG[it.r] || REG.Welt, 60, 1.02);
+      if (isPt(it.k) || !G.base || nb.join() !== G.base.join()) setBase(nb);
     }
     /* Kreis für Tipp 1: Mittelpunkt bis zu einem halben Radius versetzt */
-    var c = it.k === "cap" ? [it.x, it.y] : center(it), rad = Math.max((it.b[2] - it.b[0]), (it.b[3] - it.b[1]), G.vb[2] * 0.08) * 0.9 + G.vb[2] * 0.06, ang = Math.random() * Math.PI * 2;
+    var c = isPt(it.k) ? [it.x, it.y] : center(it), rad = Math.max((it.b[2] - it.b[0]), (it.b[3] - it.b[1]), G.vb[2] * 0.08) * 0.9 + G.vb[2] * 0.06, ang = Math.random() * Math.PI * 2;
     G.q.ring = [c[0] + Math.cos(ang) * rad * 0.45, c[1] + Math.sin(ang) * rad * 0.45, rad];
     render();
   }
-  function focusOf(it) { var f = {}; if (it.k === "land" || it.k === "cap") { var reg = it.r; items("land", reg).forEach(function (x) { f[x.id] = 1; }); } return f; }
+  function focusOf(it) { var f = {}; if (it.k === "land" || isPt(it.k)) { var reg = it.r; items("land", reg).forEach(function (x) { f[x.id] = 1; }); } return f; }
   function render(msg) {
     var it = G.it, q = G.q, show = {}, labels = [], dots = null;
     if (q.done) {
-      if (it.k === "cap") { dots = [{ x: it.x, y: it.y, cls: "ok" }]; labels.push(labelFor(it, "ok")); }
+      if (isPt(it.k)) { dots = [{ x: it.x, y: it.y, cls: "ok" }]; labels.push(labelFor(it, "ok")); }
       else { show[it.id] = "ok"; labels.push(labelFor(it, "ok")); if (q.wrong && q.wrong !== it.id) { show[q.wrong] = "bad"; var w = it.k === "land" ? { k: "land", id: q.wrong, b: MAP.c[q.wrong].b } : (it.k === "river" ? MAP.rv : MAP.mt).filter(function (x) { return x.n === q.wrong; }).map(function (x) { return { k: it.k, id: x.n, n: x.n, b: x.b }; })[0]; if (w) labels.push(labelFor(w, "bad")); } }
     }
     if (!q.done && q.hint >= 2 && it.k === "land") (MAP.c[it.id].nb || []).forEach(function (c) { var m = MAP.c[c]; if (m && hits(m.b, G.vb)) labels.push({ x: (m.b[0] + m.b[2]) / 2, y: (m.b[1] + m.b[3]) / 2, t: nameOf(c), cls: "nbl", s: 0.85 }); });
     var mapH = draw({ vb: G.vb, lim: G.lim, k: it.k, solve: q.done && q.missed ? it : null, target: it, hint: q.done ? 0 : q.hint, ring: q.ring, focus: focusOf(it), show: show, labels: labels, dots: dots,
-      tapLand: !q.done && (it.k === "land" || it.k === "cap"), tapFeat: !q.done && (it.k === "river" || it.k === "mt"), tap: q.done && it.k === "cap" ? q.tap : null });
+      tapLand: !q.done && (it.k === "land" || isPt(it.k)), tapFeat: !q.done && (it.k === "river" || it.k === "mt"), tap: q.done && isPt(it.k) ? q.tap : null });
     var xp = G.mode === "quiz" ? [15, 10, 5][q.hint] : 10;
     var hintBox = !q.done && q.hint >= 2 ? '<p class="khinttxt">💡 ' + esc(hintText(it)) + "</p>" : !q.done && q.hint === 1 ? '<p class="khinttxt">💡 Es liegt im eingekreisten Bereich.</p>' : "";
     var foot = q.done ? (msg || "") + '<div class="nextbar">' + btn("knext", "Weiter", { primary: true }) + "</div>"
@@ -418,7 +439,7 @@
   function answer(id, pt, ppu) {
     var it = G.it, q = G.q; if (!it || q.done) return;
     var ok;
-    if (it.k === "cap") {
+    if (isPt(it.k)) {
       if (!pt) return;
       var dpx = Math.hypot(pt.x - it.x, pt.y - it.y) * ppu, dkm = km(pt, it);
       /* Richtiges Land getroffen zählt immer (fair bei kleinen Ländern), sonst Abstand */
@@ -450,13 +471,14 @@
       else { G.queue.shift(); G.done++; }
     }
     if (G.mode === "quiz") G.log.push({ n: it.n, ok: ok });
-    if (gain && it.k === "cap" && q.km > KM_OK) gain = Math.max(3, gain - 5);   /* Treffer nur dank Fingertoleranz: etwas weniger XP */
+    if (gain && isPt(it.k) && q.km > KM_OK) gain = Math.max(3, gain - 5);   /* Treffer nur dank Fingertoleranz: etwas weniger XP */
     if (gain) { G.xp += gain; E.addXP(gain); }
     WF.store.save();
     var what = it.k === "land" ? (nameOf(q.wrong) || "ein anderes Land") : q.wrong;
-    var msg = ok ? '<div class="fb ok"><b class="h">Richtig' + (gain ? " · +" + gain + " XP" : "") + "</b>" + (it.k === "cap" ? "<p>" + (q.km < 20 ? "Genau getroffen." : q.km > KM_OK && q.inLand ? "Richtiges Land getroffen. Die Stadt liegt etwa " + kmText(q.km) + " entfernt (grüner Punkt)." : "Etwa " + kmText(q.km) + " neben der Stadt, zählt als Treffer.") + "</p>" : "") + "</div>"
-      : '<div class="fb bad"><b class="h">Nicht ganz</b><p>' + (it.k === "cap" ? "Dein Tipp (rot) liegt etwa " + kmText(q.km) + " daneben. " + esc(it.n) + " ist der grüne Punkt." : "Du hast <b>" + esc(what || "") + "</b> getippt. " + esc(it.n) + " ist grün.") +
+    var msg = ok ? '<div class="fb ok"><b class="h">Richtig' + (gain ? " · +" + gain + " XP" : "") + "</b>" + (isPt(it.k) ? "<p>" + (q.km < 20 ? "Genau getroffen." : q.km > KM_OK && q.inLand ? "Richtiges Land getroffen. " + (it.k === "wonder" ? "Es liegt" : "Die Stadt liegt") + " etwa " + kmText(q.km) + " entfernt (" + (it.k === "wonder" ? "Plakette" : "grüner Punkt") + ")." : "Etwa " + kmText(q.km) + " daneben, zählt als Treffer.") + "</p>" : "") + "</div>"
+      : '<div class="fb bad"><b class="h">Nicht ganz</b><p>' + (isPt(it.k) ? "Dein Tipp (rot) liegt etwa " + kmText(q.km) + " daneben. " + esc(it.n) + " ist " + (it.k === "wonder" ? "die goldene Plakette." : "der grüne Punkt.") : "Du hast <b>" + esc(what || "") + "</b> getippt. " + esc(it.n) + " ist grün.") +
         (G.mode === "learn" ? " Kommt gleich noch einmal." : "") + "</p></div>";
+    if (it.k === "wonder") msg = msg.slice(0, -6) + '<p class="kwinfo"><span class="kwt ' + it.t + '">' + WTYP[it.t] + "</span> " + esc(it.i) + "</p></div>";
     if (!ok) reveal(it, q);
     render(msg);
   }
@@ -467,7 +489,7 @@
     var inside = it.b[0] >= vb[0] && it.b[2] <= vb[0] + vb[2] && it.b[1] >= vb[1] && it.b[3] <= vb[1] + vb[3];
     var tiny = Math.max(it.b[2] - it.b[0], it.b[3] - it.b[1]) * ppuOf(vb) < 6;
     if (inside && !tiny) return;
-    var nv = fit(b, it.k === "cap" ? 40 : 30);
+    var nv = fit(b, isPt(it.k) ? 40 : 30);
     if (inside && tiny) nv = fit(it.b, Math.min(vb[2], 60));
     G.revealed = { lim: G.lim.slice() };
     G.vb = nv; G.lim = [Math.min(G.lim[0], nv[0]), Math.min(G.lim[1], nv[1]), 0, 0];
@@ -495,8 +517,8 @@
   }
   H.kquit = function () { setup(); };
   /* Spielen: nur das Quiz. Lernen: nur das Lernen in Gruppen (Kachel bei den Themen) */
-  WF.registerEntry({ where: "home", order: 37, render: function () { return ui.row("kstart", ui.ICO.map, "Karte", "Länder, Hauptstädte, Flüsse und Gebirge finden", { m: "quiz" }); } });
+  WF.registerEntry({ where: "home", order: 37, render: function () { return ui.row("kstart", ui.ICO.map, "Karte", "Länder, Hauptstädte, Flüsse, Gebirge und Weltwunder finden", { m: "quiz" }); } });
   WF.registerEntry({ where: "learntiles", order: 10, render: function () {
-    return '<button class="ttile tcards" data-act="kstart" data-m="learn"><span class="ring tico" aria-hidden="true"><b>' + ui.ICO.map + '</b></span><span class="t">Karte<small>Länder, Städte, Flüsse</small></span></button>';
+    return '<button class="ttile tcards" data-act="kstart" data-m="learn"><span class="ring tico" aria-hidden="true"><b>' + ui.ICO.map + '</b></span><span class="t">Karte<small>Länder, Städte, Weltwunder</small></span></button>';
   } });
 })();

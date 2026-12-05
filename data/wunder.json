@@ -1,0 +1,383 @@
+{
+"src": "Koordinaten: eigene Zusammenstellung (Wikipedia/UNESCO), auf die Karte projiziert. Neue Weltwunder: New7Wonders 2007.",
+"w": [
+{
+"n": "Chichén Itzá",
+"t": "neu",
+"a": "MX",
+"r": "Nord- & Mittelamerika",
+"x": 258.9,
+"y": 193.4,
+"i": "Maya-Stadt auf Yucatán mit der Stufenpyramide El Castillo, Blütezeit etwa 600 bis 1200."
+},
+{
+"n": "Kolosseum",
+"t": "neu",
+"a": "IT",
+"r": "Europa",
+"x": 531.7,
+"y": 124.9,
+"i": "Größtes Amphitheater des Römischen Reichs in Rom, eröffnet 80 n. Chr."
+},
+{
+"n": "Christus der Erlöser",
+"t": "neu",
+"a": "BR",
+"r": "Südamerika",
+"x": 382.9,
+"y": 333.9,
+"i": "Statue auf dem Corcovado über Rio de Janeiro, 30 m hoch, eingeweiht 1931."
+},
+{
+"n": "Machu Picchu",
+"t": "neu",
+"a": "PE",
+"r": "Südamerika",
+"x": 300.1,
+"y": 302.3,
+"i": "Inka-Stadt in den Anden, um 1450 gebaut, 1911 international bekannt geworden."
+},
+{
+"n": "Petra",
+"t": "neu",
+"a": "JO",
+"r": "Asien",
+"x": 594.2,
+"y": 162.2,
+"i": "Felsenstadt der Nabatäer, Fassaden direkt aus dem Sandstein gehauen."
+},
+{
+"n": "Taj Mahal",
+"t": "neu",
+"a": "IN",
+"r": "Asien",
+"x": 709.2,
+"y": 172.4,
+"i": "Grabmal aus weißem Marmor in Agra, erbaut ab 1632 für Mumtaz Mahal."
+},
+{
+"n": "Chinesische Mauer",
+"t": "neu",
+"a": "CN",
+"r": "Asien",
+"x": 796.8,
+"y": 129.8,
+"i": "Tausende Kilometer lang. Der Punkt zeigt den bekannten Abschnitt Badaling bei Peking."
+},
+{
+"n": "Pyramiden von Gizeh",
+"t": "antik",
+"a": "EG",
+"r": "Afrika",
+"x": 582.8,
+"y": 163.3,
+"i": "Einziges erhaltenes antikes Weltwunder, um 2500 v. Chr. Seit 2007 Ehrentitel bei den neuen Weltwundern."
+},
+{
+"n": "Leuchtturm von Alexandria",
+"t": "antik",
+"a": "EG",
+"r": "Afrika",
+"x": 579.2,
+"y": 159.3,
+"i": "Auf der Insel Pharos, um 280 v. Chr., durch Erdbeben im Mittelalter zerstört."
+},
+{
+"n": "Hängende Gärten von Babylon",
+"t": "antik",
+"a": "IQ",
+"r": "Asien",
+"x": 617.2,
+"y": 155.1,
+"i": "Antikes Weltwunder. Ob und wo es sie gab, ist bis heute unsicher; der Punkt zeigt Babylon."
+},
+{
+"n": "Tempel der Artemis",
+"t": "antik",
+"a": "TR",
+"r": "Asien",
+"x": 570.7,
+"y": 137.6,
+"i": "Riesiger Tempel in Ephesos, mehrfach zerstört, heute steht nur eine Säule."
+},
+{
+"n": "Mausoleum von Halikarnassos",
+"t": "antik",
+"a": "TR",
+"r": "Asien",
+"x": 571.1,
+"y": 140.5,
+"i": "Grabmal des Königs Mausolos im heutigen Bodrum, daher das Wort „Mausoleum“. Zerstört."
+},
+{
+"n": "Koloss von Rhodos",
+"t": "antik",
+"a": "GR",
+"r": "Europa",
+"x": 573.4,
+"y": 142.4,
+"i": "Bronzestatue des Sonnengotts Helios, stand nur etwa 60 Jahre, ein Erdbeben warf sie um."
+},
+{
+"n": "Zeusstatue von Olympia",
+"t": "antik",
+"a": "GR",
+"r": "Europa",
+"x": 556.0,
+"y": 138.6,
+"i": "Sitzende Statue aus Gold und Elfenbein im Zeustempel von Olympia. Verloren."
+},
+{
+"n": "Akropolis",
+"t": "welterbe",
+"a": "GR",
+"r": "Europa",
+"x": 561.3,
+"y": 137.5,
+"i": "Burgberg von Athen mit dem Parthenon, 5. Jh. v. Chr."
+},
+{
+"n": "Stonehenge",
+"t": "welterbe",
+"a": "GB",
+"r": "Europa",
+"x": 495.6,
+"y": 95.7,
+"i": "Steinkreis in Südengland, gebaut etwa 3000 bis 1500 v. Chr."
+},
+{
+"n": "Alhambra",
+"t": "welterbe",
+"a": "ES",
+"r": "Europa",
+"x": 490.7,
+"y": 140.1,
+"i": "Maurische Palastburg in Granada, vor allem 13. und 14. Jh."
+},
+{
+"n": "Sagrada Família",
+"t": "welterbe",
+"a": "ES",
+"r": "Europa",
+"x": 505.5,
+"y": 126.5,
+"i": "Kirche von Antoni Gaudí in Barcelona, seit 1882 im Bau."
+},
+{
+"n": "Mont-Saint-Michel",
+"t": "welterbe",
+"a": "FR",
+"r": "Europa",
+"x": 496.3,
+"y": 103.6,
+"i": "Klosterinsel im Wattenmeer der Normandie, bei Flut vom Meer umgeben."
+},
+{
+"n": "Kölner Dom",
+"t": "welterbe",
+"a": "DE",
+"r": "Europa",
+"x": 516.8,
+"y": 96.4,
+"i": "Gotische Kathedrale, Baubeginn 1248, fertig erst 1880."
+},
+{
+"n": "Pompeji",
+"t": "welterbe",
+"a": "IT",
+"r": "Europa",
+"x": 537.0,
+"y": 128.6,
+"i": "Römische Stadt, 79 n. Chr. unter der Asche des Vesuvs begraben."
+},
+{
+"n": "Abu Simbel",
+"t": "welterbe",
+"a": "EG",
+"r": "Afrika",
+"x": 585.8,
+"y": 188.1,
+"i": "Felsentempel von Ramses II. am Nil, in den 1960ern wegen des Stausees versetzt."
+},
+{
+"n": "Karnak",
+"t": "welterbe",
+"a": "EG",
+"r": "Afrika",
+"x": 587.9,
+"y": 177.1,
+"i": "Riesige Tempelanlage bei Luxor, über rund 2000 Jahre ausgebaut."
+},
+{
+"n": "Lalibela",
+"t": "welterbe",
+"a": "ET",
+"r": "Afrika",
+"x": 607.7,
+"y": 221.3,
+"i": "Kirchen aus dem Fels gehauen, um 1200, bis heute genutzt."
+},
+{
+"n": "Groß-Simbabwe",
+"t": "welterbe",
+"a": "ZW",
+"r": "Afrika",
+"x": 584.3,
+"y": 325.2,
+"i": "Steinstadt aus dem 11. bis 15. Jh., gab dem Land Simbabwe den Namen."
+},
+{
+"n": "Große Moschee von Djenné",
+"t": "welterbe",
+"a": "ML",
+"r": "Afrika",
+"x": 487.5,
+"y": 215.3,
+"i": "Größter Lehmbau der Welt, wird jedes Jahr neu verputzt."
+},
+{
+"n": "Angkor Wat",
+"t": "welterbe",
+"a": "KH",
+"r": "Asien",
+"x": 786.1,
+"y": 216.9,
+"i": "Größte Tempelanlage der Welt, 12. Jh., Wahrzeichen Kambodschas."
+},
+{
+"n": "Borobudur",
+"t": "welterbe",
+"a": "ID",
+"r": "Asien",
+"x": 805.3,
+"y": 284.5,
+"i": "Buddhistischer Stufentempel auf Java, um 800."
+},
+{
+"n": "Terrakotta-Armee",
+"t": "welterbe",
+"a": "CN",
+"r": "Asien",
+"x": 786.3,
+"y": 149.1,
+"i": "Tausende Tonfiguren im Grab des ersten Kaisers Chinas bei Xi’an, um 210 v. Chr."
+},
+{
+"n": "Persepolis",
+"t": "welterbe",
+"a": "IR",
+"r": "Asien",
+"x": 640.7,
+"y": 163.5,
+"i": "Residenz der persischen Großkönige, ab etwa 518 v. Chr."
+},
+{
+"n": "Bagan",
+"t": "welterbe",
+"a": "MM",
+"r": "Asien",
+"x": 758.0,
+"y": 191.8,
+"i": "Ebene mit über 2000 erhaltenen buddhistischen Tempeln, 11. bis 13. Jh."
+},
+{
+"n": "Teotihuacán",
+"t": "welterbe",
+"a": "MX",
+"r": "Nord- & Mittelamerika",
+"x": 230.4,
+"y": 196.6,
+"i": "Große Stadt bei Mexiko-Stadt mit der Sonnenpyramide, Blüte etwa 100 bis 550."
+},
+{
+"n": "Tikal",
+"t": "welterbe",
+"a": "GT",
+"r": "Nord- & Mittelamerika",
+"x": 254.5,
+"y": 204.6,
+"i": "Maya-Stadt im Regenwald mit hohen Tempelpyramiden."
+},
+{
+"n": "Freiheitsstatue",
+"t": "welterbe",
+"a": "US",
+"r": "Nord- & Mittelamerika",
+"x": 310.8,
+"y": 128.8,
+"i": "Geschenk Frankreichs an die USA, steht seit 1886 im Hafen von New York."
+},
+{
+"n": "Mesa Verde",
+"t": "welterbe",
+"a": "US",
+"r": "Nord- & Mittelamerika",
+"x": 218.7,
+"y": 140.1,
+"i": "Felsensiedlungen der Ancestral Puebloans unter Felsüberhängen, 12. und 13. Jh."
+},
+{
+"n": "Moai der Osterinsel",
+"t": "welterbe",
+"a": "CL",
+"r": "Südamerika",
+"x": 207.0,
+"y": 347.4,
+"i": "Fast 1000 Steinfiguren auf Rapa Nui, mitten im Pazifik, gehört zu Chile."
+},
+{
+"n": "Nazca-Linien",
+"t": "welterbe",
+"a": "PE",
+"r": "Südamerika",
+"x": 293.4,
+"y": 307.4,
+"i": "Riesige Scharrbilder in der Wüste, ganz erkennbar nur aus der Luft."
+},
+{
+"n": "Tiwanaku",
+"t": "welterbe",
+"a": "BO",
+"r": "Südamerika",
+"x": 311.7,
+"y": 313.3,
+"i": "Zentrum einer Andenkultur nahe dem Titicacasee, etwa 500 bis 1000."
+},
+{
+"n": "Uluru",
+"t": "welterbe",
+"a": "AU",
+"r": "Ozeanien",
+"x": 853.0,
+"y": 341.7,
+"i": "Roter Inselberg im Zentrum Australiens, heilige Stätte der Anangu."
+},
+{
+"n": "Opernhaus Sydney",
+"t": "welterbe",
+"a": "AU",
+"r": "Ozeanien",
+"x": 897.0,
+"y": 369.2,
+"i": "Gebäude mit den Segel-Dächern, eröffnet 1973."
+},
+{
+"n": "Nan Madol",
+"t": "welterbe",
+"a": "FM",
+"r": "Ozeanien",
+"x": 938.9,
+"y": 238.0,
+"i": "Ruinenstadt auf künstlichen Inseln vor Pohnpei, Mikronesien."
+},
+{
+"n": "Tongariro",
+"t": "welterbe",
+"a": "NZ",
+"r": "Ozeanien",
+"x": 951.5,
+"y": 386.4,
+"i": "Vulkane, die den Māori heilig sind, erster Nationalpark Neuseelands."
+}
+]
+}
