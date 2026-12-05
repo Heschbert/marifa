@@ -3874,5 +3874,259 @@
   "src": "Grundgesetz Art. 9",
   "p": 2,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "ptpbz9",
+  "s": "Wirtschaft verstehen",
+  "q": "Eine Bäckerei nimmt im Monat 10.000 € ein und hat 8.000 € Kosten. Wie hoch ist ihr Umsatz?",
+  "a": [
+   "10.000 €",
+   "2.000 €",
+   "8.000 €",
+   "18.000 €"
+  ],
+  "w": [
+   "",
+   "2.000 € ist der Gewinn, also Umsatz minus Kosten.",
+   "8.000 € sind die Kosten.",
+   "Kosten werden nicht zum Umsatz addiert."
+  ],
+  "e": "Umsatz ist alles, was durch Verkäufe hereinkommt. Gewinn ist, was nach Abzug der Kosten übrig bleibt.",
+  "h": "Kosten spielen dafür keine Rolle.",
+  "d": 1,
+  "src": "bpb: Umsatz",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "xi40m6",
+  "s": "Wirtschaft verstehen",
+  "q": "Was passiert bei einem Börsengang (IPO)?",
+  "a": [
+   "Eine Firma bietet erstmals Aktien öffentlich an",
+   "Eine Firma kauft alle eigenen Aktien zurück",
+   "Eine Firma wird von der Börse gestrichen",
+   "Eine Firma zahlt erstmals eine Dividende"
+  ],
+  "w": [
+   "",
+   "Das ist ein Aktienrückkauf.",
+   "Das ist ein Delisting, das Gegenteil.",
+   "Mit dem Börsengang hat die Dividende nichts zu tun."
+  ],
+  "e": "IPO steht für „Initial Public Offering“. Die Firma bekommt so frisches Kapital, die Käufer werden Miteigentümer.",
+  "h": "Das „I“ steht für „initial“.",
+  "d": 2,
+  "src": "bpb: Börsengang",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1ydf61e",
+  "s": "Wirtschaft verstehen",
+  "q": "Was nennt man in der Start-up-Welt ein „Einhorn“?",
+  "a": [
+   "Ein Start-up mit über 1 Mrd. $ Wert",
+   "Ein Start-up ohne jeden Umsatz",
+   "Ein Gründer ohne Studienabschluss",
+   "Eine Firma mit nur einem Produkt"
+  ],
+  "w": [
+   "",
+   "Das ist damit nicht gemeint.",
+   "Das ist damit nicht gemeint.",
+   "Das ist damit nicht gemeint."
+  ],
+  "e": "Gemeint sind nicht börsennotierte junge Firmen mit einer Bewertung von über einer Milliarde US-Dollar. Der Begriff kam 2013 auf, weil solche Firmen so selten waren.",
+  "h": "Sie galten als extrem selten.",
+  "d": 2,
+  "src": "Aileen Lee, TechCrunch 2013",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1ef1j8p",
+  "s": "Wirtschaft verstehen",
+  "q": "Was ist Crowdfunding?",
+  "a": [
+   "Viele finanzieren mit kleinen Beträgen ein Projekt",
+   "Eine Bank vergibt einen Kredit an viele Firmen",
+   "Der Staat fördert Gründer mit Zuschüssen",
+   "Ein Investor kauft eine ganze Firma auf"
+  ],
+  "w": [
+   "",
+   "Das wäre ein normales Kreditgeschäft.",
+   "Das ist staatliche Förderung.",
+   "Das ist eine Übernahme."
+  ],
+  "e": "„Crowd“ ist die Menge. Oft gibt es als Gegenleistung das fertige Produkt oder ein Dankeschön.",
+  "h": "„Crowd“ heißt Menge.",
+  "d": 1,
+  "src": "Verbraucherzentrale: Crowdfunding",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "htp5k3",
+  "s": "Wirtschaft verstehen",
+  "q": "Was bedeutet Outsourcing?",
+  "a": [
+   "Aufgaben an fremde Firmen auslagern",
+   "Mitarbeiter ins Ausland versetzen",
+   "Produkte ins Ausland verkaufen",
+   "Neue Angestellte einstellen"
+  ],
+  "w": [
+   "",
+   "Das ist eine Versetzung oder Entsendung.",
+   "Das ist Export.",
+   "Das ist das Gegenteil."
+  ],
+  "e": "Typisch sind etwa Reinigung, Buchhaltung oder IT-Betrieb. Holt man Aufgaben zurück, heißt das Insourcing.",
+  "h": "„Out“ heißt hinaus.",
+  "d": 1,
+  "src": "Gabler Wirtschaftslexikon: Outsourcing",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1osh4cf",
+  "s": "Wirtschaft verstehen",
+  "q": "Wie funktioniert ein Franchise-System wie bei vielen Fast-Food-Ketten?",
+  "a": [
+   "Selbstständige nutzen gegen Gebühr Marke und Konzept",
+   "Die Zentrale betreibt alle Filialen selbst",
+   "Alle Filialen gehören den Mitarbeitern",
+   "Der Staat vergibt die Filialen per Lizenz"
+  ],
+  "w": [
+   "",
+   "Das wäre ein Filialsystem.",
+   "Das wäre eine Genossenschaft.",
+   "Der Staat ist nicht beteiligt."
+  ],
+  "e": "Der Franchisenehmer trägt das unternehmerische Risiko, der Franchisegeber liefert Marke, Rezepte und Vorgaben.",
+  "h": "Die Läden gehören oft Unternehmern vor Ort.",
+  "d": 2,
+  "src": "Gabler Wirtschaftslexikon: Franchising",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "10ymc8f",
+  "s": "Steuern, Verträge & Versicherungen",
+  "q": "Was unterscheidet eine echte Kreditkarte von einer Debitkarte?",
+  "a": [
+   "Ausgaben werden gesammelt und später abgebucht",
+   "Sie funktioniert ausschließlich im Ausland",
+   "Sie kommt ganz ohne eine PIN aus",
+   "Mit ihr zahlt man ausschließlich im Internet"
+  ],
+  "w": [
+   "",
+   "Beide Karten funktionieren im In- und Ausland.",
+   "Auch Kreditkarten haben eine PIN.",
+   "Man kann mit beiden auch im Laden zahlen."
+  ],
+  "e": "Bei der Debitkarte wird jede Zahlung direkt vom Konto abgebucht. Bei der Kreditkarte meist einmal im Monat. Wer dann nur in Raten zahlt, zahlt oft hohe Zinsen.",
+  "h": "Das Geld fließt nicht sofort ab.",
+  "d": 2,
+  "src": "Verbraucherzentrale: Kreditkarte",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1pgmsc9",
+  "s": "Steuern, Verträge & Versicherungen",
+  "q": "Was macht ein Inkassounternehmen?",
+  "a": [
+   "Es treibt offene Forderungen für andere ein",
+   "Es vergibt Kleinkredite an Privatleute",
+   "Es prüft die Kreditwürdigkeit für Banken",
+   "Es verwaltet Mietkautionen"
+  ],
+  "w": [
+   "",
+   "Das machen Banken oder Kreditvermittler.",
+   "Das machen Auskunfteien wie die Schufa.",
+   "Kautionen liegen meist auf einem Kautionskonto."
+  ],
+  "e": "Man sollte jede Forderung prüfen: Es gibt auch gefälschte Inkassoschreiben. Berechtigte Forderungen sollte man nicht ignorieren.",
+  "h": "Es kommt, wenn man nicht zahlt.",
+  "d": 1,
+  "src": "Verbraucherzentrale: Inkasso",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1js16gp",
+  "s": "Steuern, Verträge & Versicherungen",
+  "q": "Was ist Leasing bei einem Auto?",
+  "a": [
+   "Man nutzt es gegen Raten, es gehört dem Leasinggeber",
+   "Man kauft es auf Raten und besitzt es sofort",
+   "Man teilt es stundenweise mit anderen",
+   "Man mietet es nur für wenige Tage"
+  ],
+  "w": [
+   "",
+   "Das ist eine Finanzierung, kein Leasing.",
+   "Das ist Carsharing.",
+   "Das ist eine normale Autovermietung."
+  ],
+  "e": "Am Ende gibt man das Auto meist zurück. Mehrkilometer und Schäden können dann extra kosten.",
+  "h": "Am Ende gibt man es meist zurück.",
+  "d": 1,
+  "src": "Verbraucherzentrale: Leasing",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1lh9pke",
+  "s": "Steuern, Verträge & Versicherungen",
+  "q": "Was prüfen Banken im Euroraum seit 9. Oktober 2025 vor jeder Überweisung?",
+  "a": [
+   "Ob Name und IBAN des Empfängers zusammenpassen",
+   "Ob genug Geld für drei Monate auf dem Konto ist",
+   "Ob der Empfänger in der EU wohnt",
+   "Ob die Überweisung steuerpflichtig ist"
+  ],
+  "w": [
+   "",
+   "Eine solche Prüfung gibt es nicht.",
+   "Auch Zahlungen außerhalb der EU sind möglich.",
+   "Das prüfen Banken nicht."
+  ],
+  "e": "Die Empfängerüberprüfung soll Betrug und Tippfehler verhindern. Bei Abweichung wird man gewarnt, kann aber trotzdem überweisen.",
+  "h": "Es soll Betrug verhindern.",
+  "d": 2,
+  "src": "EU-Verordnung 2024/886 (Instant Payments)",
+  "p": 2,
+  "rv": "2026-12-04",
+  "zOk": true
+ },
+ {
+  "id": "s0lkqn",
+  "s": "Steuern, Verträge & Versicherungen",
+  "q": "Was macht die Stiftung Warentest?",
+  "a": [
+   "Sie testet unabhängig Produkte und Dienstleistungen",
+   "Sie vergibt Gütesiegel gegen Bezahlung der Hersteller",
+   "Sie ist eine Behörde, die Produkte zulässt",
+   "Sie entschädigt Kunden bei Mängeln"
+  ],
+  "w": [
+   "",
+   "Hersteller können Tests nicht bezahlen.",
+   "Sie ist keine Zulassungsbehörde.",
+   "Sie zahlt keine Entschädigungen."
+  ],
+  "e": "Sie wurde 1964 vom Bund gegründet und kauft Testprodukte anonym im Handel.",
+  "h": "Sie kauft die Produkte anonym.",
+  "d": 1,
+  "src": "Stiftung Warentest: Über uns",
+  "p": 1,
+  "rv": "2026-12-04"
  }
 ]
