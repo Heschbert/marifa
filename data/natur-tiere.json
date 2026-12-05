@@ -3870,5 +3870,166 @@
   "src": "Brockhaus: Skorpione",
   "p": 1,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "1dj16q1",
+  "s": "Pflanzen & Ökologie",
+  "q": "Wie wächst eine Ananas?",
+  "a": [
+   "Aus einer Rosette am Boden",
+   "An einem hohen Baum",
+   "An einer Kletterpflanze",
+   "Unterirdisch wie eine Kartoffel"
+  ],
+  "w": [
+   "",
+   "Eine Ananas wächst nicht am Baum.",
+   "Sie rankt nicht.",
+   "Sie wächst über der Erde."
+  ],
+  "e": "Aus der Mitte der Blattrosette wächst ein Stiel mit einer einzigen Frucht. Bis zur Ernte dauert es oft über ein Jahr.",
+  "h": "Die Pflanze ist etwa kniehoch bis hüfthoch.",
+  "d": 1,
+  "src": "Brockhaus: Ananas",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "usmzg3",
+  "s": "Pflanzen & Ökologie",
+  "q": "Was machen junge Sonnenblumen im Laufe eines Tages?",
+  "a": [
+   "Sie drehen ihre Knospe der Sonne nach",
+   "Sie schließen mittags ihre Blätter",
+   "Sie bleiben starr nach Süden gerichtet",
+   "Sie drehen sich nachts nach Westen"
+  ],
+  "w": [
+   "",
+   "Das tun sie nicht.",
+   "Junge Pflanzen bewegen sich durchaus.",
+   "Nachts drehen sie sich zurück nach Osten."
+  ],
+  "e": "Morgens zeigen sie nach Osten, abends nach Westen, nachts drehen sie zurück. Ausgewachsene Blüten bleiben meist nach Osten gerichtet.",
+  "h": "Der Name verrät es.",
+  "d": 2,
+  "src": "Atamian et al., Science 2016",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1y6pqlf",
+  "s": "Pflanzen & Ökologie",
+  "q": "Was sind die Stacheln eines Kaktus botanisch?",
+  "a": [
+   "Umgewandelte Blätter",
+   "Verholzte Haare",
+   "Umgewandelte Wurzeln",
+   "Verhärtete Blüten"
+  ],
+  "w": [
+   "",
+   "Haare sind es nicht, auch wenn manche so aussehen.",
+   "Wurzeln liegen im Boden.",
+   "Blüten sind es nicht."
+  ],
+  "e": "Sie verringern die Verdunstung und schützen vor Tieren. Die Fotosynthese übernimmt der grüne Spross.",
+  "h": "Die Pflanze spart so Wasser.",
+  "d": 2,
+  "src": "Brockhaus: Kakteen",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1hr76xu",
+  "s": "Pflanzen & Ökologie",
+  "q": "Was haben schwarzer, weißer und grüner Pfeffer gemeinsam?",
+  "a": [
+   "Sie stammen von derselben Pflanze",
+   "Sie wachsen in verschiedenen Ländern",
+   "Nur grüner ist echter Pfeffer",
+   "Sie sind verschiedene Chilisorten"
+  ],
+  "w": [
+   "",
+   "Sie können sogar vom selben Strauch stammen.",
+   "Alle drei sind echter Pfeffer.",
+   "Pfeffer ist nicht mit Chili verwandt."
+  ],
+  "e": "Grün: unreif geerntet. Schwarz: unreif geerntet und getrocknet. Weiß: reif geerntet, ohne Fruchtschale.",
+  "h": "Es kommt auf Reife und Verarbeitung an.",
+  "d": 2,
+  "src": "Brockhaus: Pfeffer",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "1c2ji8n",
+  "s": "Pflanzen & Ökologie",
+  "q": "Aus welchem Teil der Baumwollpflanze gewinnt man die Fasern?",
+  "a": [
+   "Aus den Samenhaaren",
+   "Aus dem Stängel",
+   "Aus der Blattrinde",
+   "Aus den Luftwurzeln"
+  ],
+  "w": [
+   "",
+   "Aus Stängeln gewinnt man etwa Leinen und Hanf.",
+   "Die Blätter sind nicht faserig genug.",
+   "Die Wurzeln werden nicht genutzt."
+  ],
+  "e": "Die Samenkapseln platzen auf und zeigen weiße Faserbüschel. Baumwolle braucht viel Wasser.",
+  "h": "Die Kapseln platzen auf.",
+  "d": 2,
+  "src": "Brockhaus: Baumwolle",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "ig78go",
+  "s": "Pflanzen & Ökologie",
+  "q": "Warum sollte man im Herbst einen Laubhaufen im Garten liegen lassen?",
+  "a": [
+   "Igel und Insekten überwintern darin",
+   "Er hält den Schnee vom Rasen fern",
+   "Er lockt Mäuse aus dem Wohnhaus",
+   "Er bremst das Austreiben der Bäume"
+  ],
+  "w": [
+   "",
+   "Darum geht es nicht.",
+   "Das ist nicht der Grund.",
+   "Laub hat keinen Einfluss auf den Austrieb."
+  ],
+  "e": "Das Laub zersetzt sich außerdem zu Humus. Laubbläser schaden dagegen vielen Kleintieren.",
+  "h": "Es geht um Tiere im Winter.",
+  "d": 1,
+  "src": "NABU: Laub im Garten",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "14de8t1",
+  "s": "Pflanzen & Ökologie",
+  "q": "Aus welcher Pflanze wird Tequila hergestellt?",
+  "a": [
+   "Blaue Agave",
+   "Zuckerrohr",
+   "Kaktusfeige",
+   "Mais"
+  ],
+  "w": [
+   "",
+   "Aus Zuckerrohr macht man Rum.",
+   "Die Kaktusfeige ist eine Frucht von Opuntien.",
+   "Aus Mais macht man etwa Bourbon."
+  ],
+  "e": "Die Agave ist kein Kaktus. Ihr Herz wird gegart, vergoren und gebrannt. Tequila darf nur aus bestimmten Regionen Mexikos stammen.",
+  "h": "Die Pflanze sieht kaktusähnlich aus, ist aber keiner.",
+  "d": 2,
+  "src": "Brockhaus: Tequila",
+  "p": 2,
+  "rv": "2026-12-04"
  }
 ]
