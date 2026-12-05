@@ -4040,5 +4040,166 @@
   "src": "Kunsturhebergesetz §§ 22, 23",
   "p": 1,
   "rv": "2026-12-04"
+ },
+ {
+  "id": "1w9vuoj",
+  "s": "Recht im Alltag",
+  "q": "Wie hoch ist der gesetzliche Finderlohn für eine Fundsache im Wert bis 500 €?",
+  "a": [
+   "5 % des Werts",
+   "10 % des Werts",
+   "1 % des Werts",
+   "Es gibt keinen Anspruch"
+  ],
+  "w": [
+   "",
+   "Das ist zu viel.",
+   "Das ist zu wenig.",
+   "Der Finder hat einen gesetzlichen Anspruch."
+  ],
+  "e": "So steht es in § 971 BGB. Vom Wert über 500 € gibt es 3 %, bei Tieren ebenfalls 3 %.",
+  "h": "Er ist im BGB geregelt.",
+  "d": 2,
+  "src": "§ 971 BGB",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "hwigu",
+  "s": "Recht im Alltag",
+  "q": "Ab welchem Wert muss man einen Fund grundsätzlich bei der zuständigen Behörde anzeigen?",
+  "a": [
+   "Über 10 €",
+   "Über 50 €",
+   "Über 100 €",
+   "Immer, auch unter 1 €"
+  ],
+  "w": [
+   "",
+   "Die Grenze liegt niedriger.",
+   "Die Grenze liegt niedriger.",
+   "Kleinstfunde muss man nicht melden."
+  ],
+  "e": "Das regelt § 965 BGB. Wer einen Fund verschweigt, kann sich wegen Unterschlagung strafbar machen. In Bahnen und Behörden gibt man Funde dort ab.",
+  "h": "Es ist ein kleiner Betrag.",
+  "d": 2,
+  "src": "§ 965 BGB",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "18v15f2",
+  "s": "Recht im Alltag",
+  "q": "Welche Strafe droht in Deutschland für Handynutzung am Steuer ohne Gefährdung (Stand 2026)?",
+  "a": [
+   "100 € und ein Punkt",
+   "20 € Verwarnungsgeld",
+   "500 € und drei Monate Fahrverbot",
+   "Keine, nur eine Ermahnung"
+  ],
+  "w": [
+   "",
+   "So niedrig ist es seit 2020 nicht mehr.",
+   "Das ist zu hoch für den Regelfall.",
+   "Es ist eine Ordnungswidrigkeit mit Bußgeld."
+  ],
+  "e": "Mit Gefährdung oder Unfall wird es teurer, dazu kommt ein Monat Fahrverbot. Erlaubt ist eine Freisprecheinrichtung.",
+  "h": "Es gibt einen Eintrag in Flensburg.",
+  "d": 2,
+  "src": "Bußgeldkatalog (BKatV), Stand 2026",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "kdrqod",
+  "s": "Recht im Alltag",
+  "q": "Wo bildet man auf einer dreispurigen Autobahn die Rettungsgasse?",
+  "a": [
+   "Zwischen linker und mittlerer Spur",
+   "Zwischen mittlerer und rechter Spur",
+   "Auf dem Standstreifen",
+   "Rechts neben der rechten Spur"
+  ],
+  "w": [
+   "",
+   "Dann käme die Hilfe nicht an den Fahrzeugen der linken Spur vorbei.",
+   "Der Standstreifen ist nicht die Rettungsgasse.",
+   "Das ist der Standstreifen."
+  ],
+  "e": "Die Regel lautet: Die ganz linke Spur fährt nach links, alle anderen nach rechts. Die Gasse muss schon bei stockendem Verkehr gebildet werden.",
+  "h": "Merkhilfe: die rechte Hand mit abgespreiztem Daumen.",
+  "d": 1,
+  "src": "§ 11 StVO",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "lu8oxg",
+  "s": "Recht im Alltag",
+  "q": "Was ist Hausfriedensbruch?",
+  "a": [
+   "Unbefugt in eine Wohnung eindringen oder bleiben",
+   "Lauter Streit unter Nachbarn",
+   "Eine Sachbeschädigung an der Haustür",
+   "Ein Einbruch mit Diebstahl"
+  ],
+  "w": [
+   "",
+   "Lärm kann eine Ordnungswidrigkeit sein, ist aber kein Hausfriedensbruch.",
+   "Das ist Sachbeschädigung.",
+   "Das ist Einbruchdiebstahl, eine eigene Straftat."
+  ],
+  "e": "Strafbar ist auch, wer trotz Aufforderung nicht geht (§ 123 StGB). Verfolgt wird es meist nur auf Antrag.",
+  "h": "Es reicht, nicht zu gehen, wenn man soll.",
+  "d": 2,
+  "src": "§ 123 StGB",
+  "p": 2,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "9kqmaq",
+  "s": "Recht im Alltag",
+  "q": "Welche Zeit gilt in Deutschland üblicherweise als Nachtruhe?",
+  "a": [
+   "22 bis 6 Uhr",
+   "20 bis 8 Uhr",
+   "0 bis 5 Uhr",
+   "23 bis 9 Uhr"
+  ],
+  "w": [
+   "",
+   "So lange ist sie meist nicht.",
+   "So kurz ist sie meist nicht.",
+   "Diese Zeit ist unüblich."
+  ],
+  "e": "Die Nachtruhe ergibt sich aus Landesgesetzen und Hausordnungen, Details können abweichen. Gegenseitige Rücksicht gilt aber immer.",
+  "h": "Sie beginnt am späten Abend.",
+  "d": 1,
+  "src": "Landes-Immissionsschutzgesetze",
+  "p": 1,
+  "rv": "2026-12-04"
+ },
+ {
+  "id": "128x8r5",
+  "s": "Recht im Alltag",
+  "q": "Was müssen Autofahrer an einem Zebrastreifen tun, wenn jemand ihn erkennbar überqueren will?",
+  "a": [
+   "Anhalten und die Person gehen lassen",
+   "Hupen und langsam weiterfahren",
+   "Nur bei Kindern anhalten",
+   "Nur nachts anhalten"
+  ],
+  "w": [
+   "",
+   "Hupen ist hier nicht erlaubt.",
+   "Das gilt für alle Fußgänger.",
+   "Das gilt zu jeder Tageszeit."
+  ],
+  "e": "Fußgänger haben dort Vorrang. Fahrzeuge dürfen sich nur mit mäßiger Geschwindigkeit nähern, Überholen ist verboten.",
+  "h": "Fußgänger haben Vorrang.",
+  "d": 1,
+  "src": "§ 26 StVO",
+  "p": 1,
+  "rv": "2026-12-04"
  }
 ]
