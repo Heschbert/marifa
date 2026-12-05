@@ -150,7 +150,7 @@
       h += ui.hub({ k: "Weiter in " + lc.title, t: s ? esc(s.t) : "Alles geschafft", sub: s && s.m ? "Modul " + (s.mi + 1) + (s.k === "les" ? " · Lektion " + (s.i + 1) + " von " + s.m.lessons.length : "") : "",
         stats: stats.concat([[nDone(lc) + "/" + nLessons(lc), "Lektionen"]]),
         main: s ? { act: "c4run", label: "▶ Weiterlernen", data: { c: lc.id, i: s.idx } } : { act: "crs1", label: "Zum Kurs", data: { c: lc.id } } });
-    } else h += ui.hub({ t: "Such dir unten einen Kurs aus", sub: "Jede Lektion dauert 3 bis 5 Minuten.", stats: stats });
+    } else h += ui.hub({ t: "Such dir unten einen Kurs aus", sub: "Jede Lektion dauert etwa 8 Minuten.", stats: stats });
     var facs = (C.idx.faculties || []).filter(function (f) { return C.list.some(function (c) { return c.fac === f.id; }); });
     var sel = S().settings.cfac4 || "";
     if (sel && !facs.some(function (f) { return f.id === sel; })) sel = "";

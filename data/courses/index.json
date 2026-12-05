@@ -17,12 +17,6 @@
    "t": "Informatik",
    "ico": "⌘",
    "sub": "Künstliche Intelligenz und Software"
-  },
-  {
-   "id": "auto",
-   "t": "Fahrzeugtechnik",
-   "ico": "🚗",
-   "sub": "Diagnose, Abgas, Vernetzung, Sicherheit, autonomes Fahren"
   }
  ],
  "courses": [
@@ -43,54 +37,6 @@
    "file": "ki.json",
    "fac": "info",
    "ico": "🤖"
-  },
-  {
-   "id": "ecu",
-   "file": "ecu.json",
-   "fac": "auto",
-   "ico": "⚙️"
-  },
-  {
-   "id": "diag",
-   "file": "diag.json",
-   "fac": "auto",
-   "ico": "🔧"
-  },
-  {
-   "id": "eu7",
-   "file": "eu7.json",
-   "fac": "auto",
-   "ico": "📋"
-  },
-  {
-   "id": "net",
-   "file": "net.json",
-   "fac": "auto",
-   "ico": "🔗"
-  },
-  {
-   "id": "sec",
-   "file": "sec.json",
-   "fac": "auto",
-   "ico": "🛡️"
-  },
-  {
-   "id": "ad",
-   "file": "ad.json",
-   "fac": "auto",
-   "ico": "🚘"
-  },
-  {
-   "id": "mcu",
-   "file": "mcu.json",
-   "fac": "auto",
-   "ico": "🔌"
-  },
-  {
-   "id": "abgas",
-   "file": "abgas.json",
-   "fac": "auto",
-   "ico": "💨"
   },
   {
    "id": "devops",
