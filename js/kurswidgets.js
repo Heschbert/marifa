@@ -1,6 +1,6 @@
 /* Interaktive Elemente für Kurslektionen (Animationen und Simulationen).
    In einer Lektion: "figs": [{ "after": <Absatz>, "w": "<name>", "cap": "<Bildunterschrift>" }].
-   Vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, ecublock, ecustate, crank, dtc, uds, iumpr, sae, lambda, pipe, slo, wurf, pendel, welle, ohm, brechung, lichtuhr, zwilling, gps, photo, spalt, tunnel, canary.
+   Vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, ecublock, ecustate, crank, dtc, uds, iumpr, sae, lambda, pipe, slo, wurf, pendel, welle, ohm, brechung, lichtuhr, zwilling, gps, photo, spalt, tunnel, canary, mind, serie, zgs, ki95, phack.
    Alles läuft lokal im Browser, ohne externe Bibliotheken. Bedienung über data-act / data-input (CSP-tauglich). */
 (function () {
   "use strict";
@@ -829,4 +829,116 @@
   }
   H.kwcy = function (i) { drawCanary(i.dataset.id); };
   H.kwcyp = function (d) { el(d.id).querySelector('[data-input="kwcy"]').value = d.p; drawCanary(d.id); };
+  /* ---------- Wahrscheinlichkeit: „mindestens einmal“ ---------- */
+  W.mind = function (id) {
+    el(id).innerHTML = '<div class="kwrow">' + [["Eine Sechs", 16.7], ["Sechserpasch", 2.8], ["1 % Risiko", 1]].map(function (x) { return '<button class="btn kwb" data-act="kwmdp" data-id="' + id + '" data-p="' + x[1] + '">' + x[0] + "</button>"; }).join("") + "</div>" +
+      range(id, "kwmdq", 0.5, 50, 0.1, 16.7, "Chance pro Versuch") + range(id, "kwmdn", 1, 200, 1, 4, "Anzahl Versuche") +
+      '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 120"></svg><div class="kwbig" id="' + id + '-p"></div>';
+    drawMind(id);
+  };
+  function drawMind(id) {
+    var q = val(id, "kwmdq") / 100, n = val(id, "kwmdn"), P = 1 - Math.pow(1 - q, n), pts = [];
+    el(id + "-kwmdqv").textContent = fmt(q * 100, 1) + " %"; el(id + "-kwmdnv").textContent = n;
+    [].forEach.call(el(id).querySelectorAll(".kwrow button"), function (x) { x.classList.toggle("primary", Math.abs(+x.dataset.p - q * 100) < 0.05); });
+    for (var k = 0; k <= 200; k += 2) pts.push((20 + k * 1.35).toFixed(1) + "," + (105 - 95 * (1 - Math.pow(1 - q, k))).toFixed(1));
+    var x = 20 + n * 1.35, y = 105 - 95 * P;
+    el(id + "-g").innerHTML = '<line x1="20" x2="290" y1="105" y2="105" class="kwref"/><line x1="20" x2="290" y1="57.5" y2="57.5" class="kwref"/><text x="0" y="13" class="kwt">100 %</text><text x="0" y="60" class="kwt">50 %</text><text x="270" y="116" class="kwt">200</text>' +
+      '<polyline points="' + pts.join(" ") + '" class="kwline"/><circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="5" class="kwdot"/>';
+    el(id + "-p").innerHTML = pct(P) + '<span class="small mute">Chance auf mindestens einen Treffer = 1 − (1 − ' + fmt(q, 3) + ")<sup>" + n + "</sup>. Einfach addiert wären es " + fmt(n * q * 100, 0) + (n * q >= 1 ? " %, also unmöglich." : " %.") + "</span>";
+  }
+  H.kwmdq = function (i) { drawMind(i.dataset.id); }; H.kwmdn = function (i) { drawMind(i.dataset.id); };
+  H.kwmdp = function (d) { el(d.id).querySelector('[data-input="kwmdq"]').value = d.p; drawMind(d.id); };
+
+  /* ---------- Wahrscheinlichkeit: Serien in echtem Zufall ---------- */
+  function longRun(a) { var best = 1, cur = 1, at = 0, s = 0; for (var i = 1; i < a.length; i++) { if (a[i] === a[i - 1]) cur++; else { cur = 1; } if (cur > best) { best = cur; at = i - cur + 1; } } return { len: best, at: at }; }
+  W.serie = function (id) {
+    ST[id] = { tot: 0, hit: 0 };
+    el(id).innerHTML = '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 150"></svg><div class="kwstat" id="' + id + '-s"></div><div class="kwrow">' + b("kwsr1", "100 neue Würfe", id, true) + b("kwsr100", "+1.000 Folgen", id) + "</div>";
+    H.kwsr1({ id: id });
+  };
+  H.kwsr1 = function (d) {
+    var a = [], i; for (i = 0; i < 100; i++) a.push(Math.random() < 0.5 ? 1 : 0);
+    var r = longRun(a), S = ST[d.id], h = "";
+    S.tot++; if (r.len >= 6) S.hit++;
+    for (i = 0; i < 100; i++) { var x = 12 + (i % 20) * 14, y = 12 + Math.floor(i / 20) * 26, run = i >= r.at && i < r.at + r.len;
+      h += '<circle cx="' + x + '" cy="' + y + '" r="6" style="fill:' + (a[i] ? "#1c7ed6" : "#f59f00") + (run ? ";stroke:#e03131;stroke-width:3" : "") + '"/>'; }
+    h += '<text x="12" y="146" class="kwt">blau = Kopf · orange = Zahl · rot umrandet: längste Serie</text>';
+    el(d.id + "-g").innerHTML = h; serieStat(d.id, r.len);
+  };
+  H.kwsr100 = function (d) {
+    var S = ST[d.id]; for (var k = 0; k < 1000; k++) { var a = []; for (var i = 0; i < 100; i++) a.push(Math.random() < 0.5 ? 1 : 0); S.tot++; if (longRun(a).len >= 6) S.hit++; }
+    serieStat(d.id, null);
+  };
+  function serieStat(id, len) {
+    var S = ST[id];
+    el(id + "-s").innerHTML = (len ? "Längste Serie in dieser Folge: <b>" + len + "</b><br>" : "") + "Folgen mit einer Serie von 6 oder mehr: <b>" + fmt(S.hit) + " von " + fmt(S.tot) + "</b> (" + pct(S.hit / S.tot, 0) + ")" +
+      '<br><span class="small mute">Ausgedachte Folgen haben fast nie so lange Serien.</span>';
+  }
+
+  /* ---------- Wahrscheinlichkeit: zentraler Grenzwertsatz ---------- */
+  var ZB = 50;
+  W.zgs = function (id) {
+    ST[id] = { n: 1, bins: new Array(ZB).fill(0), cnt: 0, sum: 0, sq: 0 };
+    el(id).innerHTML = '<div class="kwrow">' + [1, 2, 5, 30].map(function (n) { return '<button class="btn kwb" data-act="kwzn" data-id="' + id + '" data-n="' + n + '">' + (n === 1 ? "1 Würfel" : "Schnitt aus " + n) + "</button>"; }).join("") + "</div>" +
+      '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 130"></svg><div class="kwstat" id="' + id + '-s"></div><div class="kwrow">' + b("kwzgo", "+1.000 Durchgänge", id, true) + "</div>";
+    H.kwzgo({ id: id });
+  };
+  H.kwzn = function (d) { ST[d.id] = { n: +d.n, bins: new Array(ZB).fill(0), cnt: 0, sum: 0, sq: 0 }; H.kwzgo(d); };
+  H.kwzgo = function (d) {
+    var S = ST[d.id];
+    for (var k = 0; k < 1000; k++) { var t = 0; for (var i = 0; i < S.n; i++) t += 1 + Math.floor(Math.random() * 6); var m = t / S.n; S.bins[Math.min(ZB - 1, Math.floor((m - 1) / 5 * ZB))]++; S.cnt++; S.sum += m; S.sq += m * m; }
+    var max = Math.max.apply(null, S.bins), h = '<line x1="10" x2="290" y1="112" y2="112" class="kwref"/>';
+    for (var j = 0; j < ZB; j++) { var hh = S.bins[j] / max * 100; if (hh > 0) h += '<rect x="' + (10 + j * 5.6).toFixed(1) + '" y="' + (112 - hh).toFixed(1) + '" width="4.8" height="' + hh.toFixed(1) + '" class="kwbar"/>'; }
+    for (var v = 1; v <= 6; v++) h += '<text x="' + (8 + (v - 1) / 5 * 280) + '" y="126" class="kwt">' + v + "</text>";
+    el(d.id + "-g").innerHTML = h;
+    [].forEach.call(el(d.id).querySelectorAll('[data-act="kwzn"]'), function (x) { x.classList.toggle("primary", +x.dataset.n === S.n); });
+    var mean = S.sum / S.cnt, sd = Math.sqrt(Math.max(0, S.sq / S.cnt - mean * mean));
+    el(d.id + "-s").innerHTML = fmt(S.cnt) + " Durchgänge · Mittel <b>" + fmt(mean, 2) + "</b> · Streuung <b>" + fmt(sd, 2) + "</b> (Theorie 1,71 ÷ √" + S.n + " = " + fmt(1.708 / Math.sqrt(S.n), 2) + ")";
+  };
+
+  /* ---------- Wahrscheinlichkeit: Was 95 % Konfidenz bedeutet ---------- */
+  function randn() { var u = 1 - Math.random(), v = Math.random(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+  W.ki95 = function (id) {
+    ST[id] = { n: 1000, list: [], tot: 0, hit: 0 };
+    el(id).innerHTML = '<div class="kwrow">' + [100, 1000].map(function (n) { return '<button class="btn kwb" data-act="kwkin" data-id="' + id + '" data-n="' + n + '">' + fmt(n) + " Befragte</button>"; }).join("") + "</div>" +
+      '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 170"></svg><div class="kwstat" id="' + id + '-s"></div><div class="kwrow">' + b("kwki", "+20 Umfragen", id, true) + "</div>";
+    H.kwki({ id: id });
+  };
+  H.kwkin = function (d) { ST[d.id] = { n: +d.n, list: [], tot: 0, hit: 0 }; H.kwki(d); };
+  H.kwki = function (d) {
+    var S = ST[d.id], TRUE = 0.4;
+    for (var k = 0; k < 20; k++) {
+      var x = 0; for (var i = 0; i < S.n; i++) if (Math.random() < TRUE) x++;
+      var ph = x / S.n, se = Math.sqrt(ph * (1 - ph) / S.n), lo = ph - 1.96 * se, hi = ph + 1.96 * se, ok = lo <= TRUE && TRUE <= hi;
+      S.list.push([lo, hi, ok]); S.tot++; if (ok) S.hit++;
+    }
+    S.list = S.list.slice(-20);
+    function X(v) { return 150 + (v - TRUE) * (S.n === 100 ? 600 : 1800); }
+    var h = '<line x1="150" x2="150" y1="0" y2="160" style="stroke:var(--fg);stroke-width:1.5"/><text x="154" y="168" class="kwt">wahrer Wert 40 %</text>';
+    S.list.forEach(function (r, i) { var y = 6 + i * 7.6; h += '<line x1="' + Math.max(2, X(r[0])).toFixed(1) + '" x2="' + Math.min(298, X(r[1])).toFixed(1) + '" y1="' + y + '" y2="' + y + '" style="stroke:' + (r[2] ? "var(--accent)" : "#e03131") + ';stroke-width:3;stroke-linecap:round"/>'; });
+    el(d.id + "-g").innerHTML = h;
+    [].forEach.call(el(d.id).querySelectorAll('[data-act="kwkin"]'), function (x) { x.classList.toggle("primary", +x.dataset.n === S.n); });
+    el(d.id + "-s").innerHTML = "Intervalle mit dem wahren Wert: <b>" + fmt(S.hit) + " von " + fmt(S.tot) + "</b> (" + pct(S.hit / S.tot, 0) + ") · rot: daneben" +
+      '<br><span class="small mute">Bei 1.000 Befragten ist jedes Intervall etwa ±3 Punkte breit, bei 100 etwa ±10.</span>';
+  };
+
+  /* ---------- Wahrscheinlichkeit: viele Tests, falsche Treffer ---------- */
+  W.phack = function (id) {
+    ST[id] = { tot: 0, hit: 0 };
+    el(id).innerHTML = '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 96"></svg><div class="kwstat" id="' + id + '-s"></div><div class="kwrow">' + b("kwph", "20 wirkungslose Mittel testen", id, true) + b("kwph100", "+100 Studien", id) + "</div>";
+    H.kwph({ id: id });
+  };
+  function phRun(S) { var ps = [], any = false; for (var i = 0; i < 20; i++) { var p = Math.random(); ps.push(p); if (p < 0.05) any = true; } S.tot++; if (any) S.hit++; return ps; }
+  H.kwph = function (d) {
+    var S = ST[d.id], ps = phRun(S), h = "";
+    ps.forEach(function (p, i) { var x = 4 + (i % 10) * 29.4, y = 4 + Math.floor(i / 10) * 44, sig = p < 0.05;
+      h += '<rect x="' + x.toFixed(1) + '" y="' + y + '" width="26" height="38" rx="6" style="fill:' + (sig ? "#e03131" : "var(--soft)") + '"/><text x="' + (x + 13).toFixed(1) + '" y="' + (y + 24) + '" text-anchor="middle" style="font-size:8.5px;fill:' + (sig ? "#fff" : "var(--mute)") + '">' + fmt(p, 2) + "</text>"; });
+    el(d.id + "-g").innerHTML = h; phStat(d.id, ps.filter(function (p) { return p < 0.05; }).length);
+  };
+  H.kwph100 = function (d) { var S = ST[d.id]; for (var k = 0; k < 100; k++) phRun(S); phStat(d.id, null); };
+  function phStat(id, n) {
+    var S = ST[id];
+    el(id + "-s").innerHTML = (n !== null ? (n ? "<b>" + n + " Scheintreffer</b> mit p < 0,05, obwohl kein Mittel wirkt.<br>" : "Diesmal kein Scheintreffer.<br>") : "") +
+      "Studien mit mindestens einem Scheintreffer: <b>" + fmt(S.hit) + " von " + fmt(S.tot) + "</b> (" + pct(S.hit / S.tot, 0) + "; Theorie 64 %)";
+  }
 })();

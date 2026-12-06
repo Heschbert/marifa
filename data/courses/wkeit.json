@@ -4,7 +4,7 @@
  "sub": "Vom Bauchgefühl zum sicheren Urteil: Zufall verstehen, richtig zählen, Tests und Statistiken durchschauen",
  "audience": "Alle, die Wahrscheinlichkeiten verstehen und sicher berechnen wollen, ohne Vorkenntnisse",
  "stand": "12/2026",
- "version": 2,
+ "version": 3,
  "review": "Inhalt nach Lehrbuchstandard erstellt (Quellen je Lektion); noch nicht durch eine Fachperson geprüft.",
  "levels": [
   {
@@ -386,6 +386,13 @@
        "s": 1,
        "id": "wkeit.m1.l3.q10"
       }
+     ],
+     "figs": [
+      {
+       "after": 11,
+       "w": "mind",
+       "cap": "Wähle eine Chance pro Versuch und die Zahl der Versuche. Die Kurve zeigt, wie schnell „mindestens einmal“ wahrscheinlich wird."
+      }
      ]
     },
     {
@@ -403,8 +410,8 @@
       "## Die Falle: Prozent und Prozentpunkte",
       "Eine Partei steigt in Umfragen von 10 % auf 12 %. Ist sie um 2 % gewachsen? Nein. Sie hat 2 Prozentpunkte gewonnen, aber 20 % ihrer bisherigen Stärke zugelegt, denn 2 ist ein Fünftel von 10.",
       "Prozentpunkte sind ein absoluter Abstand zwischen zwei Prozentwerten. Prozent ist eine relative Änderung. Wer Schlagzeilen liest, sollte immer fragen, welches von beiden gemeint ist. Das wird später bei Risiken in der Medizin noch sehr wichtig.",
-      "## Wie es weitergeht",
-      "Damit hast du das Fundament: Was Wahrscheinlichkeiten sind, wie man sie misst, umdreht und ausdrückt. Im nächsten Modul geht es um eine Frage, die überall auftaucht: Wie viele Möglichkeiten gibt es überhaupt? Ohne alles einzeln aufzuschreiben."
+      "## Rückblick und wie es weitergeht",
+      "Modul 1 hat das Fundament gelegt: Eine Wahrscheinlichkeit ist ein Anteil auf lange Sicht, messbar über relative Häufigkeiten und das Gesetz der großen Zahlen. Bei „mindestens einmal“ rechnet man über das Gegenteil, und Prozent, Bruch und Chancen sind verschiedene Sprachen für dieselbe Sache. Bevor man Wahrscheinlichkeiten ausrechnen kann, muss man aber oft zählen: Wie viele Möglichkeiten gibt es überhaupt? Darum geht es in Modul 2."
      ],
      "key": [
       "Bruch, Dezimalzahl und Prozent sind dieselbe Wahrscheinlichkeit.",
@@ -858,8 +865,8 @@
       "## Erstaunliche Zufälle sind erwartbar",
       "Das Prinzip reicht weit über Geburtstage hinaus. In einer großen Bevölkerung passiert jeden Tag etwas, das für sich genommen „eins zu einer Million“ wirkt. Bei Millionen Menschen und unzähligen möglichen Zufällen wäre es merkwürdig, wenn nicht ständig solche Geschichten passierten.",
       "Ein Beispiel aus der Technik: Bei Prüfsummen und Kennungen, die zufällig vergeben werden, treten Kollisionen viel früher auf, als man denkt. Darum müssen solche Kennungen sehr lang sein.",
-      "## Wie es weitergeht",
-      "Bisher hatten alle Experimente einen einzigen Schritt oder gleich wahrscheinliche Ergebnisse. Im nächsten Modul geht es um Experimente mit mehreren Stufen, und um das wichtigste Werkzeug dafür: das Baumdiagramm."
+      "## Rückblick und wie es weitergeht",
+      "Modul 2 hat dir das Zählen beigebracht: die Produktregel für PINs und Passwörter, Fakultäten für Reihenfolgen und n über k für Auswahlen wie beim Lotto. Das Geburtstagsparadoxon zeigte, wie schnell die Zahl der Paare wächst und wie weit die Intuition danebenliegt. Bisher hatte jedes Experiment nur einen Schritt. In Modul 3 läuft der Zufall in mehreren Stufen ab, und das wichtigste Werkzeug dafür ist das Baumdiagramm."
      ],
      "key": [
       "Gefragt ist irgendein Paar, nicht dein eigener Geburtstag.",
@@ -1335,8 +1342,8 @@
       "Menschen erwarten, dass Zufall gleichmäßig aussieht. Darum halten wir echte Serien für verdächtig und erfinden Muster, wo keine sind.",
       "## Die Falle in die andere Richtung",
       "Manche glauben auch das Gegenteil: Eine Serie werde sich fortsetzen, die Hand sei „heiß“. Bei Roulette und Münzen ist das ebenso falsch. Anders ist es nur, wenn etwas Echtes dahintersteckt, etwa eine gezinkte Münze. Dann sind die Ereignisse aber auch nicht mehr fair, und eine lange Serie ist ein Hinweis darauf.",
-      "## Wie es weitergeht",
-      "Damit hast du mehrstufige Experimente im Griff. Das nächste Modul dreht die Frage um: Was, wenn man schon etwas weiß? Wie ändert eine neue Information eine Wahrscheinlichkeit? Das ist die Idee der bedingten Wahrscheinlichkeit, und sie ist eine der wichtigsten in diesem Kurs."
+      "## Rückblick und wie es weitergeht",
+      "Modul 3 hat mehrstufige Zufallsexperimente geordnet: Baumdiagramme mit Pfadregeln, Ziehen mit und ohne Zurücklegen, Unabhängigkeit und ihren folgenschweren Missbrauch im Fall Sally Clark und schließlich den Spielerfehlschluss. Bisher stand fest, was man weiß. Modul 4 fragt: Wie verändert eine neue Information eine Wahrscheinlichkeit? Das ist die bedingte Wahrscheinlichkeit, das Herz dieses Kurses."
      ],
      "key": [
       "Unabhängige Ereignisse haben kein Gedächtnis. Nichts ist „fällig“.",
@@ -1430,6 +1437,13 @@
        "e": "Jede bestimmte Folge hat die Wahrscheinlichkeit (1/2)⁵ = 1/32. KKKKK fällt nur mehr auf.",
        "s": 2,
        "id": "wkeit.m3.l4.q10"
+      }
+     ],
+     "figs": [
+      {
+       "after": 9,
+       "w": "serie",
+       "cap": "100 echte Münzwürfe aus dem Zufallsgenerator. Fast jede Folge enthält eine Serie, die ausgedacht verdächtig wirken würde."
       }
      ]
     }
@@ -1857,8 +1871,8 @@
       "## Die Falle: Wissen macht den Unterschied",
       "Öffnet der Moderator zufällig eine Tür und erwischt dabei nur zufällig eine Ziege, ist die Lage anders. Dann sind die beiden Türen tatsächlich gleich wahrscheinlich. Das Ergebnis hängt also davon ab, wie die Information entstanden ist, nicht nur davon, was man sieht.",
       "Das ist die tiefere Lehre des Moduls: Bedingte Wahrscheinlichkeiten hängen vom ganzen Vorgang ab, der zu einer Information führt.",
-      "## Wie es weitergeht",
-      "Bisher ging es um einzelne Ereignisse: krank oder nicht, Auto oder Ziege. Im nächsten Modul geht es um Zahlen, die vom Zufall abhängen, wie Gewinne, Wartezeiten oder Augensummen. Und um die Frage, was man im Schnitt erwarten kann."
+      "## Rückblick und wie es weitergeht",
+      "Modul 4 war das Herz des Kurses: Eine bedingte Wahrscheinlichkeit hängt davon ab, in welche Richtung man fragt. Mit natürlichen Häufigkeiten wird der Satz von Bayes zur einfachen Zählaufgabe, und Fallen wie das Simpson-Paradoxon oder das Ziegenproblem verlieren ihren Schrecken. Bisher ging es um Ereignisse: krank oder gesund, Auto oder Ziege. Modul 5 geht zu Zahlen, die vom Zufall abhängen, etwa Gewinne und Augensummen, und zur Frage, was man im Schnitt erwarten kann."
      ],
      "key": [
       "Deine erste Wahl behält 1/3, Wechseln gewinnt mit 2/3.",
@@ -2340,8 +2354,8 @@
       "## Die Falle: einmal ist nicht oft",
       "Der Erwartungswert beschreibt den Schnitt über viele Wiederholungen. Bei einer einmaligen Entscheidung mit großer Tragweite kann eine Option mit höherem Erwartungswert trotzdem die schlechtere sein, wenn sie mit einer realistischen Chance alles kostet.",
       "Gute Entscheidungen betrachten deshalb beides: den Erwartungswert und die Verteilung der möglichen Ausgänge, besonders den schlimmsten realistischen Fall.",
-      "## Wie es weitergeht",
-      "Bisher haben wir Verteilungen jedes Mal neu aufgestellt. Viele Zufallsvorgänge folgen aber denselben wenigen Mustern. Das nächste Modul stellt die wichtigsten Verteilungen vor, mit denen Statistiker die Welt beschreiben."
+      "## Rückblick und wie es weitergeht",
+      "Modul 5 hat Zufallsgrößen mit zwei Zahlen beschrieben: dem Erwartungswert, der sagt, was im Schnitt herauskommt, und der Standardabweichung, die das Schwanken und damit das Risiko misst. Zusammen helfen sie bei Entscheidungen, etwa bei der Frage, warum eine Versicherung trotz negativem Erwartungswert klug sein kann. Viele Zufallsvorgänge folgen denselben wenigen Mustern. Modul 6 stellt die wichtigsten Verteilungen vor."
      ],
      "key": [
       "Erwartungswert = Kompass für wiederholte Entscheidungen.",
@@ -2833,8 +2847,8 @@
       "## Die Falle: mehr Daten heilen nicht alles",
       "Der Standardfehler sinkt mit mehr Daten, aber nur der zufällige Fehler. Misst eine Waage immer 200 g zu viel, ist auch der Mittelwert aus einer Million Messungen 200 g zu hoch. Systematische Fehler verschwinden nicht durch Wiederholen.",
       "Dasselbe gilt für Umfragen: Fragt man nur eine bestimmte Gruppe, hilft auch eine riesige Stichprobe nicht. Darum geht es im nächsten Modul.",
-      "## Wie es weitergeht",
-      "Mit dem zentralen Grenzwertsatz hast du das wichtigste Werkzeug der Statistik in der Hand. Im nächsten Modul setzt du es ein: Wie schließt man von einer Stichprobe auf alle? Wie genau sind Umfragen? Und was bedeutet „statistisch signifikant“ wirklich?"
+      "## Rückblick und wie es weitergeht",
+      "Modul 6 hat die wichtigsten Verteilungen gezeigt: die Binomialverteilung für Treffer bei wiederholten Versuchen, die Normalverteilung als Glocke, die Poisson-Verteilung für Seltenes und den zentralen Grenzwertsatz, der erklärt, warum Mittelwerte fast immer glockenförmig streuen. Damit hast du das Werkzeug der Statistik. Modul 7 setzt es ein: Wie schließt man von einer Stichprobe auf alle, und was bedeutet „statistisch signifikant“ wirklich?"
      ],
      "key": [
       "Mittelwerte vieler unabhängiger Werte sind annähernd normalverteilt.",
@@ -2934,6 +2948,13 @@
        "e": "Standardfehler = σ ÷ √n. Bei vierfachem n wird √n doppelt so groß, der Fehler also halb so groß.",
        "s": 2,
        "id": "wkeit.m6.l4.q10"
+      }
+     ],
+     "figs": [
+      {
+       "after": 3,
+       "w": "zgs",
+       "cap": "Ein Würfel ist gleichverteilt. Bilde den Durchschnitt aus mehreren Würfen und sieh, wie aus der flachen Verteilung eine Glocke wird."
       }
      ]
     }
@@ -3058,6 +3079,13 @@
        "e": "√(0,4 · 0,6 ÷ 1.000) ≈ 0,0155, also etwa 1,5 Prozentpunkte.",
        "s": 2,
        "id": "wkeit.m7.l1.q10"
+      }
+     ],
+     "figs": [
+      {
+       "after": 8,
+       "w": "ki95",
+       "cap": "Jede Linie ist eine Umfrage mit ihrem 95-%-Intervall. Etwa jede zwanzigste verfehlt den wahren Wert, und keiner sieht es ihr an."
       }
      ]
     },
@@ -3307,6 +3335,13 @@
        "s": 3,
        "id": "wkeit.m7.l3.q10"
       }
+     ],
+     "figs": [
+      {
+       "after": 11,
+       "w": "phack",
+       "cap": "Jede Studie testet 20 Mittel, die nichts bewirken. Rot sind die Zufallstreffer mit p unter 0,05."
+      }
      ]
     },
     {
@@ -3326,8 +3361,8 @@
       "Wer viele Auswertungen macht und nur die passenden zeigt, kann fast alles „belegen“. Das ist die Mehrfachtest-Falle aus der letzten Lektion in ihrer häufigsten Form. Seriöse Studien legen deshalb vorher fest, was sie testen, und veröffentlichen auch Ergebnisse ohne Effekt.",
       "## Prüffragen für jede Schlagzeile",
       "Gegen fast alle Fehlschlüsse helfen dieselben Fragen. Gibt es eine Vergleichsgruppe? Könnte eine Störgröße dahinterstecken? Wie groß ist der Effekt, nicht nur ob er signifikant ist? Wurde vorher festgelegt, was gemessen wird? Und: Passt das Ergebnis zu anderen Studien, oder ist es eine einzelne Überraschung?",
-      "## Wie es weitergeht",
-      "Damit kannst du Statistik lesen und kritisch prüfen. Das letzte Modul geht einen Schritt weiter: zu Werkzeugen, mit denen Fachleute heute arbeiten, und zur wichtigsten Frage überhaupt: Wie spricht man über Risiken so, dass Menschen gute Entscheidungen treffen?"
+      "## Rückblick und wie es weitergeht",
+      "Modul 7 hat gezeigt, wie Statistik von Daten zu Aussagen kommt: Stichproben müssen zufällig sein, Konfidenzintervalle beziffern die Unsicherheit, Hypothesentests und p-Werte helfen beim Entscheiden, und jeder Test kann sich auf zwei Arten irren. Dazu kamen berühmte Fehlschlüsse wie die Störche, die angeblich Babys bringen. Das letzte Modul führt zu Werkzeugen der Fachleute, zu Bayesschem Denken, Markow-Ketten und Simulation, und zur wichtigsten Frage: Wie spricht man über Risiken?"
      ],
      "key": [
       "Korrelation ist keine Kausalität. Nach Störgrößen suchen.",
