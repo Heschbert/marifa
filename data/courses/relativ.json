@@ -1,0 +1,3091 @@
+{
+ "id": "relativ",
+ "title": "Relativitätstheorie",
+ "sub": "Einsteins Weg von einer Frage über Licht zu einer neuen Physik von Raum, Zeit und Schwerkraft: spezielle und allgemeine Relativitätstheorie ohne Formelballast",
+ "audience": "Neugierige Erwachsene; hilfreich ist der Kurs Physik-Grundlagen, Schulmathematik reicht",
+ "stand": "12/2026",
+ "version": 1,
+ "review": "Inhalte nach Standardlehrbüchern und Originalarbeiten erstellt (u. a. Einstein 1905 und 1916, Taylor/Wheeler, OpenStax, Einstein Online). Beispielzahlen sind gerundet. Eine fachliche Prüfung durch eine externe Fachperson steht noch aus.",
+ "levels": [
+  {
+   "id": 1,
+   "title": "Grundlagen"
+  },
+  {
+   "id": 2,
+   "title": "Fortgeschritten"
+  },
+  {
+   "id": 3,
+   "title": "Experte"
+  }
+ ],
+ "modules": [
+  {
+   "id": "relativ.m1",
+   "level": 1,
+   "title": "Das Rätsel des Lichts",
+   "desc": "Warum Bewegung relativ ist, warum das Licht da nicht mitspielt und wie Einstein 1905 aus diesem Widerspruch eine neue Physik von Raum und Zeit machte.",
+   "lessons": [
+    {
+     "id": "relativ.m1.l1",
+     "title": "Bewegung ist relativ",
+     "min": 8,
+     "goal": "Du verstehst, warum man ohne Blick nach draußen nicht feststellen kann, ob man sich gleichförmig bewegt, und was ein Inertialsystem ist.",
+     "body": [
+      "Mit 16 Jahren stellte sich Albert Einstein eine Frage, die ihn zehn Jahre lang nicht losließ: Was würde ich sehen, wenn ich neben einem Lichtstrahl herreiten könnte, genau so schnell wie er? Würde das Licht dann still neben mir stehen, wie eine eingefrorene Welle? Diese Frage zieht sich durch den ganzen Kurs. Um sie zu beantworten, brauchen wir zuerst eine viel ältere Idee: Bewegung ist relativ.",
+      "## Galileis Schiff",
+      "1632 beschrieb Galileo Galilei ein Gedankenexperiment. Schließ dich unter Deck eines Schiffes ein, mit Fliegen, Fischen im Glas und einem tropfenden Gefäß. Solange das Schiff ruhig im Hafen liegt, fliegen die Fliegen in alle Richtungen gleich, die Tropfen fallen senkrecht. Und wenn das Schiff gleichmäßig und ohne Schaukeln fährt? Dann passiert genau dasselbe. Kein Experiment unter Deck verrät, ob das Schiff fährt oder steht.",
+      "Das ist das Relativitätsprinzip: Die Gesetze der Physik sind in allen gleichförmig bewegten Systemen gleich. Ein solches System, das nicht beschleunigt, heißt Inertialsystem. Es gibt kein bevorzugtes Inertialsystem, das in absoluter Ruhe wäre. „Ich stehe still“ heißt immer: still gegenüber etwas.",
+      "## Geschwindigkeiten addieren sich",
+      "Im klassischen Alltag gilt eine einfache Regel. Du gehst im Zug mit 5 km/h nach vorn, der Zug fährt mit 100 km/h. Für jemanden am Bahnsteig bewegst du dich mit 105 km/h. Wirfst du einen Ball mit 20 km/h nach hinten, fliegt er für den Beobachter draußen mit 80 km/h. Geschwindigkeiten hängen vom Bezugssystem ab und werden einfach addiert. Das nennt man Galilei-Transformation.",
+      "## Die Falle: Die Erde steht doch still",
+      "Es fühlt sich an, als säßen wir ruhig. Tatsächlich dreht sich die Erde am Äquator mit gut 1600 km/h, umkreist die Sonne mit rund 107 000 km/h, und die Sonne zieht mit etwa 800 000 km/h um das Zentrum der Milchstraße. Wir spüren nichts davon, weil diese Bewegungen fast gleichförmig sind. Genau das sagt das Relativitätsprinzip voraus.",
+      "## Wie es weitergeht",
+      "Galileis Regel funktioniert für Züge, Bälle und Planeten. Doch im 19. Jahrhundert tauchte etwas auf, das sich nicht an sie hält: das Licht. Darum geht es in der nächsten Lektion."
+     ],
+     "key": [
+      "Relativitätsprinzip: In allen Inertialsystemen gelten dieselben Gesetze.",
+      "Inertialsystem: ein Bezugssystem ohne Beschleunigung. Absolute Ruhe gibt es nicht.",
+      "Klassisch addieren sich Geschwindigkeiten einfach (Galilei).",
+      "Gleichförmige Bewegung spürt man nicht, Beschleunigung schon."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Relativitätsprinzip",
+       "b": "Die Naturgesetze sind in allen gleichförmig bewegten Bezugssystemen gleich.",
+       "id": "relativ.m1.l1.k1"
+      },
+      {
+       "f": "Inertialsystem",
+       "b": "Bezugssystem, das nicht beschleunigt. Kein Inertialsystem ist vor den anderen ausgezeichnet.",
+       "id": "relativ.m1.l1.k2"
+      },
+      {
+       "f": "Galilei-Transformation",
+       "b": "Klassische Umrechnung zwischen Bezugssystemen: Geschwindigkeiten werden einfach addiert.",
+       "id": "relativ.m1.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Du sitzt in einem fensterlosen Zug, der völlig ruhig mit 200 km/h geradeaus fährt. Was kannst du mit einem Experiment im Abteil herausfinden?",
+       "o": [
+        "Nichts über die gleichförmige Fahrt",
+        "Die genaue Geschwindigkeit des Zuges",
+        "Ob der Zug nach Norden fährt",
+        "Wie lange die Fahrt schon dauert"
+       ],
+       "a": 0,
+       "e": "Gleichförmige Bewegung ist im Inneren nicht nachweisbar. Erst Bremsen, Anfahren oder Kurven, also Beschleunigung, spürt man.",
+       "s": 1,
+       "id": "relativ.m1.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was ist ein Inertialsystem?",
+       "o": [
+        "Ein Bezugssystem, das nicht beschleunigt",
+        "Ein Bezugssystem in absoluter Ruhe",
+        "Jedes Fahrzeug, das sich überhaupt bewegt, egal wie",
+        "Ein System ohne Schwerkraft und Luft"
+       ],
+       "a": 0,
+       "e": "Inertialsysteme bewegen sich gleichförmig zueinander. Keines von ihnen ruht absolut.",
+       "s": 1,
+       "id": "relativ.m1.l1.q2"
+      },
+      {
+       "t": "num",
+       "q": "Ein Zug fährt mit 120 km/h. Eine Person läuft im Gang mit 6 km/h nach vorn. Wie schnell ist sie für jemanden am Bahnsteig (klassisch gerechnet)?",
+       "a": 126,
+       "unit": "km/h",
+       "tol": 0.5,
+       "e": "Klassisch addieren sich die Geschwindigkeiten: 120 + 6 = 126 km/h.",
+       "s": 2,
+       "id": "relativ.m1.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Im Zug (100 km/h) wird ein Ball mit 20 km/h nach hinten geworfen. Wie schnell ist er für jemanden am Bahnsteig, klassisch gerechnet?",
+       "o": [
+        "80 km/h nach vorn",
+        "120 km/h nach vorn",
+        "20 km/h nach hinten",
+        "100 km/h nach hinten"
+       ],
+       "a": 0,
+       "e": "Klassisch: 100 − 20 = 80 km/h, weiterhin in Fahrtrichtung.",
+       "s": 2,
+       "id": "relativ.m1.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Warum spüren wir nicht, dass die Erde mit über 100 000 km/h um die Sonne rast?",
+       "o": [
+        "Die Bewegung ist fast gleichförmig",
+        "Die Atmosphäre bremst sie für uns ab",
+        "Die Erde bewegt sich in Wahrheit nicht",
+        "Unser Gleichgewichtssinn ist zu träge"
+       ],
+       "a": 0,
+       "e": "Gleichförmige Bewegung spürt man nicht. Die Bahnkrümmung ist so sanft, dass die Beschleunigung winzig ist.",
+       "s": 3,
+       "id": "relativ.m1.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m1.l2",
+     "title": "Das Licht macht nicht mit",
+     "min": 9,
+     "goal": "Du verstehst, warum die Lichtgeschwindigkeit ein Problem für die klassische Physik war und was das Michelson-Morley-Experiment zeigte.",
+     "body": [
+      "1865 fasste James Clerk Maxwell Elektrizität und Magnetismus in vier Gleichungen. Aus ihnen folgte eine Welle, die sich mit einer bestimmten Geschwindigkeit ausbreitet, berechnet nur aus zwei elektrischen und magnetischen Naturkonstanten. Das Ergebnis: rund 300 000 Kilometer pro Sekunde, genau die gemessene Geschwindigkeit des Lichts. Licht ist eine elektromagnetische Welle. Ein Triumph, mit einem Haken.",
+      "## Schnell relativ wozu?",
+      "Maxwells Gleichungen liefern eine einzige Geschwindigkeit c, ohne zu sagen, relativ wozu. Nach Galilei müsste c aber vom Bezugssystem abhängen, wie die Geschwindigkeit des Balls im Zug. Die naheliegende Lösung des 19. Jahrhunderts: Licht ist eine Welle in einem unsichtbaren Stoff, dem Äther, so wie Schall eine Welle in Luft ist. c gilt dann relativ zum ruhenden Äther. Und die Erde, die durch diesen Äther fliegt, müsste einen „Ätherwind“ spüren.",
+      "## Das Experiment von Michelson und Morley",
+      "1887 bauten Albert Michelson und Edward Morley in Cleveland ein Interferometer: Ein Lichtstrahl wird geteilt, läuft auf zwei senkrechten Armen hin und zurück und wird wieder überlagert. Läuft ein Arm mit dem Ätherwind, der andere quer dazu, brauchen die Strahlen unterschiedlich lange. Das Interferenzmuster verschiebt sich, wenn man den Apparat dreht. Erwartet war eine Verschiebung um etwa 0,4 Streifen. Das Instrument hätte schon ein Zwanzigstel davon erkennen können.",
+      "Das Ergebnis: keine Verschiebung. Nicht im Frühling, nicht im Herbst, egal wie der Apparat stand. Das Licht war in jeder Richtung gleich schnell, obwohl die Erde sich mit 30 km/s um die Sonne bewegt.",
+      "## Die Falle: Ein Messfehler?",
+      "Physiker versuchten jahrelang, den Äther zu retten. Hendrik Lorentz und George FitzGerald schlugen vor, dass sich Messarme in Bewegungsrichtung genau so verkürzen, dass der Effekt verschwindet. Das klang wie eine Ausrede, war mathematisch aber erstaunlich richtig. Einstein ging 1905 einen radikaleren Weg: Er nahm das Ergebnis ernst, statt es wegzuerklären. Wenn kein Experiment den Äther findet, dann gibt es ihn nicht.",
+      "## Wie es weitergeht",
+      "Galilei sagt: Alle Inertialsysteme sind gleichberechtigt. Das Licht sagt: In allen ist c gleich. Beides zusammen scheint unmöglich. Einstein zeigte 1905, dass es geht, wenn man bereit ist, etwas anderes aufzugeben."
+     ],
+     "key": [
+      "Maxwell sagte 1865 eine Lichtgeschwindigkeit von rund 300 000 km/s voraus.",
+      "Der Äther sollte das Medium der Lichtwellen sein.",
+      "Michelson und Morley fanden 1887 keinen Ätherwind.",
+      "Einstein nahm das Ergebnis ernst: Es gibt keinen Äther."
+     ],
+     "src": [
+      {
+       "n": "Michelson, Morley (1887): On the Relative Motion of the Earth and the Luminiferous Ether, American Journal of Science 34",
+       "u": "https://doi.org/10.2475/ajs.s3-34.203.333"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Lichtgeschwindigkeit c",
+       "b": "299 792 458 m/s im Vakuum, seit 1983 als exakter Wert festgelegt.",
+       "id": "relativ.m1.l2.k1"
+      },
+      {
+       "f": "Äther",
+       "b": "Hypothetisches Medium für Lichtwellen, durch Experimente widerlegt.",
+       "id": "relativ.m1.l2.k2"
+      },
+      {
+       "f": "Interferometer",
+       "b": "Gerät, das Lichtstrahlen teilt und wieder überlagert, um winzige Laufzeitunterschiede zu messen.",
+       "id": "relativ.m1.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Welche Rolle sollte der Äther im 19. Jahrhundert spielen?",
+       "o": [
+        "Träger der Lichtwellen",
+        "Quelle des Sonnenlichts",
+        "Ursache der Schwerkraft",
+        "Bremse für die Planeten"
+       ],
+       "a": 0,
+       "e": "Wellen brauchen scheinbar ein Medium. Der Äther sollte für Licht das sein, was die Luft für den Schall ist.",
+       "s": 1,
+       "id": "relativ.m1.l2.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Woraus berechnete Maxwell die Lichtgeschwindigkeit?",
+       "o": [
+        "Aus elektrischen und magnetischen Konstanten",
+        "Aus der Laufzeit des Lichts von Jupitermonden zur Erde",
+        "Aus der Entfernung der Sonne und der Länge eines Jahres",
+        "Aus Messungen mit einem rotierenden Zahnrad in Paris"
+       ],
+       "a": 0,
+       "e": "c folgte aus zwei Konstanten der Elektrizität und des Magnetismus. Dass es zur gemessenen Lichtgeschwindigkeit passte, zeigte: Licht ist eine elektromagnetische Welle.",
+       "s": 1,
+       "id": "relativ.m1.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was zeigte das Michelson-Morley-Experiment 1887?",
+       "o": [
+        "Keinen messbaren Ätherwind",
+        "Einen Ätherwind von 30 km/s",
+        "Dass Licht unendlich schnell ist",
+        "Dass Licht eine Teilchenstrahlung ist"
+       ],
+       "a": 0,
+       "e": "Das erwartete Muster blieb aus. Das Licht war in alle Richtungen gleich schnell.",
+       "s": 2,
+       "id": "relativ.m1.l2.q3"
+      },
+      {
+       "t": "order",
+       "q": "Bringe die Schritte des Michelson-Morley-Experiments in die richtige Reihenfolge.",
+       "o": [
+        "Lichtstrahl in zwei Strahlen teilen",
+        "Beide Strahlen auf senkrechten Armen hin und zurück schicken",
+        "Strahlen wieder überlagern",
+        "Apparat drehen und das Interferenzmuster beobachten"
+       ],
+       "e": "Erst teilen, dann laufen lassen, dann überlagern und schließlich durch Drehen nach einer Verschiebung suchen.",
+       "s": 2,
+       "id": "relativ.m1.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Wie ging Einstein mit dem Ergebnis von Michelson und Morley um?",
+       "o": [
+        "Er nahm es als Naturgesetz ernst",
+        "Er wiederholte die Messung genauer",
+        "Er hielt es für einen Messfehler",
+        "Er verlegte den Äther in den Weltraum"
+       ],
+       "a": 0,
+       "e": "Statt den Äther zu retten, machte Einstein die konstante Lichtgeschwindigkeit zum Grundprinzip.",
+       "s": 3,
+       "id": "relativ.m1.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m1.l3",
+     "title": "Einsteins zwei Postulate",
+     "min": 8,
+     "goal": "Du kennst die beiden Grundannahmen der speziellen Relativitätstheorie und verstehst, warum aus ihnen folgt, dass Zeit nicht absolut sein kann.",
+     "body": [
+      "Im Juni 1905 reichte ein 26-jähriger Angestellter des Berner Patentamts einen Aufsatz bei den Annalen der Physik ein: „Zur Elektrodynamik bewegter Körper“. Er enthielt keine einzige Literaturangabe, kaum Mathematik jenseits der Schule und stellte das Weltbild der Physik auf den Kopf. Sein Ausgangspunkt waren zwei einfache Sätze.",
+      "## Zwei Sätze, eine neue Physik",
+      "Erstens, das Relativitätsprinzip: Die Naturgesetze sind in allen Inertialsystemen gleich. Das kannte man von Galilei, Einstein dehnte es auf Elektrizität und Licht aus. Zweitens: Die Lichtgeschwindigkeit im Vakuum ist in jedem Inertialsystem gleich groß, unabhängig davon, wie schnell sich die Lichtquelle oder der Beobachter bewegt.",
+      "Diese beiden Annahmen heißen Postulate: Sie werden nicht bewiesen, sondern an den Anfang gestellt. Alles Weitere wird aus ihnen abgeleitet und muss sich an Experimenten bewähren. Die Theorie heißt „speziell“, weil sie nur für Inertialsysteme ohne Schwerkraft gilt. Die allgemeine Theorie kam zehn Jahre später.",
+      "## Was das bedeutet",
+      "Stell dir vor, ein Raumschiff fliegt mit halber Lichtgeschwindigkeit auf dich zu und schaltet einen Scheinwerfer ein. Nach Galilei käme das Licht mit 1,5 c bei dir an. Nach Einstein misst du genau c, und die Besatzung im Raumschiff misst für dasselbe Licht ebenfalls c. Beide haben recht.",
+      "Wie kann das sein? Geschwindigkeit ist Strecke durch Zeit. Wenn alle für das Licht dieselbe Geschwindigkeit messen, obwohl sie sich gegeneinander bewegen, dann müssen sie Strecken und Zeiten unterschiedlich messen. Raum und Zeit sind nicht mehr die feste Bühne, auf der Physik stattfindet. Sie hängen vom Beobachter ab.",
+      "## Die Falle: „Alles ist relativ“",
+      "Der Name verführt zu dem Satz „Nach Einstein ist alles relativ“. Das stimmt nicht. Die Theorie dreht sich gerade um das, was für alle gleich ist: die Lichtgeschwindigkeit und die Naturgesetze. Einstein selbst hätte sie lieber „Invariantentheorie“ genannt. Relativ werden nur Größen, die wir für absolut hielten: Zeitabstände, Längen, Gleichzeitigkeit.",
+      "## Wie es weitergeht",
+      "Die erste Überraschung folgt direkt: Wenn c für alle gleich ist, können sich zwei Beobachter nicht einmal darauf einigen, ob zwei Ereignisse gleichzeitig stattfinden."
+     ],
+     "key": [
+      "Postulat 1: Die Naturgesetze sind in allen Inertialsystemen gleich.",
+      "Postulat 2: Licht hat im Vakuum für jeden Beobachter dieselbe Geschwindigkeit c.",
+      "Folge: Raum- und Zeitmessungen hängen vom Bezugssystem ab.",
+      "Relativ sind Längen und Zeiten, nicht die Naturgesetze."
+     ],
+     "src": [
+      {
+       "n": "Einstein (1905): Zur Elektrodynamik bewegter Körper, Annalen der Physik 17, 891–921",
+       "u": "https://doi.org/10.1002/andp.19053221004"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Postulat",
+       "b": "Grundannahme einer Theorie, aus der alles Weitere abgeleitet wird.",
+       "id": "relativ.m1.l3.k1"
+      },
+      {
+       "f": "Spezielle Relativitätstheorie",
+       "b": "Einsteins Theorie von 1905 für gleichförmig bewegte Systeme ohne Gravitation.",
+       "id": "relativ.m1.l3.k2"
+      },
+      {
+       "f": "Invariante",
+       "b": "Größe, die in allen Bezugssystemen denselben Wert hat, z. B. die Lichtgeschwindigkeit.",
+       "id": "relativ.m1.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "multi",
+       "q": "Welche Aussagen gehören zu Einsteins Postulaten von 1905?",
+       "o": [
+        "Die Naturgesetze sind in allen Inertialsystemen gleich",
+        "Die Lichtgeschwindigkeit ist für alle Inertialsysteme gleich",
+        "Es gibt einen ruhenden Äther",
+        "Zeit vergeht überall gleich schnell"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Nur die ersten beiden sind Postulate. Den Äther schaffte Einstein ab, und die absolute Zeit fällt als Folge der Postulate.",
+       "s": 1,
+       "id": "relativ.m1.l3.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Raumschiff fliegt mit 0,5 c auf dich zu und sendet Licht nach vorn. Wie schnell misst du dieses Licht?",
+       "o": [
+        "Genau c",
+        "1,7 c, also die Summe beider",
+        "0,5 c",
+        "Je nach Farbe verschieden"
+       ],
+       "a": 0,
+       "e": "Das zweite Postulat: Jeder Beobachter misst für Licht im Vakuum genau c, egal wie die Quelle sich bewegt.",
+       "s": 2,
+       "id": "relativ.m1.l3.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was muss sich ändern, damit Beobachter in Bewegung für Licht dieselbe Geschwindigkeit messen?",
+       "o": [
+        "Ihre Messungen von Strecken und Zeiten",
+        "Die Farbe des Lichts je nach Beobachter",
+        "Die Stärke der Lichtquelle beim Senden",
+        "Die Zahl der Lichtteilchen pro Sekunde"
+       ],
+       "a": 0,
+       "e": "Geschwindigkeit ist Strecke durch Zeit. Bleibt c gleich, müssen Strecken und Zeiten vom Beobachter abhängen.",
+       "s": 2,
+       "id": "relativ.m1.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Welche Größe ist in der speziellen Relativitätstheorie gerade nicht relativ?",
+       "o": [
+        "Die Lichtgeschwindigkeit im Vakuum",
+        "Die Dauer einer Sekunde",
+        "Die Länge eines Zuges",
+        "Die Gleichzeitigkeit zweier Blitze"
+       ],
+       "a": 0,
+       "e": "c ist für alle gleich. Dauer, Länge und Gleichzeitigkeit hängen dagegen vom Bezugssystem ab.",
+       "s": 3,
+       "id": "relativ.m1.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Warum heißt die Theorie von 1905 „spezielle“ Relativitätstheorie?",
+       "o": [
+        "Sie gilt für Inertialsysteme ohne Gravitation",
+        "Sie gilt nur für Licht und für sehr schnelle Elektronen",
+        "Sie wurde nur in Bern anerkannt",
+        "Sie beschreibt nur sehr kleine Teilchen"
+       ],
+       "a": 0,
+       "e": "Der Spezialfall sind gleichförmig bewegte Systeme ohne Schwerkraft. Die allgemeine Theorie von 1915 schließt die Gravitation ein.",
+       "s": 3,
+       "id": "relativ.m1.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m1.l4",
+     "title": "Gleichzeitigkeit ist relativ",
+     "min": 9,
+     "goal": "Du kannst mit dem Zug-Gedankenexperiment erklären, warum zwei Ereignisse für einen Beobachter gleichzeitig und für einen anderen nacheinander stattfinden können.",
+     "body": [
+      "„Der Zug kommt um 7 Uhr an“ heißt: Der Zeiger der Bahnhofsuhr steht auf 7, wenn der Zug einfährt. Zwei Dinge passieren gleichzeitig am selben Ort. Einstein fragte: Was heißt „gleichzeitig“, wenn die Ereignisse weit voneinander entfernt sind? Die Antwort ist die erste große Überraschung der Relativitätstheorie.",
+      "## Blitze am Zug",
+      "Ein Zug fährt schnell an einem Bahnsteig vorbei. Genau in der Mitte des Bahnsteigs steht Anna, genau in der Mitte des Zuges sitzt Ben. In dem Moment, in dem beide auf gleicher Höhe sind, schlagen zwei Blitze ein: einer am vorderen, einer am hinteren Zugende. Das Licht beider Blitze erreicht Anna im selben Moment. Sie steht in der Mitte, beide Wege sind gleich lang, also sagt sie: Die Blitze waren gleichzeitig.",
+      "Ben fährt dem vorderen Licht entgegen und vor dem hinteren davon. Das vordere Licht erreicht ihn zuerst. Auch Ben sitzt in der Mitte seines Zuges, und auch für ihn ist das Licht in beide Richtungen gleich schnell, nämlich c. Also schließt er: Der vordere Blitz kam zuerst.",
+      "## Wer hat recht?",
+      "Beide. Es gibt keinen Schiedsrichter, denn kein Inertialsystem ist bevorzugt. Ob zwei Ereignisse an verschiedenen Orten gleichzeitig sind, hängt vom Bewegungszustand des Beobachters ab. Das ist keine Täuschung durch Laufzeiten des Lichts: Beide haben die Laufzeit schon korrekt herausgerechnet. Es ist eine Eigenschaft von Raum und Zeit selbst.",
+      "Damit fällt die Idee einer universellen Gegenwart, eines „Jetzt“, das im ganzen Universum gleichzeitig gilt. Newton nahm eine absolute Zeit an, die gleichmäßig für alle verfließt. Diese Zeit gibt es nicht.",
+      "## Die Falle: nur eine Frage des Sehens",
+      "Oft heißt es: „Ben sieht den vorderen Blitz nur früher, weil das Licht kürzer unterwegs ist.“ Das verfehlt den Punkt. Ben weiß, wo die Blitze einschlugen, und rechnet die Laufzeit heraus. Gerade weil das Licht für ihn in beide Richtungen gleich schnell ist, kommt er nach dieser Korrektur zum Schluss, dass die Blitze nacheinander einschlugen. Der Unterschied steckt nicht im Sehen, sondern in der Zeit.",
+      "Eine wichtige Grenze gibt es aber: Liegt ein Ereignis in der Ursache-Wirkung-Kette eines anderen, kann es kein Beobachter vertauschen. Kein Beobachter sieht einen Schuss, bevor die Pistole abgefeuert wurde. Warum das so ist, klärt Modul 3.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 1 hat das Problem und den Ausweg gezeigt: Bewegung ist relativ, das Licht aber nicht. Einstein machte beides zu Postulaten und fand, dass dafür die absolute Gleichzeitigkeit fallen muss. Wenn schon die Gleichzeitigkeit vom Beobachter abhängt, was ist dann mit der Dauer von Vorgängen und der Länge von Gegenständen? Modul 2 zeigt: Auch sie sind relativ, und man kann es messen."
+     ],
+     "key": [
+      "Gleichzeitigkeit an verschiedenen Orten hängt vom Bezugssystem ab.",
+      "Das ist keine Täuschung durch Laufzeiten, sondern eine Eigenschaft der Zeit.",
+      "Es gibt kein universelles „Jetzt“ und keine absolute Zeit.",
+      "Ursache und Wirkung bleiben für alle Beobachter in derselben Reihenfolge."
+     ],
+     "src": [
+      {
+       "n": "Einstein (1905): Zur Elektrodynamik bewegter Körper, Annalen der Physik 17, 891–921",
+       "u": "https://doi.org/10.1002/andp.19053221004"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      },
+      {
+       "n": "Taylor, Wheeler: Spacetime Physics, 2. Auflage (Lehrbuch, frei als PDF)",
+       "u": "https://www.eftaylor.com/spacetimephysics/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Relativität der Gleichzeitigkeit",
+       "b": "Ereignisse an verschiedenen Orten können für einen Beobachter gleichzeitig, für einen anderen nacheinander sein.",
+       "id": "relativ.m1.l4.k1"
+      },
+      {
+       "f": "Absolute Zeit",
+       "b": "Newtons Vorstellung einer für alle gleich verfließenden Zeit, durch die Relativitätstheorie widerlegt.",
+       "id": "relativ.m1.l4.k2"
+      },
+      {
+       "f": "Ereignis",
+       "b": "Etwas, das an einem bestimmten Ort zu einer bestimmten Zeit geschieht.",
+       "id": "relativ.m1.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Welcher Blitz erreicht Ben in der Zugmitte zuerst?",
+       "o": [
+        "Der vordere",
+        "Der hintere",
+        "Beide gleichzeitig",
+        "Das hängt vom Wetter ab"
+       ],
+       "a": 0,
+       "e": "Ben bewegt sich auf das Licht vom vorderen Ende zu. Es erreicht ihn deshalb zuerst.",
+       "s": 1,
+       "id": "relativ.m1.l4.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Für Anna am Bahnsteig schlugen die Blitze gleichzeitig ein. Was gilt für Ben im Zug, nachdem er die Laufzeit herausgerechnet hat?",
+       "o": [
+        "Für ihn schlug der vordere zuerst ein",
+        "Für ihn schlugen sie auch gleichzeitig ein",
+        "Für ihn schlug der hintere zuerst ein",
+        "Für ihn hat es gar nicht geblitzt"
+       ],
+       "a": 0,
+       "e": "Licht ist für Ben in beide Richtungen c schnell. Kommt das vordere Licht früher an, muss der vordere Blitz für ihn früher gewesen sein.",
+       "s": 1,
+       "id": "relativ.m1.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum gibt es keine objektive Antwort darauf, ob die Blitze gleichzeitig waren?",
+       "o": [
+        "Kein Inertialsystem ist bevorzugt",
+        "Die Blitze waren zu hell",
+        "Anna und Ben stehen zu weit auseinander",
+        "Licht ist im Zug langsamer"
+       ],
+       "a": 0,
+       "e": "Anna und Ben haben gleichberechtigte Bezugssysteme. Beide Urteile sind korrekt.",
+       "s": 2,
+       "id": "relativ.m1.l4.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Ändert sich die Reihenfolge von Ursache und Wirkung, wenn man das Bezugssystem wechselt?",
+       "o": [
+        "Nein, die bleibt für alle gleich",
+        "Ja, bei hoher Geschwindigkeit immer",
+        "Nur wenn Licht im Spiel ist",
+        "Nur für Beobachter im Zug"
+       ],
+       "a": 0,
+       "e": "Relativ ist nur die Reihenfolge von Ereignissen, die sich nicht beeinflussen können. Ursache und Wirkung bleiben geordnet.",
+       "s": 3,
+       "id": "relativ.m1.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was meinte Newton mit „absoluter Zeit“?",
+       "o": [
+        "Eine Zeit, die für alle gleich verfließt",
+        "Die Zeit, die eine besonders genaue Atomuhr anzeigt",
+        "Die Zeit seit dem Urknall",
+        "Die Ortszeit in London"
+       ],
+       "a": 0,
+       "e": "Newton dachte, es gebe eine universelle Zeit für alle. Die Relativität der Gleichzeitigkeit widerlegt das.",
+       "s": 3,
+       "id": "relativ.m1.l4.q5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relativ.m2",
+   "level": 1,
+   "title": "Zeit und Raum dehnen sich",
+   "desc": "Bewegte Uhren gehen langsamer, bewegte Körper sind kürzer. Mit der Lichtuhr, Myonen aus der Atmosphäre, Atomuhren im Flugzeug und dem Zwillingsparadoxon.",
+   "lessons": [
+    {
+     "id": "relativ.m2.l1",
+     "title": "Bewegte Uhren gehen langsamer",
+     "min": 9,
+     "goal": "Du kannst mit der Lichtuhr erklären, warum bewegte Uhren langsamer gehen, und den Lorentz-Faktor γ für eine Geschwindigkeit bestimmen.",
+     "body": [
+      "Eine Uhr ist etwas, das regelmäßig tickt. Die einfachste denkbare Uhr ist die Lichtuhr: zwei Spiegel übereinander, dazwischen ein Lichtblitz, der hin und her läuft. Jedes Mal, wenn er unten ankommt, macht die Uhr „tick“. Diese Uhr ist so einfach, dass man an ihr genau sehen kann, was mit der Zeit passiert, wenn sie sich bewegt.",
+      "## Die Lichtuhr in Bewegung",
+      "Eine Lichtuhr fliegt in einem Raumschiff an dir vorbei. Für die Besatzung läuft das Licht senkrecht auf und ab. Du aber siehst, wie sich die Spiegel seitlich bewegen, während das Licht unterwegs ist. Für dich läuft das Licht schräg, im Zickzack, also einen längeren Weg. Weil das Licht auch für dich genau c schnell ist, braucht es für den längeren Weg länger. Die bewegte Uhr tickt für dich langsamer.",
+      "Mit dem Satz des Pythagoras kann man ausrechnen, um wie viel. Das Ergebnis ist der Lorentz-Faktor γ (gamma) = 1 / √(1 − v²/c²). Eine Sekunde der bewegten Uhr dauert für dich γ Sekunden. Diese Zeitdehnung heißt Zeitdilatation.",
+      "## Wie groß ist der Effekt?",
+      "Bei Alltagsgeschwindigkeiten ist γ praktisch 1. Bei 10 % der Lichtgeschwindigkeit ist γ ≈ 1,005. Erst nahe c wird es dramatisch: Bei 0,6 c ist γ = 1,25, bei 0,8 c ist γ ≈ 1,67, bei 0,87 c ist γ = 2, bei 0,99 c schon etwa 7. Bei v = c würde γ unendlich. Schon hier deutet sich an, dass c eine Grenze ist.",
+      "## Die Falle: Liegt es an der Uhr?",
+      "Man könnte meinen, nur Lichtuhren seien betroffen und ein mechanischer Wecker gehe richtig. Dann aber könnte die Besatzung durch Vergleich beider Uhren feststellen, dass sie sich bewegt. Das verbietet das Relativitätsprinzip. Also gehen alle Uhren im Raumschiff gleich langsam: Atomuhren, Herzschläge, das Altern. Es ist die Zeit selbst, die anders verläuft. Und für die Besatzung fühlt sich nichts langsamer an. Für sie geht deine Uhr langsamer, denn aus ihrer Sicht bewegst du dich.",
+      "## Wie es weitergeht",
+      "Das klingt nach Science-Fiction. Doch die Natur führt dieses Experiment jeden Tag vor, in 15 Kilometern Höhe, mit Teilchen aus dem Weltall."
+     ],
+     "key": [
+      "Bewegte Uhren gehen langsamer: Zeitdilatation.",
+      "Lorentz-Faktor γ = 1/√(1 − v²/c²); eine Sekunde der bewegten Uhr dauert γ Sekunden.",
+      "Merkwerte: γ(0,6 c) = 1,25, γ(0,8 c) ≈ 1,67, γ(0,87 c) ≈ 2.",
+      "Es betrifft die Zeit selbst, nicht eine bestimmte Uhrenart."
+     ],
+     "src": [
+      {
+       "n": "Einstein (1905): Zur Elektrodynamik bewegter Körper, Annalen der Physik 17, 891–921",
+       "u": "https://doi.org/10.1002/andp.19053221004"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Zeitdilatation",
+       "b": "Eine bewegte Uhr geht aus Sicht eines ruhenden Beobachters um den Faktor γ langsamer.",
+       "id": "relativ.m2.l1.k1"
+      },
+      {
+       "f": "Lorentz-Faktor γ",
+       "b": "γ = 1/√(1 − v²/c²); bei Alltagsgeschwindigkeit praktisch 1, nahe c sehr groß.",
+       "id": "relativ.m2.l1.k2"
+      },
+      {
+       "f": "Lichtuhr",
+       "b": "Gedankenexperiment: Licht läuft zwischen zwei Spiegeln, jeder Umlauf ist ein Tick.",
+       "id": "relativ.m2.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Warum tickt die bewegte Lichtuhr für den ruhenden Beobachter langsamer?",
+       "o": [
+        "Das Licht läuft für ihn einen längeren Weg",
+        "Das Licht wird in der Uhr langsamer",
+        "Die Spiegel werden durch den Flug schwerer",
+        "Die Besatzung stellt die Uhr nach"
+       ],
+       "a": 0,
+       "e": "Das Licht bleibt c schnell, läuft aber schräg. Längerer Weg bei gleicher Geschwindigkeit heißt längere Zeit.",
+       "s": 1,
+       "id": "relativ.m2.l1.q1"
+      },
+      {
+       "t": "num",
+       "q": "Bei v = 0,6 c ist γ = 1,25. Eine Uhr im Raumschiff zeigt an, dass 8 Stunden vergangen sind. Wie viele Stunden vergehen dabei auf der Erde?",
+       "a": 10,
+       "unit": "Stunden",
+       "tol": 0.1,
+       "e": "Die Zeit auf der Erde ist γ-mal so lang: 1,25 · 8 = 10 Stunden.",
+       "s": 2,
+       "id": "relativ.m2.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Wie groß ist der Lorentz-Faktor γ ungefähr bei 0,8 c?",
+       "o": [
+        "1,67",
+        "0,8",
+        "1,25",
+        "10"
+       ],
+       "a": 0,
+       "e": "γ = 1/√(1 − 0,64) = 1/√0,36 = 1/0,6 ≈ 1,67.",
+       "s": 2,
+       "id": "relativ.m2.l1.q3"
+      },
+      {
+       "t": "num",
+       "q": "Ein Raumschiff fliegt bei γ = 2. An Bord vergeht eine Minute. Wie viele Minuten vergehen dabei auf der Erde?",
+       "a": 2,
+       "unit": "Minuten",
+       "tol": 0.05,
+       "e": "Für die Erde dauert eine Minute an Bord γ = 2 Minuten.",
+       "s": 2,
+       "id": "relativ.m2.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Spürt die Besatzung des schnellen Raumschiffs, dass ihre Zeit langsamer vergeht?",
+       "o": [
+        "Nein, für sie läuft alles normal",
+        "Ja, sie bewegen sich wie in Zeitlupe",
+        "Ja, ihr Herz schlägt spürbar langsamer",
+        "Nur wenn sie aus dem Fenster schauen"
+       ],
+       "a": 0,
+       "e": "In ihrem eigenen System ist alles normal. Aus ihrer Sicht geht deine Uhr langsamer, denn für sie bewegst du dich.",
+       "s": 3,
+       "id": "relativ.m2.l1.q5"
+      }
+     ],
+     "figs": [
+      {
+       "w": "lichtuhr",
+       "cap": "Links eine ruhende, rechts eine bewegte Lichtuhr. Erhöhe die Geschwindigkeit: Das Licht der bewegten Uhr läuft im Zickzack einen längeren Weg und tickt seltener.",
+       "after": 3
+      }
+     ]
+    },
+    {
+     "id": "relativ.m2.l2",
+     "title": "Der Beweis aus dem Himmel: Myonen und Atomuhren",
+     "min": 9,
+     "goal": "Du kennst die wichtigsten Experimente, die die Zeitdilatation direkt bestätigen, und kannst das Myonen-Rätsel erklären.",
+     "body": [
+      "Ständig prallen Teilchen aus dem Weltall auf die obere Atmosphäre. Dabei entstehen in 10 bis 15 Kilometern Höhe unter anderem Myonen, schwere Verwandte des Elektrons. Myonen sind instabil: Im Mittel zerfallen sie nach 2,2 Millionstel Sekunden (Mikrosekunden). Selbst mit Lichtgeschwindigkeit kämen sie in dieser Zeit nur etwa 660 Meter weit. Trotzdem treffen jede Minute Myonen auf jeden Quadratzentimeter Erdboden. Wie schaffen sie den langen Weg?",
+      "## Das Myonen-Rätsel",
+      "Myonen fliegen mit etwa 99,5 % der Lichtgeschwindigkeit. Dabei ist γ ≈ 10. Ihre innere Uhr läuft für uns zehnmal langsamer, ihre mittlere Lebensdauer beträgt aus unserer Sicht etwa 22 Mikrosekunden. Das reicht für rund 6,6 Kilometer im Mittel, und viele leben deutlich länger als der Mittelwert. So erreichen viele von ihnen den Boden.",
+      "1963 maßen David Frisch und James Smith das genau: Sie zählten Myonen auf dem Mount Washington in 1910 Metern Höhe und am Meeresspiegel. Ohne Zeitdilatation hätten unten nur etwa 5 % ankommen dürfen. Gemessen wurden über 70 %, genau wie die Relativitätstheorie vorhersagt.",
+      "## Atomuhren im Flugzeug",
+      "1971 flogen Joseph Hafele und Richard Keating mit vier Cäsium-Atomuhren in Linienflugzeugen um die Welt, einmal nach Osten, einmal nach Westen. Danach verglichen sie die Uhren mit denen des US-Marineobservatoriums. Ostwärts gingen die Uhren rund 59 Milliardstel Sekunden (Nanosekunden) nach, westwärts rund 273 Nanosekunden vor. Beides passte zur Vorhersage.",
+      "Warum unterschiedlich? Die Erde dreht sich nach Osten. Wer nach Osten fliegt, ist gegenüber einem nicht mitrotierenden System schneller als die Bodenuhren, wer nach Westen fliegt, langsamer. Hinzu kommt ein zweiter Effekt, den Modul 5 erklärt: In großer Höhe vergeht die Zeit schneller.",
+      "## Die Falle: im Alltag messbar?",
+      "Wer ein Jahr lang ununterbrochen mit 100 km/h fährt, altert gegenüber einem Fußgänger um etwa eine Zehnmillionstel Sekunde weniger. Astronauten auf der Raumstation ISS altern in sechs Monaten um knapp 5 Millisekunden weniger. Für unser Leben spielt das keine Rolle. Für Teilchenbeschleuniger, Satelliten und präzise Uhren aber muss man es einrechnen, sonst stimmen die Ergebnisse nicht.",
+      "## Wie es weitergeht",
+      "Für die Myonen ist ihre Zeit normal. Wie sehen sie dann den 15 Kilometer langen Weg durch die Atmosphäre? Die Antwort führt zur zweiten Verformung: Auch Längen sind relativ."
+     ],
+     "key": [
+      "Myonen leben im Mittel 2,2 µs und kommen trotzdem aus 15 km Höhe am Boden an.",
+      "Grund: Bei 0,995 c ist γ ≈ 10, ihre Zeit vergeht für uns zehnmal langsamer.",
+      "Frisch und Smith (1963) und Hafele und Keating (1971) bestätigten das direkt.",
+      "Im Alltag ist der Effekt winzig, in Technik und Forschung muss man ihn einrechnen."
+     ],
+     "src": [
+      {
+       "n": "Frisch, Smith (1963): Measurement of the Relativistic Time Dilation Using μ-Mesons, American Journal of Physics 31",
+       "u": "https://doi.org/10.1119/1.1969508"
+      },
+      {
+       "n": "Hafele, Keating (1972): Around-the-World Atomic Clocks: Observed Relativistic Time Gains, Science 177",
+       "u": "https://doi.org/10.1126/science.177.4044.168"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Myon",
+       "b": "Instabiles Elementarteilchen, schwerer Verwandter des Elektrons, mittlere Lebensdauer 2,2 µs.",
+       "id": "relativ.m2.l2.k1"
+      },
+      {
+       "f": "Hafele-Keating-Experiment",
+       "b": "1971: Atomuhren flogen um die Welt und gingen messbar vor oder nach, wie vorhergesagt.",
+       "id": "relativ.m2.l2.k2"
+      },
+      {
+       "f": "Nanosekunde",
+       "b": "Ein Milliardstel einer Sekunde (10⁻⁹ s). In dieser Zeit legt Licht etwa 30 cm zurück.",
+       "id": "relativ.m2.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Warum erreichen Myonen aus 15 km Höhe den Erdboden, obwohl sie nach 2,2 µs zerfallen?",
+       "o": [
+        "Ihre Zeit vergeht für uns langsamer",
+        "Sie fliegen schneller als das Licht",
+        "Die Atmosphäre beschleunigt sie",
+        "Sie entstehen in Wahrheit am Boden"
+       ],
+       "a": 0,
+       "e": "Bei γ ≈ 10 leben sie aus unserer Sicht etwa zehnmal länger und kommen entsprechend weiter.",
+       "s": 1,
+       "id": "relativ.m2.l2.q1"
+      },
+      {
+       "t": "num",
+       "q": "Ein Myon lebt in seinem eigenen System 2,2 µs. Wie lange lebt es aus Sicht der Erde bei γ = 10?",
+       "a": 22,
+       "unit": "µs",
+       "tol": 0.5,
+       "e": "Bewegte Uhren gehen γ-mal langsamer: 10 · 2,2 µs = 22 µs.",
+       "s": 1,
+       "id": "relativ.m2.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was zeigten die Atomuhren von Hafele und Keating 1971?",
+       "o": [
+        "Zeitunterschiede wie vorhergesagt",
+        "Keinen Unterschied zu den Bodenuhren",
+        "Einen Fehler in der Relativitätstheorie",
+        "Dass Flugzeuge Uhren beschädigen"
+       ],
+       "a": 0,
+       "e": "Die gemessenen Abweichungen von einigen Dutzend bis einigen hundert Nanosekunden passten zur Theorie.",
+       "s": 2,
+       "id": "relativ.m2.l2.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum gingen die ostwärts geflogenen Uhren anders als die westwärts geflogenen?",
+       "o": [
+        "Die Erde dreht sich nach Osten",
+        "Im Osten ist die Schwerkraft schwächer",
+        "Westwärts flogen die Flugzeuge höher",
+        "Die Uhren wurden falsch eingestellt"
+       ],
+       "a": 0,
+       "e": "Mit der Erddrehung nach Osten addiert sich die Fluggeschwindigkeit, gegen sie zieht sie sich ab. Entsprechend verschieden ist die Zeitdilatation.",
+       "s": 2,
+       "id": "relativ.m2.l2.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Wo muss die Zeitdilatation in der Praxis berücksichtigt werden?",
+       "o": [
+        "In Teilchenbeschleunigern",
+        "Bei Satellitenuhren",
+        "Beim Fahrplan der Bahn",
+        "Bei der Bratzeit eines Steaks"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "In Beschleunigern und bei Satelliten ist der Effekt messbar und wichtig. Im Alltag ist er viel zu klein.",
+       "s": 3,
+       "id": "relativ.m2.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m2.l3",
+     "title": "Bewegte Körper sind kürzer",
+     "min": 8,
+     "goal": "Du verstehst die Längenkontraktion, kannst sie berechnen und erklären, warum sie zur Zeitdilatation passt.",
+     "body": [
+      "Stell dir vor, du wärst das Myon. Für dich ist deine Lebensdauer ganz normal 2,2 Mikrosekunden. Trotzdem erreichst du den Boden. Für dich muss also der Weg kürzer sein. Und genau so ist es: Aus Sicht des Myons rast die Erde mit 99,5 % der Lichtgeschwindigkeit heran, und die Atmosphäre ist auf ein Zehntel ihrer Dicke zusammengeschrumpft.",
+      "## Die Längenkontraktion",
+      "Ein Gegenstand, der sich gegenüber dir bewegt, ist in Bewegungsrichtung kürzer, und zwar um den Faktor γ: L = L₀ / γ. L₀ ist die Eigenlänge, gemessen im System, in dem der Gegenstand ruht. Quer zur Bewegung ändert sich nichts. Ein Raumschiff mit 100 Metern Eigenlänge ist bei 0,6 c für dich nur 80 Meter lang, bei 0,87 c nur 50 Meter.",
+      "Das ist kein Zusammenpressen durch eine Kraft. Kein Atom wird gestaucht, die Besatzung merkt nichts. Es ist eine andere Art, denselben Raum zu messen. Und es ist symmetrisch: Für die Besatzung ist dein Raumschiff kürzer.",
+      "## Zwei Sichtweisen, ein Ergebnis",
+      "Hier zeigt sich, wie stimmig die Theorie ist. Von der Erde aus gesehen ist die Atmosphäre 15 Kilometer dick, aber das Myon lebt zehnmal länger. Aus Sicht des Myons lebt es normal kurz, aber die Atmosphäre ist zehnmal dünner. Beide Beschreibungen sagen dasselbe Messergebnis voraus: Das Myon kommt unten an. Zeitdilatation und Längenkontraktion sind zwei Seiten derselben Medaille.",
+      "## Die Falle: Was man sieht",
+      "Würde man ein schnelles Raumschiff fotografieren, sähe es nicht einfach gestaucht aus. Licht von verschiedenen Teilen des Schiffs braucht unterschiedlich lange zur Kamera, das Bild wirkt eher gedreht. Diesen Effekt beschrieb James Terrell 1959. Die Längenkontraktion ist das, was man nach dem Herausrechnen der Laufzeiten misst, nicht das, was ein Foto zeigt. Das gleiche galt schon für die Gleichzeitigkeit: Relativität ist Messung, nicht optische Täuschung.",
+      "## Wie es weitergeht",
+      "Wenn für jeden die Uhren des anderen langsamer gehen, wer ist dann am Ende jünger? Diese Frage führt zum berühmtesten Paradoxon der Relativitätstheorie."
+     ],
+     "key": [
+      "Bewegte Körper sind in Bewegungsrichtung um den Faktor γ kürzer: L = L₀/γ.",
+      "Quer zur Bewegung ändert sich nichts; es wirkt keine Kraft.",
+      "Zeitdilatation und Längenkontraktion beschreiben dasselbe aus zwei Blickwinkeln.",
+      "Ein Foto zeigt die Kontraktion nicht direkt, es wirkt eher gedreht."
+     ],
+     "src": [
+      {
+       "n": "Einstein (1905): Zur Elektrodynamik bewegter Körper, Annalen der Physik 17, 891–921",
+       "u": "https://doi.org/10.1002/andp.19053221004"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Taylor, Wheeler: Spacetime Physics, 2. Auflage (Lehrbuch, frei als PDF)",
+       "u": "https://www.eftaylor.com/spacetimephysics/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Längenkontraktion",
+       "b": "Ein bewegter Körper ist in Bewegungsrichtung um den Faktor γ kürzer als in Ruhe.",
+       "id": "relativ.m2.l3.k1"
+      },
+      {
+       "f": "Eigenlänge",
+       "b": "Länge eines Körpers in dem System, in dem er ruht. Sie ist die größte messbare Länge.",
+       "id": "relativ.m2.l3.k2"
+      },
+      {
+       "f": "Eigenzeit",
+       "b": "Zeit, die eine mitbewegte Uhr anzeigt.",
+       "id": "relativ.m2.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Ein Raumschiff hat eine Eigenlänge von 100 m und fliegt bei γ = 2 an dir vorbei. Wie lang ist es für dich?",
+       "a": 50,
+       "unit": "m",
+       "tol": 0.5,
+       "e": "L = L₀/γ = 100 m / 2 = 50 m.",
+       "s": 1,
+       "id": "relativ.m2.l3.q1"
+      },
+      {
+       "t": "mc",
+       "q": "In welche Richtung verkürzt sich ein bewegter Körper?",
+       "o": [
+        "Nur in Bewegungsrichtung",
+        "In alle Richtungen gleich",
+        "Nur quer zur Bewegung",
+        "Gar nicht, er wird nur schwerer"
+       ],
+       "a": 0,
+       "e": "Die Längenkontraktion betrifft nur die Ausdehnung in Bewegungsrichtung.",
+       "s": 1,
+       "id": "relativ.m2.l3.q2"
+      },
+      {
+       "t": "num",
+       "q": "Ein Stab ist in Ruhe 1 m lang. Wie lang ist er in Metern für jemanden, der mit 0,6 c an ihm entlangfliegt (γ = 1,25)?",
+       "a": 0.8,
+       "unit": "m",
+       "tol": 0.01,
+       "e": "L = L₀/γ = 1 m / 1,25 = 0,8 m.",
+       "s": 1,
+       "id": "relativ.m2.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Wie erklärt das Myon selbst, dass es den Boden erreicht?",
+       "o": [
+        "Die Atmosphäre ist für es viel dünner",
+        "Seine Uhr geht für es selbst langsamer",
+        "Es fliegt schneller als das Licht",
+        "Es wird von der Erde angezogen"
+       ],
+       "a": 0,
+       "e": "Im eigenen System lebt das Myon normal. Dafür ist die heranrasende Atmosphäre um den Faktor γ verkürzt.",
+       "s": 2,
+       "id": "relativ.m2.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Wird ein Gegenstand bei der Längenkontraktion durch eine Kraft zusammengedrückt?",
+       "o": [
+        "Nein, der Raum wird anders gemessen",
+        "Ja, durch den Fahrtwind",
+        "Ja, durch die Beschleunigung beim Start",
+        "Nur wenn er aus Metall ist"
+       ],
+       "a": 0,
+       "e": "Es wirkt keine Kraft. Für die Besatzung ist ihr Schiff ganz normal lang.",
+       "s": 3,
+       "id": "relativ.m2.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m2.l4",
+     "title": "Das Zwillingsparadoxon",
+     "min": 9,
+     "goal": "Du kannst das Zwillingsparadoxon auflösen und ausrechnen, wie viel jünger ein Raumfahrer nach einer schnellen Reise ist.",
+     "body": [
+      "Die Zwillinge Lea und Tom sind 30 Jahre alt. Lea fliegt mit 80 % der Lichtgeschwindigkeit zum nächsten Stern, Proxima Centauri, 4,24 Lichtjahre entfernt, und sofort zurück. Tom bleibt auf der Erde. Als Lea landet, ist Tom über 40, Lea erst 36. Das sagt die Relativitätstheorie voraus. Aber Moment: Aus Leas Sicht hat sich doch Tom bewegt. Müsste dann nicht er jünger sein?",
+      "## Die Rechnung",
+      "Aus Toms Sicht dauert die Reise 2 · 4,24 / 0,8 ≈ 10,6 Jahre. Bei 0,8 c ist γ ≈ 1,67, Leas Uhr geht für Tom langsamer: 10,6 / 1,67 ≈ 6,4 Jahre. Lea ist also gut vier Jahre jünger als ihr Bruder. Aus Leas Sicht ist die Strecke zum Stern durch Längenkontraktion auf 2,5 Lichtjahre verkürzt, hin und zurück 5 Lichtjahre, bei 0,8 c also 6,4 Jahre. Beide Rechnungen geben dasselbe Alter für Lea.",
+      "## Warum es kein Widerspruch ist",
+      "Das Paradoxon steckt in der Annahme, beide Zwillinge seien gleichberechtigt. Das sind sie nicht. Tom bleibt die ganze Zeit in einem Inertialsystem. Lea muss am Stern umkehren: Sie bremst, beschleunigt in die Gegenrichtung und wechselt dabei das Inertialsystem. Das spürt sie, Tom nicht. Gerade beim Wechsel springt für Lea, was „jetzt auf der Erde“ bedeutet, um Jahre nach vorn. Die Relativität der Gleichzeitigkeit aus Modul 1 erklärt den fehlenden Zeitunterschied.",
+      "## Die Falle: Die Beschleunigung macht jung",
+      "Oft heißt es, die Beschleunigung selbst lasse Lea jünger werden. Das stimmt nicht. Die Beschleunigung zeigt nur an, wer das System wechselt. Der Altersunterschied wächst mit der Dauer der schnellen Reise, nicht mit der Stärke des Bremsens. Eine doppelt so lange Reise bei gleicher Geschwindigkeit ergibt den doppelten Unterschied, mit derselben einen Umkehr. Es geht um die Länge des Weges durch Raum und Zeit. Diesen Gedanken macht Modul 3 präzise.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 2 hat die messbaren Folgen von Einsteins Postulaten gezeigt: Bewegte Uhren gehen langsamer, bewegte Körper sind kürzer, und Myonen, Atomuhren und Teilchenbeschleuniger bestätigen das. Das Zwillingsparadoxon zeigte, dass Zeit vom Weg abhängt. Das legt einen neuen Blick nahe: Raum und Zeit sind nicht zwei getrennte Dinge, sondern ein gemeinsames Ganzes, die Raumzeit. Sie ist Thema von Modul 3."
+     ],
+     "key": [
+      "Der reisende Zwilling altert weniger: Bordzeit = Erdzeit / γ.",
+      "Kein Widerspruch: Nur die Reisende wechselt das Inertialsystem.",
+      "Aus ihrer Sicht ist die Strecke verkürzt; beide Rechnungen geben dasselbe Ergebnis.",
+      "Entscheidend sind Geschwindigkeit und Dauer, nicht die Stärke der Beschleunigung."
+     ],
+     "src": [
+      {
+       "n": "Taylor, Wheeler: Spacetime Physics, 2. Auflage (Lehrbuch, frei als PDF)",
+       "u": "https://www.eftaylor.com/spacetimephysics/"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Zwillingsparadoxon",
+       "b": "Ein reisender Zwilling kehrt jünger zurück. Aufgelöst, weil nur er das Inertialsystem wechselt.",
+       "id": "relativ.m2.l4.k1"
+      },
+      {
+       "f": "Lichtjahr",
+       "b": "Strecke, die Licht in einem Jahr zurücklegt, etwa 9,46 Billionen Kilometer.",
+       "id": "relativ.m2.l4.k2"
+      },
+      {
+       "f": "Proxima Centauri",
+       "b": "Nächster Stern nach der Sonne, etwa 4,24 Lichtjahre entfernt.",
+       "id": "relativ.m2.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Eine Reise dauert auf der Erde 10 Jahre. Das Raumschiff fliegt mit γ = 2. Wie viele Jahre altert die Besatzung?",
+       "a": 5,
+       "unit": "Jahre",
+       "tol": 0.1,
+       "e": "Die Uhr an Bord geht γ-mal langsamer: 10 / 2 = 5 Jahre.",
+       "s": 1,
+       "id": "relativ.m2.l4.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Warum sind die Zwillinge nicht gleichberechtigt?",
+       "o": [
+        "Nur die Reisende wechselt ihr Inertialsystem",
+        "Nur der Bruder auf der Erde hat eine verlässliche Uhr dabei",
+        "Die Erde ist der Mittelpunkt des Universums",
+        "Raumschiffe sind langsamer als Licht"
+       ],
+       "a": 0,
+       "e": "Lea muss umkehren und spürt die Beschleunigung. Tom bleibt in einem einzigen Inertialsystem.",
+       "s": 2,
+       "id": "relativ.m2.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Wer ist nach der Rückkehr jünger?",
+       "o": [
+        "Der reisende Zwilling",
+        "Der Zwilling auf der Erde",
+        "Beide sind gleich alt",
+        "Das hängt vom Beobachter ab"
+       ],
+       "a": 0,
+       "e": "Das Ergebnis ist eindeutig: Am selben Ort kann man die Uhren direkt vergleichen. Die Reisende ist jünger.",
+       "s": 2,
+       "id": "relativ.m2.l4.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Wie weit ist Proxima Centauri (4,24 Lichtjahre) aus Leas Sicht bei 0,8 c entfernt (γ ≈ 1,67)?",
+       "o": [
+        "Etwa 2,5 Lichtjahre",
+        "Etwa 4,24 Lichtjahre",
+        "Etwa 7 Lichtjahre",
+        "Etwa 0,8 Lichtjahre"
+       ],
+       "a": 0,
+       "e": "Längenkontraktion: 4,24 / 1,67 ≈ 2,5 Lichtjahre.",
+       "s": 2,
+       "id": "relativ.m2.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Wovon hängt der Altersunterschied der Zwillinge vor allem ab?",
+       "o": [
+        "Von Geschwindigkeit und Dauer der Reise",
+        "Von der Stärke der Bremsung am Ziel des Raumschiffs",
+        "Von der Masse des Raumschiffs",
+        "Von der Richtung des Fluges"
+       ],
+       "a": 0,
+       "e": "Je schneller und je länger die Reise, desto größer der Unterschied. Die Umkehr ist dafür nur der Anlass.",
+       "s": 3,
+       "id": "relativ.m2.l4.q5"
+      }
+     ],
+     "figs": [
+      {
+       "w": "zwilling",
+       "cap": "Wähle Ziel und Geschwindigkeit: Wie lange dauert die Reise für die Erde, wie lange für die Reisende?",
+       "after": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relativ.m3",
+   "level": 2,
+   "title": "Die Raumzeit",
+   "desc": "Raum und Zeit verschmelzen zu einem vierdimensionalen Ganzen. Mit Weltlinien, dem invarianten Abstand, Lichtkegeln und der Frage, warum nichts schneller als Licht sein kann.",
+   "lessons": [
+    {
+     "id": "relativ.m3.l1",
+     "title": "Raum und Zeit werden eins",
+     "min": 8,
+     "goal": "Du kannst ein Raumzeit-Diagramm lesen und weißt, was eine Weltlinie ist.",
+     "body": [
+      "Am 21. September 1908 hielt der Mathematiker Hermann Minkowski in Köln einen Vortrag, der mit einem berühmten Satz begann: „Von Stund an sollen Raum für sich und Zeit für sich völlig zu Schatten herabsinken, und nur noch eine Art Union der beiden soll Selbständigkeit bewahren.“ Minkowski war einst Einsteins Mathematiklehrer in Zürich gewesen. Jetzt gab er dessen Theorie ihre bis heute gültige Form.",
+      "## Das Raumzeit-Diagramm",
+      "Minkowskis Idee: Man zeichnet Raum und Zeit in ein gemeinsames Diagramm. Waagerecht der Ort x, senkrecht die Zeit. Damit beide Achsen dieselbe Einheit haben, misst man die Zeit als ct, also als Strecke, die Licht in dieser Zeit zurücklegt. Ein Jahr wird so zu einem Lichtjahr. Jeder Punkt im Diagramm ist ein Ereignis: ein Ort zu einer Zeit.",
+      "Ein Lichtstrahl legt in einem Lichtjahr Zeit genau ein Lichtjahr Strecke zurück. Seine Linie im Diagramm verläuft deshalb immer unter 45 Grad. Das ist der Kompass jedes Raumzeit-Diagramms.",
+      "## Weltlinien",
+      "Jeder Gegenstand zeichnet im Diagramm eine Linie, seine Weltlinie: die Folge aller Ereignisse seines Daseins. Ein ruhender Stein hat eine senkrechte Weltlinie: Er bleibt am Ort, nur die Zeit vergeht. Ein bewegtes Raumschiff hat eine schräge Weltlinie. Je schneller, desto flacher, aber nie flacher als 45 Grad, denn das wäre schneller als Licht.",
+      "Das Zwillingsparadoxon sieht im Diagramm einfach aus: Toms Weltlinie ist senkrecht und gerade. Leas Weltlinie geht schräg nach rechts zum Stern und knickt dann zurück. Zwei verschiedene Wege zwischen denselben beiden Ereignissen, Abschied und Wiedersehen.",
+      "## Die Falle: Das Diagramm ist keine Landkarte",
+      "Eine Weltlinie ist keine Flugbahn. Eine schräge Linie heißt nicht, dass sich etwas nach oben bewegt, sondern dass es mit der Zeit seinen Ort ändert. Und die Abstände im Diagramm darf man nicht mit dem Lineal messen. Leas geknickter Weg sieht auf dem Papier länger aus als Toms gerader. In der Raumzeit ist er kürzer, denn Lea altert weniger. Warum, zeigt die nächste Lektion.",
+      "## Wie es weitergeht",
+      "Verschiedene Beobachter zeichnen dasselbe Ereignis an verschiedene Stellen ihres Diagramms. Gibt es trotzdem etwas, worauf sich alle einigen können? Ja, und es ist das Herz der Raumzeit."
+     ],
+     "key": [
+      "Minkowski fasste 1908 Raum und Zeit zur Raumzeit zusammen.",
+      "Im Raumzeit-Diagramm misst man Zeit als ct; Licht läuft unter 45 Grad.",
+      "Die Weltlinie ist die Geschichte eines Körpers in der Raumzeit.",
+      "Massive Körper haben Weltlinien steiler als 45 Grad."
+     ],
+     "src": [
+      {
+       "n": "Taylor, Wheeler: Spacetime Physics, 2. Auflage (Lehrbuch, frei als PDF)",
+       "u": "https://www.eftaylor.com/spacetimephysics/"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Raumzeit",
+       "b": "Vierdimensionale Einheit aus drei Raumrichtungen und der Zeit.",
+       "id": "relativ.m3.l1.k1"
+      },
+      {
+       "f": "Weltlinie",
+       "b": "Linie aller Ereignisse, die ein Körper in der Raumzeit durchläuft.",
+       "id": "relativ.m3.l1.k2"
+      },
+      {
+       "f": "Raumzeit-Diagramm",
+       "b": "Diagramm mit Ort waagerecht und ct senkrecht; Licht verläuft unter 45 Grad.",
+       "id": "relativ.m3.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Warum trägt man im Raumzeit-Diagramm die Zeit als ct auf?",
+       "o": [
+        "Damit Zeit und Ort dieselbe Einheit haben",
+        "Weil Uhren in der Relativitätstheorie in Metern messen",
+        "Damit die Kurven schöner aussehen",
+        "Weil die Zeit sonst negativ wäre"
+       ],
+       "a": 0,
+       "e": "Mit ct wird die Zeit in einer Längeneinheit gemessen. Licht läuft dann genau unter 45 Grad.",
+       "s": 1,
+       "id": "relativ.m3.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Wie sieht die Weltlinie eines ruhenden Gegenstands aus?",
+       "o": [
+        "Senkrecht",
+        "Waagerecht",
+        "Unter 45 Grad",
+        "Als Kreis"
+       ],
+       "a": 0,
+       "e": "Der Ort bleibt gleich, nur die Zeit läuft weiter. Die Linie geht also senkrecht nach oben.",
+       "s": 2,
+       "id": "relativ.m3.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Unter welchem Winkel verläuft ein Lichtstrahl im Raumzeit-Diagramm?",
+       "o": [
+        "45 Grad",
+        "90 Grad",
+        "0 Grad",
+        "Je nach Farbe anders"
+       ],
+       "a": 0,
+       "e": "Mit ct als Zeitachse legt Licht in jeder Zeiteinheit genau eine Längeneinheit zurück: 45 Grad.",
+       "s": 2,
+       "id": "relativ.m3.l1.q3"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Weltlinien sind für einen massiven Körper möglich?",
+       "o": [
+        "Senkrecht",
+        "Steiler als 45 Grad",
+        "Genau unter 45 Grad",
+        "Flacher als 45 Grad"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Unter 45 Grad läuft nur Licht. Flacher wäre schneller als Licht und ist für massive Körper ausgeschlossen.",
+       "s": 2,
+       "id": "relativ.m3.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was bedeutet eine schräge Weltlinie?",
+       "o": [
+        "Der Körper ändert mit der Zeit seinen Ort",
+        "Der Körper steigt nach oben",
+        "Der Körper wird beim Bewegen langsam immer schwerer",
+        "Der Körper altert schneller"
+       ],
+       "a": 0,
+       "e": "Die senkrechte Achse ist die Zeit, nicht die Höhe. Schräg heißt: in Bewegung.",
+       "s": 3,
+       "id": "relativ.m3.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m3.l2",
+     "title": "Der Abstand, auf den sich alle einigen",
+     "min": 9,
+     "goal": "Du kennst den invarianten Raumzeit-Abstand, kannst ihn berechnen und verstehst, warum die gerade Weltlinie die meiste Zeit enthält.",
+     "body": [
+      "Zwei Wanderer beschreiben den Weg zu einer Hütte. Die eine sagt: 3 km nach Osten, 4 km nach Norden. Der andere hat seine Karte schräg gelegt und sagt: 5 km geradeaus, 0 km zur Seite. Ihre Angaben sind verschieden, aber die Entfernung ist für beide 5 km. Nach Pythagoras gilt 3² + 4² = 5². Die Raumzeit hat etwas ganz Ähnliches, mit einem entscheidenden Minuszeichen.",
+      "## Der Raumzeit-Abstand",
+      "Für zwei Ereignisse mit Zeitabstand t und Ortsabstand x gilt: s² = (ct)² − x². Verschiedene Beobachter messen verschiedene Zeiten und Strecken, aber s ist für alle gleich. s heißt invarianter Abstand. Er spielt in der Raumzeit die Rolle, die die Entfernung auf der Landkarte spielt.",
+      "Das Minuszeichen ist der ganze Unterschied zur Geometrie der Schule. Bewegung in den Raum verringert den Raumzeit-Abstand, statt ihn zu vergrößern.",
+      "## Eigenzeit: die Zeit auf der eigenen Uhr",
+      "Für eine Uhr, die von einem Ereignis zum anderen reist, ist s/c genau die Zeit, die sie selbst anzeigt: ihre Eigenzeit. Im Beispiel oben: Eine Uhr, die in 5 Jahren 3 Lichtjahre weit fliegt, also mit 0,6 c, zeigt 4 Jahre an. Genau das sagt auch die Zeitdilatation mit γ = 1,25.",
+      "Jetzt wird das Zwillingsparadoxon zur Geometrie. Toms Weltlinie ist gerade, er bewegt sich nicht durch den Raum, x = 0. Seine Eigenzeit ist so groß wie möglich. Lea bewegt sich durch den Raum, das Minuszeichen zieht ihr Zeit ab. In der Raumzeit gilt das Gegenteil der Landkarte: Die gerade Linie ist der längste Weg.",
+      "## Die Falle: Pythagoras mit Plus",
+      "Rechnet man aus Gewohnheit (ct)² + x², kommt Unsinn heraus: Der Abstand hinge dann vom Beobachter ab, und Licht hätte einen großen Abstand. Mit dem Minuszeichen ist der Abstand zweier Ereignisse auf einem Lichtstrahl genau null, denn dort ist x = ct. Für Licht vergeht keine Eigenzeit. Hier kommt die Antwort auf Einsteins Frage mit 16 näher: Neben einem Lichtstrahl herzureiten ist unmöglich, weil Licht gar keine eigene Uhr hat, die ticken könnte.",
+      "## Wie es weitergeht",
+      "Das Vorzeichen von s² sortiert alle Ereignisse in drei Klassen. Daraus folgt, welche Ereignisse sich gegenseitig beeinflussen können und welche nie."
+     ],
+     "key": [
+      "Invarianter Abstand: s² = (ct)² − x², für alle Beobachter gleich.",
+      "Eigenzeit = s/c: die Zeit, die eine mitreisende Uhr anzeigt.",
+      "In der Raumzeit ist die gerade Weltlinie die mit der meisten Eigenzeit.",
+      "Für Licht ist s = 0: Licht hat keine Eigenzeit und kein Ruhesystem."
+     ],
+     "src": [
+      {
+       "n": "Taylor, Wheeler: Spacetime Physics, 2. Auflage (Lehrbuch, frei als PDF)",
+       "u": "https://www.eftaylor.com/spacetimephysics/"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Invarianter Abstand",
+       "b": "s² = (ct)² − x²; Größe, auf die sich alle Inertialbeobachter einigen.",
+       "id": "relativ.m3.l2.k1"
+      },
+      {
+       "f": "Eigenzeit",
+       "b": "Zeit auf der Uhr, die eine Weltlinie entlangreist; s/c.",
+       "id": "relativ.m3.l2.k2"
+      },
+      {
+       "f": "Minkowski-Geometrie",
+       "b": "Geometrie der Raumzeit mit Minuszeichen im Abstand statt Pythagoras mit Plus.",
+       "id": "relativ.m3.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Zwei Ereignisse liegen 5 Lichtjahre Zeit (ct = 5 Lj) und 3 Lichtjahre Ort auseinander. Wie groß ist der invariante Abstand s in Lichtjahren?",
+       "a": 4,
+       "unit": "Lj",
+       "tol": 0.05,
+       "e": "s² = 5² − 3² = 25 − 9 = 16, also s = 4 Lichtjahre.",
+       "s": 1,
+       "id": "relativ.m3.l2.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was haben alle Beobachter beim Raumzeit-Abstand zweier Ereignisse gemeinsam?",
+       "o": [
+        "Sie messen denselben Wert s",
+        "Sie messen dieselbe Zeit t",
+        "Sie messen dieselbe Strecke x",
+        "Sie sehen beide Ereignisse gleichzeitig"
+       ],
+       "a": 0,
+       "e": "Zeit und Strecke einzeln hängen vom Beobachter ab, der Abstand s = √((ct)² − x²) nicht.",
+       "s": 1,
+       "id": "relativ.m3.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Welche Weltlinie zwischen zwei Ereignissen hat die längste Eigenzeit?",
+       "o": [
+        "Die gerade, ohne Umwege",
+        "Die mit dem größten Umweg",
+        "Die mit den meisten Knicken",
+        "Alle haben gleich viel Eigenzeit"
+       ],
+       "a": 0,
+       "e": "Wegen des Minuszeichens verkürzt jede Bewegung durch den Raum die Eigenzeit. Die gerade Weltlinie enthält die meiste Zeit.",
+       "s": 2,
+       "id": "relativ.m3.l2.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Wie groß ist der invariante Abstand zwischen Aussenden und Ankommen eines Lichtblitzes?",
+       "o": [
+        "Null",
+        "Genau c",
+        "Unendlich",
+        "Die Strecke in Metern"
+       ],
+       "a": 0,
+       "e": "Auf einem Lichtstrahl gilt x = ct, also s² = (ct)² − x² = 0.",
+       "s": 3,
+       "id": "relativ.m3.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was folgt daraus, dass der Abstand entlang eines Lichtstrahls null ist?",
+       "o": [
+        "Für Licht vergeht keine Eigenzeit",
+        "Licht ist in Wahrheit unendlich schnell unterwegs",
+        "Licht hat eine eigene Uhr",
+        "Licht steht in Wahrheit still"
+       ],
+       "a": 0,
+       "e": "Eigenzeit ist s/c. Für Licht ist s = 0, also gibt es kein Bezugssystem, in dem Licht ruht.",
+       "s": 3,
+       "id": "relativ.m3.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m3.l3",
+     "title": "Lichtkegel: Was kann was beeinflussen?",
+     "min": 9,
+     "goal": "Du kannst Ereignisse als zeitartig, lichtartig oder raumartig getrennt einordnen und verstehst, warum Ursache und Wirkung nie vertauscht werden.",
+     "body": [
+      "Der Mars ist je nach Stellung 3 bis 22 Lichtminuten von der Erde entfernt. Ein Rover meldet einen Steinschlag. Was gerade jetzt, in diesem Moment, auf dem Mars passiert, kann niemand auf der Erde wissen, und nichts, was wir jetzt tun, kann es beeinflussen. Für einen Teil des Universums ist „jetzt“ eine leere Frage. Lichtkegel zeigen, welcher Teil das ist.",
+      "## Der Lichtkegel",
+      "Ein Lichtblitz breitet sich von einem Ereignis aus in alle Richtungen. Im Raumzeit-Diagramm mit zwei Raumrichtungen bildet er einen Kegel, der sich nach oben öffnet: den Zukunftslichtkegel. Alles, was dieses Ereignis jemals beeinflussen kann, liegt in diesem Kegel. Nach unten öffnet sich der Vergangenheitslichtkegel: alles, was dieses Ereignis beeinflusst haben kann.",
+      "Der Rest, seitlich außerhalb beider Kegel, heißt das Anderswo. Ereignisse dort sind so weit entfernt und zeitlich so nah, dass nicht einmal Licht sie verbinden könnte.",
+      "## Drei Arten von Abständen",
+      "Das Vorzeichen des invarianten Abstands ordnet jedes Paar von Ereignissen ein. Ist s² positiv, heißt der Abstand zeitartig: Ein Signal langsamer als Licht kann beide verbinden, eines kann Ursache des anderen sein. Ist s² null, ist er lichtartig: Nur Licht verbindet sie. Ist s² negativ, ist er raumartig: Nichts kann sie verbinden.",
+      "Und hier schließt sich der Kreis zur Gleichzeitigkeit. Für raumartig getrennte Ereignisse, wie die Blitze am Zug, hängt die Reihenfolge vom Beobachter ab. Für zeitartig getrennte Ereignisse nie, denn alle Beobachter einigen sich auf das Vorzeichen von s². Ursache und Wirkung bleiben für alle in derselben Reihenfolge.",
+      "## Die Falle: schneller als Licht",
+      "Gäbe es Signale schneller als Licht, könnten sie raumartig getrennte Ereignisse verbinden. Für manche Beobachter käme dann die Wirkung vor der Ursache an. Man könnte Nachrichten in die eigene Vergangenheit schicken. Deshalb ist die Lichtgeschwindigkeit keine technische Grenze, sondern eine Grenze der Kausalität. 2011 meldete das Experiment OPERA Neutrinos, die schneller als Licht schienen. Die Ursache war ein schlecht sitzender Glasfaserstecker, der die Zeitmessung um rund 60 Nanosekunden verfälschte.",
+      "## Wie es weitergeht",
+      "Wenn nichts schneller als Licht sein kann, was passiert dann, wenn ein Raumschiff mit 0,9 c eine Rakete mit 0,9 c nach vorn abschießt? Galilei hätte 1,8 c gesagt. Die Relativitätstheorie hat eine andere Rechenregel."
+     ],
+     "key": [
+      "Der Zukunftslichtkegel enthält alles, was ein Ereignis beeinflussen kann.",
+      "Abstände sind zeitartig, lichtartig oder raumartig, je nach Vorzeichen von s².",
+      "Nur bei raumartig getrennten Ereignissen ist die Reihenfolge relativ.",
+      "Überlicht-Signale würden Kausalität verletzen; c ist eine Grenze der Ursache-Wirkung."
+     ],
+     "src": [
+      {
+       "n": "Taylor, Wheeler: Spacetime Physics, 2. Auflage (Lehrbuch, frei als PDF)",
+       "u": "https://www.eftaylor.com/spacetimephysics/"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Lichtkegel",
+       "b": "Bereich der Raumzeit, den Licht von einem Ereignis aus erreicht (Zukunft) bzw. aus dem Licht es erreicht (Vergangenheit).",
+       "id": "relativ.m3.l3.k1"
+      },
+      {
+       "f": "Zeitartig",
+       "b": "Abstand mit s² > 0; die Ereignisse können sich kausal beeinflussen.",
+       "id": "relativ.m3.l3.k2"
+      },
+      {
+       "f": "Raumartig",
+       "b": "Abstand mit s² < 0; kein Signal kann die Ereignisse verbinden, ihre Reihenfolge ist relativ.",
+       "id": "relativ.m3.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was liegt im Zukunftslichtkegel eines Ereignisses?",
+       "o": [
+        "Alles, was es beeinflussen kann",
+        "Alles, was es beeinflusst hat",
+        "Alles, was gleichzeitig passiert",
+        "Alles, was weiter als ein Lichtjahr entfernt ist"
+       ],
+       "a": 0,
+       "e": "Signale können höchstens mit c laufen. Der Zukunftskegel umfasst alle Ereignisse, die ein solches Signal erreichen kann.",
+       "s": 1,
+       "id": "relativ.m3.l3.q1"
+      },
+      {
+       "t": "order",
+       "q": "Ordne die Abstände von „Signal möglich mit Unterlichtgeschwindigkeit“ bis „gar keine Verbindung möglich“.",
+       "o": [
+        "Zeitartig",
+        "Lichtartig",
+        "Raumartig"
+       ],
+       "e": "Zeitartig: langsameres Signal reicht. Lichtartig: nur Licht. Raumartig: keine Verbindung.",
+       "s": 2,
+       "id": "relativ.m3.l3.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Bei welchen Ereignispaaren kann die zeitliche Reihenfolge vom Beobachter abhängen?",
+       "o": [
+        "Bei raumartig getrennten",
+        "Bei zeitartig getrennten",
+        "Bei Ereignissen am selben Ort",
+        "Bei allen Ereignispaaren"
+       ],
+       "a": 0,
+       "e": "Nur raumartig getrennte Ereignisse können nicht kausal verbunden sein, deshalb darf ihre Reihenfolge wechseln.",
+       "s": 2,
+       "id": "relativ.m3.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum würde ein Signal schneller als Licht die Physik sprengen?",
+       "o": [
+        "Ursache und Wirkung könnten sich vertauschen",
+        "Es würde mehr Energie verbrauchen, als es im All gibt",
+        "Es wäre zu schnell zum Messen",
+        "Es würde die Erde aus der Bahn werfen"
+       ],
+       "a": 0,
+       "e": "Überlichtsignale verbinden raumartige Ereignisse. Für manche Beobachter käme die Wirkung dann vor der Ursache.",
+       "s": 3,
+       "id": "relativ.m3.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was steckte hinter den angeblich überlichtschnellen Neutrinos von 2011?",
+       "o": [
+        "Ein fehlerhaft sitzender Stecker",
+        "Eine neue Naturkraft",
+        "Ein Rechenfehler in Einsteins Arbeit von 1905",
+        "Eine Abkürzung durch die Erde"
+       ],
+       "a": 0,
+       "e": "Ein Glasfaserstecker saß nicht richtig. Nach der Korrektur waren die Neutrinos nicht schneller als Licht.",
+       "s": 3,
+       "id": "relativ.m3.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m3.l4",
+     "title": "Warum man Lichtgeschwindigkeit nicht überholt",
+     "min": 8,
+     "goal": "Du kannst Geschwindigkeiten relativistisch addieren und erklären, warum dabei nie mehr als c herauskommt.",
+     "body": [
+      "Ein Raumschiff fliegt mit 0,9 c an der Erde vorbei und schießt eine Sonde nach vorn, die gegenüber dem Schiff ebenfalls 0,9 c schnell ist. Nach Galilei ist die Sonde für die Erde 1,8 c schnell, fast doppelt so schnell wie Licht. Doch nach Lektion 3 ist das unmöglich. Irgendwo muss die einfache Addition falsch sein.",
+      "## Die relativistische Addition",
+      "Die Formel aus der speziellen Relativitätstheorie lautet: w = (u + v) / (1 + u·v/c²). Bei Alltagsgeschwindigkeiten ist u·v/c² winzig, der Nenner praktisch 1, und es kommt die gewohnte Addition heraus. Nahe c wird der Nenner groß und bremst das Ergebnis. 0,5 c plus 0,5 c ergibt 0,8 c. 0,9 c plus 0,9 c ergibt etwa 0,994 c, knapp unter c.",
+      "Der Grund ist, was du schon kennst: Uhren und Maßstäbe des Schiffs sind für die Erde verändert. Die Besatzung misst 0,9 c mit ihren eigenen, gedehnten Sekunden und verkürzten Metern. Rechnet man auf die Erdmaßstäbe um, kommt weniger heraus.",
+      "## Licht plus irgendwas",
+      "Setzt man für u die Lichtgeschwindigkeit ein, kommt für jedes v genau c heraus: (c + v) / (1 + v/c) = c. Die Formel enthält das zweite Postulat. Egal wie schnell die Quelle ist, das Licht bleibt c schnell. Und bei Alltagsgeschwindigkeiten liefert sie Galileis Addition. Die alte Physik ist nicht falsch, sie ist ein Grenzfall der neuen.",
+      "## Die Falle: Manches ist doch schneller",
+      "Richtet man einen Laserpointer auf den Mond und schwenkt ihn schnell, rast der Lichtpunkt schneller als Licht über die Mondoberfläche. Auch ein Schatten kann das. Das verletzt nichts, denn der Punkt trägt keine Information von einem Ort des Mondes zum anderen. Jeder Fleck wird von neuem Licht aus deiner Hand getroffen. Auch weit entfernte Galaxien entfernen sich durch die Ausdehnung des Weltalls schneller als Licht. Die Grenze c gilt für Signale, Materie und Energie, die sich durch den Raum bewegen.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 3 hat gezeigt, dass Raum und Zeit eine gemeinsame Geometrie haben. Weltlinien beschreiben Geschichte, der invariante Abstand ist für alle gleich, die gerade Weltlinie enthält die meiste Zeit, und Lichtkegel ordnen Ursache und Wirkung. c ist die Grenze, an der diese Ordnung hängt. Was aber hindert ein Raumschiff daran, einfach immer weiter zu beschleunigen? Die Antwort steckt in Energie und Masse, und in der berühmtesten Formel der Physik."
+     ],
+     "key": [
+      "Relativistische Addition: w = (u + v)/(1 + uv/c²).",
+      "Zwei Geschwindigkeiten unter c ergeben immer weniger als c.",
+      "Bei kleinen Geschwindigkeiten ergibt sich Galileis einfache Addition.",
+      "Laserpunkte oder Schatten dürfen schneller als Licht wandern, Signale nicht."
+     ],
+     "src": [
+      {
+       "n": "Einstein (1905): Zur Elektrodynamik bewegter Körper, Annalen der Physik 17, 891–921",
+       "u": "https://doi.org/10.1002/andp.19053221004"
+      },
+      {
+       "n": "Taylor, Wheeler: Spacetime Physics, 2. Auflage (Lehrbuch, frei als PDF)",
+       "u": "https://www.eftaylor.com/spacetimephysics/"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Relativistische Geschwindigkeitsaddition",
+       "b": "w = (u + v)/(1 + uv/c²); liefert nie mehr als c.",
+       "id": "relativ.m3.l4.k1"
+      },
+      {
+       "f": "Grenzfall",
+       "b": "Eine alte Theorie ist in einem Bereich in der neuen enthalten, hier Galilei bei kleinen Geschwindigkeiten.",
+       "id": "relativ.m3.l4.k2"
+      },
+      {
+       "f": "Signalgeschwindigkeit",
+       "b": "Geschwindigkeit, mit der Information übertragen wird; höchstens c.",
+       "id": "relativ.m3.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Ein Schiff fliegt mit 0,5 c und schießt eine Sonde mit 0,5 c nach vorn. Wie schnell ist die Sonde für die Erde (in Vielfachen von c)?",
+       "a": 0.8,
+       "unit": "c",
+       "tol": 0.01,
+       "e": "w = (0,5 + 0,5) / (1 + 0,25) = 1 / 1,25 = 0,8 c.",
+       "s": 1,
+       "id": "relativ.m3.l4.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was ergibt die relativistische Addition von 0,9 c und 0,9 c?",
+       "o": [
+        "Etwa 0,994 c",
+        "Genau 1,8 c",
+        "Genau c, nicht mehr und nicht weniger",
+        "Etwa 0,9 c"
+       ],
+       "a": 0,
+       "e": "w = 1,8 / (1 + 0,81) = 1,8 / 1,81 ≈ 0,994 c, also knapp unter c.",
+       "s": 1,
+       "id": "relativ.m3.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Raumschiff mit 0,7 c schaltet seinen Scheinwerfer ein. Wie schnell ist das Licht für die Erde laut Additionsformel?",
+       "o": [
+        "Genau c",
+        "1,7 c, also die Summe beider",
+        "0,7 c",
+        "0,3 c"
+       ],
+       "a": 0,
+       "e": "Mit u = c liefert die Formel für jedes v genau c. Das ist das zweite Postulat.",
+       "s": 2,
+       "id": "relativ.m3.l4.q3"
+      },
+      {
+       "t": "num",
+       "q": "Klassisch ergäben 0,6 c plus 0,6 c genau 1,2 c. Was ergibt die relativistische Formel (in Vielfachen von c)?",
+       "a": 0.88,
+       "unit": "c",
+       "tol": 0.01,
+       "e": "w = 1,2 / (1 + 0,36) = 1,2 / 1,36 ≈ 0,88 c.",
+       "s": 2,
+       "id": "relativ.m3.l4.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Was darf sich schneller als Licht „bewegen“, ohne die Relativität zu verletzen?",
+       "o": [
+        "Ein Laserpunkt auf dem Mond",
+        "Ein Schatten",
+        "Ein Funksignal",
+        "Ein Raumschiff"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Laserpunkt und Schatten tragen keine Information von Ort zu Ort. Signale und Materie bleiben unter c.",
+       "s": 3,
+       "id": "relativ.m3.l4.q5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relativ.m4",
+   "level": 2,
+   "title": "Energie und Masse",
+   "desc": "Warum man c nie erreicht, was E = mc² wirklich bedeutet, woher die Sonne ihre Energie hat und warum Licht Impuls trägt, aber keine Masse hat.",
+   "lessons": [
+    {
+     "id": "relativ.m4.l1",
+     "title": "Die unerreichbare Grenze",
+     "min": 8,
+     "goal": "Du verstehst, warum ein Körper mit Masse die Lichtgeschwindigkeit nie erreicht, und kennst den relativistischen Impuls.",
+     "body": [
+      "Im Large Hadron Collider (LHC) bei Genf laufen Protonen durch einen 27 Kilometer langen Ring. Riesige Magnete und elektrische Felder geben ihnen immer wieder einen Stoß. Am Ende haben sie rund 7000-mal mehr Energie als in Ruhe. Und ihre Geschwindigkeit? 99,999999 % der Lichtgeschwindigkeit. Noch mehr Energie macht sie kaum schneller. Wo bleibt die Energie?",
+      "## Der relativistische Impuls",
+      "In Newtons Physik ist der Impuls p = m·v. Damit der Impulserhaltungssatz auch in der Relativitätstheorie in allen Inertialsystemen gilt, muss man ihn anpassen: p = γ·m·v. Bei kleinen Geschwindigkeiten ist γ ≈ 1, und es bleibt beim alten Impuls. Nahe c wächst γ und mit ihm der Impuls über alle Grenzen.",
+      "Die Bewegungsenergie wächst genauso. Um ein Teilchen von 0,9 c auf 0,99 c zu bringen, braucht man fast viermal so viel Energie wie für den gesamten Weg von 0 auf 0,9 c. Der Schritt von 0,99 c auf 0,999 c kostet noch einmal etwa dreimal so viel wie der vorige. Für c selbst bräuchte man unendlich viel Energie. Die Energie geht nicht verloren: Sie steckt im wachsenden γ.",
+      "## Wie man es misst",
+      "Teilchenphysiker messen den Impuls, indem sie Teilchen in einem Magnetfeld ablenken. Ein Teilchen mit größerem Impuls fliegt eine weniger gekrümmte Bahn. Wäre p = m·v richtig, müssten schnelle Teilchen viel stärker abgelenkt werden, als man beobachtet. Jeder Beschleuniger der Welt ist nach p = γ·m·v gebaut. Würde die Formel nicht stimmen, liefen die Teilchen gegen die Wand.",
+      "## Die Falle: Die Masse wächst",
+      "In älteren Büchern steht, bei hoher Geschwindigkeit wachse die Masse, die „relativistische Masse“ m·γ. Heute vermeiden Physiker diese Sprechweise. Die Masse eines Protons ist eine feste Eigenschaft, gleich für alle Beobachter. Was wächst, sind Energie und Impuls. Der Faktor γ gehört zur Bewegung, nicht zum Teilchen. Die alte Sprechweise führt zu Fehlschlüssen, etwa dass ein sehr schnelles Teilchen irgendwann zum Schwarzen Loch würde. Das passiert nicht: In seinem eigenen Ruhesystem ist es ein ganz gewöhnliches Teilchen.",
+      "## Wie es weitergeht",
+      "Energie und Impuls hängen also eng mit der Masse zusammen. Einstein ging 1905 noch einen Schritt weiter: Auch ein ruhender Körper enthält Energie, allein durch seine Masse."
+     ],
+     "key": [
+      "Relativistischer Impuls: p = γ·m·v.",
+      "Energie und Impuls wachsen bei v → c ohne Grenze; c ist unerreichbar.",
+      "Teilchenbeschleuniger bestätigen p = γ·m·v täglich.",
+      "Die Masse selbst wächst nicht, sie ist für alle Beobachter gleich."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "Taylor, Wheeler: Spacetime Physics, 2. Auflage (Lehrbuch, frei als PDF)",
+       "u": "https://www.eftaylor.com/spacetimephysics/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Relativistischer Impuls",
+       "b": "p = γ·m·v; bei kleinen Geschwindigkeiten gleich Newtons m·v.",
+       "id": "relativ.m4.l1.k1"
+      },
+      {
+       "f": "Invariante Masse",
+       "b": "Masse eines Körpers, gemessen in seinem Ruhesystem; für alle Beobachter gleich.",
+       "id": "relativ.m4.l1.k2"
+      },
+      {
+       "f": "LHC",
+       "b": "Large Hadron Collider am CERN, 27 km langer Teilchenbeschleuniger bei Genf.",
+       "id": "relativ.m4.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Warum kann ein Teilchen mit Masse nie die Lichtgeschwindigkeit erreichen?",
+       "o": [
+        "Dafür bräuchte es unendlich viel Energie",
+        "Die Reibung an der Luft im Beschleuniger bremst es zu stark",
+        "Die Beschleuniger sind zu klein",
+        "Es zerfällt vorher immer"
+       ],
+       "a": 0,
+       "e": "Energie und Impuls wachsen mit γ, und γ wird bei v → c unendlich.",
+       "s": 1,
+       "id": "relativ.m4.l1.q1"
+      },
+      {
+       "t": "num",
+       "q": "Ein Proton hat im LHC γ ≈ 7000. Um welchen Faktor ist sein Impuls größer als nach Newtons p = m·v bei fast gleicher Geschwindigkeit?",
+       "a": 7000,
+       "unit": "",
+       "tol": 1,
+       "e": "p = γ·m·v; der Faktor gegenüber m·v ist genau γ ≈ 7000.",
+       "s": 2,
+       "id": "relativ.m4.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Wie misst man den Impuls schneller Teilchen in Beschleunigern?",
+       "o": [
+        "Über die Ablenkung im Magnetfeld",
+        "Über ihr Gewicht auf einer Waage",
+        "Über ihre Farbe im Detektor",
+        "Über das Geräusch beim Aufprall"
+       ],
+       "a": 0,
+       "e": "Je größer der Impuls, desto weniger krümmt das Magnetfeld die Bahn.",
+       "s": 2,
+       "id": "relativ.m4.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Was passiert mit der Energie, die man einem Teilchen bei 0,999 c zuführt?",
+       "o": [
+        "Sie erhöht γ und damit Impuls und Energie",
+        "Sie geht als Wärme verloren",
+        "Sie verschwindet einfach",
+        "Sie macht das Teilchen am Ende schneller als das Licht"
+       ],
+       "a": 0,
+       "e": "Die Geschwindigkeit steigt kaum noch, aber γ wächst stark. Die Energie steckt im Bewegungszustand.",
+       "s": 2,
+       "id": "relativ.m4.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Wie sehen Physiker heute die Masse eines schnellen Teilchens?",
+       "o": [
+        "Als feste, unveränderte Größe",
+        "Als mit γ wachsende Größe",
+        "Als null bei hoher Geschwindigkeit",
+        "Als vom Magnetfeld abhängig"
+       ],
+       "a": 0,
+       "e": "Die Masse ist invariant. Energie und Impuls wachsen mit γ.",
+       "s": 3,
+       "id": "relativ.m4.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m4.l2",
+     "title": "E = mc²",
+     "min": 9,
+     "goal": "Du verstehst, was E = mc² bedeutet, kannst Ruheenergien abschätzen und weißt, dass jede Energieänderung die Masse ändert.",
+     "body": [
+      "Im September 1905 schickte Einstein einen kurzen Nachtrag an die Annalen der Physik, drei Seiten lang. Titel: „Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?“ Darin steht sinngemäß: Gibt ein Körper die Energie E in Form von Strahlung ab, so verringert sich seine Masse um E/c². Daraus wurde die berühmteste Formel der Welt.",
+      "## Masse ist Energie",
+      "E = mc² heißt: Jeder Körper mit der Masse m enthält allein durch sein Dasein die Ruheenergie m·c². Weil c² riesig ist, rund 9 · 10¹⁶ m²/s², steckt in kleinster Masse gewaltig viel Energie. Ein Gramm Materie entspricht 9 · 10¹³ Joule, das sind 25 Millionen Kilowattstunden. Damit könnte man rund 7000 deutsche Haushalte ein Jahr lang mit Strom versorgen.",
+      "Umgekehrt hat jede Energie eine Masse. Masse und Energie sind keine zwei Dinge, die sich ineinander verwandeln, sondern zwei Namen für dieselbe Größe, umgerechnet mit dem Faktor c².",
+      "## Überall, nur winzig",
+      "Eine heiße Tasse Kaffee ist schwerer als eine kalte. Erhitzt man einen Liter Wasser um 80 Grad, steckt man rund 335 000 Joule hinein. Seine Masse steigt um 335 000 / (9 · 10¹⁶) kg, etwa vier Milliardstel Gramm. Eine gespannte Feder ist schwerer als eine entspannte, eine geladene Batterie schwerer als eine leere. Messen kann man das nicht, aber es ist so. Nur bei Kernreaktionen wird der Effekt groß genug, um zu zählen.",
+      "## Die Falle: Formel für Bomben",
+      "E = mc² wird oft als „Formel der Atombombe“ bezeichnet. Das ist schief. Die Formel erklärt, warum Kernreaktionen so viel Energie freisetzen, aber sie sagt nicht, wie man das technisch macht. Und sie gilt ebenso für ein Streichholz: Auch dort wird die Masse der Verbrennungsprodukte um die freigesetzte Energie geteilt durch c² kleiner. Bei chemischen Reaktionen ist das weniger als ein Milliardstel der Masse, bei Kernreaktionen ein Tausendstel bis knapp ein Prozent.",
+      "## Wie es weitergeht",
+      "Wo wird so viel Masse in Energie umgesetzt, dass es zählt? Am Himmel, jeden Tag: in der Sonne."
+     ],
+     "key": [
+      "E = mc²: Jede Masse hat eine Ruheenergie, jede Energie eine Masse.",
+      "1 Gramm Masse entspricht 9 · 10¹³ J, rund 25 Millionen kWh.",
+      "Auch Wärme, Spannung und Ladung tragen Masse, nur unmessbar wenig.",
+      "Chemie setzt weniger als ein Milliardstel der Masse um, Kernreaktionen ein Tausendstel bis knapp ein Prozent."
+     ],
+     "src": [
+      {
+       "n": "Einstein (1905): Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?, Annalen der Physik 18, 639–641",
+       "u": "https://doi.org/10.1002/andp.19053231314"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Ruheenergie",
+       "b": "Energie E = mc², die ein Körper allein durch seine Masse besitzt.",
+       "id": "relativ.m4.l2.k1"
+      },
+      {
+       "f": "Äquivalenz von Masse und Energie",
+       "b": "Masse und Energie sind dieselbe physikalische Größe, umgerechnet mit c².",
+       "id": "relativ.m4.l2.k2"
+      },
+      {
+       "f": "Joule",
+       "b": "SI-Einheit der Energie; 3,6 Millionen Joule sind eine Kilowattstunde.",
+       "id": "relativ.m4.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Wie viel Energie entspricht 1 Gramm (0,001 kg) Masse? Gib das Ergebnis in 10¹³ Joule an (c² ≈ 9 · 10¹⁶ m²/s²).",
+       "a": 9,
+       "unit": "· 10¹³ J",
+       "tol": 0.2,
+       "e": "E = 0,001 kg · 9 · 10¹⁶ m²/s² = 9 · 10¹³ J.",
+       "s": 1,
+       "id": "relativ.m4.l2.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was bedeutet E = mc²?",
+       "o": [
+        "Masse und Energie sind dieselbe Größe",
+        "Masse bewegt sich mit Lichtgeschwindigkeit",
+        "Energie ist Masse mal Geschwindigkeit",
+        "Nur Atombomben haben Ruheenergie"
+       ],
+       "a": 0,
+       "e": "Jede Masse entspricht einer Energie und umgekehrt; c² ist nur der Umrechnungsfaktor.",
+       "s": 1,
+       "id": "relativ.m4.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was passiert mit der Masse einer Tasse Kaffee, wenn sie abkühlt?",
+       "o": [
+        "Sie nimmt um eine winzige Menge ab",
+        "Sie bleibt exakt gleich",
+        "Sie nimmt messbar zu, weil sich das Wasser zusammenzieht",
+        "Sie wird zu Wasserdampf"
+       ],
+       "a": 0,
+       "e": "Sie gibt Wärmeenergie ab und verliert dabei die Masse E/c², viel zu wenig zum Wiegen.",
+       "s": 2,
+       "id": "relativ.m4.l2.q3"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Körper sind (unmessbar wenig) schwerer?",
+       "o": [
+        "Eine geladene Batterie im Vergleich zur leeren",
+        "Ein heißer Stein im Vergleich zum kalten",
+        "Eine gespannte Feder im Vergleich zur entspannten",
+        "Ein Würfel im Vergleich zu einer gleich schweren Kugel"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Jede zusätzlich gespeicherte Energie trägt Masse. Die Form spielt keine Rolle.",
+       "s": 2,
+       "id": "relativ.m4.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Gilt E = mc² auch für ein brennendes Streichholz?",
+       "o": [
+        "Ja, nur ist der Massenverlust winzig",
+        "Nein, die Formel gilt nur für Kernreaktionen",
+        "Nein, nur für Licht",
+        "Nur wenn es schnell brennt"
+       ],
+       "a": 0,
+       "e": "Jede freigesetzte Energie verringert die Masse. Bei Chemie ist der Effekt viele Millionen Mal kleiner als bei Kernreaktionen.",
+       "s": 3,
+       "id": "relativ.m4.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m4.l3",
+     "title": "Woher die Sonne ihre Energie hat",
+     "min": 9,
+     "goal": "Du kannst mit dem Massendefekt erklären, wie Kernfusion und Kernspaltung Energie freisetzen, und kennst die Größenordnungen.",
+     "body": [
+      "Im 19. Jahrhundert stritten Physiker und Geologen über das Alter der Erde. Lord Kelvin rechnete aus, dass die Sonne, wenn sie nur durch Zusammenziehen leuchtet, höchstens einige zehn Millionen Jahre alt sein könne. Geologen und Darwin brauchten Hunderte Millionen Jahre. Erst E = mc² und die Kernphysik lösten das Rätsel: Die Sonne verbrennt keine Kohle und schrumpft nicht. Sie wandelt Masse um.",
+      "## Der Massendefekt",
+      "Ein Heliumkern besteht aus zwei Protonen und zwei Neutronen. Wiegt man ihn, ist er etwa 0,7 % leichter als die vier Teilchen einzeln. Diese fehlende Masse heißt Massendefekt. Sie wurde beim Zusammenfügen als Bindungsenergie frei, nach E = mc². Bei der Kernfusion in der Sonne werden auf Umwegen vier Wasserstoffkerne zu einem Heliumkern verschmolzen, und 0,7 % ihrer Masse werden als Energie abgegeben.",
+      "Die Sonne leuchtet so hell, dass sie jede Sekunde rund 4 Millionen Tonnen Masse abstrahlt. Das klingt viel, ist aber gemessen an ihrer Gesamtmasse winzig: In 4,6 Milliarden Jahren hat sie so weniger als ein Tausendstel ihrer Masse verloren.",
+      "## Spaltung und Fusion",
+      "Auch die Kernspaltung in Kernkraftwerken nutzt den Massendefekt. Ein Urankern zerfällt in zwei mittelschwere Kerne, die zusammen etwa 0,1 % leichter sind. Mittelschwere Kerne wie Eisen sind am stärksten gebunden. Deshalb geben sowohl leichte Kerne beim Verschmelzen als auch schwere Kerne beim Spalten Energie ab: Beide bewegen sich auf das Eisen zu.",
+      "Die Atombombe von Hiroshima setzte eine Energie frei, die weniger als einem Gramm Masse entsprach. So viel bewirkt ein Faktor c².",
+      "## Die Falle: Materie wird vernichtet",
+      "Bei Fusion und Spaltung verschwindet kein einziges Proton oder Neutron. Ihre Zahl bleibt gleich. Was sich ändert, ist die Bindungsenergie zwischen ihnen, und damit die Masse. Noch erstaunlicher: Auch Protonen selbst bestehen zum größten Teil aus Energie. Ihre Bausteine, die Quarks, tragen nur rund ein Prozent zur Masse bei. Der Rest ist Bewegungs- und Bindungsenergie im Inneren. Ein großer Teil der Masse deines Körpers ist, genau genommen, eingesperrte Energie.",
+      "## Wie es weitergeht",
+      "Masse ist also eine Form von Energie. Gibt es dann auch Energie ganz ohne Masse? Ja, und du siehst sie gerade: das Licht."
+     ],
+     "key": [
+      "Massendefekt: Gebundene Kerne sind leichter als ihre Bausteine.",
+      "Fusion von Wasserstoff zu Helium setzt etwa 0,7 % der Masse frei, Spaltung etwa 0,1 %.",
+      "Die Sonne strahlt pro Sekunde rund 4 Millionen Tonnen Masse ab.",
+      "Die Zahl der Kernteilchen bleibt gleich; Protonenmasse ist größtenteils Energie."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "HyperPhysics, Georgia State University",
+       "u": "http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Massendefekt",
+       "b": "Differenz zwischen der Masse eines Kerns und der Summe seiner Bausteine; entspricht der Bindungsenergie.",
+       "id": "relativ.m4.l3.k1"
+      },
+      {
+       "f": "Kernfusion",
+       "b": "Verschmelzen leichter Kerne zu schwereren, z. B. Wasserstoff zu Helium in der Sonne.",
+       "id": "relativ.m4.l3.k2"
+      },
+      {
+       "f": "Kernspaltung",
+       "b": "Zerlegen schwerer Kerne wie Uran in mittelschwere Kerne unter Energieabgabe.",
+       "id": "relativ.m4.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Warum ist ein Heliumkern leichter als seine Bausteine einzeln?",
+       "o": [
+        "Bindungsenergie wurde frei und nahm Masse mit",
+        "Beim Verschmelzen gehen einzelne Kernteilchen dauerhaft verloren",
+        "Helium ist ein besonders leichtes Gas",
+        "Die Messung ist immer ungenau"
+       ],
+       "a": 0,
+       "e": "Die beim Binden freigesetzte Energie fehlt dem Kern als Masse: der Massendefekt.",
+       "s": 1,
+       "id": "relativ.m4.l3.q1"
+      },
+      {
+       "t": "num",
+       "q": "Wie viel Prozent der Masse werden bei der Fusion von Wasserstoff zu Helium etwa in Energie umgesetzt?",
+       "a": 0.7,
+       "unit": "%",
+       "tol": 0.15,
+       "e": "Rund 0,7 % der Masse werden als Energie frei.",
+       "s": 1,
+       "id": "relativ.m4.l3.q2"
+      },
+      {
+       "t": "order",
+       "q": "Ordne nach dem Anteil der Masse, der in Energie umgesetzt wird, von klein nach groß.",
+       "o": [
+        "Verbrennung von Holz",
+        "Kernspaltung von Uran",
+        "Kernfusion von Wasserstoff zu Helium"
+       ],
+       "e": "Chemie: weniger als ein Milliardstel. Spaltung: etwa 0,1 %. Fusion: etwa 0,7 %.",
+       "s": 2,
+       "id": "relativ.m4.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum liefern sowohl Fusion leichter als auch Spaltung schwerer Kerne Energie?",
+       "o": [
+        "Mittelschwere Kerne sind am stärksten gebunden",
+        "Weil dabei immer Eisen verbrennt",
+        "Weil Neutronen Energie erzeugen",
+        "Weil beide Prozesse auf dieselbe Weise in der Sonne ablaufen"
+       ],
+       "a": 0,
+       "e": "Die Bindung pro Kernteilchen ist bei Eisen am größten. Wer sich darauf zubewegt, gibt Energie ab.",
+       "s": 2,
+       "id": "relativ.m4.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Woher stammt der größte Teil der Masse eines Protons?",
+       "o": [
+        "Aus Energie in seinem Inneren",
+        "Aus der Masse der drei Quarks, die es enthält",
+        "Aus der Masse der Elektronen",
+        "Aus der Schwerkraft der Erde"
+       ],
+       "a": 0,
+       "e": "Die Quarks tragen nur etwa ein Prozent bei. Der Rest ist Bewegungs- und Bindungsenergie.",
+       "s": 3,
+       "id": "relativ.m4.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m4.l4",
+     "title": "Licht: Energie ohne Masse",
+     "min": 9,
+     "goal": "Du verstehst, dass Licht Energie und Impuls, aber keine Masse hat, und kannst damit Einsteins Frage vom Anfang beantworten.",
+     "body": [
+      "Im Juni 2010 entfaltete die japanische Raumsonde IKAROS im All ein Segel, dünner als ein menschliches Haar und 14 mal 14 Meter groß. Kein Wind weht im Weltraum. Trotzdem wurde die Sonde schneller, angetrieben allein vom Druck des Sonnenlichts. Licht kann schieben. Es trägt also Impuls, obwohl es keine Masse hat.",
+      "## Die vollständige Energieformel",
+      "E = mc² gilt für ruhende Körper. Die allgemeine Formel lautet: E² = (mc²)² + (pc)². Die Energie hat zwei Anteile, die Ruheenergie und den Beitrag des Impulses. Für einen ruhenden Körper (p = 0) bleibt E = mc². Für ein Teilchen ohne Masse (m = 0) bleibt E = p·c. Ein Lichtteilchen, ein Photon, hat keine Masse, aber Energie und Impuls.",
+      "## Masselos heißt: immer c",
+      "Ein Teilchen ohne Masse kann nicht ruhen und nicht langsamer sein als Licht. Es fliegt immer mit genau c. Umgekehrt kann ein Teilchen mit Masse c nie erreichen. Es gibt also eine scharfe Trennung: Was Masse hat, ist langsamer als Licht. Was keine Masse hat, ist genau so schnell wie Licht.",
+      "Jetzt lässt sich Einsteins Frage vom Anfang beantworten: Was sähe ich, wenn ich neben einem Lichtstrahl herreite? Die Antwort: Die Frage hat keinen Sinn. Du hast Masse und kannst c nie erreichen. Und selbst bei 0,999 c misst du das Licht neben dir mit voller Lichtgeschwindigkeit. Eine eingefrorene Lichtwelle gibt es für keinen Beobachter. Genau dieses Gefühl, dass etwas nicht stimmt, führte Einstein zur Relativitätstheorie.",
+      "## Die Falle: Licht hat eine kleine Masse",
+      "Weil Licht Energie trägt und von Schwerkraft abgelenkt wird (Modul 5), meinen viele, es müsse eine kleine Masse haben. Das ist falsch. Seine Ruhemasse ist null. Licht trägt aber Energie, und Energie hat Gewicht: Ein Kasten voller hin und her laufender Lichtstrahlen wäre etwas schwerer als ein leerer Kasten. Masse eines Systems und Masse seiner Teile sind nicht dasselbe.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 4 hat gezeigt, wie die Relativität Energie und Masse verbindet: Teilchen mit Masse erreichen c nie, Masse ist Energie, die Sonne lebt vom Massendefekt, und Licht ist reine Energie in Bewegung. Damit ist die spezielle Relativitätstheorie vollständig. Doch etwas fehlt: die Schwerkraft. Newtons Gravitation wirkt sofort, über jede Entfernung. Das widerspricht der Grenze c. Einstein brauchte zehn Jahre, um das zu lösen."
+     ],
+     "key": [
+      "Allgemein gilt E² = (mc²)² + (pc)².",
+      "Licht hat keine Masse, aber Energie und Impuls: E = p·c. Es kann Sonnensegel schieben.",
+      "Masselose Teilchen fliegen immer mit c, massive nie.",
+      "Neben einem Lichtstrahl herzureiten ist unmöglich: Das war Einsteins Ausgangsrätsel."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Photon",
+       "b": "Lichtteilchen ohne Masse mit Energie E = p·c; bewegt sich immer mit c.",
+       "id": "relativ.m4.l4.k1"
+      },
+      {
+       "f": "Strahlungsdruck",
+       "b": "Kraft, die Licht durch seinen Impuls auf eine Fläche ausübt; nutzbar für Sonnensegel.",
+       "id": "relativ.m4.l4.k2"
+      },
+      {
+       "f": "Energie-Impuls-Beziehung",
+       "b": "E² = (mc²)² + (pc)²; verbindet Masse, Energie und Impuls.",
+       "id": "relativ.m4.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was bleibt von E² = (mc²)² + (pc)² für ein Teilchen ohne Masse?",
+       "o": [
+        "E = p · c",
+        "E = m · c²",
+        "E = 0",
+        "E = m · v"
+       ],
+       "a": 0,
+       "e": "Mit m = 0 fällt der erste Term weg: E² = (pc)², also E = pc.",
+       "s": 1,
+       "id": "relativ.m4.l4.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Wie schnell bewegt sich ein Teilchen ohne Masse?",
+       "o": [
+        "Immer genau mit c",
+        "Mit jeder beliebigen Geschwindigkeit",
+        "Schneller als c",
+        "Gar nicht, es ruht"
+       ],
+       "a": 0,
+       "e": "Masselose Teilchen haben kein Ruhesystem. Sie bewegen sich stets mit Lichtgeschwindigkeit.",
+       "s": 2,
+       "id": "relativ.m4.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was ist die Antwort auf Einsteins Frage, ob man neben einem Lichtstrahl herreiten könnte?",
+       "o": [
+        "Unmöglich, Licht ist für jeden c schnell",
+        "Ja, das Licht stünde dann still neben dem Reiter",
+        "Ja, aber nur im Vakuum",
+        "Nur mit einem masselosen Raumschiff"
+       ],
+       "a": 0,
+       "e": "Niemand mit Masse erreicht c, und jeder misst Licht mit c. Eine ruhende Lichtwelle gibt es nicht.",
+       "s": 2,
+       "id": "relativ.m4.l4.q3"
+      },
+      {
+       "t": "num",
+       "q": "Ein Photon trägt einen Impuls von 1,5 · 10⁻²⁷ kg·m/s. Welche Energie in 10⁻¹⁹ J hat es (c = 3 · 10⁸ m/s)?",
+       "a": 4.5,
+       "unit": "· 10⁻¹⁹ J",
+       "tol": 0.1,
+       "e": "E = p·c = 1,5 · 10⁻²⁷ · 3 · 10⁸ = 4,5 · 10⁻¹⁹ J. Das ist ungefähr ein Photon blauen Lichts.",
+       "s": 3,
+       "id": "relativ.m4.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Ein geschlossener Spiegelkasten enthält hin und her laufendes Licht. Was gilt?",
+       "o": [
+        "Er ist etwas schwerer als leer",
+        "Er ist genau so schwer wie leer",
+        "Er ist leichter als leer",
+        "Er schwebt nach oben"
+       ],
+       "a": 0,
+       "e": "Das Licht trägt Energie, und die Energie des Systems trägt Masse, auch wenn jedes Photon masselos ist.",
+       "s": 3,
+       "id": "relativ.m4.l4.q5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relativ.m5",
+   "level": 3,
+   "title": "Schwerkraft ist Geometrie",
+   "desc": "Die allgemeine Relativitätstheorie: Warum Fallen sich wie Schweben anfühlt, wie Masse die Raumzeit krümmt, warum die Zeit unten langsamer vergeht und warum dein Navi ohne Einstein falsch läge.",
+   "lessons": [
+    {
+     "id": "relativ.m5.l1",
+     "title": "Der glücklichste Gedanke",
+     "min": 9,
+     "goal": "Du verstehst das Äquivalenzprinzip und warum ein frei fallender Beobachter keine Schwerkraft spürt.",
+     "body": [
+      "1907 saß Einstein im Berner Patentamt, als ihm ein Gedanke kam, den er später „den glücklichsten Gedanken meines Lebens“ nannte: Wenn ein Mensch frei vom Dach fällt, spürt er sein eigenes Gewicht nicht. Lässt er dabei einen Schlüssel los, schwebt der Schlüssel neben ihm. Für den Fallenden ist die Schwerkraft verschwunden. Aus diesem einfachen Bild entstand in acht Jahren die allgemeine Relativitätstheorie.",
+      "## Das Problem mit Newtons Schwerkraft",
+      "Newtons Gravitationsgesetz wirkt sofort, über jede Entfernung. Bewegt sich die Sonne, müsste die Erde es im selben Augenblick spüren. Das widerspricht der speziellen Relativität: Nichts, auch keine Wirkung, ist schneller als Licht. Und es gab ein altes Rätsel: Warum fallen alle Körper gleich schnell, der Hammer wie die Feder auf dem Mond? Bei Newton ist das ein Zufall: Die Masse, die träge ist, und die Masse, die schwer ist, sind zufällig gleich.",
+      "## Das Äquivalenzprinzip",
+      "Stell dir einen geschlossenen Fahrstuhl ohne Fenster vor. Er steht auf der Erde: Ein losgelassener Ball fällt mit 9,81 m/s² zu Boden. Jetzt steht er weit draußen im All, ohne Schwerkraft, aber eine Rakete beschleunigt ihn mit 9,81 m/s² nach oben. Der Ball „fällt“ genauso, denn der Boden kommt ihm entgegen. Kein Experiment im Fahrstuhl kann die beiden Fälle unterscheiden.",
+      "Das ist das Äquivalenzprinzip: Schwerkraft und Beschleunigung sind vor Ort nicht zu unterscheiden. Umgekehrt ist ein frei fallender Fahrstuhl wie ein schwereloser Raum im All. Damit erklärt sich, warum alle Körper gleich fallen: Nicht die Körper werden beschleunigt, sondern der Boden bewegt sich auf sie zu.",
+      "## Die Falle: überall gleich",
+      "Das Äquivalenzprinzip gilt nur vor Ort, in einem kleinen Bereich. Ein sehr großer Fahrstuhl im Erdfeld würde es verraten: Zwei Bälle an den Seiten fallen beide zum Erdmittelpunkt und kommen sich dabei näher. Zwei Bälle oben und unten fallen unterschiedlich stark. Diese Gezeitenkräfte kann keine Beschleunigung nachahmen. Sie sind das eigentliche Kennzeichen echter Gravitation, und sie führen zur Idee der gekrümmten Raumzeit.",
+      "## Wie es weitergeht",
+      "Wenn im Fahrstuhl Schwerkraft und Beschleunigung gleich sind, dann muss das auch für Licht gelten. Ein Lichtstrahl quer durch einen beschleunigten Fahrstuhl beschreibt eine Kurve. Also muss auch die Schwerkraft das Licht krümmen."
+     ],
+     "key": [
+      "Äquivalenzprinzip: Schwerkraft und Beschleunigung sind lokal nicht unterscheidbar.",
+      "Im freien Fall verschwindet die Schwerkraft lokal; das erklärt die Schwerelosigkeit in der ISS.",
+      "Darum fallen alle Körper gleich schnell, ohne Zufall.",
+      "Gezeitenkräfte zeigen echte Gravitation und führen zur Raumzeitkrümmung."
+     ],
+     "src": [
+      {
+       "n": "Einstein (1916): Die Grundlage der allgemeinen Relativitätstheorie, Annalen der Physik 49, 769–822",
+       "u": "https://doi.org/10.1002/andp.19163540702"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band II (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/II_toc.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Äquivalenzprinzip",
+       "b": "Lokal ist ein Schwerefeld nicht von einer Beschleunigung zu unterscheiden.",
+       "id": "relativ.m5.l1.k1"
+      },
+      {
+       "f": "Freier Fall",
+       "b": "Bewegung nur unter Einfluss der Schwerkraft; der Fallende spürt kein Gewicht.",
+       "id": "relativ.m5.l1.k2"
+      },
+      {
+       "f": "Gezeitenkraft",
+       "b": "Unterschied der Schwerkraft zwischen zwei Orten; lässt sich nicht wegbeschleunigen.",
+       "id": "relativ.m5.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Welcher Teil von Newtons Gravitation widerspricht der speziellen Relativität?",
+       "o": [
+        "Sie wirkt ohne Verzögerung über jede Entfernung",
+        "Sie wird mit wachsender Entfernung quadratisch schwächer",
+        "Sie zieht Massen an",
+        "Sie gilt auch für Planeten"
+       ],
+       "a": 0,
+       "e": "Eine sofortige Fernwirkung wäre schneller als Licht. Das verbietet die spezielle Relativitätstheorie.",
+       "s": 1,
+       "id": "relativ.m5.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Fahrstuhl ohne Fenster beschleunigt im All mit 9,81 m/s². Was erlebt man darin?",
+       "o": [
+        "Dasselbe wie im Fahrstuhl auf der Erde",
+        "Völlige Schwerelosigkeit wie in der Raumstation",
+        "Doppeltes Gewicht",
+        "Ein Ziehen zur Seite"
+       ],
+       "a": 0,
+       "e": "Das ist das Äquivalenzprinzip: Beschleunigung und Schwerkraft fühlen sich gleich an.",
+       "s": 2,
+       "id": "relativ.m5.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum spüren Astronauten in der Raumstation ihr Gewicht nicht?",
+       "o": [
+        "Sie fallen frei mit der Station",
+        "In 400 km Höhe gibt es keine Schwerkraft",
+        "Die Station schirmt die Schwerkraft ab",
+        "Sie sind zu weit von der Sonne entfernt"
+       ],
+       "a": 0,
+       "e": "Die Schwerkraft ist dort nur etwa 10 % schwächer als am Boden. Die Station fällt aber frei um die Erde, und im freien Fall spürt man kein Gewicht.",
+       "s": 2,
+       "id": "relativ.m5.l1.q3"
+      },
+      {
+       "t": "multi",
+       "q": "Was kann ein frei fallender Beobachter in einem kleinen, fensterlosen Raum feststellen?",
+       "o": [
+        "Losgelassene Dinge schweben neben ihm",
+        "Er spürt sein Gewicht nicht",
+        "Wie schnell er auf die Erde zufällt",
+        "In welcher Höhe er sich befindet"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Im kleinen, frei fallenden Raum ist die Schwerkraft lokal verschwunden. Höhe oder Fallgeschwindigkeit verrät ihm nichts darin.",
+       "s": 3,
+       "id": "relativ.m5.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was verrät auch in einem frei fallenden großen Raum noch echte Gravitation?",
+       "o": [
+        "Gezeitenkräfte zwischen weit entfernten Punkten",
+        "Das Gewicht der Insassen",
+        "Die Farbe des Lichts im Raum",
+        "Die Lufttemperatur, die im Fall nach unten hin steigt"
+       ],
+       "a": 0,
+       "e": "Gezeitenkräfte entstehen, weil die Schwerkraft von Ort zu Ort verschieden ist. Sie lassen sich nicht wegbeschleunigen.",
+       "s": 3,
+       "id": "relativ.m5.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m5.l2",
+     "title": "Masse krümmt die Raumzeit",
+     "min": 10,
+     "goal": "Du verstehst die Grundidee der allgemeinen Relativitätstheorie und kennst die Beobachtungen, die sie bestätigt haben: Merkurbahn und Lichtablenkung.",
+     "body": [
+      "Am 7. November 1919 titelte die Londoner Times: „Revolution in der Wissenschaft. Neue Theorie des Universums. Newtons Ideen gestürzt.“ Am Vortag hatten britische Astronomen das Ergebnis einer Sonnenfinsternis-Expedition vorgestellt. Sterne, deren Licht nahe an der Sonne vorbeilief, standen ein winziges Stück versetzt. Genau so weit, wie ein Berliner Physiker vorhergesagt hatte. Über Nacht wurde Einstein weltberühmt.",
+      "## Raumzeit wird gekrümmt",
+      "Einsteins Lösung, 1915 nach jahrelangem Ringen gefunden: Schwerkraft ist keine Kraft, die durch den Raum greift. Masse und Energie krümmen die Raumzeit. Und Körper, auf die keine andere Kraft wirkt, folgen in der gekrümmten Raumzeit den geradesten möglichen Weltlinien. Sie heißen Geodäten. Der Physiker John Wheeler fasste es so: „Die Raumzeit sagt der Materie, wie sie sich bewegen soll. Die Materie sagt der Raumzeit, wie sie sich krümmen soll.“",
+      "Die Erde umkreist die Sonne also nicht, weil eine Kraft an ihr zieht. Sie fliegt so gerade wie möglich durch eine Raumzeit, die von der Sonne gekrümmt ist. Im Raum allein sieht das wie eine Ellipse aus. Und da die gekrümmte Raumzeit Zeit braucht, um sich zu ändern, breiten sich Änderungen höchstens mit c aus. Das Problem der sofortigen Fernwirkung ist gelöst.",
+      "## Zwei Bewährungsproben",
+      "Die erste Probe kam sofort. Die Bahn des Merkur dreht sich langsam um die Sonne. Den größten Teil erklären die Anziehungskräfte der anderen Planeten, doch 43 Bogensekunden pro Jahrhundert blieben seit 1859 ein Rätsel. Im November 1915 rechnete Einstein mit seiner neuen Theorie nach und kam genau auf 43 Bogensekunden. Er schrieb, er habe vor Aufregung Herzklopfen bekommen.",
+      "Die zweite Probe: Licht folgt ebenfalls der gekrümmten Raumzeit. Ein Stern dicht am Sonnenrand sollte um 1,75 Bogensekunden versetzt erscheinen, doppelt so viel, wie eine Newtonsche Rechnung für Lichtteilchen ergibt. Bei der Sonnenfinsternis vom 29. Mai 1919 maßen Expeditionen in Brasilien und auf der Insel Príncipe den Effekt. Er passte zu Einstein.",
+      "## Die Falle: das Trampolin",
+      "Gern zeigt man die Raumzeit als Gummituch, in das eine schwere Kugel eine Delle drückt. Kleine Kugeln rollen dann um sie herum. Das Bild hilft, hat aber einen Haken: Die Kugeln rollen nur in die Delle, weil die Schwerkraft der Erde sie nach unten zieht. Es erklärt Gravitation mit Gravitation. Und es zeigt nur gekrümmten Raum. Für langsame Körper wie einen fallenden Apfel ist aber vor allem die Krümmung der Zeit entscheidend. Das klingt seltsam und ist Thema der nächsten Lektion.",
+      "## Wie es weitergeht",
+      "Masse krümmt nicht nur den Raum, sondern auch die Zeit. Daraus folgt etwas Messbares: Uhren gehen in der Nähe großer Massen langsamer."
+     ],
+     "key": [
+      "Masse und Energie krümmen die Raumzeit; freie Körper folgen Geodäten.",
+      "Änderungen der Krümmung breiten sich höchstens mit c aus.",
+      "Bestätigt durch die Merkurbahn (43″ pro Jahrhundert) und die Lichtablenkung 1919 (1,75″).",
+      "Das Gummituch-Bild hilft, verfehlt aber die Krümmung der Zeit."
+     ],
+     "src": [
+      {
+       "n": "Einstein (1916): Die Grundlage der allgemeinen Relativitätstheorie, Annalen der Physik 49, 769–822",
+       "u": "https://doi.org/10.1002/andp.19163540702"
+      },
+      {
+       "n": "Dyson, Eddington, Davidson (1920): A Determination of the Deflection of Light by the Sun’s Gravitational Field, Philosophical Transactions A 220",
+       "u": "https://doi.org/10.1098/rsta.1920.0009"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Allgemeine Relativitätstheorie",
+       "b": "Einsteins Theorie der Gravitation von 1915: Masse und Energie krümmen die Raumzeit.",
+       "id": "relativ.m5.l2.k1"
+      },
+      {
+       "f": "Geodäte",
+       "b": "Geradeste mögliche Weltlinie in einer gekrümmten Raumzeit; Bahn frei fallender Körper.",
+       "id": "relativ.m5.l2.k2"
+      },
+      {
+       "f": "Periheldrehung",
+       "b": "Langsames Drehen der Ellipsenbahn eines Planeten; beim Merkur 43″ pro Jahrhundert durch die Raumzeitkrümmung.",
+       "id": "relativ.m5.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Warum bewegt sich die Erde nach Einstein um die Sonne?",
+       "o": [
+        "Sie folgt einer Geodäte in gekrümmter Raumzeit",
+        "Die Sonne zieht sie mit einer sofort wirkenden Kraft an",
+        "Ein unsichtbarer Äther schiebt sie",
+        "Sie wurde einst angestoßen und rollt weiter"
+       ],
+       "a": 0,
+       "e": "Masse krümmt die Raumzeit, und frei fallende Körper folgen den geradesten Weltlinien darin.",
+       "s": 1,
+       "id": "relativ.m5.l2.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Wie schnell breiten sich Änderungen der Raumzeitkrümmung aus?",
+       "o": [
+        "Mit Lichtgeschwindigkeit",
+        "Unendlich schnell",
+        "Mit Schallgeschwindigkeit",
+        "Mit der Geschwindigkeit der Erde"
+       ],
+       "a": 0,
+       "e": "Höchstens mit c. Damit ist das Problem von Newtons sofortiger Fernwirkung gelöst.",
+       "s": 1,
+       "id": "relativ.m5.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Welches alte Rätsel löste die allgemeine Relativitätstheorie 1915 sofort?",
+       "o": [
+        "Die Drehung der Merkurbahn",
+        "Das Alter der Erde und ihrer Gesteine",
+        "Die Farbe des Himmels",
+        "Die Entstehung des Mondes"
+       ],
+       "a": 0,
+       "e": "43 Bogensekunden pro Jahrhundert blieben mit Newton unerklärt. Einstein berechnete genau diesen Wert.",
+       "s": 2,
+       "id": "relativ.m5.l2.q3"
+      },
+      {
+       "t": "num",
+       "q": "Die allgemeine Relativität sagt für Licht am Sonnenrand eine Ablenkung von 1,75 Bogensekunden voraus. Wie viel ergibt die Newtonsche Rechnung etwa (in Bogensekunden)?",
+       "a": 0.875,
+       "unit": "″",
+       "tol": 0.05,
+       "e": "Die Newtonsche Rechnung liefert genau die Hälfte, etwa 0,87 Bogensekunden.",
+       "s": 2,
+       "id": "relativ.m5.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was ist der Haken am Gummituch-Bild der Raumzeit?",
+       "o": [
+        "Es braucht selbst Schwerkraft, um zu funktionieren",
+        "Es ist mathematisch in jeder Hinsicht vollkommen falsch",
+        "Es zeigt nur Planeten, keine Sterne",
+        "Gummi ist zu elastisch dafür"
+       ],
+       "a": 0,
+       "e": "Die Kugeln rollen nur in die Delle, weil die Erde sie nach unten zieht. Außerdem zeigt es die Krümmung der Zeit nicht.",
+       "s": 3,
+       "id": "relativ.m5.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m5.l3",
+     "title": "Unten vergeht die Zeit langsamer",
+     "min": 9,
+     "goal": "Du kennst die gravitative Zeitdilatation, die Experimente, die sie messen, und verstehst, warum ein Apfel vor allem wegen der Zeit fällt.",
+     "body": [
+      "Wer im Erdgeschoss wohnt, altert langsamer als jemand im zehnten Stock. Nicht viel: In einem ganzen Leben geht es um Millionstel Sekunden. Aber es ist messbar, und es ist nicht nur eine Kuriosität. Es ist der Grund, warum Dinge überhaupt herunterfallen.",
+      "## Uhren im Schwerefeld",
+      "Wieder hilft der Fahrstuhl. Eine Rakete beschleunigt nach oben. Unten sendet jemand Lichtblitze im Sekundentakt nach oben. Während das Licht unterwegs ist, wird die Rakete schneller, die Empfänger oben bewegen sich vom Licht weg. Die Blitze kommen oben in größeren Abständen an. Nach dem Äquivalenzprinzip gilt das auch im Schwerefeld: Uhren unten gehen, von oben gesehen, langsamer.",
+      "Der Effekt ist winzig. Pro Meter Höhenunterschied gehen Uhren an der Erdoberfläche um etwa ein Zehnbilliardstel (10⁻¹⁶) schneller. Zwischen Kopf und Füßen sammelt sich so in 80 Lebensjahren eine halbe Millionstel Sekunde Unterschied an.",
+      "## Gemessen",
+      "1959 schickten Robert Pound und Glen Rebka Gammastrahlen einen 22,5 Meter hohen Turm der Harvard-Universität hinauf und hinunter. Sie maßen eine Frequenzänderung von 2,5 Billiardstel, so wie vorhergesagt. 2010 verglichen Forscher am US-Institut NIST zwei optische Atomuhren, von denen eine nur 33 Zentimeter höher stand. Auch das reichte: Die obere ging messbar schneller.",
+      "## Warum der Apfel fällt",
+      "Erinnere dich an Modul 3: Ein frei bewegter Körper nimmt zwischen zwei Ereignissen die Weltlinie mit der meisten Eigenzeit. Wirf einen Ball hoch, der nach zwei Sekunden wieder in deiner Hand landet. Oben vergeht die Zeit schneller, also lohnt es sich für ihn, hoch zu steigen. Steigt er aber zu hoch, muss er dafür schnell fliegen und verliert durch die Bewegung wieder Zeit. Die Wurfbahn ist genau der beste Kompromiss. So ergibt sich die ganze Form des Falls aus der gekrümmten Zeit. Für langsame Körper erklärt sie fast die ganze Newtonsche Schwerkraft.",
+      "## Die Falle: Nur die Uhren gehen falsch",
+      "Man könnte meinen, nur die Mechanik der Uhren leide unter der Schwerkraft. Doch wie bei der Zeitdilatation durch Bewegung betrifft es alle Vorgänge gleich: Atome, Pflanzenwachstum, Altern. Für jemanden im Keller vergeht seine Zeit ganz normal. Erst der Vergleich zweier Uhren an verschiedenen Orten zeigt den Unterschied.",
+      "## Wie es weitergeht",
+      "Zwei Effekte wirken also auf Uhren: Bewegung lässt sie langsamer gehen, Höhe lässt sie schneller gehen. Beide zusammen musst du jeden Tag einrechnen lassen, wenn du ein Navigationsgerät benutzt."
+     ],
+     "key": [
+      "Gravitative Zeitdilatation: Tiefer im Schwerefeld vergeht die Zeit langsamer.",
+      "An der Erdoberfläche etwa 10⁻¹⁶ pro Meter Höhenunterschied.",
+      "Gemessen von Pound und Rebka (1959, 22,5 m) und mit Atomuhren auf 33 cm (2010).",
+      "Für langsame Körper erklärt die Krümmung der Zeit fast die ganze Schwerkraft."
+     ],
+     "src": [
+      {
+       "n": "Pound, Rebka (1960): Apparent Weight of Photons, Physical Review Letters 4",
+       "u": "https://doi.org/10.1103/PhysRevLett.4.337"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      },
+      {
+       "n": "Taylor, Wheeler: Spacetime Physics, 2. Auflage (Lehrbuch, frei als PDF)",
+       "u": "https://www.eftaylor.com/spacetimephysics/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Gravitative Zeitdilatation",
+       "b": "Uhren tiefer in einem Schwerefeld gehen langsamer als Uhren weiter oben.",
+       "id": "relativ.m5.l3.k1"
+      },
+      {
+       "f": "Gravitative Rotverschiebung",
+       "b": "Licht verliert beim Aufsteigen aus einem Schwerefeld Frequenz.",
+       "id": "relativ.m5.l3.k2"
+      },
+      {
+       "f": "Optische Atomuhr",
+       "b": "Besonders genaue Atomuhr, die Höhenunterschiede von wenigen Zentimetern zeigt.",
+       "id": "relativ.m5.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Wo gehen Uhren schneller?",
+       "o": [
+        "Oben, weiter weg von der Erde",
+        "Unten, näher am Erdmittelpunkt und seiner Masse",
+        "Überall gleich schnell",
+        "Nur auf Bergen aus Fels"
+       ],
+       "a": 0,
+       "e": "Je tiefer im Schwerefeld, desto langsamer vergeht die Zeit. Oben gehen Uhren schneller.",
+       "s": 1,
+       "id": "relativ.m5.l3.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was zeigte das Experiment von Pound und Rebka 1959?",
+       "o": [
+        "Licht ändert beim Steigen seine Frequenz",
+        "Gammastrahlen sind schneller als normales sichtbares Licht",
+        "Türme schwanken im Wind",
+        "Die Erde hat keine Schwerkraft"
+       ],
+       "a": 0,
+       "e": "Die Frequenz änderte sich um den vorhergesagten Betrag. Das ist die gravitative Rotverschiebung.",
+       "s": 2,
+       "id": "relativ.m5.l3.q2"
+      },
+      {
+       "t": "num",
+       "q": "Pro Meter Höhe gehen Uhren an der Erdoberfläche etwa 1,1 · 10⁻¹⁶ schneller. Um welchen Bruchteil (in 10⁻¹⁶) geht eine Uhr in 10 m Höhe schneller?",
+       "a": 11,
+       "unit": "· 10⁻¹⁶",
+       "tol": 0.5,
+       "e": "10 m · 1,1 · 10⁻¹⁶ pro Meter = 11 · 10⁻¹⁶, also gut ein Billiardstel.",
+       "s": 2,
+       "id": "relativ.m5.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Was erklärt in der allgemeinen Relativität vor allem, dass ein Apfel fällt?",
+       "o": [
+        "Die unterschiedlich schnell vergehende Zeit",
+        "Eine unsichtbare Kraft, die direkt aus dem Erdkern wirkt",
+        "Der Luftdruck über dem Apfel",
+        "Die Krümmung des Bodens"
+       ],
+       "a": 0,
+       "e": "Für langsame Körper stammt fast die ganze Gravitationswirkung aus der Krümmung der Zeit.",
+       "s": 3,
+       "id": "relativ.m5.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Merkt jemand im Keller, dass seine Zeit langsamer vergeht?",
+       "o": [
+        "Nein, für ihn läuft alles normal",
+        "Ja, er bewegt sich für sich selbst in Zeitlupe",
+        "Ja, er wird schneller müde",
+        "Nur bei sehr tiefen Kellern"
+       ],
+       "a": 0,
+       "e": "Für ihn ist alles normal. Erst der Vergleich mit einer Uhr weiter oben zeigt den Unterschied.",
+       "s": 4,
+       "id": "relativ.m5.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m5.l4",
+     "title": "Einstein in deiner Hosentasche: GPS",
+     "min": 9,
+     "goal": "Du kannst erklären, welche zwei relativistischen Effekte GPS-Uhren beeinflussen, und warum Navigation ohne Korrektur unbrauchbar wäre.",
+     "body": [
+      "Dein Handy findet seinen Ort auf wenige Meter genau. Es empfängt dazu Signale von Satelliten in 20 200 Kilometern Höhe. Jeder Satellit sendet die genaue Uhrzeit seiner Atomuhr. Aus den Laufzeiten der Signale berechnet das Handy die Entfernungen. Eine Uhr, die nur eine Millionstel Sekunde falsch geht, verschiebt den Ort um 300 Meter. Und die Uhren in den Satelliten gehen falsch, wegen Einstein.",
+      "## Zwei Effekte, ein Ergebnis",
+      "Erstens fliegen die Satelliten mit fast 4 Kilometern pro Sekunde. Nach der speziellen Relativität gehen ihre Uhren dadurch langsamer, um etwa 7 Mikrosekunden pro Tag. Zweitens sind sie weit oben im schwächeren Schwerefeld. Nach der allgemeinen Relativität gehen sie dadurch schneller, um etwa 46 Mikrosekunden pro Tag. Zusammen gehen die Satellitenuhren also rund 38 Mikrosekunden pro Tag vor.",
+      "## Was ohne Korrektur passieren würde",
+      "38 Mikrosekunden mal Lichtgeschwindigkeit sind über 11 Kilometer. Würde man den Effekt nicht berücksichtigen, wüchse der Ortsfehler um rund 10 Kilometer pro Tag. Nach einer Woche würde dein Navi dich in die falsche Stadt schicken. Deshalb werden die Uhren schon vor dem Start so eingestellt, dass sie im Orbit richtig gehen: Ihre Grundfrequenz ist am Boden um 4,5 Zehnmilliardstel niedriger. Weitere Korrekturen rechnen die Empfänger selbst.",
+      "## Die Falle: in jeder Höhe gleich",
+      "Ob eine Uhr im Orbit vor- oder nachgeht, hängt von der Höhe ab. Tiefe Bahnen sind schnell und kaum höher als der Boden, dort überwiegt der Geschwindigkeitseffekt. Auf der Raumstation ISS in 400 Kilometern Höhe gehen die Uhren deshalb nach, um gut 20 Mikrosekunden pro Tag. Erst ab etwa 3200 Kilometern Höhe überwiegt der Höheneffekt. Probiere es im Regler oben aus.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 5 hat die Schwerkraft neu gedeutet. Das Äquivalenzprinzip verbindet Fall und Schweben, Masse krümmt die Raumzeit, Merkur und das Sternenlicht von 1919 bestätigen das, die Zeit vergeht unten langsamer, und GPS rechnet täglich mit beidem. Was passiert, wenn die Krümmung extrem wird? Wenn so viel Masse auf so wenig Raum sitzt, dass nicht einmal Licht entkommt? Modul 6 führt an die Grenzen der Raumzeit."
+     ],
+     "key": [
+      "GPS-Uhren gehen durch die Höhe etwa 46 µs pro Tag vor und durch die Geschwindigkeit etwa 7 µs nach.",
+      "Netto rund 38 µs pro Tag; ohne Korrektur wüchse der Fehler um etwa 10 km pro Tag.",
+      "Die Uhren werden vor dem Start verstellt.",
+      "In niedrigen Bahnen wie der ISS gehen Uhren nach, erst ab etwa 3200 km Höhe vor."
+     ],
+     "src": [
+      {
+       "n": "Ashby (2003): Relativity in the Global Positioning System, Living Reviews in Relativity 6",
+       "u": "https://doi.org/10.12942/lrr-2003-1"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "GPS",
+       "b": "Satellitennavigation: Der Empfänger bestimmt seinen Ort aus den Laufzeiten von Zeitsignalen mehrerer Satelliten.",
+       "id": "relativ.m5.l4.k1"
+      },
+      {
+       "f": "Mikrosekunde",
+       "b": "Ein Millionstel einer Sekunde; Licht kommt darin 300 Meter weit.",
+       "id": "relativ.m5.l4.k2"
+      },
+      {
+       "f": "Relativistische Korrektur",
+       "b": "Bei GPS nötiger Ausgleich der Gangunterschiede der Satellitenuhren von etwa 38 µs pro Tag.",
+       "id": "relativ.m5.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Satellitenuhren gehen durch die Höhe 46 µs pro Tag vor und durch die Geschwindigkeit 7 µs pro Tag nach. Wie viele µs pro Tag gehen sie insgesamt vor?",
+       "a": 39,
+       "unit": "µs",
+       "tol": 1.5,
+       "e": "46 − 7 = 39 µs. Genauer gerechnet sind es etwa 38 µs pro Tag.",
+       "s": 1,
+       "id": "relativ.m5.l4.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Welcher Effekt überwiegt bei GPS-Satelliten?",
+       "o": [
+        "Die schneller laufende Zeit in der Höhe",
+        "Die langsamere Zeit durch die Geschwindigkeit",
+        "Beide heben sich genau auf",
+        "Keiner, die Uhren sind abgeschirmt"
+       ],
+       "a": 0,
+       "e": "Der Höheneffekt (etwa +46 µs) ist größer als der Geschwindigkeitseffekt (etwa −7 µs).",
+       "s": 1,
+       "id": "relativ.m5.l4.q2"
+      },
+      {
+       "t": "num",
+       "q": "Eine Satellitenuhr geht eine Millionstel Sekunde falsch. Um wie viele Meter verschiebt das den berechneten Ort (c = 300 000 km/s)?",
+       "a": 300,
+       "unit": "m",
+       "tol": 5,
+       "e": "300 000 000 m/s · 0,000001 s = 300 m.",
+       "s": 1,
+       "id": "relativ.m5.l4.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Wie wird der relativistische Effekt bei GPS ausgeglichen?",
+       "o": [
+        "Die Satellitenuhren werden vor dem Start verstellt",
+        "Die Satelliten fliegen extra langsam",
+        "Man stellt alle Uhren täglich per Funk von der Erde aus nach",
+        "Gar nicht, der Fehler ist zu klein"
+       ],
+       "a": 0,
+       "e": "Die Grundfrequenz wird so verstellt, dass die Uhren im Orbit im Mittel richtig gehen.",
+       "s": 2,
+       "id": "relativ.m5.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Gehen Uhren auf der ISS (400 km Höhe) vor oder nach?",
+       "o": [
+        "Sie gehen nach",
+        "Sie gehen vor",
+        "Sie gehen genau richtig",
+        "Sie bleiben stehen"
+       ],
+       "a": 0,
+       "e": "In niedriger Bahn ist die Geschwindigkeit hoch und der Höhengewinn klein. Der Geschwindigkeitseffekt überwiegt.",
+       "s": 3,
+       "id": "relativ.m5.l4.q5"
+      }
+     ],
+     "figs": [
+      {
+       "w": "gps",
+       "cap": "Ändere die Flughöhe eines Satelliten auf Kreisbahn. Grün: Uhr geht vor (Höhe). Rot: Uhr geht nach (Geschwindigkeit). Unten die Summe pro Tag.",
+       "after": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relativ.m6",
+   "level": 3,
+   "title": "An den Grenzen der Raumzeit",
+   "desc": "Schwarze Löcher, Gravitationswellen und das expandierende Universum: wo die Relativitätstheorie ihre stärksten Vorhersagen macht und wo sie an ihr Ende kommt.",
+   "lessons": [
+    {
+     "id": "relativ.m6.l1",
+     "title": "Schwarze Löcher",
+     "min": 10,
+     "goal": "Du verstehst, was ein Schwarzes Loch und sein Ereignishorizont sind, kannst den Schwarzschild-Radius abschätzen und kennst die ersten Bilder.",
+     "body": [
+      "Im Dezember 1915, wenige Wochen nach Einsteins Veröffentlichung, saß der Astronom Karl Schwarzschild als Soldat an der russischen Front. Zwischen Artilleriefeuer löste er Einsteins Gleichungen für eine kugelförmige Masse, schneller und exakter, als Einstein selbst es erwartet hatte. In seiner Lösung steckte ein seltsamer Radius, an dem die Rechnung zusammenbrach. Schwarzschild starb im Mai 1916 an einer Krankheit. Was sein Radius bedeutet, verstand man erst Jahrzehnte später.",
+      "## Der Ereignishorizont",
+      "Wird eine Masse auf eine Kugel mit dem Schwarzschild-Radius r = 2GM/c² zusammengedrückt, krümmt sie die Raumzeit so stark, dass von innen nichts mehr nach außen gelangt, nicht einmal Licht. Diese Grenze heißt Ereignishorizont, das Gebilde Schwarzes Loch. Für die Sonne läge der Radius bei etwa 3 Kilometern, für die Erde bei 9 Millimetern. Solche Dichten erreicht die Natur nur bei sehr schweren Sternen, die am Ende ihres Lebens in sich zusammenfallen, und in den Zentren von Galaxien.",
+      "Am Horizont kippen die Lichtkegel aus Modul 3 so weit, dass alle Zukunft nach innen zeigt. Hinter dem Horizont ist „nach außen“ keine Richtung im Raum mehr, sondern wie „gestern“: Man kann nicht dorthin.",
+      "## Das erste Bild",
+      "Am 10. April 2019 zeigte das Event Horizon Telescope, ein Verbund von Radioteleskopen rund um die Erde, das erste Bild eines Schwarzen Lochs: einen leuchtenden Ring aus heißem Gas um einen dunklen Schatten im Zentrum der Galaxie M87, 55 Millionen Lichtjahre entfernt, 6,5 Milliarden Sonnenmassen schwer. 2022 folgte das Bild des Schwarzen Lochs im Zentrum unserer Milchstraße, Sagittarius A*, mit etwa 4 Millionen Sonnenmassen. Größe und Form des Schattens passten zur allgemeinen Relativität.",
+      "## Die Falle: Staubsauger des Alls",
+      "Schwarze Löcher saugen nicht. In großer Entfernung wirkt ein Schwarzes Loch genau so wie jede andere Masse gleicher Größe. Würde die Sonne durch ein Wunder zu einem Schwarzen Loch mit 3 Kilometern Radius, liefe die Erde auf genau derselben Bahn weiter. Es würde nur dunkel und kalt. Gefährlich wird es erst aus der Nähe, wo die Gezeitenkräfte riesig werden.",
+      "## Wie es weitergeht",
+      "Wenn zwei Schwarze Löcher einander umkreisen und verschmelzen, erzittert die Raumzeit selbst. 2015 wurde dieses Zittern zum ersten Mal gemessen."
+     ],
+     "key": [
+      "Schwarzschild-Radius r = 2GM/c²: Sonne etwa 3 km, Erde etwa 9 mm.",
+      "Aus dem Ereignishorizont entkommt nichts, auch kein Licht.",
+      "2019 erstes Bild (M87*), 2022 Sagittarius A* im Zentrum der Milchstraße.",
+      "Aus der Ferne wirkt ein Schwarzes Loch wie jede gleich schwere Masse."
+     ],
+     "src": [
+      {
+       "n": "Event Horizon Telescope Collaboration (2019): First M87 Event Horizon Telescope Results I, Astrophysical Journal Letters 875",
+       "u": "https://doi.org/10.3847/2041-8213/ab0ec7"
+      },
+      {
+       "n": "Einstein (1916): Die Grundlage der allgemeinen Relativitätstheorie, Annalen der Physik 49, 769–822",
+       "u": "https://doi.org/10.1002/andp.19163540702"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Schwarzes Loch",
+       "b": "Bereich der Raumzeit, aus dem wegen extremer Krümmung nichts entkommen kann.",
+       "id": "relativ.m6.l1.k1"
+      },
+      {
+       "f": "Ereignishorizont",
+       "b": "Grenze eines Schwarzen Lochs, hinter der alle Weltlinien nach innen führen.",
+       "id": "relativ.m6.l1.k2"
+      },
+      {
+       "f": "Schwarzschild-Radius",
+       "b": "r = 2GM/c²; Radius des Horizonts eines nicht rotierenden Schwarzen Lochs.",
+       "id": "relativ.m6.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Der Schwarzschild-Radius ist proportional zur Masse. Die Sonne hätte etwa 3 km. Welchen Radius in km hätte ein Schwarzes Loch mit 10 Sonnenmassen?",
+       "a": 30,
+       "unit": "km",
+       "tol": 1,
+       "e": "Doppelte Masse, doppelter Radius: 10 · 3 km = 30 km.",
+       "s": 1,
+       "id": "relativ.m6.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was ist der Ereignishorizont?",
+       "o": [
+        "Die Grenze, hinter der nichts mehr entkommt",
+        "Die Oberfläche eines Sterns aus Eisen",
+        "Der Rand der Milchstraße",
+        "Die größte Entfernung, die ein Teleskop überhaupt sehen kann"
+       ],
+       "a": 0,
+       "e": "Innerhalb des Horizonts führen alle Weltlinien nach innen, auch die des Lichts.",
+       "s": 1,
+       "id": "relativ.m6.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was zeigt das Bild des Event Horizon Telescope von 2019?",
+       "o": [
+        "Einen hellen Ring um einen dunklen Schatten",
+        "Die Oberfläche des Schwarzen Lochs hinter dem Horizont",
+        "Einen Stern, der Licht aussendet",
+        "Ein Loch im Weltraum ohne Umgebung"
+       ],
+       "a": 0,
+       "e": "Zu sehen ist heißes Gas, dessen Licht um das Schwarze Loch gebogen wird. Der dunkle Schatten markiert den Bereich um den Horizont.",
+       "s": 2,
+       "id": "relativ.m6.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Was würde mit der Erdbahn passieren, wenn die Sonne zu einem Schwarzen Loch gleicher Masse würde?",
+       "o": [
+        "Sie bliebe gleich",
+        "Die Erde würde sofort hineingezogen",
+        "Die Erde flöge davon",
+        "Die Bahn würde viel enger"
+       ],
+       "a": 0,
+       "e": "Aus der Entfernung zählt nur die Masse. Die Bahn bliebe gleich, nur Licht und Wärme fehlten.",
+       "s": 3,
+       "id": "relativ.m6.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was sieht ein ferner Beobachter, wenn eine Uhr auf den Horizont zufällt?",
+       "o": [
+        "Sie tickt immer langsamer",
+        "Sie tickt immer schneller",
+        "Sie verschwindet sofort",
+        "Sie tickt ganz normal weiter"
+       ],
+       "a": 0,
+       "e": "Die gravitative Zeitdilatation wird am Horizont extrem. Von außen scheint die Uhr dort fast stehen zu bleiben.",
+       "s": 3,
+       "id": "relativ.m6.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m6.l2",
+     "title": "Gravitationswellen",
+     "min": 9,
+     "goal": "Du verstehst, was Gravitationswellen sind, wie LIGO sie misst und was die erste Messung 2015 bedeutete.",
+     "body": [
+      "Am 14. September 2015, um 11:50 Uhr deutscher Zeit, schlugen zwei Detektoren in den USA fast gleichzeitig aus, einer in Louisiana, einer im Bundesstaat Washington, 3000 Kilometer voneinander entfernt. Das Signal dauerte zwei Zehntelsekunden. Es war 1,3 Milliarden Jahre unterwegs gewesen. Seine Quelle: zwei Schwarze Löcher, die miteinander verschmolzen.",
+      "## Wellen der Raumzeit",
+      "Die allgemeine Relativitätstheorie sagt: Wenn Massen beschleunigt werden, breiten sich Änderungen der Raumzeitkrümmung als Wellen aus, mit Lichtgeschwindigkeit. Eine Gravitationswelle dehnt und staucht den Raum quer zu ihrer Richtung, abwechselnd in der einen und der anderen Richtung. Einstein sagte sie 1916 voraus, hielt sie aber für zu schwach, um sie je zu messen.",
+      "Den ersten indirekten Beweis lieferte ein Doppelpulsar, 1974 von Russell Hulse und Joseph Taylor entdeckt. Seine beiden Sterne kommen sich langsam näher, genau so schnell, wie es die Abstrahlung von Gravitationswellen vorhersagt. Dafür gab es 1993 den Nobelpreis.",
+      "## Wie LIGO misst",
+      "Die LIGO-Detektoren sind riesige Michelson-Interferometer, die direkten Nachfahren des Experiments aus Modul 1. Zwei Arme, je 4 Kilometer lang, stehen senkrecht zueinander. Laserlicht läuft in ihnen hin und her. Läuft eine Gravitationswelle durch, wird ein Arm etwas länger und der andere kürzer, und das Interferenzmuster ändert sich. Die Änderung 2015 betrug etwa ein Tausendstel des Durchmessers eines Protons.",
+      "Die zwei Schwarzen Löcher hatten etwa 36 und 29 Sonnenmassen. Das verschmolzene Loch hatte nur 62. Drei Sonnenmassen waren in Bruchteilen einer Sekunde als Gravitationswellen abgestrahlt worden, nach E = mc². 2017 erhielten Rainer Weiss, Barry Barish und Kip Thorne dafür den Nobelpreis.",
+      "## Die Falle: Man hört das Universum",
+      "Oft heißt es, LIGO habe die Verschmelzung „gehört“. Gravitationswellen sind kein Schall, sie brauchen kein Medium und laufen auch durch das Vakuum. Ihre Frequenz lag aber zufällig im Hörbereich, zwischen 35 und 250 Schwingungen pro Sekunde. Wandelt man das Signal in Töne um, klingt es wie ein kurzes, ansteigendes Zwitschern. Das ist eine Übersetzung, kein echtes Geräusch.",
+      "## Wie es weitergeht",
+      "Von Schwarzen Löchern zu den größten Skalen überhaupt: Was sagt die allgemeine Relativität über das Universum als Ganzes?"
+     ],
+     "key": [
+      "Gravitationswellen sind sich mit c ausbreitende Verformungen der Raumzeit.",
+      "Indirekt nachgewiesen am Doppelpulsar (1974), direkt von LIGO am 14. September 2015.",
+      "LIGO ist ein Laser-Interferometer mit 4 km langen Armen.",
+      "Bei der Verschmelzung wurden 3 Sonnenmassen als Wellenenergie abgestrahlt."
+     ],
+     "src": [
+      {
+       "n": "LIGO Scientific Collaboration und Virgo Collaboration (2016): Observation of Gravitational Waves from a Binary Black Hole Merger, Physical Review Letters 116",
+       "u": "https://doi.org/10.1103/PhysRevLett.116.061102"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Gravitationswelle",
+       "b": "Wellenförmige Änderung der Raumzeitkrümmung, die sich mit Lichtgeschwindigkeit ausbreitet.",
+       "id": "relativ.m6.l2.k1"
+      },
+      {
+       "f": "LIGO",
+       "b": "Laser Interferometer Gravitational-Wave Observatory; zwei Detektoren in den USA.",
+       "id": "relativ.m6.l2.k2"
+      },
+      {
+       "f": "Doppelpulsar",
+       "b": "Zwei sich umkreisende Neutronensterne; ihr Annähern bestätigte Gravitationswellen indirekt.",
+       "id": "relativ.m6.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was ist eine Gravitationswelle?",
+       "o": [
+        "Eine sich ausbreitende Verformung der Raumzeit",
+        "Eine Schallwelle im Weltraum",
+        "Eine Welle aus Gravitationsteilchen in der Luft der Erde",
+        "Eine Flutwelle durch den Mond"
+       ],
+       "a": 0,
+       "e": "Gravitationswellen sind Schwingungen der Raumzeitkrümmung, die sich mit c ausbreiten.",
+       "s": 1,
+       "id": "relativ.m6.l2.q1"
+      },
+      {
+       "t": "num",
+       "q": "Zwei Schwarze Löcher mit 36 und 29 Sonnenmassen verschmelzen zu einem mit 62 Sonnenmassen. Wie viele Sonnenmassen wurden als Gravitationswellen abgestrahlt?",
+       "a": 3,
+       "unit": "Sonnenmassen",
+       "tol": 0.1,
+       "e": "36 + 29 − 62 = 3 Sonnenmassen, umgewandelt in Energie der Gravitationswellen.",
+       "s": 2,
+       "id": "relativ.m6.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Welches Messprinzip nutzt LIGO?",
+       "o": [
+        "Ein Laser-Interferometer mit zwei Armen",
+        "Eine riesige Waage",
+        "Ein Radioteleskop",
+        "Ein Seismometer, das tief im Fels Erschütterungen misst"
+       ],
+       "a": 0,
+       "e": "Wie Michelson und Morley nutzt LIGO zwei senkrechte Arme und vergleicht die Laufzeiten des Lichts.",
+       "s": 2,
+       "id": "relativ.m6.l2.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum kann man das LIGO-Signal als Ton abspielen?",
+       "o": [
+        "Seine Frequenz liegt zufällig im Hörbereich",
+        "Gravitationswellen sind eine besondere Art von Schallwellen",
+        "Schwarze Löcher machen Geräusche",
+        "Die Detektoren haben Mikrofone"
+       ],
+       "a": 0,
+       "e": "Die Wellen schwingen 35- bis 250-mal pro Sekunde. Das kann man in hörbaren Schall übersetzen.",
+       "s": 3,
+       "id": "relativ.m6.l2.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Was bestätigte die Messung von 2015?",
+       "o": [
+        "Gravitationswellen existieren",
+        "Schwarze Löcher können verschmelzen",
+        "Gravitationswellen sind schneller als Licht",
+        "Einstein irrte bei der Raumzeit"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Die Messung zeigte Gravitationswellen und verschmelzende Schwarze Löcher. Sie passte zur allgemeinen Relativität.",
+       "s": 3,
+       "id": "relativ.m6.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m6.l3",
+     "title": "Das expandierende Universum",
+     "min": 9,
+     "goal": "Du verstehst, wie die allgemeine Relativität das Universum als Ganzes beschreibt, was Expansion bedeutet und was beim Urknall geschah.",
+     "body": [
+      "1917 wandte Einstein seine neue Theorie auf das ganze Universum an und bekam ein Ergebnis, das ihm nicht gefiel: Ein Universum voller Materie kann nicht stillstehen. Es muss sich ausdehnen oder zusammenziehen. Damals hielt man das Universum für ewig und unveränderlich. Einstein fügte deshalb einen zusätzlichen Term in seine Gleichungen ein, die kosmologische Konstante, um es festzuhalten.",
+      "## Das Universum dehnt sich aus",
+      "Der russische Mathematiker Alexander Friedmann (1922) und der belgische Priester und Physiker Georges Lemaître (1927) zeigten, dass Einsteins Gleichungen ein expandierendes Universum erlauben. 1929 fand Edwin Hubble mit dem größten Teleskop der Welt: Fast alle Galaxien entfernen sich von uns, und zwar umso schneller, je weiter sie entfernt sind. Einstein gab die kosmologische Konstante auf. Er soll sie später die „größte Eselei seines Lebens“ genannt haben, belegt ist das aber nur aus zweiter Hand.",
+      "Spult man die Expansion zurück, war alles früher dichter und heißer. Vor etwa 13,8 Milliarden Jahren war das Universum extrem dicht und heiß: der Urknall.",
+      "## Raum dehnt sich, nicht Galaxien fliegen",
+      "Die Expansion ist keine Bewegung von Galaxien durch einen festen Raum. Der Raum selbst dehnt sich, wie ein Hefeteig, in dem die Rosinen auseinanderrücken. Von jeder Rosine aus scheinen sich alle anderen zu entfernen, die fernen schneller. Es gibt keinen Mittelpunkt. Sehr ferne Galaxien entfernen sich dabei schneller als Licht. Das verletzt die spezielle Relativität nicht, denn keine Galaxie überholt einen Lichtstrahl in ihrer Nähe.",
+      "1998 kam die nächste Überraschung: Messungen an fernen Sternexplosionen zeigten, dass die Expansion sich beschleunigt. Die Ursache nennt man dunkle Energie. Sie wirkt genau wie Einsteins kosmologische Konstante. Seine „Eselei“ kehrte zurück. Was dunkle Energie physikalisch ist, weiß bis heute niemand.",
+      "## Die Falle: eine Explosion im Raum",
+      "Das Wort Urknall weckt das Bild einer Bombe, die an einem Punkt im leeren Raum explodiert. Doch der Urknall geschah nicht an einem Ort im Raum. Der Raum selbst war überall dicht und heiß, und er hat sich seitdem ausgedehnt. Und was „vor“ dem Urknall war oder ob diese Frage Sinn hat, kann die allgemeine Relativität nicht sagen. Ihre Gleichungen versagen dort.",
+      "## Wie es weitergeht",
+      "Im Inneren Schwarzer Löcher und am Urknall sagen Einsteins Gleichungen unendliche Werte voraus. Das ist ein Zeichen: Hier endet die Theorie. In der letzten Lektion geht es um diese Grenze und um den Weg, der von hier zur Quantenphysik führt."
+     ],
+     "key": [
+      "Einsteins Gleichungen verlangen ein sich änderndes Universum.",
+      "Friedmann und Lemaître sagten die Expansion voraus, Hubble beobachtete sie 1929.",
+      "Der Raum selbst dehnt sich; es gibt keinen Mittelpunkt.",
+      "Seit 1998: Die Expansion beschleunigt sich; die Ursache heißt dunkle Energie."
+     ],
+     "src": [
+      {
+       "n": "Hubble (1929): A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae, PNAS 15",
+       "u": "https://doi.org/10.1073/pnas.15.3.168"
+      },
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Expansion des Universums",
+       "b": "Ausdehnung des Raums selbst; ferne Galaxien entfernen sich umso schneller, je weiter sie entfernt sind.",
+       "id": "relativ.m6.l3.k1"
+      },
+      {
+       "f": "Urknall",
+       "b": "Heißer, dichter Anfangszustand des Universums vor etwa 13,8 Milliarden Jahren.",
+       "id": "relativ.m6.l3.k2"
+      },
+      {
+       "f": "Dunkle Energie",
+       "b": "Unbekannte Ursache der beschleunigten Expansion; wirkt wie die kosmologische Konstante.",
+       "id": "relativ.m6.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was beobachtete Hubble 1929?",
+       "o": [
+        "Fernere Galaxien entfernen sich schneller",
+        "Alle Galaxien kommen langsam auf die Milchstraße zu",
+        "Die Milchstraße ist die einzige Galaxie",
+        "Galaxien stehen fest am Himmel"
+       ],
+       "a": 0,
+       "e": "Die Fluchtgeschwindigkeit wächst mit der Entfernung. Das ist das Kennzeichen eines expandierenden Universums.",
+       "s": 1,
+       "id": "relativ.m6.l3.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Wo liegt der Mittelpunkt der Expansion des Universums?",
+       "o": [
+        "Es gibt keinen",
+        "In der Milchstraße",
+        "Am Rand des Universums",
+        "Im Zentrum der Galaxie M87"
+       ],
+       "a": 0,
+       "e": "Wie bei Rosinen im Teig: Von jedem Punkt aus sieht die Expansion gleich aus. Einen Mittelpunkt gibt es nicht.",
+       "s": 2,
+       "id": "relativ.m6.l3.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Sehr ferne Galaxien entfernen sich schneller als Licht. Warum verletzt das die spezielle Relativität nicht?",
+       "o": [
+        "Der Raum dehnt sich, sie überholen kein Licht",
+        "Galaxien haben insgesamt keine Masse",
+        "Die spezielle Relativität gilt nur auf der Erde",
+        "Das Licht wird dort ebenfalls schneller"
+       ],
+       "a": 0,
+       "e": "Die Grenze c gilt für Bewegung durch den Raum. Die Ausdehnung des Raums selbst ist nicht begrenzt.",
+       "s": 2,
+       "id": "relativ.m6.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Was zeigten Messungen 1998 über die Expansion?",
+       "o": [
+        "Sie wird schneller",
+        "Sie hat aufgehört",
+        "Sie kehrt sich gerade um",
+        "Sie war nur eine Täuschung"
+       ],
+       "a": 0,
+       "e": "Die Expansion beschleunigt sich. Dafür gab es 2011 den Nobelpreis.",
+       "s": 2,
+       "id": "relativ.m6.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Wie beschreibt die Kosmologie den Urknall?",
+       "o": [
+        "Als Zustand, in dem der ganze Raum dicht und heiß war",
+        "Als gewaltige Explosion an einem Punkt im leeren Weltraum",
+        "Als Zusammenstoß zweier Galaxien",
+        "Als Entstehung der Sonne"
+       ],
+       "a": 0,
+       "e": "Der Urknall war kein Ereignis an einem Ort. Überall war der Raum dicht und heiß.",
+       "s": 3,
+       "id": "relativ.m6.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "relativ.m6.l4",
+     "title": "Wo Einstein endet",
+     "min": 9,
+     "goal": "Du kennst die Grenzen der Relativitätstheorie, weißt, warum sie und die Quantenphysik noch nicht zusammenpassen, und kannst den roten Faden des Kurses wiedergeben.",
+     "body": [
+      "Die Relativitätstheorie hat jede Prüfung bestanden: Myonen, Atomuhren, GPS, Merkur, Sternenlicht, Gravitationswellen, Schwarze Löcher. Trotzdem wissen Physiker, dass sie nicht das letzte Wort ist. Denn sie widerspricht der zweiten großen Theorie des 20. Jahrhunderts, der Quantenphysik, die alles im ganz Kleinen erklärt.",
+      "## Singularitäten",
+      "Im Zentrum eines Schwarzen Lochs und am Anfang des Universums sagen Einsteins Gleichungen unendliche Dichte und unendliche Krümmung voraus: eine Singularität. Unendlich ist in der Physik kein Messwert, sondern ein Warnsignal. Es heißt, dass die Theorie dort ihren Gültigkeitsbereich verlässt. Gerade dort, wo Masse auf winzigsten Raum gepresst ist, müssten die Gesetze der Quantenphysik gelten, und die kennt die allgemeine Relativität nicht.",
+      "## Zwei Theorien, ein Widerspruch",
+      "In der Relativitätstheorie ist die Raumzeit eine glatte, stetige Bühne, die sich krümmt. In der Quantenphysik sind Größen gequantelt, also in Portionen aufgeteilt, und unscharf. Es gibt Zufall und Überlagerungen. Wie eine Raumzeit aussieht, die selbst quantenhaft ist, weiß niemand. Kandidaten für eine Quantengravitation gibt es, etwa die Stringtheorie und die Schleifenquantengravitation, aber keine ist durch Experimente bestätigt.",
+      "Einen Hinweis gab 1974 Stephen Hawking: Wendet man die Quantenphysik am Rand eines Schwarzen Lochs an, strahlt es schwach und verliert langsam Masse. Diese Hawking-Strahlung ist bisher nicht gemessen worden, sie ist für echte Schwarze Löcher viel zu schwach. Doch sie zeigt: Am Horizont treffen sich Relativität, Quantenphysik und Wärmelehre.",
+      "## Die Falle: Relativität ist widerlegt",
+      "„Einstein hatte unrecht“ liest man in manchen Schlagzeilen. Das ist falsch. Eine Theorie mit Grenzen ist nicht widerlegt, sie hat einen Gültigkeitsbereich. Newtons Physik ist in der Relativität als Grenzfall enthalten, und genau so wird jede künftige Theorie die Relativität für Sterne, Satelliten und Galaxien enthalten müssen. Sie hat jede Messung der letzten hundert Jahre bestanden.",
+      "## Rückblick auf den Kurs",
+      "Am Anfang stand eine Frage, die sich ein 16-Jähriger stellte: Was sähe ich, wenn ich neben einem Lichtstrahl herritte? Von dort aus bist du Einsteins Weg gefolgt. Bewegung ist relativ, Licht nicht, und deshalb sind Gleichzeitigkeit, Zeit und Länge relativ (Module 1 und 2). Raum und Zeit verschmelzen zur Raumzeit mit einem Abstand, auf den sich alle einigen, und c ist die Grenze von Ursache und Wirkung (Modul 3). Masse ist Energie, und Licht ist Energie ohne Masse, die immer mit c fliegt; darum kann niemand neben ihm herreiten (Modul 4). Schwerkraft ist gekrümmte Raumzeit, Zeit vergeht unten langsamer, und GPS rechnet damit (Modul 5). An den Extremen warten Schwarze Löcher, Gravitationswellen, das expandierende Universum und die Grenze der Theorie (Modul 6).",
+      "Der rote Faden: Einstein nahm zwei einfache Prinzipien ernst, das Relativitätsprinzip und die Konstanz von c, und folgte ihnen, auch als sie das Selbstverständliche umstürzten. Absolute Zeit und absoluter Raum fielen. An ihre Stelle trat eine Raumzeit, die von Materie geformt wird.",
+      "## Wie es weitergeht",
+      "Der nächste Kurs geht in die andere Richtung: ins ganz Kleine. Die Quantenphysik beginnt, wo Physik-Grundlagen aufhörte, beim Licht, das sich mal wie eine Welle und mal wie ein Teilchen verhält. Ihr Ziel und das der Relativität ist am Ende dasselbe: eine Beschreibung der Natur, die vom Atom bis zum Universum trägt."
+     ],
+     "key": [
+      "Singularitäten zeigen die Grenze der allgemeinen Relativität.",
+      "Relativität und Quantenphysik passen noch nicht zusammen; Quantengravitation ist ungelöst.",
+      "Hawking-Strahlung verbindet beide Theorien, ist aber noch nicht gemessen.",
+      "Eine Theorie mit Grenzen ist nicht widerlegt; Newton ist Grenzfall von Einstein."
+     ],
+     "src": [
+      {
+       "n": "Einstein Online: Relativitätstheorie verständlich erklärt (Max-Planck-Institut für Gravitationsphysik)",
+       "u": "https://www.einstein-online.info/"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band I (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Singularität",
+       "b": "Punkt, an dem eine Theorie unendliche Werte liefert; Zeichen, dass sie dort nicht mehr gilt.",
+       "id": "relativ.m6.l4.k1"
+      },
+      {
+       "f": "Quantengravitation",
+       "b": "Gesuchte Theorie, die allgemeine Relativität und Quantenphysik vereint.",
+       "id": "relativ.m6.l4.k2"
+      },
+      {
+       "f": "Hawking-Strahlung",
+       "b": "Vorhergesagte schwache Strahlung Schwarzer Löcher durch Quanteneffekte am Horizont.",
+       "id": "relativ.m6.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was bedeutet eine Singularität in einer physikalischen Theorie?",
+       "o": [
+        "Die Theorie stößt an ihre Grenzen",
+        "Ein besonders genauer Messwert für die Dichte",
+        "Ein Fehler im Teleskop",
+        "Ein besonders ruhiger Ort im All"
+       ],
+       "a": 0,
+       "e": "Unendliche Werte zeigen, dass die Theorie dort nicht mehr gilt und eine bessere gebraucht wird.",
+       "s": 1,
+       "id": "relativ.m6.l4.q1"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Aussagen über Quantengravitation stimmen?",
+       "o": [
+        "Es gibt mehrere Kandidaten-Theorien",
+        "Keine ist bisher experimentell bestätigt",
+        "Die Stringtheorie ist bewiesen",
+        "Einstein hat sie 1915 gefunden"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Stringtheorie und Schleifenquantengravitation sind Kandidaten. Eine bestätigte Theorie gibt es noch nicht.",
+       "s": 2,
+       "id": "relativ.m6.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was sagte Hawking 1974 über Schwarze Löcher voraus?",
+       "o": [
+        "Sie strahlen schwach und verlieren Masse",
+        "Sie sind in Wahrheit hell leuchtende Sterne",
+        "Sie existieren nicht wirklich",
+        "Sie bewegen sich schneller als Licht"
+       ],
+       "a": 0,
+       "e": "Mit Quanteneffekten am Horizont strahlt ein Schwarzes Loch ganz schwach. Gemessen wurde das bisher nicht.",
+       "s": 2,
+       "id": "relativ.m6.l4.q3"
+      },
+      {
+       "t": "order",
+       "q": "Bringe die Theorien in die Reihenfolge, in der sie aufgestellt wurden.",
+       "o": [
+        "Newtons Gravitationsgesetz",
+        "Spezielle Relativitätstheorie",
+        "Allgemeine Relativitätstheorie",
+        "Hawking-Strahlung"
+       ],
+       "e": "1687 Newton, 1905 spezielle, 1915 allgemeine Relativitätstheorie, 1974 Hawking-Strahlung.",
+       "s": 2,
+       "id": "relativ.m6.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was folgt daraus, dass die Relativität im Inneren Schwarzer Löcher versagt?",
+       "o": [
+        "Sie hat einen Gültigkeitsbereich",
+        "Sie ist vollständig widerlegt",
+        "GPS funktioniert nicht richtig",
+        "Myonen erreichen den Boden nicht"
+       ],
+       "a": 0,
+       "e": "Wie Newton ist auch Einstein ein Grenzfall einer noch unbekannten Theorie. Wo sie getestet wurde, stimmt sie.",
+       "s": 3,
+       "id": "relativ.m6.l4.q5"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

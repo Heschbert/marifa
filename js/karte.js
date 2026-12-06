@@ -21,7 +21,7 @@
   function areaLab(c) { if (c.k === "wonder") return WSET.filter(function (x) { return x[0] === c.w; })[0][1]; return RLAB[c.r] || c.r; }
   var WTYP = { neu: "Neues Weltwunder (2007)", antik: "Antikes Weltwunder", natur: "Naturwunder (2011)", modern: "Modernes Weltwunder (1994)" }, WORD = ["neu", "antik", "natur", "modern"];
   /* Symbol eines Weltwunders (eigene Linienzeichnung 24×24, alle im gleichen Stil) */
-  function icoSvg(it, cls) { return '<svg class="' + (cls || "kwbig") + '" viewBox="0 0 24 24" aria-hidden="true"><path d="' + it.ico + '"/></svg>'; }
+  function icoSvg(it, cls) { return '<svg class="' + (cls || "kwic") + '" viewBox="0 0 24 24" aria-hidden="true"><path d="' + it.ico + '"/></svg>'; }
   function lands(it) { return [it.a].concat(it.ax || []); }
   var PACK = 7;
   function cfg() { var s = S().settings; s.map = s.map || {}; var m = s.map; m.k = m.k || "land"; m.r = m.r || "Europa"; m.mode = m.mode || "learn"; if (!WSET.some(function (w) { return w[0] === m.w; })) m.w = "neu"; return m; }
@@ -257,7 +257,7 @@
   function promptOf(it) {
     if (it.k === "land") return flag(it.a) + "<span>Wo liegt <b>" + esc(it.n) + "</b>?</span>";
     if (it.k === "cap") return flag(it.a) + "<span>Wo liegt <b>" + esc(it.n) + '</b>? <span class="mute">(' + esc(it.land) + ")</span></span>";
-    if (it.k === "wonder") return icoSvg(it, "kwbig sm") + '<span>Wo liegt <b>' + esc(it.n) + "</b>?</span>";
+    if (it.k === "wonder") return icoSvg(it, "kwic sm") + '<span>Wo liegt <b>' + esc(it.n) + "</b>?</span>";
     if (it.k === "river") return "<span>Wo fließt der Fluss <b>" + esc(it.n) + "</b>?</span>";
     return "<span>Wo liegt das Gebirge <b>" + esc(it.n) + "</b>?</span>";
   }
@@ -385,7 +385,7 @@
     p.forEach(function (it) { if (!isPt(it.k)) show[it.id] = "lbl"; else lands(it).forEach(function (a) { focus[a] = 1; }); });
     var mapH = draw({ vb: vb, lim: G.lim, k: c.k, focus: focus, show: show, dots: isPt(c.k) ? p.map(function (it) { return { x: it.x, y: it.y, cls: "ok", ico: it.ico }; }) : null,
       labels: p.map(function (it) { return labelFor(it, "ok", 0.95); }) });
-    var list = p.map(function (it) { return '<li>' + flag(it.a) + "<b>" + esc(it.n) + "</b>" + (isPt(it.k) ? ' <span class="mute">' + esc(it.land) + "</span>" : "") + (sure(it) ? ' <span class="okc">✓</span>' : "") + (it.k === "wonder" ? '<div class="kwinfo">' + icoSvg(it) + '<span><span class="kwt ' + it.t + '">' + WTYP[it.t] + "</span> " + esc(it.i) + "</span></div>" : "") + "</li>"; }).join("");
+    var list = p.map(function (it) { return '<li>' + flag(it.a) + "<b>" + esc(it.n) + "</b>" + (isPt(it.k) ? ' <span class="mute">' + esc(it.land) + "</span>" : "") + (sure(it) ? ' <span class="okc">✓</span>' : "") + (it.k === "wonder" ? '<div class="kwfact">' + icoSvg(it) + '<span><span class="kwtag ' + it.t + '">' + WTYP[it.t] + "</span> " + esc(it.i) + "</span></div>" : "") + "</li>"; }).join("");
     showPage('<div class="topbar"><button class="ghost" data-act="kstart">‹ Übersicht</button><span class="chip">' + esc(p.name) + "</span></div>" +
       '<p class="kq">Schau dir die Lage an. Danach übst du.</p>' + mapBox(mapH) + '<ul class="klist">' + list + "</ul>" +
       '<div class="nextbar">' + btn("kprac", "Jetzt üben", { primary: true, data: { p: d.p } }) + "</div>", null);
@@ -493,7 +493,7 @@
     var msg = ok ? '<div class="fb ok"><b class="h">Richtig' + (gain ? " · +" + gain + " XP" : "") + "</b>" + (isPt(it.k) ? "<p>" + (q.km < 20 ? "Genau getroffen." : q.km > KM_OK && q.inLand ? "Richtiges Land getroffen. " + (it.k === "wonder" ? "Es liegt" : "Die Stadt liegt") + " etwa " + kmText(q.km) + " entfernt (" + (it.k === "wonder" ? "Plakette" : "grüner Punkt") + ")." : "Etwa " + kmText(q.km) + " daneben, zählt als Treffer.") + "</p>" : "") + "</div>"
       : '<div class="fb bad"><b class="h">Nicht ganz</b><p>' + (isPt(it.k) ? "Dein Tipp (rot) liegt etwa " + kmText(q.km) + " daneben. " + esc(it.n) + " ist " + (it.k === "wonder" ? "die goldene Plakette." : "der grüne Punkt.") : "Du hast <b>" + esc(what || "") + "</b> getippt. " + esc(it.n) + " ist grün.") +
         (G.mode === "learn" ? " Kommt gleich noch einmal." : "") + "</p></div>";
-    if (it.k === "wonder") msg = msg.slice(0, -6) + '<div class="kwinfo">' + icoSvg(it) + '<span><span class="kwt ' + it.t + '">' + WTYP[it.t] + "</span> " + esc(it.i) + "</span></div></div>";
+    if (it.k === "wonder") msg = msg.slice(0, -6) + '<div class="kwfact">' + icoSvg(it) + '<span><span class="kwtag ' + it.t + '">' + WTYP[it.t] + "</span> " + esc(it.i) + "</span></div></div>";
     if (!ok) reveal(it, q);
     render(msg);
   }

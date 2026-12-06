@@ -33,6 +33,12 @@
    "ico": "⚛"
   },
   {
+   "id": "relativ",
+   "file": "relativ.json",
+   "fac": "physik",
+   "ico": "🌌"
+  },
+  {
    "id": "wkeit",
    "file": "wkeit.json",
    "fac": "mathe",

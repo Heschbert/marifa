@@ -1,6 +1,6 @@
 /* Interaktive Elemente für Kurslektionen (Animationen und Simulationen).
    In einer Lektion: "figs": [{ "after": <Absatz>, "w": "<name>", "cap": "<Bildunterschrift>" }].
-   Vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, ecublock, ecustate, crank, dtc, uds, iumpr, sae, lambda, pipe, slo, wurf, pendel, welle, ohm, brechung.
+   Vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, ecublock, ecustate, crank, dtc, uds, iumpr, sae, lambda, pipe, slo, wurf, pendel, welle, ohm, brechung, lichtuhr, zwilling, gps.
    Alles läuft lokal im Browser, ohne externe Bibliotheken. Bedienung über data-act / data-input (CSP-tauglich). */
 (function () {
   "use strict";
@@ -641,4 +641,72 @@
   }
   H.kwba = function (i) { drawBrech(i.dataset.id); };
   H.kwbrd = function (d) { ST[d.id].up = false; drawBrech(d.id); }; H.kwbru = function (d) { ST[d.id].up = true; drawBrech(d.id); };
+
+  /* ---------- Relativität: Lichtuhr (ruhend und bewegt) ---------- */
+  W.lichtuhr = function (id) {
+    ST[id] = { t0: performance.now() };
+    el(id).innerHTML = range(id, "kwlu", 0, 0.95, 0.05, 0.6, "Geschwindigkeit der rechten Uhr") + '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 150"></svg><div class="kwstat" id="' + id + '-s"></div>';
+    H.kwlu(el(id).querySelector("input"));
+    (function tick() { if (!el(id)) return; drawLU(id); requestAnimationFrame(tick); })();
+  };
+  H.kwlu = function (inp) {
+    var id = inp.dataset.id, b = +inp.value, S = ST[id], g = 1 / Math.sqrt(1 - b * b);
+    S.b = b; S.g = g; S.t0 = performance.now();
+    el(id + "-kwluv").textContent = fmt(b, 2) + " c";
+    el(id + "-s").innerHTML = "γ = <b>" + fmt(g, 2) + "</b> · Während die ruhende Uhr 10-mal tickt, tickt die bewegte <b>" + fmt(10 / g, 1) + "</b>-mal" +
+      '<br><span class="small mute">Das Licht ist in beiden Uhren gleich schnell, läuft rechts aber im Zickzack.</span>';
+  };
+  function drawLU(id) {
+    var S = ST[id], t = (performance.now() - S.t0) / 1000, T0 = 2.4, h = 100, top = 25, bot = top + h;
+    function y(T) { var f = (t % T) / T; return f < 0.5 ? bot - f * 2 * h : top + (f - 0.5) * 2 * h; }
+    var y1 = y(T0), T1 = T0 * S.g, x0 = 160, span = 120, vx = S.b * 2 * h / T0, xs = x0 + ((t * vx) % span);
+    var y2 = y(T1), trail = "", n = 40, px = -1;
+    /* Spur des Lichts: Zickzack (Licht läuft für den ruhenden Beobachter schräg) */
+    for (var i = n; i >= 0; i--) { var tt = t - i * 0.04; if (tt < 0) continue; var ff = (tt % T1) / T1, yy = ff < 0.5 ? bot - ff * 2 * h : top + (ff - 0.5) * 2 * h, xx = x0 + ((tt * vx) % span); trail += (px >= 0 && xx >= px ? "L" : "M") + xx.toFixed(1) + " " + yy.toFixed(1); px = xx; }
+    el(id + "-g").innerHTML = '<text x="35" y="14" class="kwt">ruhend</text><text x="190" y="14" class="kwt">bewegt</text>' +
+      '<line x1="30" x2="70" y1="' + top + '" y2="' + top + '" class="kwbr"/><line x1="30" x2="70" y1="' + bot + '" y2="' + bot + '" class="kwbr"/><circle class="kwdot" r="5" cx="50" cy="' + y1.toFixed(1) + '"/>' +
+      '<path d="' + trail + '" class="kwline" style="opacity:.45;stroke-width:1.5"/>' +
+      '<line x1="' + (xs - 20) + '" x2="' + (xs + 20) + '" y1="' + top + '" y2="' + top + '" class="kwbr"/><line x1="' + (xs - 20) + '" x2="' + (xs + 20) + '" y1="' + bot + '" y2="' + bot + '" class="kwbr"/><circle class="kwdot" r="5" cx="' + xs.toFixed(1) + '" cy="' + y2.toFixed(1) + '"/>';
+  }
+
+  /* ---------- Relativität: Zwillingsreise ---------- */
+  var ZIELE = [["Proxima Centauri", 4.24], ["Sirius", 8.6], ["Wega", 25], ["Galaxienzentrum", 26000]];
+  W.zwilling = function (id) {
+    ST[id] = { z: 0 };
+    el(id).innerHTML = '<div class="kwrow">' + ZIELE.map(function (z, i) { return '<button class="btn kwb" data-act="kwzz" data-id="' + id + '" data-z="' + i + '">' + z[0] + "</button>"; }).join("") + "</div>" +
+      range(id, "kwzv", 0.1, 0.999, 0.001, 0.8, "Geschwindigkeit") + '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 64"></svg><div class="kwstat" id="' + id + '-s"></div>';
+    drawZw(id);
+  };
+  function yrs(x) { return x >= 100 ? fmt(x, 0) : fmt(x, 1); }
+  function drawZw(id) {
+    var S = ST[id], z = ZIELE[S.z], v = val(id, "kwzv"), g = 1 / Math.sqrt(1 - v * v), te = 2 * z[1] / v, tr = te / g;
+    el(id + "-kwzvv").textContent = fmt(v, 3) + " c";
+    [].forEach.call(el(id).querySelectorAll(".kwrow button"), function (x, i) { x.classList.toggle("primary", i === S.z); });
+    el(id + "-g").innerHTML = '<text x="0" y="12" class="kwt">Erde</text><rect x="70" y="3" width="230" height="12" rx="6" class="kwtrack"/><rect x="70" y="3" width="230" height="12" rx="6" class="kwbar"/>' +
+      '<text x="0" y="34" class="kwt">Reisende</text><rect x="70" y="25" width="230" height="12" rx="6" class="kwtrack"/><rect x="70" y="25" width="' + Math.max(2, 230 * tr / te).toFixed(1) + '" height="12" rx="6" class="kwbar"/>' +
+      '<text x="70" y="56" class="kwt">γ = ' + fmt(g, 2) + "</text>";
+    el(id + "-s").innerHTML = "Hin und zurück zu " + z[0] + " (" + fmt(z[1], z[1] < 10 ? 2 : 0) + " Lichtjahre): Erde <b>" + yrs(te) + " Jahre</b> · an Bord <b>" + yrs(tr) + " Jahre</b>" +
+      '<br><span class="small mute">Ohne Beschleunigungsphasen gerechnet.</span>';
+  }
+  H.kwzv = function (i) { drawZw(i.dataset.id); };
+  H.kwzz = function (d) { ST[d.id].z = +d.z; drawZw(d.id); };
+
+  /* ---------- Relativität: Uhren auf Satellitenbahnen ---------- */
+  W.gps = function (id) {
+    el(id).innerHTML = range(id, "kwgh", 0, 40000, 100, 20200, "Flughöhe") +
+      '<div class="kwrow">' + [["ISS", 400], ["GPS", 20200], ["Geostationär", 35786]].map(function (p) { return '<button class="btn kwb" data-act="kwgp" data-id="' + id + '" data-h="' + p[1] + '">' + p[0] + "</button>"; }).join("") + "</div>" +
+      '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 70"></svg><div class="kwbig" id="' + id + '-p"></div>';
+    drawGps(id);
+  };
+  function drawGps(id) {
+    var hkm = val(id, "kwgh"), GM = 3.986004e14, c2 = 8.98755e16, R = 6.371e6, r = R + hkm * 1000, day = 86400e6;
+    var grav = GM / c2 * (1 / R - 1 / r) * day, vel = -GM / (2 * r * c2) * day, net = grav + vel, sc = 280 / 50;
+    el(id + "-kwghv").textContent = fmt(hkm, 0) + " km";
+    el(id + "-g").innerHTML = '<line x1="150" x2="150" y1="0" y2="70" class="kwref"/>' +
+      '<rect x="150" y="6" width="' + (grav * sc / 2).toFixed(1) + '" height="14" rx="4" style="fill:#2f9e44"/><text x="154" y="32" class="kwt">Höhe: +' + fmt(grav, 1) + " µs</text>" +
+      '<rect x="' + (150 + vel * sc / 2).toFixed(1) + '" y="40" width="' + (-vel * sc / 2).toFixed(1) + '" height="14" rx="4" style="fill:#e03131"/><text x="8" y="66" class="kwt">Geschwindigkeit: ' + fmt(vel, 1) + " µs</text>";
+    el(id + "-p").innerHTML = (net >= 0 ? "+" : "") + fmt(net, 1) + ' µs pro Tag<span class="small mute">' + (Math.abs(net) < 0.5 ? "Beide Effekte heben sich fast auf." : net > 0 ? "Die Uhr geht vor. Ortsfehler ohne Korrektur: etwa " + fmt(net * 0.3, 1) + " km pro Tag." : "Die Uhr geht nach, die Geschwindigkeit überwiegt.") + "</span>";
+  }
+  H.kwgh = function (i) { drawGps(i.dataset.id); };
+  H.kwgp = function (d) { var r = el(d.id).querySelector('[data-input="kwgh"]'); r.value = d.h; drawGps(d.id); };
 })();
