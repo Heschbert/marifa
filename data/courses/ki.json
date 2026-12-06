@@ -4,7 +4,7 @@
  "sub": "Wie Maschinen aus Daten lernen, wie Sprachmodelle wirklich funktionieren und wie man KI klug, sicher und rechtskonform einsetzt",
  "audience": "Alle, die KI wirklich verstehen wollen: vom Einstieg bis zum fortgeschrittenen Niveau",
  "stand": "12/2026",
- "version": 3,
+ "version": 4,
  "review": "Grundlagen beruhen auf Original-Fachartikeln und Standardlehrbüchern; Regulierung mit Recherche-Stand 11/2026 (teils Kanzlei- und Fachbeiträge). Eine fachliche Prüfung durch eine externe Fachperson steht noch aus.",
  "levels": [
   {
@@ -3100,7 +3100,7 @@
       "## Faustregeln",
       "Wichtige Aussagen prüfen, besonders Zahlen und Quellen. Keine vertraulichen oder personenbezogenen Daten ohne Freigabe eingeben. Offenlegen, wo KI beteiligt war, wenn das für andere relevant ist. Und das eigene Urteil behalten: Wer KI nur noch kopiert, verlernt, ihre Fehler zu erkennen.",
       "## Die Pflicht zur KI-Kompetenz",
-      "Seit dem 2. Februar 2025 verlangt die EU-KI-Verordnung von Unternehmen und Organisationen, die KI-Systeme anbieten oder einsetzen: Sie müssen Maßnahmen ergreifen, damit ihr Personal über ausreichende KI-Kompetenz verfügt. Was genau ausreicht, hängt von Einsatz und Risiko ab. Ein Kurs wie dieser ist ein Baustein dafür.",
+      "Seit dem 2. Februar 2025 verpflichtet die EU-KI-Verordnung Unternehmen und Organisationen, die KI-Systeme anbieten oder einsetzen, Maßnahmen für die KI-Kompetenz ihres Personals zu ergreifen. Der Digital Omnibus hat die Pflicht 2026 abgeschwächt: Statt ein ausreichendes Niveau sicherzustellen, müssen sie die Kompetenz fördern, und Kommission und Mitgliedstaaten sollen dabei helfen. Was angemessen ist, hängt von Einsatz und Risiko ab. Ein Kurs wie dieser ist ein Baustein dafür.",
       "## Wie es weitergeht",
       "Die KI-Kompetenzpflicht ist nur ein kleiner Teil der EU-KI-Verordnung. Das nächste Modul erklärt das ganze Gesetz: welche KI verboten ist, welche strenge Pflichten hat und was das für Unternehmen bedeutet."
      ],
@@ -3130,7 +3130,7 @@
       },
       {
        "f": "KI-Kompetenz",
-       "b": "Pflicht nach EU-KI-Verordnung seit 2.2.2025: Personal muss ausreichend geschult sein.",
+       "b": "Pflicht nach EU-KI-Verordnung seit 2.2.2025: Unternehmen müssen die KI-Kompetenz ihres Personals fördern (2026 abgeschwächt).",
        "id": "ki.m6.l4.k5"
       }
      ],
@@ -3361,27 +3361,33 @@
       "Der 2. August 2026 war ursprünglich der allgemeine Stichtag für die meisten übrigen Regeln, darunter die Hochrisiko-Pflichten und die Transparenzpflichten.",
       "## Der Digital Omnibus",
       "Im November 2025 schlug die EU-Kommission mit dem „Digital Omnibus“ Vereinfachungen mehrerer Digitalgesetze vor, darunter Verschiebungen bei der KI-Verordnung. Ein Grund: Technische Normen und Leitlinien, mit denen Unternehmen die Hochrisiko-Pflichten umsetzen sollen, waren noch nicht fertig.",
-      "Parlament und Rat einigten sich am 7. Mai 2026 politisch. Danach sollen die Hochrisiko-Pflichten für Systeme nach Anhang III, etwa in Bewerbung, Kredit oder Bildung, ab dem 2. Dezember 2027 gelten. Für KI in regulierten Produkten nach Anhang I, etwa Maschinen oder Medizinprodukte, ab dem 2. August 2028.",
-      "## Die Falle: politische Einigung ist nicht Gesetz",
-      "Eine politische Einigung muss noch förmlich beschlossen und im Amtsblatt der EU veröffentlicht werden. Erst dann gilt sie. Bei Recherchen zu dieser Lektion waren die Quellen uneinheitlich, ob und wann das geschehen ist. Wer Entscheidungen trifft, sollte deshalb den offiziellen Stand auf EUR-Lex prüfen, nicht nur Pressemeldungen.",
+      "Parlament und Rat einigten sich am 7. Mai 2026 politisch. Die Änderung erschien am 24. Juli 2026 als Verordnung (EU) 2026/1744 im Amtsblatt und gilt seit dem 27. Juli 2026. Damit gelten die Hochrisiko-Pflichten für Systeme nach Anhang III, etwa in Bewerbung, Kredit oder Bildung, ab dem 2. Dezember 2027. Für KI in regulierten Produkten nach Anhang I, etwa Maschinen oder Medizinprodukte, ab dem 2. August 2028.",
+      "Nicht verschoben wurden die Transparenzpflichten: Sie gelten seit dem 2. August 2026. Nur für die maschinenlesbare Kennzeichnung KI-erzeugter Inhalte haben Systeme, die schon vorher auf dem Markt waren, bis zum 2. Dezember 2026 Zeit. Ab demselben Tag gilt ein neues Verbot: KI-Systeme, die ohne Einwilligung Nacktbilder echter Menschen oder Darstellungen von Kindesmissbrauch erzeugen.",
+      "## Die Falle: Einigung ist nicht Gesetz",
+      "Zwischen der Einigung im Mai und der Veröffentlichung im Juli lagen elf Wochen. In dieser Zeit war die Verschiebung nur angekündigt, nicht geltendes Recht. Wäre sie nicht vor dem 2. August 2026 in Kraft getreten, hätten die alten Fristen gegolten. Wer Entscheidungen trifft, prüft deshalb den offiziellen Stand auf EUR-Lex, nicht nur Pressemeldungen.",
       "## Was das praktisch heißt",
-      "Verbote, KI-Kompetenz und die Pflichten für Allzweck-KI-Modelle gelten schon. Für Hochrisiko-Systeme bleibt mehr Zeit. Die Vorbereitung, also Risikomanagement, Datenqualität, Dokumentation und menschliche Aufsicht, dauert aber oft Jahre. Wer erst kurz vor der Frist beginnt, kommt zu spät.",
+      "Verbote, KI-Kompetenz, die Pflichten für Allzweck-KI-Modelle und die Transparenzpflichten gelten schon. Für Hochrisiko-Systeme bleibt mehr Zeit. Die Vorbereitung, also Risikomanagement, Datenqualität, Dokumentation und menschliche Aufsicht, dauert aber oft Jahre. Wer erst kurz vor der Frist beginnt, kommt zu spät.",
       "## Wie es weitergeht",
       "Was genau müssen Anbieter und Nutzer von Hochrisiko-KI tun? Die nächste Lektion zeigt die wichtigsten Pflichten."
      ],
      "key": [
       "Seit 2.2.2025: Verbote und KI-Kompetenz. Seit 2.8.2025: Pflichten für Allzweck-KI-Modelle.",
-      "Omnibus (politische Einigung 7.5.2026): Hochrisiko Anhang III ab 2.12.2027, Anhang I ab 2.8.2028.",
+      "Omnibus, Verordnung (EU) 2026/1744, in Kraft seit 27.7.2026: Hochrisiko Anhang III ab 2.12.2027, Anhang I ab 2.8.2028.",
+      "Transparenzpflichten gelten seit 2.8.2026, nicht verschoben.",
       "Erst die Veröffentlichung im Amtsblatt macht Änderungen verbindlich."
      ],
      "src": [
       {
-       "n": "artificialintelligenceact.eu: Zeitplan für die Umsetzung",
-       "u": "https://artificialintelligenceact.eu/de/implementation-timeline/"
+       "n": "Verordnung (EU) 2026/1744 (Digital Omnibus zur KI), EUR-Lex",
+       "u": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
       },
       {
-       "n": "White & Case (05/2026): EU agrees Digital Omnibus deal to simplify AI rules",
-       "u": "https://www.whitecase.com/insight-alert/eu-agrees-digital-omnibus-deal-simplify-ai-rules"
+       "n": "White & Case (07/2026): EU AI Omnibus enters into force, amending the AI Act",
+       "u": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"
+      },
+      {
+       "n": "artificialintelligenceact.eu: Zeitplan für die Umsetzung",
+       "u": "https://artificialintelligenceact.eu/de/implementation-timeline/"
       },
       {
        "n": "Gibson Dunn: EU AI Act Omnibus Agreement – Postponed High-Risk Deadlines",
@@ -3417,7 +3423,7 @@
         "Inkrafttreten",
         "Verbote und KI-Kompetenz",
         "Pflichten für Allzweck-KI-Modelle",
-        "Allgemeiner Stichtag"
+        "Transparenzpflichten"
        ],
        "e": "1.8.2024, 2.2.2025, 2.8.2025, 2.8.2026.",
        "s": 1,
@@ -3447,7 +3453,7 @@
         "Sie gelten schon"
        ],
        "a": 0,
-       "e": "Bewerbung fällt unter Anhang III. Nach der politischen Einigung gelten die Pflichten dafür ab dem 2. Dezember 2027.",
+       "e": "Bewerbung fällt unter Anhang III. Nach dem Omnibus, in Kraft seit Juli 2026, gelten die Pflichten dafür ab dem 2. Dezember 2027.",
        "s": 2,
        "id": "ki.m7.l2.q8"
       },
