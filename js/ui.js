@@ -366,6 +366,8 @@
   function livesLabel(s) { return s.lives + " von " + s.m.lives + " Leben"; }
   function quiz() {
     var s = E.s, m = s.m, x = E.cur(), info, prog = "";
+    /* Blitz: Uhr steht während der Auflösung und läuft mit der neuen Frage weiter */
+    if (m.timer && s.left != null) { s.endAt = Date.now() + s.left * 1000; s.left = null; }
     if (m.lives) { var hs = ""; for (var i = 0; i < m.lives; i++) hs += i < s.lives ? "♥" : "♡"; info = '<span class="chip lives" id="lv" role="img" aria-label="' + livesLabel(s) + '">' + hs + "</span>"; }
     else if (m.timer) { info = '<span class="chip" id="tm" role="timer" aria-live="off">' + Math.ceil(E.timeLeft()) + " s</span>"; prog = '<div class="bar" aria-hidden="true"><i id="tb" style="width:' + (E.timeLeft() / m.timer * 100) + '%"></i></div>'; }
     else if (m.extend) { info = '<span class="chip">' + (s.score + s.wrong.length) + " beantwortet</span>"; }
@@ -429,7 +431,7 @@
     if (cb) { if (r.ok && s.streak > 1) { cb.hidden = false; cb.textContent = comboTxt(s.streak); cb.classList.remove("bump"); void cb.offsetWidth; cb.classList.add("bump"); } else if (!r.ok) cb.hidden = true; }
     var pb = r.picked >= 0 ? btns[r.picked] : null;
     if (pb && !ui.reduced()) { pb.classList.add(r.ok ? "pop" : "shake"); if (r.ok && r.gain) { var fl = document.createElement("span"); fl.className = "floatxp"; fl.textContent = "+" + r.gain; pb.appendChild(fl); } }
-    if (s.m.auto) { s.adv = setTimeout(next, r.ok ? 450 : 1300); return; }
+    if (s.m.auto) { if (s.m.timer) { stopTick(); s.left = E.timeLeft(); } s.adv = setTimeout(next, r.ok ? 600 : 1300); return; }
     var auto = false; /* Automatisch weiter nur im Blitz (s.m.auto, siehe oben): sonst bleibt die Auflösung stehen */
     var right = x.opts.filter(function (o) { return o.ok; })[0], picked = r.picked >= 0 ? x.opts[r.picked] : r.given;
     var f = '<div class="fb ' + (r.ok ? "ok" : "bad") + '"><b class="h">' + (r.ok ? "Richtig" + (r.gain ? " · +" + r.gain + " XP" : "") + (r.mult > 1 ? ' <span class="multi">×' + r.mult + "</span>" : "") : "Nicht ganz") + "</b>";

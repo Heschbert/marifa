@@ -29,7 +29,12 @@
   WF.registerMode({
     id: "blitz", title: "Blitz", helps: "none", timer: C.BLITZ_S, extend: true, auto: true,
     desc: "60 Sekunden",
-    build: function (s) { return E.order(E.pool(s.scope), !s.scope.c).slice(0, 30); }
+    /* Blitz: kurze Fragen bevorzugen, damit die Zeit nicht fürs Lesen draufgeht (Frage + Antworten bis ca. 130 Zeichen) */
+    build: function (s) {
+      var all = E.pool(s.scope), len = function (x) { return (x.q || "").length + (x.a || []).reduce(function (n, t) { return n + String(t).length; }, 0); };
+      var short = all.filter(function (x) { return len(x) <= 130; });
+      return E.order(short.length >= 30 ? short : all, !s.scope.c).slice(0, 30);
+    }
   });
   WF.registerMode({
     id: "survive", title: "Überleben", helps: "none", lives: C.LIVES, extend: true,

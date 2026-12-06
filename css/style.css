@@ -455,12 +455,12 @@ body.course .nextbar { background: linear-gradient(to bottom, transparent, color
 .celeb-s { color: var(--mute); margin-top: 4px; font-size: 15px; }
 .celeb-tap { margin-top: 18px; font-size: 12px; color: var(--mute); opacity: .7; }
 /* Combo-Glow am Bildschirmrand */
-#glow { position: fixed; inset: 0; pointer-events: none; z-index: 3; opacity: 0; transition: opacity .6s ease, box-shadow .6s ease; }
+#glow { position: fixed; inset: 0; pointer-events: none; z-index: 3; opacity: 0; transition: opacity .5s ease; will-change: opacity; }
 #glow.g1 { opacity: 1; box-shadow: inset 0 0 18px 2px rgba(59,91,253,.28); }
 #glow.g2 { opacity: 1; box-shadow: inset 0 0 26px 4px rgba(122,75,240,.38); }
 #glow.g3 { opacity: 1; box-shadow: inset 0 0 34px 6px rgba(232,89,12,.42); }
-#glow.g4 { opacity: 1; box-shadow: inset 0 0 44px 8px rgba(245,159,0,.5); animation: gpulse 1.6s ease-in-out infinite; }
-@keyframes gpulse { 50% { box-shadow: inset 0 0 54px 12px rgba(214,51,108,.5); } }
+#glow.g4 { opacity: 1; box-shadow: inset 0 0 50px 10px rgba(245,159,0,.5); animation: gpulse 1.6s ease-in-out infinite; }
+@keyframes gpulse { 50% { opacity: .55; } }
 @media (prefers-reduced-motion: reduce) { #glow.g4 { animation: none; } }
 /* 5 Sterne mit halben */
 .stars5 { display: inline-flex; gap: 2px; }
@@ -1865,3 +1865,17 @@ body.course .b3:not(.bad) { color: var(--accent-fg); }
 .c4mod.cur { box-shadow: var(--shadow), inset 0 0 0 2px color-mix(in srgb, var(--course) 70%, transparent); background: color-mix(in srgb, var(--course) 7%, var(--card)); }
 .c4mod.cur .c4modn { background: var(--course); color: var(--course-fg); }
 .kpart.next { background: color-mix(in srgb, var(--accent) 7%, var(--card)); }
+
+/* Antworten: weiche Übergänge statt hartem Umschalten; neue Frage blendet sanft ein */
+.ans { transition: background-color .2s ease, border-color .2s ease, opacity .25s ease, transform .15s ease; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+#opts .ans::before { transition: background-color .2s ease, color .2s ease; }
+#opts .ans.ok:not(.pop) { transition-delay: .12s; }
+#opts .ans.ok:not(.pop)::before { transition-delay: .12s; }
+.ans.pop { animation: pop .32s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes pop { 0% { transform: scale(.97); } 50% { transform: scale(1.03); } 100% { transform: scale(1); } }
+.ans:active:not(:disabled) { transform: scale(.98); }
+.q, #opts .ans { animation: ansin .24s ease both; }
+#opts .ans:nth-child(2) { animation-delay: .03s; } #opts .ans:nth-child(3) { animation-delay: .06s; } #opts .ans:nth-child(4) { animation-delay: .09s; }
+#opts .ans.pop, #opts .ans.shake { animation-delay: 0s; }
+@keyframes ansin { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .q, #opts .ans { animation: none; } .ans, #opts .ans::before { transition: none; } }
