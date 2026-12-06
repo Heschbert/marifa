@@ -332,8 +332,8 @@
         s.score++; s.streak++; cs.r++; ss.r++; st.tot.r++;
         if (s.streak > s.best) s.best = s.streak;
         if (s.streak > st.maxCombo) st.maxCombo = s.streak;
-        /* Punkte: 10 plus Zeitbonus (bis 10, in 15 s abnehmend), mal Combo-Multiplikator */
-        gain = (10 + Math.round(10 * Math.max(0, 1 - ms / 15000))) * E.mult(s.streak);
+        /* Punkte: 10 mal Combo-Multiplikator. Zeitbonus (bis 10, in 15 s abnehmend) nur im Blitz, sonst soll niemand hetzen. */
+        gain = (10 + (m.timer ? Math.round(10 * Math.max(0, 1 - ms / 15000)) : 0)) * E.mult(s.streak);
       } else gain = 5;
       if (x.helped) gain = Math.ceil(gain / 2);
       if (typed) gain += 5;
