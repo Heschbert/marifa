@@ -1,0 +1,3098 @@
+{
+ "id": "quanten",
+ "title": "Quantenphysik",
+ "sub": "Von Plancks Energieportionen bis zu Verschränkung und Quantencomputern",
+ "audience": "Für alle, die verstehen wollen, wie die Welt im Kleinsten funktioniert. Schulmathematik reicht; der Kurs Physik und die Relativitätstheorie helfen.",
+ "stand": "12/2026",
+ "version": 1,
+ "review": "Inhalte nach Standardlehrbüchern und Originalquellen erstellt, nicht extern begutachtet. Fehler bitte melden.",
+ "levels": [
+  {
+   "id": 1,
+   "title": "Grundlagen"
+  },
+  {
+   "id": 2,
+   "title": "Fortgeschritten"
+  },
+  {
+   "id": 3,
+   "title": "Experte"
+  }
+ ],
+ "modules": [
+  {
+   "id": "quanten.m1",
+   "level": 1,
+   "title": "Licht kommt in Portionen",
+   "desc": "Wie ein Rechentrick von Max Planck die Physik sprengte: Energiequanten, der Photoeffekt, einzelne Photonen und der Impuls des Lichts.",
+   "lessons": [
+    {
+     "id": "quanten.m1.l1",
+     "title": "Plancks Akt der Verzweiflung",
+     "min": 9,
+     "goal": "Du verstehst, welches Problem um 1900 die klassische Physik nicht lösen konnte und wie Plancks Idee der Energiequanten es löste.",
+     "body": [
+      "Ein Stück Eisen im Schmiedefeuer glüht erst dunkelrot, dann orange, dann gelblich weiß. Jeder Schmied kennt das. Doch um 1900 konnte kein Physiker der Welt erklären, warum. Die beste Theorie der Zeit sagte sogar etwas Absurdes voraus: Jeder heiße Körper müsste unendlich viel Energie als ultraviolettes Licht abstrahlen. Dieser Kurs beginnt mit der Frage, wie aus diesem Rätsel die seltsamste und erfolgreichste Theorie der Physik wurde.",
+      "## Die Ultraviolett-Katastrophe",
+      "Ein heißer Körper sendet Licht vieler Farben aus. Wie viel bei welcher Wellenlänge, hatte man genau gemessen: Die Kurve steigt an, erreicht ein Maximum und fällt zu kurzen Wellen wieder ab. Je heißer der Körper, desto weiter wandert das Maximum ins Blaue. Die klassische Physik von Maxwell und der Wärmelehre sagte dagegen voraus, dass die Strahlung zu kurzen Wellen hin immer weiter steigt, ohne Ende. Später nannte man das die Ultraviolett-Katastrophe.",
+      "## Plancks Trick",
+      "Am 14. Dezember 1900 trug Max Planck in Berlin eine Formel vor, die genau zu den Messungen passte. Um sie herzuleiten, musste er eine seltsame Annahme machen: Die Strahlung kann Energie nicht in beliebigen Mengen abgeben, sondern nur in Portionen, den Quanten. Die Größe einer Portion ist E = h · f, Frequenz f mal einer winzigen Konstante h, heute Plancksches Wirkungsquantum genannt: h ≈ 6,6 · 10⁻³⁴ Joulesekunden.",
+      "Warum löst das die Katastrophe? Bei hoher Frequenz sind die Portionen groß. Die Wärmebewegung im Körper hat nicht genug Energie, um viele davon zu bezahlen. Also wird kurzwelliges Licht kaum abgestrahlt, und die Kurve fällt ab.",
+      "## Die Falle: Planck als Revolutionär",
+      "Planck wollte keine Revolution. Er hielt die Portionen für einen mathematischen Kniff, nicht für eine Eigenschaft der Natur. Später schrieb er, er habe die Annahme als „Akt der Verzweiflung“ gemacht, weil er um jeden Preis eine Erklärung finden musste. Dass Licht selbst aus Portionen besteht, sagte erst fünf Jahre später ein anderer: Albert Einstein.",
+      "## Wie es weitergeht",
+      "Planck rettete die Formel, doch die Frage blieb: Sind die Portionen echt? 1905 zeigte Einstein mit einem Experiment, das niemand erklären konnte, dass Licht selbst aus Portionen besteht."
+     ],
+     "key": [
+      "Die klassische Physik sagte unendliche UV-Strahlung heißer Körper voraus (Ultraviolett-Katastrophe).",
+      "Planck löste das 1900 mit Energieportionen E = h·f.",
+      "h ≈ 6,6 · 10⁻³⁴ J·s ist eine Naturkonstante.",
+      "Planck selbst hielt die Quanten zunächst für einen Rechentrick."
+     ],
+     "src": [
+      {
+       "n": "Planck (1901): Ueber das Gesetz der Energieverteilung im Normalspectrum, Annalen der Physik 309",
+       "u": "https://doi.org/10.1002/andp.19013090310"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Quant",
+       "b": "Kleinste Portion einer physikalischen Größe, z. B. der Energie von Licht einer Frequenz.",
+       "id": "quanten.m1.l1.k1"
+      },
+      {
+       "f": "Plancksches Wirkungsquantum h",
+       "b": "Naturkonstante h = 6,626 · 10⁻³⁴ J·s; legt die Größe der Quanten fest.",
+       "id": "quanten.m1.l1.k2"
+      },
+      {
+       "f": "Ultraviolett-Katastrophe",
+       "b": "Falsche Vorhersage der klassischen Physik, dass heiße Körper unendlich viel UV-Licht abstrahlen.",
+       "id": "quanten.m1.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was sagte die klassische Physik für die Strahlung heißer Körper bei kurzen Wellenlängen voraus?",
+       "o": [
+        "Sie steigt ohne Grenze an",
+        "Sie fällt genau wie gemessen ab",
+        "Sie ist bei allen Farben gleich groß",
+        "Sie hängt nur vom Material des Körpers ab"
+       ],
+       "a": 0,
+       "e": "Die klassische Rechnung ergab unendlich viel Strahlung im Ultravioletten. Gemessen wurde ein Abfall.",
+       "s": 1,
+       "id": "quanten.m1.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Wie groß ist nach Planck eine Energieportion?",
+       "o": [
+        "h mal Frequenz",
+        "h mal Wellenlänge",
+        "Masse mal Lichtgeschwindigkeit",
+        "Immer gleich groß"
+       ],
+       "a": 0,
+       "e": "E = h · f: Je höher die Frequenz, desto größer die Portion.",
+       "s": 2,
+       "id": "quanten.m1.l1.q2"
+      },
+      {
+       "t": "num",
+       "q": "Wie groß ist die Energie einer Portion bei f = 5 · 10¹⁴ Hz (rotes bis oranges Licht)? Gib das Ergebnis in 10⁻¹⁹ J an (h ≈ 6,6 · 10⁻³⁴ J·s).",
+       "a": 3.3,
+       "unit": "· 10⁻¹⁹ J",
+       "tol": 0.1,
+       "e": "E = h·f = 6,6 · 10⁻³⁴ · 5 · 10¹⁴ = 33 · 10⁻²⁰ = 3,3 · 10⁻¹⁹ J.",
+       "s": 2,
+       "id": "quanten.m1.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Wie sah Planck selbst seine Energieportionen zunächst?",
+       "o": [
+        "Als Rechentrick, nicht als echte Eigenschaft",
+        "Als Beweis, dass Licht aus Teilchen besteht",
+        "Als Bestätigung von Maxwells Theorie",
+        "Als Fehler in den Messungen der Kollegen in Berlin"
+       ],
+       "a": 0,
+       "e": "Planck hielt die Quanten für einen formalen Kunstgriff. Erst Einstein nahm sie physikalisch ernst.",
+       "s": 3,
+       "id": "quanten.m1.l1.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Was gilt für das Plancksche Wirkungsquantum h?",
+       "o": [
+        "Es ist eine Naturkonstante",
+        "Es ist extrem klein",
+        "Es hängt von der Temperatur ab",
+        "Es ist bei Licht und Wärme verschieden"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "h ist eine universelle Naturkonstante von etwa 6,6 · 10⁻³⁴ J·s. Seit 2019 definiert sie sogar das Kilogramm.",
+       "s": 3,
+       "id": "quanten.m1.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m1.l2",
+     "title": "Der Photoeffekt",
+     "min": 9,
+     "goal": "Du kannst den Photoeffekt beschreiben und erklären, warum er zeigt, dass Licht aus Photonen besteht.",
+     "body": [
+      "Bestrahlt man eine blanke Metallplatte mit Licht, fliegen Elektronen heraus. Das hatte Philipp Lenard um 1900 genau untersucht und dabei etwas Merkwürdiges gefunden. Helles rotes Licht löst bei vielen Metallen kein einziges Elektron. Schwaches ultraviolettes Licht dagegen sofort. Nach der Wellentheorie des Lichts ergibt das keinen Sinn.",
+      "## Was die Welle nicht erklärt",
+      "Ist Licht eine Welle, dann trägt helleres Licht mehr Energie. Irgendwann müsste es die Elektronen aus dem Metall schütteln, egal welche Farbe es hat, man müsste nur lange genug warten. Doch die Messungen zeigten: Unterhalb einer bestimmten Frequenz kommt nie ein Elektron heraus, egal wie hell. Oberhalb kommen Elektronen sofort, ohne Wartezeit. Und ihre Geschwindigkeit hängt nur von der Farbe ab, nicht von der Helligkeit.",
+      "## Einsteins Erklärung",
+      "1905 schlug Einstein vor: Licht besteht wirklich aus Portionen, heute Photonen genannt, jedes mit der Energie h·f. Ein Elektron wird immer von genau einem Photon getroffen. Reicht dessen Energie nicht, um das Elektron aus dem Metall zu befreien, passiert nichts, egal wie viele Photonen kommen. Reicht sie, fliegt das Elektron heraus, mit der übrigen Energie als Bewegungsenergie. Helleres Licht heißt mehr Photonen, also mehr Elektronen, aber nicht schnellere.",
+      "## Die Falle: Nobelpreis für Relativität",
+      "Einstein erhielt 1921 den Nobelpreis. Nicht für die Relativitätstheorie, die damals noch umstritten war, sondern ausdrücklich für die Erklärung des Photoeffekts. Auch der Amerikaner Robert Millikan, der Einsteins Vorhersage zehn Jahre lang mit genauen Messungen widerlegen wollte, bestätigte sie 1916 schließlich. Die Idee der Photonen war selbst für Physiker so seltsam, dass sie sich nur langsam durchsetzte.",
+      "## Wie es weitergeht",
+      "Wenn Licht aus Photonen besteht, wie groß sind diese Portionen im Alltag? Und kann man einzelne Photonen überhaupt sehen?"
+     ],
+     "key": [
+      "Beim Photoeffekt löst Licht Elektronen aus Metall, aber nur oberhalb einer Grenzfrequenz.",
+      "Die Energie der Elektronen hängt von der Farbe ab, nicht von der Helligkeit.",
+      "Einstein erklärte das 1905 mit Photonen der Energie h·f.",
+      "Dafür bekam er 1921 den Nobelpreis."
+     ],
+     "src": [
+      {
+       "n": "Einstein (1905): Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt, Annalen der Physik 17",
+       "u": "https://doi.org/10.1002/andp.19053220607"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "LEIFIphysik: Physik-Lernplattform (Joachim Herz Stiftung)",
+       "u": "https://www.leifiphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Photoeffekt",
+       "b": "Herauslösen von Elektronen aus Metall durch Licht; erklärbar nur mit Photonen.",
+       "id": "quanten.m1.l2.k1"
+      },
+      {
+       "f": "Photon",
+       "b": "Lichtquant mit der Energie E = h·f.",
+       "id": "quanten.m1.l2.k2"
+      },
+      {
+       "f": "Grenzfrequenz",
+       "b": "Mindestfrequenz des Lichts, ab der ein Metall Elektronen abgibt.",
+       "id": "quanten.m1.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was passiert, wenn man rotes Licht, das bei einem Metall keine Elektronen löst, viel heller macht?",
+       "o": [
+        "Es lösen sich weiterhin keine Elektronen",
+        "Nach einiger Zeit sammelt sich genug Energie, und Elektronen lösen sich",
+        "Die Elektronen fliegen schneller heraus",
+        "Das Metall wird positiv geladen"
+       ],
+       "a": 0,
+       "e": "Unter der Grenzfrequenz hilft keine Helligkeit. Das widerspricht dem Wellenbild.",
+       "s": 1,
+       "id": "quanten.m1.l2.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was ändert sich, wenn man Licht oberhalb der Grenzfrequenz heller macht?",
+       "o": [
+        "Es lösen sich mehr Elektronen",
+        "Die Elektronen werden schneller",
+        "Die Grenzfrequenz sinkt",
+        "Es passiert gar nichts"
+       ],
+       "a": 0,
+       "e": "Mehr Helligkeit heißt mehr Photonen, also mehr gelöste Elektronen. Die Energie jedes einzelnen bleibt gleich.",
+       "s": 2,
+       "id": "quanten.m1.l2.q2"
+      },
+      {
+       "t": "num",
+       "q": "Photonen mit 3,0 eV treffen auf Kalium mit einer Austrittsarbeit von 2,3 eV. Welche Bewegungsenergie in eV haben die herausgelösten Elektronen höchstens?",
+       "a": 0.7,
+       "unit": "eV",
+       "tol": 0.05,
+       "e": "E_kin = 3,0 − 2,3 = 0,7 eV.",
+       "s": 2,
+       "id": "quanten.m1.l2.q3"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Beobachtungen erklärt das Photonenbild?",
+       "o": [
+        "Es gibt eine Grenzfrequenz",
+        "Elektronen kommen ohne Wartezeit",
+        "Helleres Licht macht Elektronen schneller",
+        "Blaues Licht löst schnellere Elektronen als grünes"
+       ],
+       "a": [
+        0,
+        1,
+        3
+       ],
+       "e": "Die Energie eines Elektrons hängt nur von der Frequenz der Photonen ab, nicht von der Helligkeit.",
+       "s": 2,
+       "id": "quanten.m1.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Wofür erhielt Einstein den Nobelpreis?",
+       "o": [
+        "Für die Erklärung des Photoeffekts",
+        "Für die spezielle Relativitätstheorie",
+        "Für die Formel E = mc²",
+        "Für die allgemeine Relativitätstheorie"
+       ],
+       "a": 0,
+       "e": "Der Preis für 1921 wurde ausdrücklich für den Photoeffekt vergeben.",
+       "s": 3,
+       "id": "quanten.m1.l2.q5"
+      }
+     ],
+     "figs": [
+      {
+       "w": "photo",
+       "cap": "Wähle ein Metall, eine Wellenlänge und die Helligkeit. Elektronen lösen sich nur, wenn ein einzelnes Photon genug Energie hat.",
+       "after": 4
+      }
+     ]
+    },
+    {
+     "id": "quanten.m1.l3",
+     "title": "Photonen zählen",
+     "min": 8,
+     "goal": "Du kannst Photonenenergien in Elektronenvolt abschätzen und verstehst, warum UV-Licht Sonnenbrand macht und rotes Licht nicht.",
+     "body": [
+      "Eine 100-Watt-Glühbirne, eine Rotlichtlampe und die Mittagssonne im Sommer: Nur eine davon verbrennt deine Haut, und zwar nicht, weil sie am meisten Energie liefert. Den Unterschied macht die Größe der einzelnen Portionen. Wer Photonen zählt, versteht vieles, was im Wellenbild rätselhaft bleibt.",
+      "## Elektronenvolt",
+      "Photonenenergien in Joule sind unhandlich klein. Physiker benutzen das Elektronenvolt (eV): die Energie, die ein Elektron gewinnt, wenn es eine Spannung von 1 Volt durchläuft, etwa 1,6 · 10⁻¹⁹ J. Eine praktische Faustregel: Photonenergie in eV ≈ 1240 geteilt durch die Wellenlänge in Nanometern. Rotes Licht (700 nm) hat etwa 1,8 eV, blaues (450 nm) etwa 2,8 eV, UV-B-Licht (300 nm) etwa 4 eV.",
+      "## Warum UV Sonnenbrand macht",
+      "Um eine chemische Bindung im Erbgut einer Hautzelle zu verändern, braucht es eine bestimmte Mindestenergie in einem einzigen Treffer, einige Elektronenvolt. Ein UV-Photon bringt sie mit. Ein Photon roten Lichts nicht. Eine Rotlichtlampe wärmt die Haut mit sehr vielen kleinen Portionen, kann aber nicht die Bindung brechen, die ein UV-Photon mit einem Treffer bricht. Es ist der Photoeffekt im Körper.",
+      "## Wie viele Photonen?",
+      "Ein Watt sichtbares Licht sind rund zweieinhalb Trillionen Photonen pro Sekunde (2,5 · 10¹⁸). Deshalb wirkt Licht im Alltag wie ein gleichmäßiger Strom. Doch die Stäbchen in deiner Netzhaut können auf ein einzelnes Photon reagieren, und moderne Detektoren zählen Photonen einzeln, wie Regentropfen auf einem Blechdach.",
+      "## Die Falle: Photonen sind kleine Kugeln",
+      "„Teilchen“ verleitet zum Bild winziger Kügelchen, die durch den Raum fliegen. Ein Photon hat aber keinen Durchmesser und keinen festen Ort, solange es nicht nachgewiesen wird. Es zeigt sich als Portion, wenn es absorbiert wird, und breitet sich wie eine Welle aus. Wie beides zusammenpasst, ist das Thema von Modul 2.",
+      "## Wie es weitergeht",
+      "Photonen tragen Energie. Tragen sie auch Impuls, wie ein Billardball? Ein Experiment mit Röntgenstrahlen gab 1923 die Antwort."
+     ],
+     "key": [
+      "Faustregel: Photonenergie in eV ≈ 1240 / Wellenlänge in nm.",
+      "Rot etwa 1,8 eV, Blau etwa 2,8 eV, UV-B etwa 4 eV.",
+      "Für chemische Wirkungen zählt die Energie pro Photon, nicht die Gesamtenergie.",
+      "1 Watt Licht sind etwa 2,5 · 10¹⁸ Photonen pro Sekunde."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "HyperPhysics, Georgia State University",
+       "u": "http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html"
+      },
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Elektronenvolt (eV)",
+       "b": "Energieeinheit, etwa 1,6 · 10⁻¹⁹ J; Energie eines Elektrons nach 1 Volt Spannung.",
+       "id": "quanten.m1.l3.k1"
+      },
+      {
+       "f": "Nanometer",
+       "b": "Ein Milliardstel Meter; sichtbares Licht hat etwa 400 bis 700 nm.",
+       "id": "quanten.m1.l3.k2"
+      },
+      {
+       "f": "Photonendetektor",
+       "b": "Gerät, das einzelne Photonen nachweisen und zählen kann.",
+       "id": "quanten.m1.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Welche Energie in eV hat ein Photon grünen Lichts mit 500 nm Wellenlänge?",
+       "a": 2.48,
+       "unit": "eV",
+       "tol": 0.1,
+       "e": "1240 / 500 ≈ 2,5 eV.",
+       "s": 1,
+       "id": "quanten.m1.l3.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Welches Licht hat die energiereichsten Photonen?",
+       "o": [
+        "Ultraviolett",
+        "Rot",
+        "Grün",
+        "Infrarot (Wärmestrahlung)"
+       ],
+       "a": 0,
+       "e": "Kürzere Wellenlänge heißt höhere Frequenz und damit größere Photonen.",
+       "s": 1,
+       "id": "quanten.m1.l3.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum verursacht eine helle Rotlichtlampe keinen Sonnenbrand?",
+       "o": [
+        "Ihre Photonen sind einzeln zu schwach",
+        "Sie liefert insgesamt zu wenig Energie",
+        "Rotes Licht dringt nicht in die Haut ein",
+        "Rotes Licht wird vollständig reflektiert"
+       ],
+       "a": 0,
+       "e": "Entscheidend ist die Energie pro Photon. Viele kleine Portionen ersetzen keine große.",
+       "s": 2,
+       "id": "quanten.m1.l3.q3"
+      },
+      {
+       "t": "num",
+       "q": "Eine Lampe sendet 1 Watt grünes Licht aus, jedes Photon hat 4 · 10⁻¹⁹ J. Wie viele Photonen pro Sekunde sind das, in 10¹⁸?",
+       "a": 2.5,
+       "unit": "· 10¹⁸",
+       "tol": 0.1,
+       "e": "1 J/s geteilt durch 4 · 10⁻¹⁹ J = 2,5 · 10¹⁸ Photonen pro Sekunde.",
+       "s": 3,
+       "id": "quanten.m1.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Wann zeigt sich Licht deutlich als Portion?",
+       "o": [
+        "Beim Nachweis, wenn es absorbiert wird",
+        "Bei der Ausbreitung durch den leeren Raum zwischen Lampe und Auge",
+        "Nur bei sehr hellem Licht",
+        "Nur bei roter Farbe"
+       ],
+       "a": 0,
+       "e": "Bei Absorption und Nachweis gibt Licht seine Energie immer in ganzen Photonen ab.",
+       "s": 4,
+       "id": "quanten.m1.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m1.l4",
+     "title": "Licht stößt wie ein Billardball",
+     "min": 9,
+     "goal": "Du verstehst den Compton-Effekt und weißt, dass Photonen einen Impuls p = h/λ tragen.",
+     "body": [
+      "1923 schoss der Amerikaner Arthur Compton Röntgenstrahlen auf Graphit und maß die Strahlung, die zur Seite gestreut wurde. Nach dem Wellenbild hätte sie dieselbe Wellenlänge haben müssen wie die einfallende, so wie eine Wasserwelle an einem Pfahl ihre Wellenlänge behält. Doch die gestreute Strahlung war langwelliger. Und zwar umso mehr, je stärker sie abgelenkt wurde.",
+      "## Photon trifft Elektron",
+      "Compton erklärte es wie einen Stoß beim Billard. Ein Photon trifft ein Elektron, gibt ihm einen Teil seiner Energie und seines Impulses ab und fliegt mit weniger Energie weiter. Weniger Energie heißt niedrigere Frequenz, also größere Wellenlänge. Rechnete er mit Energie- und Impulserhaltung wie bei zwei Kugeln, passte die Formel genau zu den Messungen.",
+      "## Der Impuls des Lichts",
+      "Damit war klar: Photonen tragen nicht nur Energie, sondern auch Impuls, p = h / λ. Je kürzer die Wellenlänge, desto größer der Impuls. Das passt zur Relativitätstheorie, nach der masseloses Licht den Impuls p = E/c hat. Ein einzelnes Photon sichtbaren Lichts hat einen winzigen Impuls, doch Milliarden Milliarden davon schieben ein Sonnensegel im All.",
+      "## Die Falle: Licht ist jetzt ein Teilchen",
+      "Nach Compton waren die meisten Physiker überzeugt, dass Licht aus Teilchen besteht. Doch Licht zeigt weiterhin Interferenz und Beugung, was nur Wellen können. Es ist nicht entweder Welle oder Teilchen. Je nach Experiment zeigt es die eine oder die andere Seite. Das nennt man Welle-Teilchen-Dualismus. Er ist kein Kompromiss, sondern ein Hinweis, dass beide Bilder aus dem Alltag nicht ganz passen.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 1 hat gezeigt, wie das Licht seine körnige Seite offenbarte: Plancks Quanten, Einsteins Photonen, die Faustregel für Photonenergien und Comptons Stoß. Licht ist Welle und Teilchen zugleich. 1924 stellte ein junger französischer Prinz eine kühne Frage: Wenn Wellen Teilchen sein können, können dann Teilchen auch Wellen sein?"
+     ],
+     "key": [
+      "Compton-Effekt: Gestreute Röntgenstrahlung hat eine größere Wellenlänge.",
+      "Erklärung: Photonen stoßen Elektronen wie Billardkugeln.",
+      "Photonen tragen Impuls p = h/λ.",
+      "Welle-Teilchen-Dualismus: Licht zeigt je nach Versuch beide Seiten."
+     ],
+     "src": [
+      {
+       "n": "Compton (1923): A Quantum Theory of the Scattering of X-rays by Light Elements, Physical Review 21",
+       "u": "https://doi.org/10.1103/PhysRev.21.483"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Compton-Effekt",
+       "b": "Streuung von Röntgenphotonen an Elektronen mit Energie- und Impulsübertrag.",
+       "id": "quanten.m1.l4.k1"
+      },
+      {
+       "f": "Photonenimpuls",
+       "b": "p = h/λ; kürzere Wellenlänge bedeutet größeren Impuls.",
+       "id": "quanten.m1.l4.k2"
+      },
+      {
+       "f": "Welle-Teilchen-Dualismus",
+       "b": "Licht und Materie zeigen je nach Experiment Wellen- oder Teilcheneigenschaften.",
+       "id": "quanten.m1.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Warum hat die gestreute Röntgenstrahlung beim Compton-Effekt eine größere Wellenlänge?",
+       "o": [
+        "Das Photon gibt Energie an ein Elektron ab",
+        "Das Graphit färbt die Strahlung um",
+        "Die Strahlung wird im Graphit verlangsamt und dadurch gedehnt",
+        "Das Messgerät ist zu ungenau"
+       ],
+       "a": 0,
+       "e": "Weniger Energie bedeutet geringere Frequenz und damit größere Wellenlänge.",
+       "s": 1,
+       "id": "quanten.m1.l4.q1"
+      },
+      {
+       "t": "num",
+       "q": "Ein Photon hat die Wellenlänge 660 nm. Wie groß ist sein Impuls p = h/λ in 10⁻²⁷ kg·m/s (h = 6,6 · 10⁻³⁴ J·s)?",
+       "a": 1,
+       "unit": "· 10⁻²⁷ kg·m/s",
+       "tol": 0.05,
+       "e": "p = 6,6 · 10⁻³⁴ / 6,6 · 10⁻⁷ = 1 · 10⁻²⁷ kg·m/s.",
+       "s": 2,
+       "id": "quanten.m1.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Wie hängt der Impuls eines Photons von seiner Wellenlänge ab?",
+       "o": [
+        "Kürzere Wellenlänge, größerer Impuls",
+        "Längere Wellenlänge, größerer Impuls",
+        "Der Impuls ist immer gleich",
+        "Photonen haben keinen Impuls"
+       ],
+       "a": 0,
+       "e": "p = h/λ: Der Impuls ist umgekehrt proportional zur Wellenlänge.",
+       "s": 2,
+       "id": "quanten.m1.l4.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Was beschreibt der Welle-Teilchen-Dualismus?",
+       "o": [
+        "Licht zeigt je nach Versuch Wellen- oder Teilcheneigenschaften",
+        "Licht ist abwechselnd Welle und Teilchen",
+        "Licht besteht aus Wellen und Teilchen gemischt",
+        "Licht ist ein Teilchen, das sich auf einer wellenförmigen Bahn durch den Raum bewegt"
+       ],
+       "a": 0,
+       "e": "Welches Bild passt, hängt vom Experiment ab. Keines allein beschreibt Licht vollständig.",
+       "s": 3,
+       "id": "quanten.m1.l4.q4"
+      },
+      {
+       "t": "order",
+       "q": "Bringe die Schritte zur Entdeckung des Photons in die richtige Reihenfolge.",
+       "o": [
+        "Planck führt Energieportionen ein (1900)",
+        "Einstein erklärt den Photoeffekt (1905)",
+        "Millikan bestätigt Einsteins Vorhersage (1916)",
+        "Compton weist den Photonenimpuls nach (1923)"
+       ],
+       "e": "Erst Planck, dann Einstein, dann Millikans Bestätigung und schließlich Comptons Streuversuch.",
+       "s": 3,
+       "id": "quanten.m1.l4.q5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quanten.m2",
+   "level": 1,
+   "title": "Teilchen sind Wellen",
+   "desc": "Auch Elektronen und ganze Moleküle interferieren. Mit de Broglies Idee, dem Elektronenmikroskop und dem Doppelspalt, in dem jedes Teilchen mit sich selbst interferiert.",
+   "lessons": [
+    {
+     "id": "quanten.m2.l1",
+     "title": "De Broglies kühne Idee",
+     "min": 8,
+     "goal": "Du kennst die de-Broglie-Wellenlänge λ = h/p und kannst abschätzen, warum man Materiewellen im Alltag nicht bemerkt.",
+     "body": [
+      "1924 reichte Louis de Broglie, Spross einer französischen Adelsfamilie, in Paris seine Doktorarbeit ein. Die Prüfer waren ratlos und schickten sie Einstein zur Begutachtung. Einstein schrieb zurück, de Broglie habe „einen Zipfel des großen Schleiers gelüftet“. Fünf Jahre später erhielt de Broglie den Nobelpreis.",
+      "## Wellen für alles",
+      "De Broglies Idee war eine Umkehrung. Licht, das man für eine Welle hielt, hat Teilcheneigenschaften mit Impuls p = h/λ. Dann sollte auch jedes Teilchen, das man für eine Kugel hielt, eine Wellenlänge haben: λ = h / p, also Plancks Konstante durch Impuls. Diese Materiewelle gehört zu Elektronen, Atomen und im Prinzip auch zu Fußbällen.",
+      "## Wie groß sind Materiewellen?",
+      "Ein Elektron, das eine Spannung von 100 Volt durchlaufen hat, hat eine Wellenlänge von etwa 0,12 Nanometern. Das ist ungefähr der Abstand zwischen Atomen in einem Kristall. Ein Fußball mit 0,4 Kilogramm und 20 Metern pro Sekunde hat eine Wellenlänge von etwa 10⁻³⁴ Metern, rund zehn Trillionen Mal kleiner als ein Atomkern. Kein Messgerät der Welt kann eine so kleine Welle je zeigen.",
+      "## Die Falle: Das Teilchen schlängelt sich",
+      "Eine Materiewelle heißt nicht, dass ein Elektron auf einer Wellenlinie durch den Raum schlängelt. Die Welle beschreibt etwas Abstrakteres: wo man das Teilchen mit welcher Wahrscheinlichkeit findet. Was genau da schwingt, wurde erst 1926 klar und ist bis heute Gegenstand von Debatten. Darum geht es in Modul 3.",
+      "## Wie es weitergeht",
+      "Eine kühne Idee braucht einen Beweis. Wenn Elektronen Wellen sind, müssen sie an einem Kristall gebeugt werden wie Röntgenlicht. 1927 sah man genau das."
+     ],
+     "key": [
+      "De Broglie (1924): Jedes Teilchen hat eine Wellenlänge λ = h/p.",
+      "Elektronen haben Wellenlängen im Bereich von Atomabständen.",
+      "Bei Alltagskörpern ist λ unmessbar klein.",
+      "Die Materiewelle ist keine Schlängelbahn, sie beschreibt Wahrscheinlichkeiten."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Materiewelle",
+       "b": "Welle, die nach de Broglie jedem Teilchen zugeordnet ist.",
+       "id": "quanten.m2.l1.k1"
+      },
+      {
+       "f": "De-Broglie-Wellenlänge",
+       "b": "λ = h/p; je größer der Impuls, desto kleiner die Wellenlänge.",
+       "id": "quanten.m2.l1.k2"
+      },
+      {
+       "f": "Impuls",
+       "b": "Masse mal Geschwindigkeit; bei Photonen h/λ.",
+       "id": "quanten.m2.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was besagt de Broglies Idee?",
+       "o": [
+        "Jedes Teilchen hat eine Wellenlänge h/p",
+        "Nur Licht ist zugleich Welle und Teilchen",
+        "Elektronen bestehen aus Licht",
+        "Wellen werden beim Messen zu Teilchen"
+       ],
+       "a": 0,
+       "e": "De Broglie übertrug den Dualismus auf Materie: λ = h/p für jedes Teilchen.",
+       "s": 1,
+       "id": "quanten.m2.l1.q1"
+      },
+      {
+       "t": "num",
+       "q": "Ein Fußball hat einen Impuls von 8 kg·m/s. Welche de-Broglie-Wellenlänge hat er? Gib sie in 10⁻³⁴ m an (h ≈ 6,6 · 10⁻³⁴ J·s).",
+       "a": 0.825,
+       "unit": "· 10⁻³⁴ m",
+       "tol": 0.05,
+       "e": "λ = h/p = 6,6 · 10⁻³⁴ / 8 ≈ 0,8 · 10⁻³⁴ m. Viel zu klein, um je beobachtet zu werden.",
+       "s": 2,
+       "id": "quanten.m2.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum merken wir im Alltag nichts von Materiewellen?",
+       "o": [
+        "Ihre Wellenlänge ist winzig klein",
+        "Sie gibt es nur im Vakuum",
+        "Sie bewegen sich zu langsam",
+        "Große Körper haben keine Wellenlänge"
+       ],
+       "a": 0,
+       "e": "Bei großem Impuls wird λ = h/p unvorstellbar klein. Beugung und Interferenz sind dann nicht messbar.",
+       "s": 2,
+       "id": "quanten.m2.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Bewegt sich ein Elektron wegen seiner Materiewelle auf einer Wellenlinie?",
+       "o": [
+        "Nein, die Welle beschreibt etwas Abstrakteres",
+        "Ja, es pendelt auf seinem Weg seitlich hin und her wie eine Schlange",
+        "Ja, aber nur im Atom",
+        "Nur wenn es sehr schnell ist"
+       ],
+       "a": 0,
+       "e": "Die Welle beschreibt, wo das Teilchen zu finden ist, keine Schlängelbahn.",
+       "s": 3,
+       "id": "quanten.m2.l1.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Für welche Objekte sind Materiewellen experimentell nachgewiesen?",
+       "o": [
+        "Elektronen",
+        "Neutronen",
+        "Große Moleküle",
+        "Fußbälle"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Elektronen, Neutronen, Atome und Moleküle mit Tausenden Atomen interferieren nachweislich. Bei Fußbällen ist die Welle unmessbar klein.",
+       "s": 3,
+       "id": "quanten.m2.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m2.l2",
+     "title": "Elektronen werden gebeugt",
+     "min": 8,
+     "goal": "Du kennst die Experimente, die Elektronenwellen nachgewiesen haben, und weißt, wie das Elektronenmikroskop sie nutzt.",
+     "body": [
+      "In den Bell Labs in New York beschossen Clinton Davisson und Lester Germer Nickel mit Elektronen. 1925 explodierte eine Flasche flüssiger Luft, Luft drang in die Röhre und das Nickel oxidierte. Um es zu reinigen, erhitzten sie es stark. Dabei bildeten sich große Kristalle, und danach sahen die Messungen völlig anders aus: Elektronen flogen bevorzugt in ganz bestimmte Richtungen.",
+      "## Beugung am Kristall",
+      "Davisson und Germer erkannten 1927, was sie vor sich hatten: ein Beugungsmuster, wie es Röntgenstrahlen an Kristallen erzeugen. Die Atome im Kristall wirken wie ein Gitter. Elektronenwellen, die an verschiedenen Atomen gestreut werden, überlagern sich und verstärken sich nur in bestimmten Richtungen. Aus den Winkeln berechneten sie die Wellenlänge: genau so groß, wie de Broglie vorhergesagt hatte. Fast gleichzeitig zeigte George Paget Thomson in Schottland dasselbe mit dünnen Metallfolien.",
+      "Eine schöne Pointe: George Paget Thomson erhielt 1937 den Nobelpreis dafür, dass Elektronen Wellen sind. Sein Vater J. J. Thomson hatte 1906 den Nobelpreis dafür erhalten, dass das Elektron ein Teilchen ist. Beide hatten recht.",
+      "## Das Elektronenmikroskop",
+      "Ein Lichtmikroskop kann keine Details sehen, die kleiner sind als etwa die halbe Wellenlänge des Lichts, rund 200 Nanometer. Elektronen haben viel kürzere Wellenlängen. Ernst Ruska baute 1931 in Berlin das erste Elektronenmikroskop, bei dem Magnetfelder die Elektronen wie Linsen bündeln. Heute zeigen Elektronenmikroskope einzelne Atome und die Struktur von Viren und Eiweißen.",
+      "## Die Falle: Beugung als Zusammenstoß",
+      "Man könnte meinen, die Elektronen prallen einfach von den Atomen ab wie Kugeln von Kegeln und fliegen deshalb in bestimmte Richtungen. Doch dann gäbe es kein regelmäßiges Muster mit hellen und dunklen Richtungen. Dunkle Richtungen, in die fast kein Elektron fliegt, entstehen nur, wenn Wellen sich gegenseitig auslöschen. Auslöschung kann es nur bei Wellen geben.",
+      "## Wie es weitergeht",
+      "Bei der Beugung fliegen Milliarden Elektronen gleichzeitig. Was passiert, wenn man sie einzeln schickt, eines nach dem anderen? Das ist das Experiment, das Richard Feynman „das einzige Geheimnis“ der Quantenphysik nannte."
+     ],
+     "key": [
+      "Davisson und Germer (1927) beugten Elektronen an einem Nickelkristall.",
+      "Die gemessene Wellenlänge passte genau zu de Broglie.",
+      "Vater Thomson: Elektron ist Teilchen. Sohn Thomson: Elektron ist Welle.",
+      "Elektronenmikroskope nutzen die kurze Wellenlänge von Elektronen."
+     ],
+     "src": [
+      {
+       "n": "Davisson, Germer (1927): Diffraction of Electrons by a Crystal of Nickel, Physical Review 30",
+       "u": "https://doi.org/10.1103/PhysRev.30.705"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "HyperPhysics, Georgia State University",
+       "u": "http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Beugung",
+       "b": "Ablenkung von Wellen an Hindernissen oder Gittern mit typischem Muster.",
+       "id": "quanten.m2.l2.k1"
+      },
+      {
+       "f": "Elektronenbeugung",
+       "b": "Beugung von Elektronen an Kristallen; Nachweis der Materiewelle.",
+       "id": "quanten.m2.l2.k2"
+      },
+      {
+       "f": "Elektronenmikroskop",
+       "b": "Mikroskop, das Elektronen statt Licht nutzt und Details bis zu Atomen zeigt.",
+       "id": "quanten.m2.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was zeigten Davisson und Germer 1927?",
+       "o": [
+        "Elektronen werden an Kristallen gebeugt",
+        "Elektronen bewegen sich in Kristallen schneller als Licht",
+        "Nickel sendet Licht aus",
+        "Kristalle bestehen aus Elektronen"
+       ],
+       "a": 0,
+       "e": "Das Beugungsmuster bewies, dass Elektronen Welleneigenschaften haben.",
+       "s": 1,
+       "id": "quanten.m2.l2.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Wofür erhielt J. J. Thomson, der Vater, den Nobelpreis?",
+       "o": [
+        "Für den Nachweis des Elektrons als Teilchen",
+        "Für den Nachweis der Elektronenwelle mit dünnen Metallfolien",
+        "Für die Entdeckung des Photons",
+        "Für das erste Elektronenmikroskop"
+       ],
+       "a": 0,
+       "e": "Der Vater zeigte, dass Elektronen Teilchen sind, der Sohn, dass sie Wellen sind.",
+       "s": 1,
+       "id": "quanten.m2.l2.q2"
+      },
+      {
+       "t": "num",
+       "q": "Ein Elektron hat den Impuls 4 · 10⁻²⁴ kg·m/s. Wie groß ist seine de-Broglie-Wellenlänge λ = h/p in nm? (h ≈ 6,6 · 10⁻³⁴ J·s)",
+       "a": 0.165,
+       "unit": "nm",
+       "tol": 0.01,
+       "e": "6,6 · 10⁻³⁴ / 4 · 10⁻²⁴ = 1,65 · 10⁻¹⁰ m = 0,165 nm, etwa ein Atomabstand im Kristall.",
+       "s": 1,
+       "id": "quanten.m2.l2.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum sieht ein Elektronenmikroskop feinere Details als ein Lichtmikroskop?",
+       "o": [
+        "Elektronen haben viel kürzere Wellenlängen",
+        "Elektronen leuchten heller als Lampen",
+        "Elektronen sind kleiner als Atome",
+        "Es hat bessere und größere Glaslinsen als ein Lichtmikroskop"
+       ],
+       "a": 0,
+       "e": "Die Auflösung ist durch die Wellenlänge begrenzt. Elektronenwellen sind tausendfach kürzer als Licht.",
+       "s": 2,
+       "id": "quanten.m2.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Welche Beobachtung beweist bei der Beugung, dass Wellen im Spiel sind?",
+       "o": [
+        "Richtungen, in die fast nichts gelangt",
+        "Dass überhaupt Elektronen am Detektor ankommen",
+        "Dass die Elektronen Energie verlieren",
+        "Dass das Nickel warm wird"
+       ],
+       "a": 0,
+       "e": "Auslöschung ist typisch für Wellen. Teilchen, die nur abprallen, können sich nicht gegenseitig aufheben.",
+       "s": 3,
+       "id": "quanten.m2.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m2.l3",
+     "title": "Der Doppelspalt",
+     "min": 10,
+     "goal": "Du kannst das Doppelspaltexperiment mit einzelnen Teilchen beschreiben und erklären, warum es mit dem Teilchenbild allein nicht zu verstehen ist.",
+     "body": [
+      "Richard Feynman nannte es ein Phänomen, „das unmöglich, absolut unmöglich klassisch erklärt werden kann und das das Herz der Quantenmechanik enthält“. Das Experiment ist einfach: eine Wand mit zwei schmalen Spalten, dahinter ein Schirm. Man schickt Teilchen hindurch, eines nach dem anderen, und schaut, wo sie ankommen.",
+      "## Kugeln, Wellen, Elektronen",
+      "Schießt man Kugeln durch zwei Spalte, entstehen auf dem Schirm zwei Haufen, je einer hinter jedem Spalt. Schickt man Wasserwellen hindurch, überlagern sich die Wellen hinter den Spalten: Es entsteht ein Streifenmuster aus Stellen, an denen sie sich verstärken, und Stellen, an denen sie sich auslöschen. Das kennst du aus Physik-Grundlagen. Und Elektronen? Sie erzeugen ein Streifenmuster.",
+      "## Eines nach dem anderen",
+      "1989 zeigte Akira Tonomura bei Hitachi, was passiert, wenn man Elektronen so langsam schickt, dass immer nur eines unterwegs ist. Jedes Elektron landet an genau einer Stelle, als winziger Punkt. Am Anfang sieht das Muster zufällig aus. Doch nach Tausenden Elektronen wird ein Streifenmuster sichtbar. Jedes einzelne Elektron landet nie an den dunklen Stellen.",
+      "Das ist das Rätsel: Ein einzelnes Elektron hat keinen Partner, mit dem es interferieren könnte. Trotzdem meidet es die dunklen Streifen, an denen sich die Wege durch beide Spalte auslöschen. Es verhält sich, als ginge es als Welle durch beide Spalte und käme als Teilchen an einem Punkt an. Schließt man einen Spalt, verschwinden die Streifen, und Elektronen landen auch an Stellen, die vorher dunkel waren.",
+      "## Die Falle: Es geht nur um Elektronen",
+      "Das Experiment funktioniert mit Photonen, Elektronen, Neutronen, Atomen und Molekülen. 1999 schickte die Gruppe um Anton Zeilinger in Wien Fußballmoleküle aus 60 Kohlenstoffatomen (C₆₀) durch ein Gitter und fand Interferenz. Inzwischen gelang es mit Molekülen aus rund 2000 Atomen. Eine Grenze, ab der die Quantenphysik aufhört, hat man bisher nicht gefunden.",
+      "## Wie es weitergeht",
+      "Wenn das Elektron „durch beide Spalte“ geht, warum schaut man nicht einfach nach, durch welchen? Genau das versucht die nächste Lektion, mit überraschendem Ergebnis."
+     ],
+     "key": [
+      "Kugeln erzeugen am Doppelspalt zwei Haufen, Wellen ein Streifenmuster.",
+      "Einzelne Elektronen landen als Punkte, viele zusammen ergeben Streifen (Tonomura 1989).",
+      "Jedes einzelne Teilchen meidet die dunklen Stellen; es interferiert mit sich selbst.",
+      "Interferenz ist bis zu Molekülen aus etwa 2000 Atomen nachgewiesen."
+     ],
+     "src": [
+      {
+       "n": "Tonomura u. a. (1989): Demonstration of single-electron buildup of an interference pattern, American Journal of Physics 57",
+       "u": "https://doi.org/10.1119/1.16104"
+      },
+      {
+       "n": "Arndt u. a. (1999): Wave–particle duality of C60 molecules, Nature 401",
+       "u": "https://doi.org/10.1038/44348"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Doppelspaltexperiment",
+       "b": "Teilchen werden durch zwei Spalte geschickt; einzeln landen sie als Punkte, gemeinsam ergeben sie ein Interferenzmuster.",
+       "id": "quanten.m2.l3.k1"
+      },
+      {
+       "f": "Interferenz",
+       "b": "Überlagerung von Wellen mit Verstärkung und Auslöschung.",
+       "id": "quanten.m2.l3.k2"
+      },
+      {
+       "f": "C₆₀",
+       "b": "Fußballförmiges Molekül aus 60 Kohlenstoffatomen; 1999 zur Interferenz gebracht.",
+       "id": "quanten.m2.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Welches Muster erzeugen Kugeln am Doppelspalt?",
+       "o": [
+        "Zwei Haufen hinter den Spalten",
+        "Viele Streifen wie bei Wasserwellen",
+        "Eine gleichmäßige Fläche",
+        "Gar kein Muster"
+       ],
+       "a": 0,
+       "e": "Kugeln fliegen durch einen der Spalte und landen dahinter. Es gibt keine Auslöschung.",
+       "s": 1,
+       "id": "quanten.m2.l3.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was zeigt Tonomuras Experiment mit einzelnen Elektronen?",
+       "o": [
+        "Jedes landet als Punkt, zusammen ergeben sie Streifen",
+        "Jedes einzelne Elektron erzeugt allein schon ein schwaches Streifenmuster",
+        "Einzelne Elektronen ergeben zwei Haufen",
+        "Einzelne Elektronen kommen nie an"
+       ],
+       "a": 0,
+       "e": "Einzeln ist jedes Elektron ein Punkt. Die Streifen zeigen sich erst in der Verteilung vieler Elektronen.",
+       "s": 2,
+       "id": "quanten.m2.l3.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was passiert, wenn man einen der beiden Spalte schließt?",
+       "o": [
+        "Die Streifen verschwinden",
+        "Die Streifen werden schärfer",
+        "Es kommen keine Elektronen mehr an",
+        "Die Elektronen werden langsamer"
+       ],
+       "a": 0,
+       "e": "Ohne zweiten Weg gibt es nichts, was sich auslöschen könnte. An manchen vorher dunklen Stellen landen dann sogar mehr Elektronen.",
+       "s": 2,
+       "id": "quanten.m2.l3.q3"
+      },
+      {
+       "t": "num",
+       "q": "In einem dunklen Streifen kämen mit nur einem offenen Spalt je 10 Elektronen pro Minute an, mit nur dem anderen ebenfalls 10. Wie viele kommen dort an, wenn beide offen sind?",
+       "a": 0,
+       "unit": "pro Minute",
+       "tol": 0.5,
+       "e": "Im dunklen Streifen löschen sich die Wellen beider Wege aus: 0, nicht 20.",
+       "s": 2,
+       "id": "quanten.m2.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Wie groß sind die größten Objekte, mit denen Interferenz bisher gezeigt wurde?",
+       "o": [
+        "Moleküle aus rund 2000 Atomen",
+        "Nur einzelne Elektronen",
+        "Sandkörner",
+        "Kleine Bakterien von einem Mikrometer"
+       ],
+       "a": 0,
+       "e": "Interferenz gelang mit Molekülen aus etwa 2000 Atomen. Eine obere Grenze ist bisher nicht bekannt.",
+       "s": 3,
+       "id": "quanten.m2.l3.q5"
+      }
+     ],
+     "figs": [
+      {
+       "w": "spalt",
+       "cap": "Schicke einzelne Teilchen durch den Doppelspalt. Jedes landet als Punkt, doch nach vielen entstehen Streifen. Schalte „Weg messen“ ein und vergleiche.",
+       "after": 4
+      }
+     ]
+    },
+    {
+     "id": "quanten.m2.l4",
+     "title": "Wer nachschaut, zerstört das Muster",
+     "min": 9,
+     "goal": "Du verstehst, warum Weginformation das Interferenzmuster zerstört, und kannst Bohrs Komplementaritätsprinzip erklären.",
+     "body": [
+      "Die naheliegende Frage nach dem Doppelspalt: Geht das Elektron nun durch den linken oder den rechten Spalt? Stellen wir einen Detektor an die Spalte, der es verrät. Das Ergebnis ist eines der berühmtesten der Physik: Der Detektor zeigt jedes Mal genau einen Spalt an. Und das Streifenmuster ist verschwunden.",
+      "## Weginformation gegen Interferenz",
+      "Sobald man messen kann, durch welchen Spalt ein Teilchen geht, landet es wie eine Kugel: zwei breite Haufen, keine Streifen. Es reicht, dass die Information irgendwo festgehalten wird, etwa weil das Elektron ein Photon gestreut hat, das den Weg verrät. Ob jemand die Daten anschaut, spielt keine Rolle. Ist die Weginformation verloren oder grundsätzlich nicht zu gewinnen, kehren die Streifen zurück.",
+      "## Komplementarität",
+      "Niels Bohr fasste das 1927 in einem Prinzip zusammen: Wellen- und Teilchenbild sind komplementär. Beide sind nötig, um ein Quantenobjekt vollständig zu beschreiben, aber kein Experiment zeigt beide zugleich in voller Schärfe. Ein Versuch, der den Weg klärt, zeigt das Teilchen. Ein Versuch, der Interferenz zeigt, verlangt, dass der Weg offen bleibt. Es gibt auch Zwischenstufen: Ein wenig Weginformation macht die Streifen etwas blasser.",
+      "## Die Falle: Das Bewusstsein des Beobachters",
+      "Oft liest man, das Bewusstsein des Beobachters verändere die Wirklichkeit. Das Experiment sagt das nicht. Es genügt eine physikalische Wechselwirkung, die den Weg festhält: ein gestreutes Photon, ein angestoßenes Atom, ein Zählwerk. Kein Mensch muss hinsehen. „Messung“ heißt in der Quantenphysik nicht Wahrnehmung, sondern Wechselwirkung, die Information hinterlässt.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 2 hat gezeigt, dass Materie Welleneigenschaften hat: de Broglies Wellenlänge, die Elektronenbeugung, der Doppelspalt mit einzelnen Teilchen und das Verschwinden der Streifen, wenn der Weg bekannt wird. Die Welle bestimmt, wo das Teilchen landen kann. Aber was für eine Welle ist das, und was schwingt da eigentlich? Die Antwort, gefunden 1926, ist die Wellenfunktion. Sie ist Thema von Modul 3."
+     ],
+     "key": [
+      "Weginformation zerstört das Interferenzmuster.",
+      "Es genügt, dass die Information irgendwo physikalisch festgehalten wird.",
+      "Komplementarität (Bohr): Welle und Teilchen zeigen sich nie zugleich voll.",
+      "„Messung“ heißt Wechselwirkung, nicht Bewusstsein."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      },
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Weginformation",
+       "b": "Information darüber, durch welchen Spalt ein Teilchen gegangen ist; zerstört die Interferenz.",
+       "id": "quanten.m2.l4.k1"
+      },
+      {
+       "f": "Komplementarität",
+       "b": "Bohrs Prinzip: Wellen- und Teilchenaspekt ergänzen sich, zeigen sich aber nicht gleichzeitig voll.",
+       "id": "quanten.m2.l4.k2"
+      },
+      {
+       "f": "Messung (Quantenphysik)",
+       "b": "Wechselwirkung, die Information über ein Quantensystem in der Umgebung hinterlässt.",
+       "id": "quanten.m2.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was passiert mit dem Interferenzmuster, wenn man misst, durch welchen Spalt die Teilchen gehen?",
+       "o": [
+        "Es verschwindet",
+        "Es wird deutlicher",
+        "Es verschiebt sich zur Seite",
+        "Es bleibt unverändert"
+       ],
+       "a": 0,
+       "e": "Weginformation und Interferenz schließen sich aus. Mit Weginformation entstehen zwei Haufen.",
+       "s": 1,
+       "id": "quanten.m2.l4.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was besagt Bohrs Komplementaritätsprinzip?",
+       "o": [
+        "Wellen- und Teilcheneigenschaften zeigen sich nie zugleich voll",
+        "Quantenobjekte sind manchmal gar nicht vorhanden, solange niemand nach ihnen sieht",
+        "Jede Messung ist ungenau",
+        "Licht und Materie sind dasselbe"
+       ],
+       "a": 0,
+       "e": "Je mehr man über den Weg weiß, desto schwächer die Interferenz, und umgekehrt.",
+       "s": 2,
+       "id": "quanten.m2.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Ein Detektor markiert den Weg nur bei der Hälfte der Elektronen. Was erwartest du auf dem Schirm?",
+       "o": [
+        "Ein schwächeres Streifenmuster",
+        "Ein unverändert scharfes Streifenmuster wie ohne Detektor",
+        "Ein doppelt so scharfes Muster",
+        "Gar keine Elektronen mehr"
+       ],
+       "a": 0,
+       "e": "Die markierten Elektronen bilden zwei Haufen, die übrigen Streifen. Zusammen ergibt das ein verwaschenes Muster.",
+       "s": 2,
+       "id": "quanten.m2.l4.q3"
+      },
+      {
+       "t": "multi",
+       "q": "Wann kehrt das Streifenmuster zurück?",
+       "o": [
+        "Wenn die Weginformation verloren geht",
+        "Wenn grundsätzlich niemand den Weg erfahren kann",
+        "Wenn der Detektor nur ausgeschaltet bleibt",
+        "Wenn man die Messdaten nicht anschaut"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Entscheidend ist, ob die Information irgendwo existiert. Ob ein Mensch sie anschaut, ändert nichts.",
+       "s": 2,
+       "id": "quanten.m2.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Muss ein Mensch die Messdaten ansehen, damit das Interferenzmuster verschwindet?",
+       "o": [
+        "Nein, gespeicherte Weginformation genügt",
+        "Ja, erst das Hinsehen zerstört die Streifen",
+        "Ja, aber nur ein Physiker",
+        "Nur wenn das Licht an ist"
+       ],
+       "a": 0,
+       "e": "Eine Wechselwirkung, die den Weg festhält, reicht. Das Bewusstsein spielt keine Rolle.",
+       "s": 3,
+       "id": "quanten.m2.l4.q5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quanten.m3",
+   "level": 2,
+   "title": "Die Wellenfunktion",
+   "desc": "Was hinter der Materiewelle steckt: Schrödingers Gleichung, Wahrscheinlichkeiten nach Born, die Unschärferelation und warum gefangene Wellen nur bestimmte Energien haben.",
+   "lessons": [
+    {
+     "id": "quanten.m3.l1",
+     "title": "Schrödingers Gleichung",
+     "min": 9,
+     "goal": "Du weißt, was die Wellenfunktion ist, was die Schrödingergleichung tut und was das Superpositionsprinzip bedeutet.",
+     "body": [
+      "Über Weihnachten 1925 fuhr der Wiener Physiker Erwin Schrödinger in die Schweizer Berge, nach Arosa. Er hatte de Broglies Arbeit gelesen und fragte sich: Wenn Elektronen Wellen sind, welche Gleichung beschreibt diese Wellen? Als er zurückkam, hatte er sie. Seine Veröffentlichungen von 1926 gehören zu den einflussreichsten Arbeiten der Physik.",
+      "## Die Wellenfunktion",
+      "Schrödinger beschrieb jedes Quantensystem durch eine Wellenfunktion, geschrieben mit dem griechischen Buchstaben ψ (Psi). Sie ordnet jedem Ort einen Wert zu, eine Art Amplitude der Materiewelle. Die Schrödingergleichung sagt, wie sich ψ mit der Zeit verändert, ähnlich wie Newtons Gesetz sagt, wie sich ein Körper bewegt. Kennt man ψ jetzt, kennt man ψ zu jeder späteren Zeit. Die Gleichung selbst enthält keinen Zufall.",
+      "## Überlagerung",
+      "Die Schrödingergleichung hat eine wichtige Eigenschaft: Sind zwei Wellenfunktionen Lösungen, ist auch ihre Summe eine Lösung. Ein Elektron kann also in einem Zustand sein, der aus „hier“ und „dort“ zusammengesetzt ist. Das heißt Superposition oder Überlagerung. Beim Doppelspalt ist es genau das: Der Zustand hinter der Wand ist die Summe aus „durch den linken Spalt“ und „durch den rechten Spalt“. Diese beiden Anteile interferieren.",
+      "## Die Falle: ψ ist eine Welle wie Wasser",
+      "Eine Wasserwelle kann man sehen und messen. Die Wellenfunktion nicht. Sie ist eine komplexe Zahl, also eine mit zwei Teilen, die man sich wie Länge und Richtung eines Zeigers vorstellen kann. Und bei zwei Teilchen ist ψ keine Welle im gewohnten Raum mehr, sondern eine Funktion beider Orte zugleich. ψ ist ein Rechenwerkzeug, das Wahrscheinlichkeiten liefert. Was ψ „wirklich“ ist, darüber streiten Physiker bis heute.",
+      "## Wie es weitergeht",
+      "Die Schrödingergleichung sagt, wie sich ψ entwickelt. Aber was hat ψ mit dem Punkt auf dem Schirm zu tun, an dem ein Elektron tatsächlich landet? Die Antwort von Max Born steckt in einer Fußnote und veränderte unser Verständnis von Natur."
+     ],
+     "key": [
+      "Die Wellenfunktion ψ beschreibt den Zustand eines Quantensystems.",
+      "Die Schrödingergleichung (1926) legt fest, wie sich ψ entwickelt, ohne Zufall.",
+      "Superposition: Summen möglicher Zustände sind ebenfalls mögliche Zustände.",
+      "ψ ist nicht direkt messbar, sondern liefert Wahrscheinlichkeiten."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Wellenfunktion ψ",
+       "b": "Mathematische Beschreibung des Zustands eines Quantensystems.",
+       "id": "quanten.m3.l1.k1"
+      },
+      {
+       "f": "Schrödingergleichung",
+       "b": "Grundgleichung der Quantenmechanik für die zeitliche Entwicklung von ψ.",
+       "id": "quanten.m3.l1.k2"
+      },
+      {
+       "f": "Superposition",
+       "b": "Überlagerung mehrerer möglicher Zustände zu einem neuen Zustand.",
+       "id": "quanten.m3.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was beschreibt die Schrödingergleichung?",
+       "o": [
+        "Wie sich die Wellenfunktion mit der Zeit ändert",
+        "Wo genau sich ein Elektron in jedem Augenblick gerade befindet",
+        "Wie schnell ein Atom zerfällt",
+        "Wie Licht an Spiegeln reflektiert wird"
+       ],
+       "a": 0,
+       "e": "Sie legt die zeitliche Entwicklung der Wellenfunktion ψ fest, ganz ohne Zufall.",
+       "s": 1,
+       "id": "quanten.m3.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was bedeutet Superposition?",
+       "o": [
+        "Ein Zustand kann aus mehreren Zuständen zusammengesetzt sein",
+        "Ein Teilchen ist schneller als Licht",
+        "Zwei Teilchen stoßen zusammen",
+        "Ein Elektron teilt sich in zwei kleinere Elektronen, die getrennt weiterfliegen"
+       ],
+       "a": 0,
+       "e": "Die Summe zweier möglicher Zustände ist wieder ein möglicher Zustand. Beim Doppelspalt überlagern sich beide Wege.",
+       "s": 2,
+       "id": "quanten.m3.l1.q2"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Aussagen über die Schrödingergleichung stimmen?",
+       "o": [
+        "Sie wurde 1926 veröffentlicht",
+        "Sie ist deterministisch",
+        "Sie enthält einen Zufallsgenerator",
+        "Sie gilt nur für Licht"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Die Gleichung legt ψ eindeutig fest. Der Zufall kommt erst bei der Messung ins Spiel.",
+       "s": 2,
+       "id": "quanten.m3.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Kann man die Wellenfunktion direkt messen wie die Höhe einer Wasserwelle?",
+       "o": [
+        "Nein, sie liefert nur Wahrscheinlichkeiten",
+        "Ja, mit einem Elektronenmikroskop",
+        "Ja, aber nur bei Licht",
+        "Ja, sie ist die Ladungsdichte des Elektrons an jedem Ort"
+       ],
+       "a": 0,
+       "e": "ψ ist nicht direkt messbar. Erst über die Born-Regel aus der nächsten Lektion folgen messbare Wahrscheinlichkeiten.",
+       "s": 3,
+       "id": "quanten.m3.l1.q4"
+      },
+      {
+       "t": "num",
+       "q": "Ein Zustand ist eine Überlagerung von „links“ und „rechts“ mit gleichen Anteilen. Mit welcher Wahrscheinlichkeit in Prozent findet man das Teilchen links?",
+       "a": 50,
+       "unit": "%",
+       "tol": 0.5,
+       "e": "Bei gleichen Anteilen sind beide Ergebnisse gleich wahrscheinlich: 50 %.",
+       "s": 3,
+       "id": "quanten.m3.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m3.l2",
+     "title": "Gott würfelt doch",
+     "min": 9,
+     "goal": "Du kennst die Born-Regel, verstehst, dass die Quantenphysik nur Wahrscheinlichkeiten vorhersagt, und kennst Einsteins Einwand.",
+     "body": [
+      "Im Sommer 1926 untersuchte Max Born in Göttingen, wie Elektronen an Atomen gestreut werden. In seiner Arbeit schrieb er zunächst, die Wahrscheinlichkeit sei durch ψ gegeben. Beim Korrekturlesen fügte er eine Fußnote hinzu: Genauer gesagt sei sie proportional zum Quadrat von ψ. Diese Fußnote ist die Grundlage jeder Vorhersage der Quantenphysik. Born erhielt dafür 1954 den Nobelpreis.",
+      "## Die Born-Regel",
+      "Die Wellenfunktion sagt nicht, wo ein Teilchen ist. Ihr Betragsquadrat |ψ|² gibt an, mit welcher Wahrscheinlichkeit man es bei einer Messung an einem Ort findet. Wo |ψ|² groß ist, landen viele Teilchen, wo es null ist, keines. Beim Doppelspalt ist |ψ|² das Streifenmuster: Jedes Elektron landet zufällig, aber die Häufigkeiten folgen genau |ψ|².",
+      "## Echter Zufall",
+      "Ein radioaktives Atom zerfällt irgendwann. Die Quantenphysik sagt genau, mit welcher Wahrscheinlichkeit es in der nächsten Sekunde zerfällt, und daraus folgt die Halbwertszeit. Wann aber genau dieses eine Atom zerfällt, sagt sie nicht. Nach der üblichen Deutung ist das nicht Unwissen, das man mit besseren Messungen beheben könnte. Es ist nicht festgelegt, bis es passiert. Das unterscheidet Quantenzufall vom Würfel, dessen Ergebnis man mit genug Daten über Wurf und Tisch im Prinzip berechnen könnte.",
+      "## Die Falle: Zufall ist nur Unwissen",
+      "Einstein konnte das nicht akzeptieren. Im Dezember 1926 schrieb er an Born: „Jedenfalls bin ich überzeugt, dass der nicht würfelt.“ Er vermutete verborgene Größen, die das Ergebnis vorher festlegen, die wir nur nicht kennen. Lange schien das eine Frage des Geschmacks. Doch 1964 fand John Bell einen Weg, es experimentell zu prüfen. Das Ergebnis, Thema von Modul 5: Einfache verborgene Größen, wie Einstein sie sich wünschte, gibt es nicht.",
+      "## Wie es weitergeht",
+      "Wenn ψ nur Wahrscheinlichkeiten liefert, kann man dann wenigstens Ort und Geschwindigkeit eines Teilchens zugleich genau kennen? Werner Heisenberg zeigte 1927: nein, und zwar grundsätzlich."
+     ],
+     "key": [
+      "Born-Regel (1926): |ψ|² ist die Wahrscheinlichkeit, ein Teilchen an einem Ort zu finden.",
+      "Doppelte Amplitude bedeutet vierfache Wahrscheinlichkeit.",
+      "Einzelne Quantenereignisse sind echt zufällig, Häufigkeiten exakt vorhersagbar.",
+      "Einstein vermutete verborgene Größen; Bell machte das 1964 prüfbar."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Born-Regel",
+       "b": "Die Wahrscheinlichkeit eines Messergebnisses ist das Betragsquadrat der Wellenfunktion.",
+       "id": "quanten.m3.l2.k1"
+      },
+      {
+       "f": "Halbwertszeit",
+       "b": "Zeit, in der im Mittel die Hälfte der Atome einer radioaktiven Probe zerfällt.",
+       "id": "quanten.m3.l2.k2"
+      },
+      {
+       "f": "Verborgene Variablen",
+       "b": "Hypothetische Größen, die Quantenergebnisse im Voraus festlegen würden.",
+       "id": "quanten.m3.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was gibt |ψ|² an?",
+       "o": [
+        "Die Wahrscheinlichkeit, das Teilchen dort zu finden",
+        "Die genaue Position, an der sich das Teilchen gerade aufhält",
+        "Die Geschwindigkeit des Teilchens",
+        "Die Masse des Teilchens"
+       ],
+       "a": 0,
+       "e": "Born-Regel: |ψ|² ist die Wahrscheinlichkeitsdichte für den Nachweis an einem Ort.",
+       "s": 1,
+       "id": "quanten.m3.l2.q1"
+      },
+      {
+       "t": "num",
+       "q": "An einer Stelle des Schirms ist die Amplitude ψ doppelt so groß wie an einer anderen. Wie viel Mal häufiger landen dort Teilchen?",
+       "a": 4,
+       "unit": "-mal",
+       "tol": 0.05,
+       "e": "Die Wahrscheinlichkeit geht mit dem Quadrat: 2² = 4-mal so häufig.",
+       "s": 1,
+       "id": "quanten.m3.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was kann die Quantenphysik über ein einzelnes radioaktives Atom vorhersagen?",
+       "o": [
+        "Nur die Wahrscheinlichkeit des Zerfalls",
+        "Den genauen Zeitpunkt des Zerfalls",
+        "Gar nichts, auch keine Halbwertszeit",
+        "Den Zerfall nur bei bekannter Temperatur"
+       ],
+       "a": 0,
+       "e": "Für ein einzelnes Atom gibt es nur Wahrscheinlichkeiten. Für viele Atome folgt daraus sehr genau die Halbwertszeit.",
+       "s": 2,
+       "id": "quanten.m3.l2.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Was meinte Einstein mit „der Alte würfelt nicht“?",
+       "o": [
+        "Der Zufall müsse auf verborgenen Größen beruhen",
+        "Die Quantenphysik sei völlig falsch und müsse verworfen werden",
+        "Atome zerfielen gar nicht",
+        "Born habe sich verrechnet"
+       ],
+       "a": 0,
+       "e": "Einstein hielt die Quantenmechanik für unvollständig und vermutete verborgene Größen hinter dem Zufall.",
+       "s": 3,
+       "id": "quanten.m3.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was unterscheidet Quantenzufall vom Zufall beim Würfeln?",
+       "o": [
+        "Er beruht nicht auf fehlendem Wissen",
+        "Er ist viel seltener",
+        "Er gilt nur bei Kälte",
+        "Er lässt sich mit Computern berechnen"
+       ],
+       "a": 0,
+       "e": "Beim Würfel fehlt uns nur Wissen. Beim Quantenzufall ist das Ergebnis nach der üblichen Deutung vorher nicht festgelegt.",
+       "s": 3,
+       "id": "quanten.m3.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m3.l3",
+     "title": "Die Unschärferelation",
+     "min": 9,
+     "goal": "Du kannst die Heisenbergsche Unschärferelation formulieren, mit ihr abschätzen und erklären, warum sie keine Frage schlechter Messgeräte ist.",
+     "body": [
+      "Ein ganz kurzer Ton, ein Klick, hat keine Tonhöhe. Ein langer, gleichmäßiger Ton hat eine sehr genaue. Musiker und Toningenieure wissen: Je kürzer ein Klang, desto unschärfer seine Frequenz. Das ist eine Eigenschaft aller Wellen. Und weil Teilchen Wellen sind, gilt sie auch für sie.",
+      "## Ort und Impuls",
+      "Ein Wellenpaket, das auf einen kleinen Bereich beschränkt ist, muss aus vielen Wellenlängen zusammengesetzt sein. Eine Welle mit genau einer Wellenlänge erstreckt sich dagegen unendlich weit. Nach de Broglie gehört zu jeder Wellenlänge ein Impuls. Also gilt: Je genauer der Ort, desto unschärfer der Impuls, und umgekehrt. 1927 fasste Werner Heisenberg das in eine Formel: Δx · Δp ≥ ħ/2. Dabei ist ħ = h/(2π) ≈ 1,05 · 10⁻³⁴ J·s.",
+      "## Was das für Atome bedeutet",
+      "Ein Elektron in einem Atom ist auf etwa 0,1 Nanometer eingeschränkt. Daraus folgt eine Impulsunschärfe von mindestens rund 5 · 10⁻²⁵ kg·m/s, beim Elektron eine Geschwindigkeitsunschärfe von über 500 Kilometern pro Sekunde. Das Elektron kann im Atom also nicht stillsitzen. Für einen Tennisball dagegen ist die Unschärfe so winzig, dass sie in keiner Messung auffällt.",
+      "## Die Falle: das grobe Messgerät",
+      "Heisenberg erklärte seine Relation zuerst mit einem Gedankenexperiment: Um ein Elektron zu sehen, muss man Licht darauf werfen, und das Licht stößt es an. Dieses Bild ist irreführend. Es legt nahe, das Elektron habe einen genauen Ort und Impuls, man störe es nur beim Messen. Tatsächlich ist die Unschärfe eine Eigenschaft des Zustands selbst. Ein Quantenteilchen hat Ort und Impuls nicht zugleich scharf, auch wenn niemand misst.",
+      "## Wie es weitergeht",
+      "Ein Elektron im Atom kann wegen der Unschärfe nicht stillsitzen. Das hat eine erstaunliche Folge: Atome sind stabil, und ihre Energie kann nur ganz bestimmte Werte annehmen."
+     ],
+     "key": [
+      "Unschärferelation (Heisenberg 1927): Δx · Δp ≥ ħ/2.",
+      "Je genauer der Ort, desto unschärfer der Impuls, und umgekehrt.",
+      "Für Elektronen im Atom ist das entscheidend, für Alltagskörper unmerklich.",
+      "Die Unschärfe ist eine Eigenschaft des Zustands, kein Messfehler."
+     ],
+     "src": [
+      {
+       "n": "Heisenberg (1927): Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik, Zeitschrift für Physik 43",
+       "u": "https://doi.org/10.1007/BF01397280"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Unschärferelation",
+       "b": "Δx · Δp ≥ ħ/2; Ort und Impuls sind nicht gleichzeitig beliebig genau festgelegt.",
+       "id": "quanten.m3.l3.k1"
+      },
+      {
+       "f": "ħ (h quer)",
+       "b": "Reduziertes Plancksches Wirkungsquantum h/(2π) ≈ 1,05 · 10⁻³⁴ J·s.",
+       "id": "quanten.m3.l3.k2"
+      },
+      {
+       "f": "Wellenpaket",
+       "b": "Örtlich begrenzte Welle, zusammengesetzt aus vielen Wellenlängen.",
+       "id": "quanten.m3.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was besagt die Unschärferelation?",
+       "o": [
+        "Ort und Impuls sind nicht zugleich beliebig scharf",
+        "Jede Messung hat wegen der Messgeräte einen Fehler von mindestens 1 %",
+        "Elektronen sind unsichtbar",
+        "Ort und Impuls sind immer gleich groß"
+       ],
+       "a": 0,
+       "e": "Δx · Δp ≥ ħ/2: Wird eines schärfer, muss das andere unschärfer werden.",
+       "s": 1,
+       "id": "quanten.m3.l3.q1"
+      },
+      {
+       "t": "num",
+       "q": "Ein Elektron ist auf Δx = 0,1 nm (10⁻¹⁰ m) eingeschränkt. Wie groß ist die Impulsunschärfe Δp mindestens, in 10⁻²⁵ kg·m/s (ħ/2 ≈ 0,53 · 10⁻³⁴ J·s)?",
+       "a": 5.3,
+       "unit": "· 10⁻²⁵ kg·m/s",
+       "tol": 0.2,
+       "e": "Δp ≥ (ħ/2)/Δx = 0,53 · 10⁻³⁴ / 10⁻¹⁰ = 5,3 · 10⁻²⁵ kg·m/s.",
+       "s": 2,
+       "id": "quanten.m3.l3.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum spielt die Unschärferelation bei einem Tennisball keine Rolle?",
+       "o": [
+        "Wegen der riesigen Masse ist die Unschärfe winzig",
+        "Tennisbälle sind keine Materie",
+        "Sie gilt nur für Licht",
+        "Tennisbälle bewegen sich zu schnell, als dass man messen könnte"
+       ],
+       "a": 0,
+       "e": "Bei großer Masse entspricht die minimale Impulsunschärfe einer winzigen Geschwindigkeitsunschärfe.",
+       "s": 2,
+       "id": "quanten.m3.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Ist die Unschärfe nur eine Folge ungeschickter Messungen?",
+       "o": [
+        "Nein, sie gehört zum Zustand selbst",
+        "Ja, bessere Geräte würden sie aufheben",
+        "Ja, sie entsteht durch das Messlicht",
+        "Nur bei Messungen am Atomkern"
+       ],
+       "a": 0,
+       "e": "Auch ohne Messung hat ein Quantenzustand Ort und Impuls nicht zugleich scharf.",
+       "s": 3,
+       "id": "quanten.m3.l3.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Paare unterliegen einer Unschärferelation?",
+       "o": [
+        "Ort und Impuls",
+        "Ort einer Welle und ihre Wellenlänge",
+        "Dauer und Frequenz eines Tons",
+        "Masse und Ladung eines Elektrons"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Alle sind Paare, die über Wellen verknüpft sind. Masse und Ladung eines Elektrons sind feste Werte.",
+       "s": 3,
+       "id": "quanten.m3.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m3.l4",
+     "title": "Gefangene Wellen",
+     "min": 9,
+     "goal": "Du verstehst, warum eingesperrte Quantenteilchen nur bestimmte Energien haben, was Nullpunktsenergie ist und warum Atome nicht zusammenfallen.",
+     "body": [
+      "Zupft man eine Gitarrensaite, klingt ein bestimmter Ton. Die Saite ist an beiden Enden festgeklemmt, und nur Wellen, die genau hineinpassen, können auf ihr schwingen: der Grundton und seine Obertöne. Andere Tonhöhen sind unmöglich. Genau dieses Prinzip erklärt, warum Atome stabil sind und warum Neonröhren in bestimmten Farben leuchten.",
+      "## Stehende Wellen, erlaubte Energien",
+      "Ein Elektron, das in einem kleinen Bereich gefangen ist, verhält sich wie die Welle auf der Saite. Nur bestimmte Wellenlängen passen hinein. Zu jeder Wellenlänge gehört ein Impuls und damit eine Energie. Also kann das Elektron nur bestimmte Energien haben, sie sind gequantelt. Dazwischen gibt es nichts. Je enger der Käfig, desto weiter liegen die erlaubten Energien auseinander.",
+      "## Die Nullpunktsenergie",
+      "Die niedrigste erlaubte Energie ist nicht null. Selbst der Grundzustand enthält Bewegung, die Nullpunktsenergie. Das folgt auch aus der Unschärferelation: Ein eingesperrtes Teilchen mit Impuls genau null hätte eine unendliche Ortsunschärfe und wäre nicht eingesperrt. Ein Beispiel aus dem Labor: Helium bleibt bei normalem Druck selbst am absoluten Nullpunkt flüssig. Die Nullpunktsbewegung seiner leichten Atome verhindert, dass sie zu einem Kristall erstarren.",
+      "## Warum Atome nicht zusammenfallen",
+      "Nach der klassischen Physik müsste ein kreisendes Elektron ständig Licht abstrahlen und in Bruchteilen einer Sekunde in den Kern stürzen. Jedes Atom wäre instabil. Die Quantenphysik löst das: Würde sich das Elektron auf den Kern zusammenziehen, würde sein Impuls nach der Unschärferelation stark wachsen und damit seine Bewegungsenergie. Der Grundzustand ist der beste Kompromiss zwischen Anziehung durch den Kern und Bewegungsenergie. Tiefer geht es nicht.",
+      "## Die Falle: Quantensprünge sind riesig",
+      "„Quantensprung“ heißt im Alltag ein großer Fortschritt. In der Physik ist ein Quantensprung der Übergang zwischen zwei erlaubten Energien, und das ist meist ein winziger Betrag von einigen Elektronenvolt. Das Besondere ist nicht die Größe, sondern dass es nichts dazwischen gibt.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 3 hat die Werkzeuge der Quantenmechanik gezeigt: die Wellenfunktion und Schrödingers Gleichung, die Born-Regel mit echtem Zufall, die Unschärferelation und die Quantelung gefangener Wellen. Mit diesen Werkzeugen lässt sich das Atom verstehen, seine Farben, seine Form und das ganze Periodensystem. Darum geht es in Modul 4."
+     ],
+     "key": [
+      "Eingesperrte Teilchen haben nur bestimmte, gequantelte Energien.",
+      "Der Grundzustand hat Nullpunktsenergie, ein gefangenes Teilchen ruht nie.",
+      "Die Unschärferelation verhindert, dass Elektronen in den Kern stürzen.",
+      "Ein Quantensprung ist ein Übergang zwischen Energiestufen, meist winzig."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "HyperPhysics, Georgia State University",
+       "u": "http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Quantelung",
+       "b": "Eine Größe kann nur bestimmte, getrennte Werte annehmen.",
+       "id": "quanten.m3.l4.k1"
+      },
+      {
+       "f": "Grundzustand",
+       "b": "Zustand niedrigster Energie eines Quantensystems.",
+       "id": "quanten.m3.l4.k2"
+      },
+      {
+       "f": "Nullpunktsenergie",
+       "b": "Energie, die ein Quantensystem selbst im Grundzustand noch besitzt.",
+       "id": "quanten.m3.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Warum hat ein eingesperrtes Elektron nur bestimmte Energien?",
+       "o": [
+        "Nur bestimmte Wellen passen in den Bereich",
+        "Es wird von außen gebremst",
+        "Elektronen haben grundsätzlich nur eine Energie",
+        "Die Wände geben ihm Energie in Portionen"
+       ],
+       "a": 0,
+       "e": "Wie bei der Saite passen nur bestimmte Wellenlängen. Daraus folgen bestimmte Energien.",
+       "s": 1,
+       "id": "quanten.m3.l4.q1"
+      },
+      {
+       "t": "num",
+       "q": "Für ein Teilchen im Kasten wächst die Grundzustandsenergie mit 1/L². Um welchen Faktor steigt sie, wenn man den Kasten halb so breit macht?",
+       "a": 4,
+       "unit": "-mal",
+       "tol": 0.05,
+       "e": "1/(1/2)² = 4: Halbe Breite, vierfache Energie.",
+       "s": 1,
+       "id": "quanten.m3.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum wird Helium bei normalem Druck selbst nahe am absoluten Nullpunkt nicht fest?",
+       "o": [
+        "Wegen seiner Nullpunktsenergie",
+        "Weil es ein Edelgas ist",
+        "Weil es leichter als Luft ist",
+        "Weil es zu viele Elektronen hat"
+       ],
+       "a": 0,
+       "e": "Die Nullpunktsbewegung der leichten Heliumatome ist zu groß, als dass sie sich zu einem Kristall ordnen.",
+       "s": 2,
+       "id": "quanten.m3.l4.q3"
+      },
+      {
+       "t": "multi",
+       "q": "Was folgt aus der Quantelung der Energie?",
+       "o": [
+        "Atome haben einen stabilen Grundzustand",
+        "Atome senden Licht bestimmter Farben aus",
+        "Elektronen fallen nach kurzer Zeit in den Kern",
+        "Ein gefangenes Teilchen kann völlig ruhen"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Der Grundzustand ist stabil, und Übergänge zwischen erlaubten Energien ergeben bestimmte Farben. Ruhen kann ein gefangenes Teilchen nie.",
+       "s": 3,
+       "id": "quanten.m3.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was ist ein Quantensprung in der Physik?",
+       "o": [
+        "Ein Übergang zwischen erlaubten Energien",
+        "Ein besonders großer und plötzlicher Fortschritt",
+        "Ein Sprung schneller als Licht",
+        "Ein Elektron, das den Kern verlässt"
+       ],
+       "a": 0,
+       "e": "Physikalisch ist er ein Übergang zwischen zwei Energiestufen, meist winzig klein.",
+       "s": 4,
+       "id": "quanten.m3.l4.q5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quanten.m4",
+   "level": 2,
+   "title": "Das Atom verstehen",
+   "desc": "Warum Atome in bestimmten Farben leuchten, wie Elektronenwolken aussehen, was der Spin ist, warum es ein Periodensystem gibt und wie Teilchen durch Wände tunneln.",
+   "lessons": [
+    {
+     "id": "quanten.m4.l1",
+     "title": "Spektrallinien",
+     "min": 9,
+     "goal": "Du kannst erklären, wie Spektrallinien entstehen, und mit den Energiestufen des Wasserstoffs eine Linie berechnen.",
+     "body": [
+      "1814 zerlegte der Münchner Optiker Joseph von Fraunhofer Sonnenlicht mit einem Prisma und fand im Farbband Hunderte feiner dunkler Linien. Später sah man, dass jedes chemische Element, erhitzt, Licht nur in bestimmten Farben aussendet, wie ein Fingerabdruck. 1868 fand man im Sonnenlicht die Linien eines Elements, das auf der Erde noch unbekannt war. Man nannte es nach der Sonne, Helios: Helium.",
+      "## Licht aus Energiestufen",
+      "Die Erklärung liefert die Quantelung. Ein Elektron im Atom kann nur bestimmte Energien haben. Springt es von einer höheren auf eine niedrigere Stufe, gibt es die Differenz als ein Photon ab, mit E = h · f. Weil die Stufen für jedes Element fest sind, gibt es nur bestimmte Photonenenergien, also bestimmte Farben. Umgekehrt kann ein Atom nur Photonen genau dieser Energien schlucken. So entstehen die dunklen Linien im Sonnenlicht: Gase in der Sonnenatmosphäre schlucken bestimmte Farben.",
+      "## Das Wasserstoffatom",
+      "1913 stellte Niels Bohr ein Modell des Wasserstoffatoms auf. Die Energiestufen sind E = −13,6 eV / n², mit n = 1, 2, 3 und so weiter. Der Grundzustand (n = 1) liegt bei −13,6 eV. Springt das Elektron von n = 3 auf n = 2, gibt es 13,6 · (1/4 − 1/9) ≈ 1,89 eV ab. Das ist rotes Licht mit 656 Nanometern, die bekannteste Linie des Wasserstoffs, die rote Farbe vieler Nebel im Weltall.",
+      "## Die Falle: Elektronen auf Planetenbahnen",
+      "Bohr stellte sich die Elektronen auf Kreisbahnen um den Kern vor, wie Planeten um die Sonne. Seine Energieformel stimmt für Wasserstoff, doch das Bild der Bahnen ist falsch. Es versagt schon beim Helium mit zwei Elektronen und widerspricht der Unschärferelation: Eine Bahn verlangt Ort und Impuls zugleich scharf. Das Bohrsche Atom war eine wichtige Zwischenstation, nicht das Ziel. Wie Elektronen im Atom wirklich verteilt sind, zeigt die nächste Lektion.",
+      "## Wie es weitergeht",
+      "Wenn Elektronen keine Bahnen haben, wie sehen Atome dann aus? Die Schrödingergleichung gibt die Antwort: als Wolken."
+     ],
+     "key": [
+      "Spektrallinien entstehen, wenn Elektronen zwischen Energiestufen springen.",
+      "Jedes Element hat einen eigenen Satz von Linien; so fand man Helium in der Sonne.",
+      "Wasserstoff: E = −13,6 eV/n²; der Sprung 3 → 2 ergibt rotes Licht bei 656 nm.",
+      "Bohrs Energieformel stimmt, seine Elektronenbahnen nicht."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "HyperPhysics, Georgia State University",
+       "u": "http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html"
+      },
+      {
+       "n": "LEIFIphysik: Physik-Lernplattform (Joachim Herz Stiftung)",
+       "u": "https://www.leifiphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Spektrallinie",
+       "b": "Licht einer genau bestimmten Wellenlänge, das ein Element aussendet oder schluckt.",
+       "id": "quanten.m4.l1.k1"
+      },
+      {
+       "f": "Bohrsches Atommodell",
+       "b": "Modell von 1913 mit festen Energiestufen und Kreisbahnen; die Bahnen sind überholt.",
+       "id": "quanten.m4.l1.k2"
+      },
+      {
+       "f": "Grundzustand des Wasserstoffs",
+       "b": "Niedrigste Energiestufe bei −13,6 eV.",
+       "id": "quanten.m4.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Warum sendet ein Element Licht nur in bestimmten Farben aus?",
+       "o": [
+        "Seine Elektronen springen zwischen festen Energiestufen",
+        "Es reflektiert nur bestimmte Farben",
+        "Seine Atome haben verschiedene Farben",
+        "Die Temperatur des Gases bestimmt jede einzelne Farbe für sich"
+       ],
+       "a": 0,
+       "e": "Jede Linie entspricht der Energiedifferenz zweier Stufen. Die Stufen sind für jedes Element typisch.",
+       "s": 1,
+       "id": "quanten.m4.l1.q1"
+      },
+      {
+       "t": "num",
+       "q": "Welche Energie in eV gibt ein Wasserstoffelektron ab, das von n = 2 auf n = 1 springt? (E = −13,6 eV/n²)",
+       "a": 10.2,
+       "unit": "eV",
+       "tol": 0.1,
+       "e": "13,6 · (1 − 1/4) = 13,6 · 0,75 = 10,2 eV. Das ist ultraviolettes Licht.",
+       "s": 2,
+       "id": "quanten.m4.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Woraus schließen Astronomen, welche Elemente in einem fernen Stern vorkommen?",
+       "o": [
+        "Aus den Spektrallinien seines Lichts",
+        "Aus der Helligkeit des Sterns am Nachthimmel",
+        "Aus seiner Entfernung",
+        "Aus der Form seiner Bahn"
+       ],
+       "a": 0,
+       "e": "Jedes Element hat seinen eigenen Satz von Linien. So kennt man die Zusammensetzung von Sternen.",
+       "s": 2,
+       "id": "quanten.m4.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Was ist am Bohrschen Atommodell falsch?",
+       "o": [
+        "Die Vorstellung fester Elektronenbahnen",
+        "Die Energieformel für das Wasserstoffatom",
+        "Dass es Energiestufen gibt",
+        "Dass der Kern positiv geladen ist"
+       ],
+       "a": 0,
+       "e": "Die Energiestufen stimmen. Feste Bahnen widersprechen aber der Unschärferelation.",
+       "s": 3,
+       "id": "quanten.m4.l1.q4"
+      },
+      {
+       "t": "order",
+       "q": "Ordne die Linien des Wasserstoffs nach steigender Photonenenergie.",
+       "o": [
+        "Sprung von n = 3 auf n = 2",
+        "Sprung von n = 4 auf n = 2",
+        "Sprung von n = 2 auf n = 1"
+       ],
+       "e": "1,89 eV, 2,55 eV und 10,2 eV: Je tiefer die Endstufe und je höher der Start, desto mehr Energie.",
+       "s": 3,
+       "id": "quanten.m4.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m4.l2",
+     "title": "Orbitale statt Bahnen",
+     "min": 9,
+     "goal": "Du weißt, was ein Orbital ist, kennst die Grundformen und verstehst, warum das Bild vom leeren Atom in die Irre führt.",
+     "body": [
+      "In Schulbüchern sieht ein Atom oft aus wie ein kleines Sonnensystem: ein Kern, umkreist von Elektronen auf Bahnen. Dieses Bild ist so verbreitet, dass es als Symbol für Atomkraft auf Plakaten steht. Mit der Quantenphysik hat es wenig zu tun. Die Wirklichkeit ist seltsamer und schöner.",
+      "## Wolken der Wahrscheinlichkeit",
+      "Löst man die Schrödingergleichung für das Elektron im Wasserstoffatom, erhält man stehende Wellen in drei Dimensionen. Ihr Betragsquadrat zeigt, wo man das Elektron mit welcher Wahrscheinlichkeit findet. Diese Verteilungen heißen Orbitale. Das Elektron ist keine Kugel, die darin kreist. Es ist über das Orbital verteilt, bis man es nachweist.",
+      "## Formen und Quantenzahlen",
+      "Orbitale werden durch Quantenzahlen beschrieben. Die Hauptquantenzahl n gibt die Energiestufe an, wie bei Bohr. Dazu kommt die Form: s-Orbitale sind kugelförmig, p-Orbitale sehen aus wie eine Hantel mit zwei Keulen, d- und f-Orbitale haben kompliziertere Formen. Die Formen der Orbitale bestimmen, in welche Richtungen Atome Bindungen eingehen. Deshalb hat ein Wassermolekül einen Knick von etwa 104,5 Grad und ist kein gerader Stab.",
+      "## Die Falle: Das Atom ist leer",
+      "Ein Atomkern ist etwa zehntausend- bis hunderttausendmal kleiner als das Atom. Daraus wird oft gefolgert, Atome und damit wir selbst bestünden zu 99,9999 % aus leerem Raum. Das Bild verwechselt das Elektron mit einem winzigen Punkt. Tatsächlich ist die Elektronenwolke über das ganze Atom verteilt und füllt es. Sie ist es, die zwei Atome auf Abstand hält. Leer ist das Atom nur im falschen Planetenbild.",
+      "## Wie es weitergeht",
+      "Wie viele Elektronen passen in ein Orbital? Die Antwort hängt an einer Eigenschaft, die ein Experiment mit Silberatomen und einer billigen Zigarre ans Licht brachte: dem Spin."
+     ],
+     "key": [
+      "Orbitale sind Wahrscheinlichkeitswolken aus der Schrödingergleichung.",
+      "Quantenzahlen beschreiben Energie und Form; s kugelförmig, p hantelförmig.",
+      "Die Formen der Orbitale bestimmen die Richtung chemischer Bindungen.",
+      "Atome sind nicht leer: Die Elektronenwolke füllt sie aus."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "HyperPhysics, Georgia State University",
+       "u": "http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Orbital",
+       "b": "Räumliche Verteilung der Aufenthaltswahrscheinlichkeit eines Elektrons im Atom.",
+       "id": "quanten.m4.l2.k1"
+      },
+      {
+       "f": "Quantenzahl",
+       "b": "Zahl, die einen erlaubten Zustand kennzeichnet, z. B. die Energiestufe n.",
+       "id": "quanten.m4.l2.k2"
+      },
+      {
+       "f": "s- und p-Orbital",
+       "b": "Grundformen von Orbitalen: kugelförmig bzw. hantelförmig.",
+       "id": "quanten.m4.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was ist ein Orbital?",
+       "o": [
+        "Ein Bereich, in dem man das Elektron wahrscheinlich findet",
+        "Die feste Kreisbahn, auf der ein Elektron um den Kern läuft",
+        "Ein besonders kleines Teilchen",
+        "Der Kern eines Atoms"
+       ],
+       "a": 0,
+       "e": "Orbitale sind Wahrscheinlichkeitsverteilungen, die aus der Schrödingergleichung folgen.",
+       "s": 1,
+       "id": "quanten.m4.l2.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Welche Form hat ein s-Orbital?",
+       "o": [
+        "Kugelförmig",
+        "Hantelförmig",
+        "Ringförmig",
+        "Würfelförmig"
+       ],
+       "a": 0,
+       "e": "s-Orbitale sind kugelsymmetrisch, p-Orbitale hantelförmig.",
+       "s": 2,
+       "id": "quanten.m4.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum ist das Wassermolekül geknickt?",
+       "o": [
+        "Wegen der Formen der beteiligten Orbitale",
+        "Weil Wasser flüssig ist",
+        "Weil Wasserstoff schwerer ist als Sauerstoff",
+        "Wegen der Schwerkraft der Erde"
+       ],
+       "a": 0,
+       "e": "Die Richtung von Bindungen folgt aus der Form der Orbitale. Das ergibt den Winkel von etwa 104,5 Grad.",
+       "s": 2,
+       "id": "quanten.m4.l2.q3"
+      },
+      {
+       "t": "num",
+       "q": "Ein Atom hat einen Durchmesser von 10⁻¹⁰ m, sein Kern von 10⁻¹⁵ m. Um welchen Faktor ist das Atom größer, in Tausend?",
+       "a": 100,
+       "unit": "Tausend",
+       "tol": 0.5,
+       "e": "10⁻¹⁰ / 10⁻¹⁵ = 10⁵ = 100 000, also 100 Tausend.",
+       "s": 3,
+       "id": "quanten.m4.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Warum führt der Satz „Atome sind fast leer“ in die Irre?",
+       "o": [
+        "Die Elektronenwolke füllt das Atom aus",
+        "Atome enthalten Luft",
+        "Der Kern ist fast so groß wie das Atom",
+        "Atome bestehen nur aus Licht"
+       ],
+       "a": 0,
+       "e": "Elektronen sind keine Punkte auf Bahnen. Ihre Wolke erstreckt sich über das ganze Atom.",
+       "s": 3,
+       "id": "quanten.m4.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m4.l3",
+     "title": "Spin und das Periodensystem",
+     "min": 10,
+     "goal": "Du weißt, was der Spin ist, wie ihn Stern und Gerlach entdeckten und wie das Pauli-Prinzip das Periodensystem und die Festigkeit von Materie erklärt.",
+     "body": [
+      "1922 schossen Otto Stern und Walther Gerlach in Frankfurt einen Strahl Silberatome durch ein ungleichmäßiges Magnetfeld. Auf einer Glasplatte dahinter war zuerst nichts zu sehen. Erst als Stern sie betrachtete, wurden Streifen sichtbar. Die Geschichte will es, dass der Schwefel aus seiner billigen Zigarre die dünne Silberschicht schwärzte. Was sie zeigte, war unerwartet: zwei getrennte Flecken, statt eines verschmierten Bandes.",
+      "## Der Spin",
+      "Jedes Silberatom wirkt wie ein winziger Magnet. Wären die Magnete zufällig ausgerichtet, würde das Feld sie unterschiedlich stark ablenken, und es entstünde ein durchgehendes Band. Stattdessen gab es nur zwei Möglichkeiten: nach oben oder nach unten. Erst 1925 verstand man den Grund. Elektronen haben eine Eigenschaft namens Spin, eine Art innerer Drehimpuls, der bei Messung in einer Richtung nur zwei Werte annimmt: „up“ oder „down“.",
+      "## Das Pauli-Prinzip",
+      "1925 formulierte Wolfgang Pauli eine Regel: Zwei Elektronen können nie im selben Quantenzustand sein. Ein Orbital fasst deshalb höchstens zwei Elektronen, eines mit Spin up, eines mit Spin down. Weitere Elektronen müssen in höhere Orbitale ausweichen. So entstehen Schalen, und die Zahl der Elektronen in der äußersten Schale bestimmt, wie sich ein Element chemisch verhält. Das ist der Grund für die Ordnung im Periodensystem.",
+      "Auch dass du nicht durch deinen Stuhl fällst, hat mit Pauli zu tun. Drückt man zwei Atome zusammen, müssten sich ihre Elektronen in denselben Zuständen überlappen. Das Pauli-Prinzip verbietet das. Zusammen mit der elektrischen Abstoßung macht es Materie fest und unzusammendrückbar.",
+      "## Die Falle: Das Elektron dreht sich",
+      "Spin heißt Drehung, und Elektronen verhalten sich magnetisch, als würden sie sich drehen. Doch ein Elektron ist keine sich drehende Kugel. Wäre es eine, müsste seine Oberfläche schneller als Licht rotieren, um den gemessenen Drehimpuls zu erreichen. Der Spin ist eine Quanteneigenschaft ohne Gegenstück im Alltag, wie Masse oder Ladung. Er bekam seinen Namen, bevor man ihn verstand.",
+      "## Wie es weitergeht",
+      "Die Quantenphysik ordnet die Elektronen im Atom. Sie erlaubt aber auch etwas, das klassisch völlig unmöglich ist: dass ein Teilchen eine Wand durchquert, ohne genug Energie zu haben, um sie zu übersteigen."
+     ],
+     "key": [
+      "Stern und Gerlach (1922) fanden nur zwei Ablenkungen: Gequantelter Atommagnetismus.",
+      "Elektronen haben Spin mit zwei möglichen Messwerten, up und down.",
+      "Pauli-Prinzip (1925): Zwei Elektronen sind nie im selben Zustand; ein Orbital fasst zwei.",
+      "Daraus folgen Schalen, das Periodensystem und die Festigkeit der Materie."
+     ],
+     "src": [
+      {
+       "n": "Gerlach, Stern (1922): Der experimentelle Nachweis der Richtungsquantelung im Magnetfeld, Zeitschrift für Physik 9",
+       "u": "https://doi.org/10.1007/BF01326983"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Spin",
+       "b": "Innerer Drehimpuls von Teilchen; beim Elektron mit zwei möglichen Messwerten.",
+       "id": "quanten.m4.l3.k1"
+      },
+      {
+       "f": "Pauli-Prinzip",
+       "b": "Zwei Elektronen können nie denselben Quantenzustand besetzen.",
+       "id": "quanten.m4.l3.k2"
+      },
+      {
+       "f": "Stern-Gerlach-Experiment",
+       "b": "1922: Silberatome werden im Magnetfeld nur in zwei Richtungen abgelenkt.",
+       "id": "quanten.m4.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was zeigte das Stern-Gerlach-Experiment?",
+       "o": [
+        "Nur zwei getrennte Flecken",
+        "Ein gleichmäßig verschmiertes Band",
+        "Gar keine Ablenkung der Atome",
+        "Unendlich viele einzelne Flecken"
+       ],
+       "a": 0,
+       "e": "Die Ablenkung kam nur in zwei Varianten vor. Die Ausrichtung der Atommagnete ist gequantelt.",
+       "s": 1,
+       "id": "quanten.m4.l3.q1"
+      },
+      {
+       "t": "num",
+       "q": "Wie viele Elektronen passen nach dem Pauli-Prinzip höchstens in ein Orbital?",
+       "a": 2,
+       "unit": "",
+       "tol": 0.1,
+       "e": "Zwei: eines mit Spin up, eines mit Spin down.",
+       "s": 2,
+       "id": "quanten.m4.l3.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was erklärt das Pauli-Prinzip?",
+       "o": [
+        "Den Aufbau des Periodensystems",
+        "Warum Licht schneller als Schall ist",
+        "Warum Atomkerne zerfallen",
+        "Warum Metalle glänzen"
+       ],
+       "a": 0,
+       "e": "Weil Elektronen ausweichen müssen, füllen sie Schalen auf. Das ordnet die Elemente.",
+       "s": 2,
+       "id": "quanten.m4.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum fällst du nicht durch deinen Stuhl?",
+       "o": [
+        "Pauli-Prinzip und elektrische Abstoßung",
+        "Die Schwerkraft des Stuhls drückt nach oben",
+        "Luft zwischen den Atomen polstert dich ab",
+        "Der Tunneleffekt hält dich fest"
+       ],
+       "a": 0,
+       "e": "Die Elektronen der Atome dürfen sich nicht in denselben Zuständen überlappen, und sie stoßen sich ab.",
+       "s": 2,
+       "id": "quanten.m4.l3.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Ist der Spin eine echte Drehung des Elektrons um sich selbst?",
+       "o": [
+        "Nein, er ist eine reine Quanteneigenschaft",
+        "Ja, es rotiert sehr schnell um seine eigene Achse",
+        "Ja, aber nur im Magnetfeld",
+        "Nur bei Silberatomen"
+       ],
+       "a": 0,
+       "e": "Als rotierende Kugel müsste das Elektron schneller als Licht drehen. Spin ist eine eigene Quanteneigenschaft.",
+       "s": 3,
+       "id": "quanten.m4.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m4.l4",
+     "title": "Durch Wände gehen: der Tunneleffekt",
+     "min": 9,
+     "goal": "Du verstehst den Tunneleffekt, weißt, wovon die Tunnelwahrscheinlichkeit abhängt, und kennst Beispiele von der Sonne bis zum USB-Stick.",
+     "body": [
+      "Rollst du eine Kugel gegen einen Hügel und ist sie zu langsam, rollt sie zurück, immer. Nie taucht sie auf der anderen Seite auf. Für Elektronen gilt das nicht. Gegen eine Energiebarriere, die sie nach klassischer Physik nie überwinden könnten, kommen manche einfach auf der anderen Seite heraus. Ohne diesen Effekt würde die Sonne nicht scheinen.",
+      "## Wellen dringen ein",
+      "Eine Materiewelle, die auf eine Barriere trifft, wird nicht abrupt gestoppt. Innerhalb der Barriere fällt sie schnell ab, aber nicht sofort auf null. Ist die Barriere dünn genug, ist am anderen Ende noch ein Rest der Welle übrig, und dort setzt sie sich als kleinere Welle fort. Nach der Born-Regel gibt es also eine Wahrscheinlichkeit, das Teilchen hinter der Barriere zu finden. Dieser Vorgang heißt Tunneleffekt.",
+      "## Tunneln überall",
+      "1928 erklärte George Gamow so den Alphazerfall: Alphateilchen sind im Atomkern durch eine Energiebarriere eingesperrt und tunneln irgendwann hinaus. Weil die Wahrscheinlichkeit so empfindlich ist, reichen Halbwertszeiten von Mikrosekunden bis zu Milliarden Jahren. In der Sonne müssen Wasserstoffkerne ihre elektrische Abstoßung überwinden, um zu verschmelzen. Bei 15 Millionen Grad reicht ihre Energie dafür klassisch nicht. Erst der Tunneleffekt macht die Fusion möglich.",
+      "Auch in der Technik ist er überall. In Flash-Speichern, etwa in USB-Sticks und Handys, tunneln Elektronen beim Schreiben durch eine dünne Isolierschicht. 1981 bauten Gerd Binnig und Heinrich Rohrer bei IBM in Zürich das Rastertunnelmikroskop: Eine feine Spitze tastet eine Oberfläche ab, und der Tunnelstrom zeigt einzelne Atome. Pro Zehntel Nanometer Abstand ändert er sich etwa um das Zehnfache. 1986 gab es dafür den Nobelpreis.",
+      "## Die Falle: Energie auf Pump",
+      "Manchmal heißt es, das Teilchen „leihe“ sich kurz Energie, um über die Barriere zu kommen, und gebe sie danach zurück. Dieses Bild trifft es nicht. Das Teilchen hat vorher und nachher dieselbe Energie, und es ist nie „über“ die Barriere geflogen. Es gibt einfach eine Wellenfunktion, die auf beiden Seiten nicht null ist. Der Tunneleffekt ist eine direkte Folge des Wellencharakters, kein Trick mit geborgter Energie.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 4 hat das Atom mit Quantenphysik erklärt: Spektrallinien aus Energiestufen, Orbitale statt Bahnen, Spin und Pauli-Prinzip als Grund für das Periodensystem und den Tunneleffekt von der Sonne bis zum USB-Stick. Bisher ging es um einzelne Teilchen. Bei zwei Teilchen wird die Quantenphysik noch merkwürdiger. Sie können verschränkt sein, und das hielt selbst Einstein für unmöglich."
+     ],
+     "key": [
+      "Tunneleffekt: Quantenteilchen können Barrieren durchqueren, die sie klassisch nicht überwinden.",
+      "Die Wahrscheinlichkeit fällt mit der Dicke der Barriere sehr schnell.",
+      "Er erklärt Alphazerfall und die Kernfusion in der Sonne.",
+      "Technik: Flash-Speicher und das Rastertunnelmikroskop (1981)."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Tunneleffekt",
+       "b": "Durchqueren einer Energiebarriere durch ein Quantenteilchen ohne ausreichende klassische Energie.",
+       "id": "quanten.m4.l4.k1"
+      },
+      {
+       "f": "Rastertunnelmikroskop",
+       "b": "Mikroskop, das mit dem Tunnelstrom einer feinen Spitze einzelne Atome abbildet.",
+       "id": "quanten.m4.l4.k2"
+      },
+      {
+       "f": "Alphazerfall",
+       "b": "Radioaktiver Zerfall, bei dem ein Heliumkern aus dem Atomkern heraustunnelt.",
+       "id": "quanten.m4.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Wovon hängt die Tunnelwahrscheinlichkeit besonders stark ab?",
+       "o": [
+        "Von der Dicke der Barriere",
+        "Von der Farbe des Teilchens",
+        "Vom Material hinter der Barriere",
+        "Von der Uhrzeit"
+       ],
+       "a": 0,
+       "e": "Die Welle fällt in der Barriere exponentiell ab. Schon wenig mehr Dicke verringert die Wahrscheinlichkeit drastisch.",
+       "s": 1,
+       "id": "quanten.m4.l4.q1"
+      },
+      {
+       "t": "multi",
+       "q": "Wo spielt der Tunneleffekt eine Rolle?",
+       "o": [
+        "Bei der Kernfusion in der Sonne",
+        "Beim Alphazerfall",
+        "In Flash-Speichern",
+        "Beim Fallen eines Apfels"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Sonne, Alphazerfall und Flash-Speicher beruhen auf Tunneln. Der Apfel fällt ganz klassisch.",
+       "s": 2,
+       "id": "quanten.m4.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum zeigt ein Rastertunnelmikroskop einzelne Atome?",
+       "o": [
+        "Der Tunnelstrom reagiert extrem empfindlich auf den Abstand",
+        "Die Spitze ist kleiner als ein Elektron und tastet jedes einzeln ab",
+        "Atome leuchten unter der Spitze",
+        "Es nutzt besonders helles Licht"
+       ],
+       "a": 0,
+       "e": "Ändert sich der Abstand um ein Zehntel Nanometer, ändert sich der Strom etwa zehnfach. So wird jede Atomerhebung sichtbar.",
+       "s": 2,
+       "id": "quanten.m4.l4.q3"
+      },
+      {
+       "t": "num",
+       "q": "Der Tunnelstrom sinkt pro 0,1 nm mehr Abstand etwa auf ein Zehntel. Um welchen Faktor sinkt er, wenn die Spitze 0,2 nm weiter weg ist?",
+       "a": 100,
+       "unit": "",
+       "tol": 0.5,
+       "e": "Zweimal ein Zehntel: 10 · 10 = 100.",
+       "s": 2,
+       "id": "quanten.m4.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was beschreibt den Tunneleffekt am besten?",
+       "o": [
+        "Die Welle ist hinter der Barriere nicht null",
+        "Das Teilchen leiht sich kurz Energie und gibt sie danach zurück",
+        "Das Teilchen bohrt ein Loch in die Wand",
+        "Die Barriere verschwindet kurzzeitig"
+       ],
+       "a": 0,
+       "e": "Die Wellenfunktion reicht durch die Barriere. Deshalb kann man das Teilchen dahinter finden.",
+       "s": 3,
+       "id": "quanten.m4.l4.q5"
+      }
+     ],
+     "figs": [
+      {
+       "w": "tunnel",
+       "cap": "Ändere die Dicke der Barriere: Die Welle fällt in ihr ab. Was hinten ankommt, bestimmt die Wahrscheinlichkeit, dass ein Elektron durchkommt.",
+       "after": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quanten.m5",
+   "level": 3,
+   "title": "Verschränkung",
+   "desc": "Überlagerung im Großen, Einsteins Einwand, Bells Test und was man mit verschränkten Teilchen heute anfangen kann.",
+   "lessons": [
+    {
+     "id": "quanten.m5.l1",
+     "title": "Schrödingers Katze",
+     "min": 9,
+     "goal": "Du verstehst, was Schrödinger mit seiner Katze zeigen wollte, und wie Dekohärenz erklärt, warum wir im Alltag keine Überlagerungen sehen.",
+     "body": [
+      "1935 dachte sich Erwin Schrödinger ein grausames Gedankenexperiment aus. Eine Katze sitzt in einer geschlossenen Kiste, zusammen mit einem radioaktiven Atom, einem Zählrohr und einer Giftampulle. Zerfällt das Atom, zerschlägt ein Hammer die Ampulle. Nach einer Stunde ist das Atom mit 50 % Wahrscheinlichkeit zerfallen. Schrödinger wollte damit nicht zeigen, dass Katzen halb tot sein können. Er wollte zeigen, wie absurd es wird, wenn man die Quantenregeln ohne Weiteres auf große Dinge überträgt.",
+      "## Überlagerung im Großen",
+      "Nach der Schrödingergleichung ist das Atom nach einer Stunde in einer Überlagerung aus „zerfallen“ und „nicht zerfallen“. Weil das Atom die Katze steuert, müsste auch die Katze in eine Überlagerung geraten: „tot“ und „lebendig“ zugleich, bis jemand die Kiste öffnet. Schrödinger fand das lächerlich. Seine Frage ist ernst: Wo hört die Quantenwelt auf, und wo beginnt die Welt, in der Dinge eindeutig sind?",
+      "## Dekohärenz",
+      "Seit den 1970er-Jahren gibt es eine Teilantwort: Dekohärenz. Ein großer Gegenstand ist nie allein. Ständig stoßen Luftmoleküle und Photonen gegen ihn und tragen Information darüber fort, wo er ist und in welchem Zustand. Dadurch verwischt die feste Beziehung zwischen den Teilen der Überlagerung, und sie können nicht mehr interferieren. Bei einer Katze passiert das in unvorstellbar kurzer Zeit. Deshalb sehen wir nie Interferenz zwischen „tot“ und „lebendig“.",
+      "## Die Falle: Das Bewusstsein entscheidet",
+      "Manchmal heißt es, erst ein bewusster Beobachter, der in die Kiste schaut, lege fest, ob die Katze lebt. Dafür gibt es keinen Beleg. Messung heißt in der Physik nicht „ein Mensch schaut hin“, sondern: Ein Quantensystem hinterlässt eine Spur in seiner Umgebung, etwa im Zählrohr. Das Zählrohr in der Kiste reicht. Wie genau aus vielen Möglichkeiten ein einziges Ergebnis wird, ist allerdings bis heute nicht abschließend geklärt. Dazu mehr in Modul 6.",
+      "## Wie es weitergeht",
+      "Im selben Jahr 1935 veröffentlichten Einstein und zwei Kollegen einen Angriff auf die Quantenphysik. Sie betrachteten zwei Teilchen, die gemeinsam in einem Zustand stecken. Was sie fanden, nannte Schrödinger Verschränkung."
+     ],
+     "key": [
+      "Schrödingers Katze (1935) zeigt das Problem großer Überlagerungen.",
+      "Dekohärenz: Die Umgebung zerstört Überlagerungen großer Dinge fast sofort.",
+      "Messung heißt Wechselwirkung mit Spur, nicht bewusstes Hinsehen.",
+      "Wie genau ein einzelnes Ergebnis entsteht, ist bis heute offen."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Schrödingers Katze",
+       "b": "Gedankenexperiment von 1935 zu Überlagerungen großer Objekte.",
+       "id": "quanten.m5.l1.k1"
+      },
+      {
+       "f": "Dekohärenz",
+       "b": "Verlust der Interferenzfähigkeit durch Wechselwirkung mit der Umgebung.",
+       "id": "quanten.m5.l1.k2"
+      },
+      {
+       "f": "Messung",
+       "b": "Wechselwirkung, bei der ein Quantensystem eine bleibende Spur hinterlässt.",
+       "id": "quanten.m5.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was wollte Schrödinger mit der Katze zeigen?",
+       "o": [
+        "Ein Problem bei großen Überlagerungen",
+        "Dass Katzen in Wahrheit Quantenteilchen sind",
+        "Wie man radioaktive Atome misst",
+        "Dass Gift Quanteneffekte auslöst"
+       ],
+       "a": 0,
+       "e": "Er wollte zeigen, dass die naive Übertragung der Quantenregeln auf große Dinge absurd wirkt.",
+       "s": 1,
+       "id": "quanten.m5.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Warum sehen wir im Alltag keine Überlagerungen großer Dinge?",
+       "o": [
+        "Die Umgebung zerstört sie fast sofort",
+        "Große Dinge gehorchen anderen Gesetzen",
+        "Niemand hat bisher genau hingesehen",
+        "Überlagerungen gibt es nur im Vakuum"
+       ],
+       "a": 0,
+       "e": "Dekohärenz: Die Umgebung trägt ständig Information fort, und die Teile der Überlagerung können nicht mehr interferieren.",
+       "s": 2,
+       "id": "quanten.m5.l1.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Welches Experiment aus Modul 2 zeigt, wie weit Überlagerung reichen kann?",
+       "o": [
+        "Interferenz großer Moleküle in Wien",
+        "Der Photoeffekt an Zink",
+        "Die Spektrallinien des Wasserstoffs",
+        "Plancks Messung glühender Körper"
+       ],
+       "a": 0,
+       "e": "In Wien zeigten Moleküle aus Tausenden Atomen Interferenz, also Überlagerung.",
+       "s": 2,
+       "id": "quanten.m5.l1.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Was bedeutet „Messung“ in der Quantenphysik?",
+       "o": [
+        "Das System hinterlässt eine Spur in der Umgebung",
+        "Ein Mensch schaut bewusst auf das Messgerät und nimmt es wahr",
+        "Ein Foto wird gemacht",
+        "Ein Physiker schreibt das Ergebnis auf"
+       ],
+       "a": 0,
+       "e": "Entscheidend ist eine Wechselwirkung, die Information festhält, nicht ein bewusster Beobachter.",
+       "s": 3,
+       "id": "quanten.m5.l1.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Aussagen über Dekohärenz stimmen?",
+       "o": [
+        "Sie wirkt bei großen Dingen extrem schnell",
+        "Sie entsteht durch Kontakt mit der Umgebung",
+        "Sie braucht einen menschlichen Beobachter",
+        "Sie macht Atome radioaktiv"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Dekohärenz entsteht durch die Umgebung und ist bei großen Körpern fast augenblicklich. Ein Mensch ist dafür nicht nötig.",
+       "s": 3,
+       "id": "quanten.m5.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m5.l2",
+     "title": "Spukhafte Fernwirkung",
+     "min": 9,
+     "goal": "Du weißt, was Verschränkung ist, kennst das EPR-Argument und verstehst, warum man damit keine Nachrichten schneller als Licht senden kann.",
+     "body": [
+      "Stell dir zwei Handschuhe vor, ein linker und ein rechter. Ohne hinzusehen, packst du jeden in eine Schachtel und schickst eine nach Tokio, eine nach Rom. Öffnet jemand in Tokio seine Schachtel und findet den linken, weiß er sofort: In Rom liegt der rechte. Daran ist nichts Geheimnisvolles. Bei verschränkten Quantenteilchen ist es ähnlich, und doch völlig anders.",
+      "## Verschränkte Paare",
+      "Zwei Teilchen können in einem gemeinsamen Zustand stecken, bei dem keines für sich einen festen Wert hat, ihre Ergebnisse aber genau zusammenpassen. Ein Beispiel: Zwei Elektronen mit insgesamt Spin null. Misst man bei beiden den Spin in derselben Richtung, ist der eine immer up, wenn der andere down ist. Welcher was ist, ist vor der Messung offen. Schrödinger nannte das 1935 Verschränkung und hielt es für „den“ charakteristischen Zug der Quantenmechanik.",
+      "## Das EPR-Argument",
+      "1935 veröffentlichten Albert Einstein, Boris Podolsky und Nathan Rosen eine Arbeit, nach ihren Anfangsbuchstaben EPR genannt. Ihr Argument: Wenn eine Messung hier sofort das Ergebnis dort festlegt, dann muss das Ergebnis dort schon vorher festgestanden haben, wie beim Handschuh. Sonst müsste eine Wirkung augenblicklich über beliebige Entfernungen wirken. Also sei die Quantenmechanik unvollständig. 1947 schrieb Einstein an Born, die Physik solle frei sein von „spukhaften Fernwirkungen“.",
+      "## Die Falle: Nachrichten schneller als Licht",
+      "Wenn eine Messung in Tokio sofort etwas über Rom verrät, kann man dann nicht blitzschnell Nachrichten schicken? Nein. Wer in Tokio misst, bekommt ein zufälliges Ergebnis: up oder down, je zur Hälfte. Er kann nicht wählen, was herauskommt, also nichts hineinkodieren. Und wer in Rom misst, sieht ebenfalls nur Zufall. Erst wenn beide ihre Listen vergleichen, auf normalem Weg und höchstens mit Lichtgeschwindigkeit, zeigt sich der Zusammenhang. Die Relativitätstheorie bleibt unverletzt.",
+      "## Wie es weitergeht",
+      "Bisher klingt Verschränkung wie die Handschuhe: Vielleicht stand doch alles vorher fest, und wir wissen es nur nicht. Dreißig Jahre lang galt das als philosophische Frage. Dann fand John Bell einen Test."
+     ],
+     "key": [
+      "Verschränkte Teilchen teilen einen gemeinsamen Zustand mit festen Zusammenhängen.",
+      "EPR (1935): Die Quantenmechanik sei unvollständig, Ergebnisse stünden vorher fest.",
+      "Einstein sprach 1947 von „spukhafter Fernwirkung“.",
+      "Einzelergebnisse sind zufällig, daher keine Nachrichten schneller als Licht."
+     ],
+     "src": [
+      {
+       "n": "Einstein, Podolsky, Rosen (1935): Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?, Physical Review 47",
+       "u": "https://doi.org/10.1103/PhysRev.47.777"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Verschränkung",
+       "b": "Gemeinsamer Quantenzustand mehrerer Teilchen, deren Messergebnisse korreliert sind.",
+       "id": "quanten.m5.l2.k1"
+      },
+      {
+       "f": "EPR-Paradoxon",
+       "b": "Argument von Einstein, Podolsky und Rosen (1935) gegen die Vollständigkeit der Quantenmechanik.",
+       "id": "quanten.m5.l2.k2"
+      },
+      {
+       "f": "Korrelation",
+       "b": "Statistischer Zusammenhang zwischen zwei Messreihen.",
+       "id": "quanten.m5.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was ist bei einem verschränkten Paar mit Gesamtspin null festgelegt?",
+       "o": [
+        "Dass die Ergebnisse entgegengesetzt sind",
+        "Welches der beiden Elektronen schon von Anfang an up ist",
+        "Dass beide immer up sind",
+        "Wie weit sie auseinander sind"
+       ],
+       "a": 0,
+       "e": "Fest ist nur der Zusammenhang: entgegengesetzte Ergebnisse. Wer was hat, entscheidet sich erst bei der Messung.",
+       "s": 1,
+       "id": "quanten.m5.l2.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was folgerten Einstein, Podolsky und Rosen?",
+       "o": [
+        "Die Quantenmechanik sei unvollständig",
+        "Die Quantenmechanik sei falsch berechnet",
+        "Licht sei langsamer als gedacht",
+        "Teilchen könnten nicht verschränkt werden"
+       ],
+       "a": 0,
+       "e": "Sie meinten, die Ergebnisse müssten vorher feststehen, also fehlten der Theorie Größen.",
+       "s": 2,
+       "id": "quanten.m5.l2.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Warum kann man mit Verschränkung keine Nachricht schneller als Licht senden?",
+       "o": [
+        "Jedes einzelne Ergebnis ist zufällig",
+        "Die Verschränkung hält nur wenige Sekunden",
+        "Die Teilchen sind zu langsam",
+        "Man braucht dafür zu viel Energie"
+       ],
+       "a": 0,
+       "e": "Man kann das eigene Ergebnis nicht wählen. Der Zusammenhang zeigt sich erst beim Vergleich auf normalem Weg.",
+       "s": 3,
+       "id": "quanten.m5.l2.q3"
+      },
+      {
+       "t": "num",
+       "q": "Ein Partner misst 1000 verschränkte Teilchen. Wie viele Ergebnisse „up“ erwartet er ungefähr, egal was der andere tut?",
+       "a": 500,
+       "unit": "",
+       "tol": 5,
+       "e": "Jedes Ergebnis ist für sich zufällig, 50 zu 50, also etwa 500.",
+       "s": 3,
+       "id": "quanten.m5.l2.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Aussagen über Verschränkung stimmen?",
+       "o": [
+        "Die Ergebnisse passen zusammen, auch weit entfernt",
+        "Einzelne Ergebnisse sind zufällig",
+        "Man kann damit Nachrichten schneller als Licht senden",
+        "Sie funktioniert nur bis einen Meter Abstand"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Die Korrelationen gelten über große Entfernungen, jedes Einzelergebnis ist aber zufällig.",
+       "s": 3,
+       "id": "quanten.m5.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m5.l3",
+     "title": "Bells Test",
+     "min": 10,
+     "goal": "Du verstehst die Idee hinter Bells Ungleichung, kennst die entscheidenden Experimente und weißt, was sie über die Natur aussagen.",
+     "body": [
+      "1964 arbeitete der nordirische Physiker John Stewart Bell am CERN. In seiner Freizeit beschäftigte er sich mit einer Frage, die viele für erledigt hielten: Könnte Einstein recht haben? Bell fand etwas Überraschendes. Die Frage war gar nicht philosophisch. Man konnte sie messen.",
+      "## Bells Idee",
+      "Bell betrachtete verschränkte Paare, bei denen die beiden Partner ihre Messrichtung frei und unabhängig wählen. Er nahm an, die Ergebnisse stünden vorher fest, wie bei den Handschuhen, und keine Wirkung sei schneller als Licht. Unter diesen Annahmen bewies er eine Grenze: Bestimmte Kombinationen von Übereinstimmungen dürfen einen Höchstwert nicht überschreiten. Das ist die Bellsche Ungleichung. Die Quantenmechanik sagt voraus, dass verschränkte Teilchen diese Grenze überschreiten.",
+      "## Ein Rechenbeispiel",
+      "In der bekanntesten Form, der CHSH-Ungleichung, kombiniert man vier Korrelationen zu einer Zahl S. Mit vorher feststehenden Ergebnissen gilt immer: S ist höchstens 2. Die Quantenmechanik erlaubt bei geschickt gewählten Richtungen bis zu 2√2, also etwa 2,83. Jede Messung deutlich über 2 widerlegt die Handschuh-Erklärung.",
+      "## Die Experimente",
+      "1972 führten John Clauser und Stuart Freedman in Berkeley den ersten Test durch, 1982 Alain Aspect in Orsay einen deutlich verbesserten, bei dem die Messrichtung während des Flugs der Photonen umgeschaltet wurde. Die Ungleichung war verletzt, wie von der Quantenmechanik vorhergesagt. Kritiker fanden aber Schlupflöcher, etwa dass nicht alle Teilchen nachgewiesen wurden. 2015 schlossen Gruppen in Delft, Wien und Boulder die wichtigsten Schlupflöcher gleichzeitig. In Delft lagen die Messstationen 1,3 Kilometer auseinander. 2022 erhielten Aspect, Clauser und Anton Zeilinger den Nobelpreis für Physik.",
+      "## Die Falle: Einstein ist widerlegt, also ist alles Spuk",
+      "Die Experimente zeigen: Es gibt keine lokalen verborgenen Größen, also keine Handschuh-Erklärung, bei der alles vorher feststeht und nichts schneller als Licht wirkt. Daraus folgt nicht, dass Signale schneller als Licht reisen, das bleibt unmöglich. Welche Annahme die Natur verletzt, ob Lokalität, feste Werte vor der Messung oder etwas anderes, hängt von der Deutung ab. Sicher ist nur: Die Welt ist nicht so einfach, wie Einstein es sich wünschte.",
+      "## Wie es weitergeht",
+      "Was in den 1930er-Jahren eine philosophische Streitfrage war, ist heute Technik. Verschränkung wird eingesetzt, um abhörsichere Schlüssel zu erzeugen und Quantenzustände zu übertragen."
+     ],
+     "key": [
+      "Bell (1964): Lokale verborgene Größen führen zu einer prüfbaren Grenze.",
+      "CHSH: klassisch S ≤ 2, Quantenmechanik bis 2√2 ≈ 2,83.",
+      "Clauser (1972), Aspect (1982) und schlupflochfreie Tests (2015) bestätigen die Quantenmechanik.",
+      "Nobelpreis 2022; keine Signale schneller als Licht."
+     ],
+     "src": [
+      {
+       "n": "Bell (1964): On the Einstein Podolsky Rosen Paradox, Physics 1",
+       "u": "https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195"
+      },
+      {
+       "n": "Hensen u. a. (2015): Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres, Nature 526",
+       "u": "https://doi.org/10.1038/nature15759"
+      },
+      {
+       "n": "Nobelpreis für Physik 2022 (Aspect, Clauser, Zeilinger): Informationen der Nobelstiftung",
+       "u": "https://www.nobelprize.org/prizes/physics/2022/summary/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Bellsche Ungleichung",
+       "b": "Grenze für Korrelationen, die jede Theorie mit lokalen verborgenen Größen einhält.",
+       "id": "quanten.m5.l3.k1"
+      },
+      {
+       "f": "Lokalität",
+       "b": "Annahme, dass keine Wirkung schneller als Licht übertragen wird.",
+       "id": "quanten.m5.l3.k2"
+      },
+      {
+       "f": "Schlupfloch",
+       "b": "Lücke in einem Experiment, die eine klassische Erklärung noch zulassen würde.",
+       "id": "quanten.m5.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was zeigte Bell 1964?",
+       "o": [
+        "Man kann verborgene Größen experimentell prüfen",
+        "Verschränkung gibt es gar nicht",
+        "Einstein hatte in allem recht",
+        "Die Quantenmechanik widerspricht sich in sich selbst"
+       ],
+       "a": 0,
+       "e": "Lokale verborgene Größen und Quantenmechanik sagen messbar verschiedene Korrelationen voraus.",
+       "s": 1,
+       "id": "quanten.m5.l3.q1"
+      },
+      {
+       "t": "num",
+       "q": "Welchen Höchstwert erlaubt die Quantenmechanik für S in der CHSH-Ungleichung? (2·√2, auf zwei Stellen)",
+       "a": 2.83,
+       "unit": "",
+       "tol": 0.02,
+       "e": "2 · 1,414 ≈ 2,83. Klassische verborgene Größen erlauben höchstens 2.",
+       "s": 2,
+       "id": "quanten.m5.l3.q2"
+      },
+      {
+       "t": "order",
+       "q": "Ordne die Schritte zeitlich.",
+       "o": [
+        "EPR-Arbeit von Einstein und Kollegen",
+        "Bells Ungleichung",
+        "Aspects Experiment in Orsay",
+        "Schlupflochfreie Tests in Delft, Wien und Boulder",
+        "Nobelpreis für Aspect, Clauser und Zeilinger"
+       ],
+       "e": "1935, 1964, 1982, 2015, 2022.",
+       "s": 3,
+       "id": "quanten.m5.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Was haben die Bell-Experimente widerlegt?",
+       "o": [
+        "Lokale verborgene Größen",
+        "Die Relativitätstheorie",
+        "Die Existenz von Photonen",
+        "Die gesamte Quantenmechanik"
+       ],
+       "a": 0,
+       "e": "Widerlegt ist die Kombination aus vorher feststehenden Werten und Lokalität. Die Relativität bleibt gültig.",
+       "s": 4,
+       "id": "quanten.m5.l3.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Aussagen stimmen nach den Bell-Tests?",
+       "o": [
+        "Eine Handschuh-Erklärung reicht nicht",
+        "Signale schneller als Licht bleiben unmöglich",
+        "Die Quantenmechanik ist widerlegt",
+        "Einsteins Einwand ist nun prüfbar entschieden"
+       ],
+       "a": [
+        0,
+        1,
+        3
+       ],
+       "e": "Die Experimente bestätigen die Quantenmechanik. Keine Signale schneller als Licht, aber auch keine Handschuh-Erklärung.",
+       "s": 4,
+       "id": "quanten.m5.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m5.l4",
+     "title": "Abhörsicher und teleportiert",
+     "min": 9,
+     "goal": "Du kennst die Idee der Quantenkryptografie, weißt, was Quantenteleportation ist und was sie nicht ist.",
+     "body": [
+      "Jede verschlüsselte Bankverbindung beruht heute auf Mathematik, die schwer zu knacken ist. Schwer, aber nicht unmöglich. Die Quantenphysik bietet etwas anderes: Verschlüsselung, deren Sicherheit auf Naturgesetzen beruht. Wer mithört, verrät sich zwangsläufig.",
+      "## Quantenkryptografie",
+      "1984 stellten Charles Bennett und Gilles Brassard ein Verfahren vor, das nach ihnen und dem Jahr BB84 heißt. Die Idee: Zwei Partner tauschen einzelne Photonen aus, deren Polarisation zufällig in einer von zwei Arten präpariert wird. Daraus gewinnen sie einen geheimen Schlüssel. Will ein Lauscher die Photonen lesen, muss er sie messen. Die Messung stört die Zustände, und beim Vergleich einer Stichprobe fallen zusätzliche Fehler auf. Der Lauscher fliegt auf.",
+      "2017 verteilte der chinesische Satellit Micius verschränkte Photonen an zwei Bodenstationen, die rund 1200 Kilometer voneinander entfernt waren. Im selben Jahr wurde über den Satelliten ein quantenverschlüsselter Videoanruf zwischen Peking und Wien geführt.",
+      "## Quantenteleportation",
+      "1997 gelang der Gruppe von Anton Zeilinger in Innsbruck die erste Quantenteleportation eines Photonzustands. Dabei wird der Zustand eines Teilchens auf ein anderes, weit entferntes übertragen. Man braucht dazu ein verschränktes Paar und eine gewöhnliche Nachricht. Der Sender misst sein Teilchen zusammen mit seiner Hälfte des Paares und schickt das Ergebnis, zwei Bits, auf normalem Weg. Mit diesen Bits kann der Empfänger seine Hälfte in den ursprünglichen Zustand bringen.",
+      "## Die Falle: Beamen wie im Film",
+      "Teleportation klingt nach Science-Fiction. Doch es wird kein Material übertragen, nur ein Zustand. Der ursprüngliche Zustand beim Sender wird dabei zerstört, es entsteht also keine Kopie. Und weil die klassische Nachricht nötig ist, geht nichts schneller als Licht. Menschen zu teleportieren ist nicht in Sicht, schon weil man dafür den Quantenzustand von rund 10²⁸ Atomen erfassen müsste.",
+      "## Rückblick und wie es weitergeht",
+      "Modul 5 hat die tiefste Eigenart der Quantenphysik gezeigt: Überlagerung und Dekohärenz, Verschränkung und Einsteins Einwand, Bells Test und seine Ergebnisse, und schließlich Anwendungen in Kryptografie und Teleportation. Im letzten Modul geht es um die Quantenphysik in deinem Alltag, um Quantencomputer und um die Frage, was das alles eigentlich bedeutet."
+     ],
+     "key": [
+      "BB84 (1984): Ein Lauscher stört die Quantenzustände und verrät sich.",
+      "Micius verteilte 2017 verschränkte Photonen über rund 1200 km.",
+      "Quantenteleportation (Innsbruck 1997) überträgt einen Zustand, kein Material.",
+      "Sie braucht eine klassische Nachricht und ist daher nicht schneller als Licht."
+     ],
+     "src": [
+      {
+       "n": "Nobelpreis für Physik 2022 (Aspect, Clauser, Zeilinger): Informationen der Nobelstiftung",
+       "u": "https://www.nobelprize.org/prizes/physics/2022/summary/"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Quantenkryptografie",
+       "b": "Schlüsselaustausch, dessen Sicherheit auf Quantenmessungen beruht.",
+       "id": "quanten.m5.l4.k1"
+      },
+      {
+       "f": "BB84",
+       "b": "Erstes Protokoll der Quantenkryptografie, von Bennett und Brassard 1984.",
+       "id": "quanten.m5.l4.k2"
+      },
+      {
+       "f": "Quantenteleportation",
+       "b": "Übertragung eines Quantenzustands mithilfe von Verschränkung und klassischer Nachricht.",
+       "id": "quanten.m5.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Warum verrät sich ein Lauscher bei der Quantenkryptografie?",
+       "o": [
+        "Seine Messung stört die Quantenzustände",
+        "Er braucht eine Genehmigung",
+        "Die Photonen werden beim Abhören spürbar heiß",
+        "Der Lauscher ist zu langsam"
+       ],
+       "a": 0,
+       "e": "Messen verändert die Zustände. Die Partner sehen das an einer erhöhten Fehlerrate.",
+       "s": 1,
+       "id": "quanten.m5.l4.q1"
+      },
+      {
+       "t": "num",
+       "q": "Bei einer Stichprobe sind 25 von 1000 Bits fehlerhaft. Wie groß ist die Fehlerrate in Prozent?",
+       "a": 2.5,
+       "unit": "%",
+       "tol": 0.05,
+       "e": "25 / 1000 = 0,025 = 2,5 %.",
+       "s": 1,
+       "id": "quanten.m5.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was braucht Quantenteleportation neben einem verschränkten Paar?",
+       "o": [
+        "Eine gewöhnliche Nachricht",
+        "Eine Reise mit Lichtgeschwindigkeit",
+        "Einen riesigen Teilchenbeschleuniger",
+        "Kein weiteres Hilfsmittel"
+       ],
+       "a": 0,
+       "e": "Ohne die klassische Nachricht mit dem Messergebnis kann der Empfänger nichts anfangen.",
+       "s": 2,
+       "id": "quanten.m5.l4.q3"
+      },
+      {
+       "t": "multi",
+       "q": "Was stimmt über Quantenteleportation?",
+       "o": [
+        "Übertragen wird ein Zustand, kein Material",
+        "Das Original wird dabei zerstört",
+        "Sie ist schneller als Licht",
+        "Sie erzeugt eine Kopie des Originals"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Nur der Zustand wandert, das Original geht verloren, und die nötige Nachricht ist höchstens lichtschnell.",
+       "s": 3,
+       "id": "quanten.m5.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Warum ist Quantenteleportation nicht schneller als Licht?",
+       "o": [
+        "Sie braucht eine gewöhnliche Nachricht",
+        "Photonen sind langsamer als Licht",
+        "Verschränkung baut sich nur langsam über die Strecke auf",
+        "Der Empfänger muss lange rechnen"
+       ],
+       "a": 0,
+       "e": "Ohne die klassisch übertragenen Messergebnisse ist die Hälfte beim Empfänger nutzlos.",
+       "s": 3,
+       "id": "quanten.m5.l4.q5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quanten.m6",
+   "level": 3,
+   "title": "Quantenphysik heute",
+   "desc": "Was Quantenphysik in deinem Alltag tut, was Quantencomputer können und was nicht, und wie Physiker die Theorie deuten.",
+   "lessons": [
+    {
+     "id": "quanten.m6.l1",
+     "title": "Quanten im Alltag",
+     "min": 9,
+     "goal": "Du kennst Technik, die ohne Quantenphysik nicht funktionieren würde, und kannst das Prinzip des Lasers erklären.",
+     "body": [
+      "Die Quantenphysik wirkt fern und seltsam. Dabei steckt sie in fast jedem Gerät, das du heute benutzt hast. Ohne sie gäbe es keine Computerchips, keine LEDs, keine Laser und keine Navigation per Satellit. Schätzungen zufolge beruht ein großer Teil der modernen Wirtschaftsleistung auf Technik, die erst durch die Quantenphysik möglich wurde.",
+      "## Der Laser",
+      "1917 erkannte Einstein, dass Licht ein angeregtes Atom dazu bringen kann, ein zweites, identisches Photon abzugeben, gleiche Farbe, gleiche Richtung, im Gleichtakt. Das heißt stimulierte Emission. Bringt man viele Atome in den angeregten Zustand und lässt das Licht zwischen zwei Spiegeln hin- und herlaufen, verstärkt es sich lawinenartig. 1960 baute Theodore Maiman den ersten Laser mit einem Rubinkristall. Laser stecken heute in Glasfasernetzen, Scannerkassen und Augen-OPs.",
+      "## Halbleiter",
+      "In einem Festkörper verschmelzen die Energiestufen vieler Atome zu Bändern. Ob ein Material leitet, hängt davon ab, ob zwischen gefüllten und leeren Bändern eine Lücke liegt. In Halbleitern wie Silizium ist die Lücke klein, und man kann die Leitfähigkeit gezielt steuern. 1947 bauten John Bardeen, Walter Brattain und William Shockley an den Bell Labs den ersten Transistor. Ein heutiger Prozessor enthält Milliarden davon. Auch die LED nutzt Bänder: Fällt ein Elektron über die Lücke, entsteht ein Photon, dessen Farbe von der Lückengröße abhängt.",
+      "## Die Falle: Quantentechnik kommt erst noch",
+      "Wenn heute von „Quantentechnologie“ die Rede ist, sind meist Quantencomputer oder Quantenkryptografie gemeint, und es klingt, als stünde die Quantenära noch bevor. Tatsächlich leben wir seit Jahrzehnten darin. Man spricht von der ersten Quantenrevolution: Technik, die Quanteneffekte vieler Teilchen nutzt. Die zweite Quantenrevolution nutzt einzelne Quantenzustände, Überlagerung und Verschränkung, gezielt. Sie steht noch am Anfang.",
+      "## Wie es weitergeht",
+      "Das bekannteste Versprechen der zweiten Quantenrevolution ist der Quantencomputer. Was kann er wirklich?"
+     ],
+     "key": [
+      "Laser beruhen auf stimulierter Emission (Einstein 1917, erster Laser 1960).",
+      "Halbleiter, Transistoren (1947) und LEDs folgen aus den Energiebändern in Festkörpern.",
+      "Erste Quantenrevolution: Technik mit Quanteneffekten vieler Teilchen.",
+      "Zweite Quantenrevolution: gezielte Nutzung von Überlagerung und Verschränkung."
+     ],
+     "src": [
+      {
+       "n": "HyperPhysics, Georgia State University",
+       "u": "http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Stimulierte Emission",
+       "b": "Ein Photon regt ein Atom an, ein identisches zweites Photon auszusenden.",
+       "id": "quanten.m6.l1.k1"
+      },
+      {
+       "f": "Bandlücke",
+       "b": "Energielücke zwischen gefülltem und leerem Band in einem Festkörper.",
+       "id": "quanten.m6.l1.k2"
+      },
+      {
+       "f": "Transistor",
+       "b": "Halbleiterbauteil zum Schalten und Verstärken, Grundlage aller Computerchips.",
+       "id": "quanten.m6.l1.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Worauf beruht der Laser?",
+       "o": [
+        "Auf stimulierter Emission",
+        "Auf dem Tunneleffekt",
+        "Auf der Unschärferelation",
+        "Auf radioaktivem Zerfall"
+       ],
+       "a": 0,
+       "e": "Ein Photon löst ein identisches zweites aus. Dieses Prinzip beschrieb Einstein schon 1917.",
+       "s": 1,
+       "id": "quanten.m6.l1.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was bestimmt die Farbe einer LED?",
+       "o": [
+        "Die Größe der Bandlücke",
+        "Die Farbe des Gehäuses",
+        "Die Länge der Anschlussdrähte",
+        "Die Temperatur der Umgebung"
+       ],
+       "a": 0,
+       "e": "Die Energie des Photons entspricht etwa der Bandlücke, und die Energie bestimmt die Farbe.",
+       "s": 2,
+       "id": "quanten.m6.l1.q2"
+      },
+      {
+       "t": "num",
+       "q": "Eine LED hat eine Bandlücke von 2,0 eV. Welche Wellenlänge in nm hat ihr Licht ungefähr? (λ = 1240/E)",
+       "a": 620,
+       "unit": "nm",
+       "tol": 5,
+       "e": "1240 / 2,0 = 620 nm, also rotes bis oranges Licht.",
+       "s": 2,
+       "id": "quanten.m6.l1.q3"
+      },
+      {
+       "t": "multi",
+       "q": "Was beruht auf Quantenphysik?",
+       "o": [
+        "Transistoren in Computerchips",
+        "Laser",
+        "Atomuhren in GPS-Satelliten",
+        "Ein Flaschenzug"
+       ],
+       "a": [
+        0,
+        1,
+        2
+       ],
+       "e": "Chips, Laser und Atomuhren nutzen Quanteneffekte. Der Flaschenzug ist reine Mechanik.",
+       "s": 2,
+       "id": "quanten.m6.l1.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was meint man mit der „zweiten Quantenrevolution“?",
+       "o": [
+        "Gezielte Nutzung einzelner Quantenzustände",
+        "Die Erfindung des Transistors an den Bell Labs",
+        "Plancks Entdeckung von 1900",
+        "Die Erfindung der Glühbirne"
+       ],
+       "a": 0,
+       "e": "Laser und Chips gehören zur ersten Revolution. Die zweite nutzt Überlagerung und Verschränkung einzelner Systeme.",
+       "s": 3,
+       "id": "quanten.m6.l1.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m6.l2",
+     "title": "Quantencomputer",
+     "min": 10,
+     "goal": "Du weißt, was ein Qubit ist, wofür Quantencomputer nützlich sein könnten und warum sie nicht einfach alles parallel ausprobieren.",
+     "body": [
+      "Im Oktober 2019 meldete Google, sein Quantenprozessor Sycamore habe in rund 200 Sekunden eine Aufgabe gelöst, für die ein klassischer Supercomputer 10 000 Jahre bräuchte. IBM widersprach sofort: Mit besseren Methoden ginge es auch klassisch in Tagen. Inzwischen sind klassische Rechnungen noch schneller geworden. Der Streit zeigt, wie schwer es ist, Quantencomputer fair zu beurteilen.",
+      "## Das Qubit",
+      "Ein klassisches Bit ist 0 oder 1. Ein Qubit kann in einer Überlagerung aus 0 und 1 sein. Mehrere Qubits können verschränkt sein. Um den Zustand von n Qubits zu beschreiben, braucht man allgemein 2ⁿ Zahlen. Bei 50 Qubits sind das schon etwa eine Billiarde. Deshalb kann ein klassischer Computer einen großen Quantencomputer nicht ohne Weiteres nachrechnen.",
+      "## Die Falle: Er probiert alles parallel",
+      "Oft heißt es, ein Quantencomputer rechne alle Möglichkeiten gleichzeitig durch. Das ist irreführend. Am Ende muss man messen, und eine Messung liefert nur ein einziges, zufälliges Ergebnis. Der Trick guter Quantenalgorithmen ist Interferenz: Sie ordnen die Rechnung so, dass sich falsche Antworten gegenseitig auslöschen und richtige verstärken, wie die Streifen am Doppelspalt. Das gelingt nur bei bestimmten Problemen.",
+      "## Wofür sie taugen",
+      "1994 zeigte Peter Shor, dass ein Quantencomputer große Zahlen effizient in Primfaktoren zerlegen könnte. Darauf beruht die Sicherheit von RSA, einem verbreiteten Verschlüsselungsverfahren. 1996 fand Lov Grover einen Algorithmus, der ungeordnete Listen schneller durchsucht, statt N Schritten etwa √N. Besonders vielversprechend ist die Simulation von Molekülen und Materialien, die selbst Quantensysteme sind. Für Textverarbeitung oder Videospiele bringen Quantencomputer dagegen nichts.",
+      "## Das Fehlerproblem",
+      "Qubits sind extrem empfindlich. Schon winzige Störungen aus der Umgebung lösen Dekohärenz aus und erzeugen Rechenfehler. Die Lösung heißt Quantenfehlerkorrektur: Viele fehleranfällige physikalische Qubits bilden zusammen ein zuverlässiges logisches Qubit. Im Dezember 2024 zeigte Google mit dem Chip Willow und 105 Qubits, dass die Fehler kleiner werden, wenn man mehr Qubits zur Korrektur verwendet. Für Shors Algorithmus gegen heutige Verschlüsselung bräuchte man aber nach gängigen Schätzungen Hunderttausende bis Millionen physikalischer Qubits.",
+      "## Wie es weitergeht",
+      "Quantencomputer, Teleportation, Laser: Die Quantenphysik funktioniert. Aber was sagt sie eigentlich über die Wirklichkeit? Darüber sind sich Physiker bis heute nicht einig."
+     ],
+     "key": [
+      "Ein Qubit kann in Überlagerung aus 0 und 1 sein; n Qubits brauchen 2ⁿ Zahlen.",
+      "Quantenalgorithmen nutzen Interferenz, nicht einfaches Ausprobieren.",
+      "Shor (1994) faktorisiert, Grover (1996) sucht in √N Schritten; Molekülsimulation ist vielversprechend.",
+      "Hauptproblem sind Fehler; Willow (2024) zeigte Fortschritte bei der Fehlerkorrektur."
+     ],
+     "src": [
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      },
+      {
+       "n": "HyperPhysics, Georgia State University",
+       "u": "http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Qubit",
+       "b": "Quanten-Bit, das in einer Überlagerung aus 0 und 1 sein kann.",
+       "id": "quanten.m6.l2.k1"
+      },
+      {
+       "f": "Shor-Algorithmus",
+       "b": "Quantenalgorithmus von 1994 zum schnellen Faktorisieren großer Zahlen.",
+       "id": "quanten.m6.l2.k2"
+      },
+      {
+       "f": "Quantenfehlerkorrektur",
+       "b": "Verfahren, das viele physikalische Qubits zu einem zuverlässigen logischen Qubit verbindet.",
+       "id": "quanten.m6.l2.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "num",
+       "q": "Wie viele Zahlen braucht man allgemein, um den Zustand von 10 Qubits zu beschreiben? (2¹⁰)",
+       "a": 1024,
+       "unit": "",
+       "tol": 0.5,
+       "e": "2¹⁰ = 1024. Mit jedem weiteren Qubit verdoppelt sich die Zahl.",
+       "s": 1,
+       "id": "quanten.m6.l2.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Worauf beruht der Vorteil guter Quantenalgorithmen?",
+       "o": [
+        "Auf Interferenz, die richtige Antworten verstärkt",
+        "Auf dem gleichzeitigen Ausprobieren aller möglichen Lösungen",
+        "Auf besonders schnellen Transistoren",
+        "Auf sehr großen Speichern"
+       ],
+       "a": 0,
+       "e": "Eine Messung liefert nur ein Ergebnis. Interferenz sorgt dafür, dass es wahrscheinlich das richtige ist.",
+       "s": 2,
+       "id": "quanten.m6.l2.q2"
+      },
+      {
+       "t": "num",
+       "q": "Grovers Algorithmus braucht etwa √N Schritte. Wie viele Schritte sind es bei einer Liste mit einer Million Einträgen, in Tausend?",
+       "a": 1,
+       "unit": "Tausend",
+       "tol": 0.05,
+       "e": "√1 000 000 = 1000 Schritte, also 1 Tausend, statt bis zu einer Million.",
+       "s": 3,
+       "id": "quanten.m6.l2.q3"
+      },
+      {
+       "t": "multi",
+       "q": "Wofür könnten Quantencomputer besonders nützlich sein?",
+       "o": [
+        "Zum Faktorisieren großer Zahlen",
+        "Zur Simulation von Molekülen",
+        "Zum Schreiben von E-Mails",
+        "Zum Abspielen von Videos"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Faktorisieren (Shor) und Quantensimulation sind typische Stärken. Für Alltagsaufgaben bringen sie nichts.",
+       "s": 3,
+       "id": "quanten.m6.l2.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was bedeutet Shors Algorithmus für heutige Verschlüsselung?",
+       "o": [
+        "Große Quantencomputer könnten RSA brechen",
+        "RSA wird dadurch sicherer",
+        "Er hat RSA bereits gebrochen, es gilt als unsicher",
+        "Er betrifft nur alte Computer"
+       ],
+       "a": 0,
+       "e": "Mit ausreichend großen, fehlerkorrigierten Quantencomputern wäre RSA unsicher. Deshalb wird an neuen Verfahren gearbeitet.",
+       "s": 3,
+       "id": "quanten.m6.l2.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m6.l3",
+     "title": "Was bedeutet das alles?",
+     "min": 9,
+     "goal": "Du kennst die wichtigsten Deutungen der Quantenmechanik und kannst echte Physik von Quantenmystik unterscheiden.",
+     "body": [
+      "Die Quantenmechanik ist die am genauesten bestätigte Theorie der Physik. Ihre Vorhersagen stimmen teils auf mehr als zehn Stellen. Und doch streiten Physiker seit hundert Jahren darüber, was sie bedeutet. Der Physiker David Mermin fasste die verbreitete Haltung vieler Kollegen in einem Satz zusammen: „Halt den Mund und rechne!“",
+      "## Das Messproblem",
+      "Der Kern des Streits: Die Schrödingergleichung beschreibt eine sanfte, zufallsfreie Entwicklung, in der Überlagerungen erhalten bleiben. Bei einer Messung bekommt man aber ein einziges, zufälliges Ergebnis. Wie passt das zusammen? Was genau passiert bei einer Messung? Dekohärenz erklärt, warum keine Interferenz mehr sichtbar ist, aber nicht, warum genau ein Ergebnis eintritt. Das nennt man das Messproblem.",
+      "## Drei Antworten",
+      "Die Kopenhagener Deutung, geprägt von Bohr und Heisenberg, sieht ψ als Werkzeug für Vorhersagen. Bei der Messung „springt“ der Zustand, und mehr ist über die Wirklichkeit nicht zu sagen. Die Viele-Welten-Deutung von Hugh Everett, 1957, nimmt die Schrödingergleichung ernst: Es gibt keinen Sprung, stattdessen verzweigt sich die Welt, und jedes Ergebnis tritt in einem eigenen Zweig ein. Die Bohmsche Mechanik von David Bohm, 1952, gibt Teilchen feste Orte, die von einer Führungswelle gelenkt werden. Sie ist mit Bells Ergebnis vereinbar, weil sie ausdrücklich nichtlokal ist.",
+      "## Die Falle: Quantenmystik",
+      "Weil die Quantenphysik seltsam ist, wird sie gern für alles Mögliche herangezogen: Quantenheilung, Gedanken, die die Wirklichkeit formen, Wasser mit Gedächtnis. Dafür gibt es keine Grundlage. Quanteneffekte wie Überlagerung sind empfindlich und verschwinden in warmer, nasser Umgebung durch Dekohärenz rasend schnell. Ein gutes Warnzeichen: Wer „Quanten“ verkauft, aber keine Rechnung und kein überprüfbares Experiment zeigt, verkauft meist nur das Wort.",
+      "## Wie es weitergeht",
+      "Zum Schluss blicken wir zurück auf den ganzen Weg, von Plancks glühendem Eisen bis zu verschränkten Satellitenphotonen, und auf die größte offene Frage der Physik."
+     ],
+     "key": [
+      "Messproblem: Wie aus Überlagerung ein einziges Ergebnis wird, ist ungeklärt.",
+      "Kopenhagen: ψ als Werkzeug. Viele Welten (1957): Verzweigung. Bohm (1952): Führungswelle.",
+      "Die Deutungen sagen dieselben Messergebnisse voraus.",
+      "Quantenmystik nutzt das Wort ohne Rechnung und ohne Experiment."
+     ],
+     "src": [
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      },
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Messproblem",
+       "b": "Offene Frage, wie bei einer Messung aus einer Überlagerung ein einzelnes Ergebnis wird.",
+       "id": "quanten.m6.l3.k1"
+      },
+      {
+       "f": "Kopenhagener Deutung",
+       "b": "Sicht von Bohr und Heisenberg: ψ dient der Vorhersage von Messergebnissen.",
+       "id": "quanten.m6.l3.k2"
+      },
+      {
+       "f": "Viele-Welten-Deutung",
+       "b": "Everetts Deutung (1957): Alle Ergebnisse treten in verzweigten Welten ein.",
+       "id": "quanten.m6.l3.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "mc",
+       "q": "Was ist das Messproblem?",
+       "o": [
+        "Wie aus Überlagerung ein einziges Ergebnis wird",
+        "Dass Messgeräte für einzelne Atome zu ungenau sind",
+        "Dass Messungen zu teuer sind",
+        "Dass man Atome nicht wiegen kann"
+       ],
+       "a": 0,
+       "e": "Die Gleichung erhält Überlagerungen, Messungen liefern einzelne Ergebnisse. Wie das zusammenpasst, ist umstritten.",
+       "s": 1,
+       "id": "quanten.m6.l3.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Wie erklärt die Bohmsche Mechanik die Messergebnisse?",
+       "o": [
+        "Teilchen haben feste Orte und werden von einer Welle gelenkt",
+        "Bei jeder Messung entsteht eine neue Welt",
+        "Erst ein bewusster Beobachter legt den Ort des Teilchens bei der Messung fest",
+        "Teilchen haben gar keinen Ort"
+       ],
+       "a": 0,
+       "e": "Bei Bohm haben Teilchen stets einen Ort; eine nichtlokale Führungswelle lenkt sie.",
+       "s": 2,
+       "id": "quanten.m6.l3.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Was sagt die Viele-Welten-Deutung über eine Messung?",
+       "o": [
+        "Jedes Ergebnis tritt in einem eigenen Zweig ein",
+        "Der bewusste Beobachter erschafft das Ergebnis selbst",
+        "Es gibt gar keine Ergebnisse",
+        "Nur das wahrscheinlichste Ergebnis tritt ein"
+       ],
+       "a": 0,
+       "e": "Nach Everett verzweigt sich die Welt, statt dass der Zustand springt.",
+       "s": 2,
+       "id": "quanten.m6.l3.q3"
+      },
+      {
+       "t": "mc",
+       "q": "Warum lassen sich die Deutungen bisher nicht durch Experimente entscheiden?",
+       "o": [
+        "Sie sagen dieselben Messergebnisse voraus",
+        "Die nötigen Experimente wären viel zu teuer",
+        "Niemand hat es versucht",
+        "Sie gelten in verschiedenen Ländern"
+       ],
+       "a": 0,
+       "e": "Die Standarddeutungen liefern dieselben Vorhersagen. Sie unterscheiden sich in dem, was sie über die Wirklichkeit dahinter sagen.",
+       "s": 2,
+       "id": "quanten.m6.l3.q4"
+      },
+      {
+       "t": "multi",
+       "q": "Woran erkennst du Quantenmystik?",
+       "o": [
+        "Es gibt kein überprüfbares Experiment",
+        "Das Wort Quanten soll Eindruck machen",
+        "Es wird eine genaue Rechnung gezeigt",
+        "Die Aussage ist experimentell vielfach bestätigt"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Echte Quantenphysik rechnet und misst. Ein Wort allein ist kein Beleg.",
+       "s": 3,
+       "id": "quanten.m6.l3.q5"
+      }
+     ]
+    },
+    {
+     "id": "quanten.m6.l4",
+     "title": "Rückblick auf den Kurs",
+     "min": 8,
+     "goal": "Du kannst den roten Faden des Kurses nachzeichnen und kennst die große offene Frage zwischen Quantenphysik und Relativitätstheorie.",
+     "body": [
+      "Im Dezember 1900 rechnete Max Planck mit Energieportionen, weil sonst nichts zu den Messungen an glühendem Eisen passte. Er hielt es für einen Kunstgriff. Hundert Jahre später verteilt ein Satellit verschränkte Photonen über mehr als tausend Kilometer, und in Laboren rechnen die ersten fehlerkorrigierten Quantenchips. Dazwischen liegt dieser Kurs.",
+      "## Der Weg",
+      "Licht kommt in Portionen: Planck, Einsteins Photoeffekt und Compton zeigten, dass Licht auch Teilchen ist. De Broglie drehte den Gedanken um, und Elektronen, ja ganze Moleküle, bildeten Interferenzmuster. Schrödinger fand die Gleichung der Materiewellen, Born ihre Deutung als Wahrscheinlichkeit, Heisenberg die Unschärfe. Daraus folgten Energiestufen, Orbitale, Spin und Pauli-Prinzip, also das Periodensystem und die Stabilität der Materie, dazu der Tunneleffekt. Verschränkung schließlich zeigte, dass die Welt nicht so lokal und vorherbestimmt ist, wie Einstein hoffte, und Bell machte das prüfbar.",
+      "## Quanten und Relativität",
+      "1928 verband Paul Dirac die Quantenmechanik mit der speziellen Relativitätstheorie. Seine Gleichung sagte etwas Unerwartetes voraus: Zu jedem Teilchen gibt es ein Antiteilchen. 1932 fand Carl Anderson das Positron, das Antiteilchen des Elektrons. Aus dieser Verbindung entstand die Quantenfeldtheorie, die heute alle bekannten Teilchen und drei der vier Grundkräfte beschreibt.",
+      "## Die große offene Frage",
+      "Die vierte Kraft fehlt: die Gravitation. Die allgemeine Relativitätstheorie beschreibt sie als gekrümmte Raumzeit, glatt und ohne Zufall. Die Quantenphysik sagt, dass alles gequantelt und unscharf ist. Im Inneren Schwarzer Löcher und im Urknall müssten beide zugleich gelten, und dort widersprechen sie sich. Eine Theorie der Quantengravitation gibt es noch nicht. Ansätze wie die Stringtheorie und die Schleifenquantengravitation sind bisher experimentell unbestätigt.",
+      "## Die Falle: Quantenphysik ist unverständlich",
+      "Richard Feynman sagte, niemand verstehe die Quantenmechanik. Gemeint war: Sie widerspricht unserer Anschauung, die an Kugeln und Wellen im Alltag geschult ist. Rechnen und vorhersagen kann man mit ihr aber genauer als mit jeder anderen Theorie. Du hast in diesem Kurs ihre wichtigsten Ideen kennengelernt und mit ihnen gerechnet. Seltsam ist sie trotzdem. Das liegt nicht an dir.",
+      "## Rückblick auf den Kurs",
+      "Die Quantenphysik begann als Notlösung und wurde zur genauesten Theorie, die wir haben. Sie erklärt, warum Atome stabil sind, warum die Sonne scheint und warum Chips rechnen. Gemeinsam mit der Relativitätstheorie bildet sie das Fundament der modernen Physik. Die Brücke zwischen beiden ist noch nicht gebaut, und vielleicht ist das die spannendste Aufgabe der Physik in diesem Jahrhundert."
+     ],
+     "key": [
+      "Licht und Materie sind Welle und Teilchen; Vorhersagen sind Wahrscheinlichkeiten.",
+      "Energiestufen, Spin und Pauli erklären Atome, Periodensystem und Festigkeit.",
+      "Verschränkung ist real, aber ohne Nachrichten schneller als Licht.",
+      "Dirac verband Quanten und spezielle Relativität; Quantengravitation ist offen."
+     ],
+     "src": [
+      {
+       "n": "Feynman, Leighton, Sands: The Feynman Lectures on Physics, Band III: Quantenmechanik (frei online)",
+       "u": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+      },
+      {
+       "n": "OpenStax: University Physics, Band 3 (Optik, moderne Physik), frei online",
+       "u": "https://openstax.org/details/books/university-physics-volume-3"
+      },
+      {
+       "n": "Welt der Physik: Quantenphysik (Deutsche Physikalische Gesellschaft und BMBF)",
+       "u": "https://www.weltderphysik.de/"
+      }
+     ],
+     "cards": [
+      {
+       "f": "Dirac-Gleichung",
+       "b": "Relativistische Quantengleichung des Elektrons (1928), sagte Antimaterie voraus.",
+       "id": "quanten.m6.l4.k1"
+      },
+      {
+       "f": "Quantenfeldtheorie",
+       "b": "Verbindung von Quantenmechanik und spezieller Relativität; beschreibt alle bekannten Teilchen.",
+       "id": "quanten.m6.l4.k2"
+      },
+      {
+       "f": "Quantengravitation",
+       "b": "Gesuchte Theorie, die Quantenphysik und allgemeine Relativität vereint.",
+       "id": "quanten.m6.l4.k3"
+      }
+     ],
+     "qs": [
+      {
+       "t": "order",
+       "q": "Ordne die Entdeckungen zeitlich.",
+       "o": [
+        "Plancks Energiequanten",
+        "Einsteins Lichtquanten",
+        "De Broglies Materiewellen",
+        "Schrödingergleichung und Born-Regel",
+        "Bells Ungleichung"
+       ],
+       "e": "1900, 1905, 1924, 1926, 1964.",
+       "s": 1,
+       "id": "quanten.m6.l4.q1"
+      },
+      {
+       "t": "mc",
+       "q": "Was sagte die Dirac-Gleichung von 1928 voraus?",
+       "o": [
+        "Antimaterie",
+        "Den Tunneleffekt",
+        "Schwarze Löcher",
+        "Den Laser"
+       ],
+       "a": 0,
+       "e": "Die Verbindung von Quantenmechanik und spezieller Relativität führte zur Vorhersage von Antiteilchen, 1932 bestätigt.",
+       "s": 2,
+       "id": "quanten.m6.l4.q2"
+      },
+      {
+       "t": "mc",
+       "q": "Welche Grundkraft beschreibt die Quantenfeldtheorie bisher nicht?",
+       "o": [
+        "Die Gravitation",
+        "Die elektromagnetische Kraft",
+        "Die starke Kernkraft",
+        "Die schwache Kernkraft"
+       ],
+       "a": 0,
+       "e": "Gravitation wird von der allgemeinen Relativitätstheorie beschrieben. Eine Quantentheorie der Gravitation fehlt.",
+       "s": 3,
+       "id": "quanten.m6.l4.q3"
+      },
+      {
+       "t": "multi",
+       "q": "Welche Aussagen fassen den Kurs richtig zusammen?",
+       "o": [
+        "Licht und Materie zeigen Welle und Teilchen",
+        "Quantenphysik sagt Wahrscheinlichkeiten voraus",
+        "Verschränkung erlaubt Nachrichten schneller als Licht",
+        "Quantenphysik betrifft nur exotische Labore"
+       ],
+       "a": [
+        0,
+        1
+       ],
+       "e": "Welle-Teilchen-Natur und Wahrscheinlichkeiten sind der Kern. Keine Nachrichten über Lichtgeschwindigkeit, und Quantenphysik steckt in jedem Chip.",
+       "s": 3,
+       "id": "quanten.m6.l4.q4"
+      },
+      {
+       "t": "mc",
+       "q": "Was meinte Feynman mit „niemand versteht die Quantenmechanik“?",
+       "o": [
+        "Sie widerspricht unserer Anschauung",
+        "Niemand kann mit ihr verlässlich rechnen",
+        "Sie ist experimentell widerlegt",
+        "Sie gilt nur für Feynman"
+       ],
+       "a": 0,
+       "e": "Rechnen kann man mit ihr hervorragend. Unanschaulich ist sie, weil der Alltag uns nicht auf sie vorbereitet.",
+       "s": 4,
+       "id": "quanten.m6.l4.q5"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

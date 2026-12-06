@@ -1,6 +1,6 @@
 /* Interaktive Elemente für Kurslektionen (Animationen und Simulationen).
    In einer Lektion: "figs": [{ "after": <Absatz>, "w": "<name>", "cap": "<Bildunterschrift>" }].
-   Vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, ecublock, ecustate, crank, dtc, uds, iumpr, sae, lambda, pipe, slo, wurf, pendel, welle, ohm, brechung, lichtuhr, zwilling, gps.
+   Vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, ecublock, ecustate, crank, dtc, uds, iumpr, sae, lambda, pipe, slo, wurf, pendel, welle, ohm, brechung, lichtuhr, zwilling, gps, photo, spalt, tunnel.
    Alles läuft lokal im Browser, ohne externe Bibliotheken. Bedienung über data-act / data-input (CSP-tauglich). */
 (function () {
   "use strict";
@@ -709,4 +709,106 @@
   }
   H.kwgh = function (i) { drawGps(i.dataset.id); };
   H.kwgp = function (d) { var r = el(d.id).querySelector('[data-input="kwgh"]'); r.value = d.h; drawGps(d.id); };
+  /* ---------- Quanten: Photoeffekt ---------- */
+  var METALLE = [["Cäsium", 2.1], ["Kalium", 2.3], ["Zink", 4.3]];
+  function lamCol(l) {
+    if (l < 380) return "#8e7cc3"; if (l > 700) return "#a61e1e";
+    var st = [[380, [120, 60, 200]], [440, [70, 70, 255]], [490, [0, 170, 230]], [530, [40, 180, 60]], [580, [230, 210, 0]], [620, [255, 120, 0]], [700, [220, 30, 30]]];
+    for (var i = 1; i < st.length; i++) if (l <= st[i][0]) { var a = st[i - 1], z = st[i], t = (l - a[0]) / (z[0] - a[0]); return "rgb(" + a[1].map(function (v, k) { return Math.round(v + (z[1][k] - v) * t); }).join(",") + ")"; }
+    return "#d00";
+  }
+  W.photo = function (id) {
+    ST[id] = { m: 1 };
+    el(id).innerHTML = '<div class="kwrow">' + METALLE.map(function (m, i) { return '<button class="btn kwb" data-act="kwphm" data-id="' + id + '" data-m="' + i + '">' + m[0] + "</button>"; }).join("") + "</div>" +
+      range(id, "kwphl", 200, 750, 5, 450, "Wellenlänge") + range(id, "kwphi", 0, 100, 10, 50, "Helligkeit") +
+      '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 130"></svg><div class="kwstat" id="' + id + '-s"></div>';
+    drawPhoto(id);
+  };
+  function drawPhoto(id) {
+    var S = ST[id], l = val(id, "kwphl"), I = val(id, "kwphi"), m = METALLE[S.m], E = 1240 / l, ek = E - m[1], c = lamCol(l);
+    el(id + "-kwphlv").textContent = l + " nm" + (l < 380 ? " (UV)" : l > 700 ? " (Infrarot)" : "");
+    el(id + "-kwphiv").textContent = I + " %";
+    [].forEach.call(el(id).querySelectorAll(".kwrow button"), function (x, i) { x.classList.toggle("primary", i === S.m); });
+    var h = '<rect x="10" y="20" width="26" height="40" rx="6" class="kwarea"/><text x="8" y="74" class="kwt">Lampe</text>';
+    if (I > 0) h += '<polygon points="36,28 36,52 190,95 190,65" style="fill:' + c + ";opacity:" + (0.15 + 0.6 * I / 100).toFixed(2) + '"/>';
+    h += '<rect x="190" y="50" width="16" height="70" rx="3" style="fill:#9aa0a6"/><text x="186" y="128" class="kwt">' + m[0] + "</text>";
+    var n = ek > 0 ? Math.round(I / 10) : 0, len = ek > 0 ? 18 + 30 * Math.sqrt(ek / 4) : 0;
+    for (var i = 0; i < n; i++) {
+      var a = (-70 + 140 * (i + 0.5) / n) * Math.PI / 180, x0 = 208, y0 = 85, x1 = x0 + len * Math.cos(a), y1 = y0 + len * Math.sin(a) * 0.9;
+      h += '<line x1="' + x0 + '" y1="' + y0 + '" x2="' + x1.toFixed(1) + '" y2="' + y1.toFixed(1) + '" class="kwref"/><circle cx="' + x1.toFixed(1) + '" cy="' + y1.toFixed(1) + '" r="3.5" class="kwdot"/>';
+    }
+    el(id + "-g").innerHTML = h;
+    var t = "Ein Photon: <b>" + fmt(E, 2) + " eV</b> · Austrittsarbeit " + m[0] + ": <b>" + fmt(m[1], 1) + " eV</b><br>";
+    if (I === 0) t += "Kein Licht, keine Elektronen.";
+    else if (ek <= 0) t += "<b>Keine Elektronen.</b> Ein Photon hat zu wenig Energie, egal wie hell die Lampe ist.";
+    else t += "Elektronen lösen sich mit bis zu <b>" + fmt(ek, 2) + " eV</b> Bewegungsenergie. Mehr Helligkeit bedeutet mehr Elektronen, nicht schnellere.";
+    el(id + "-s").innerHTML = t;
+  }
+  H.kwphl = function (i) { drawPhoto(i.dataset.id); }; H.kwphi = function (i) { drawPhoto(i.dataset.id); };
+  H.kwphm = function (d) { ST[d.id].m = +d.m; drawPhoto(d.id); };
+
+  /* ---------- Quanten: Doppelspalt mit einzelnen Teilchen ---------- */
+  var SPB = 120;
+  W.spalt = function (id) {
+    el(id).innerHTML = '<canvas class="kwcan" id="' + id + '-c" width="600" height="320"></canvas><div class="kwstat" id="' + id + '-s"></div><div class="kwrow">' +
+      b("kwsp1", "+1", id) + b("kwsp100", "+100", id) + b("kwsp1k", "+1.000", id, true) + b("kwspw", "Weg messen: aus", id) + b("kwspr", "Neu", id) + "</div>";
+    ST[id] = { n: 0, w: false, bins: new Array(SPB).fill(0) }; drawSpalt(id, true);
+  };
+  function spInt(x, w) { var a = Math.PI * 1.15 * x, e = a === 0 ? 1 : Math.pow(Math.sin(a) / a, 2); return w ? e : e * Math.pow(Math.cos(Math.PI * 6 * x), 2); }
+  function drawSpalt(id, clear, pts, last) {
+    var S = ST[id], c = el(id + "-c"); if (!c) return; var g = c.getContext("2d"), Wc = c.width;
+    if (clear) g.clearRect(0, 0, Wc, c.height);
+    g.fillStyle = col("--accent", "#2b8a3e");
+    (pts || []).forEach(function (p) { g.fillRect(p[0] * Wc - 1, p[1] - 1, 2.4, 2.4); });
+    if (last) { g.fillStyle = "#e03131"; g.beginPath(); g.arc(last[0] * Wc, last[1], 5, 0, 7); g.fill(); }
+    g.clearRect(0, 236, Wc, 84);
+    var max = Math.max.apply(null, S.bins.concat([1])), bw = Wc / SPB;
+    g.fillStyle = col("--mute", "#888");
+    for (var i = 0; i < SPB; i++) { var hh = S.bins[i] / max * 78; g.fillRect(i * bw + 1, 318 - hh, bw - 2, hh); }
+    el(id + "-s").innerHTML = "<b>" + fmt(S.n) + "</b> Teilchen · " + (S.w ? "Weg wird gemessen: kein Streifenmuster" : "Weg unbekannt: Interferenz möglich") + (S.n < 50 ? '<br><span class="small mute">Einzelne Treffer wirken zufällig. Schicke mehr Teilchen.</span>' : "");
+  }
+  function shoot(id, k) {
+    var S = ST[id], pts = [], p;
+    for (var i = 0; i < k; i++) {
+      var x; do { x = Math.random() * 2 - 1; } while (Math.random() > spInt(x, S.w));
+      p = [(x + 1) / 2, 6 + Math.random() * 222]; pts.push(p);
+      S.bins[Math.min(SPB - 1, Math.floor((x + 1) / 2 * SPB))]++; S.n++;
+    }
+    if (k === 1) drawSpalt(id, false, [], p); else drawSpalt(id, false, pts);
+  }
+  H.kwsp1 = function (d) { shoot(d.id, 1); }; H.kwsp100 = function (d) { shoot(d.id, 100); }; H.kwsp1k = function (d) { shoot(d.id, 1000); };
+  H.kwspr = function (d) { var S = ST[d.id]; S.n = 0; S.bins = new Array(SPB).fill(0); drawSpalt(d.id, true); };
+  H.kwspw = function (d, t) { var S = ST[d.id]; S.w = !S.w; t.textContent = "Weg messen: " + (S.w ? "an" : "aus"); t.classList.toggle("primary", S.w); H.kwspr(d); };
+
+  /* ---------- Quanten: Tunneleffekt ---------- */
+  W.tunnel = function (id) {
+    ST[id] = { v: 1 };
+    el(id).innerHTML = '<div class="kwrow">' + b("kwtu1", "Barriere 1 eV", id, true) + b("kwtu4", "4,5 eV (Rastertunnelmikroskop)", id) + "</div>" +
+      range(id, "kwtd", 0.1, 1, 0.05, 0.3, "Dicke der Barriere") + '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 130"></svg><div class="kwstat" id="' + id + '-s"></div>';
+    drawTunnel(id);
+  };
+  function grossZahl(x) {
+    if (x < 1e6) return fmt(x, 0);
+    if (x < 1e9) return fmt(x / 1e6, 1) + " Millionen";
+    if (x < 1e12) return fmt(x / 1e9, 1) + " Milliarden";
+    return fmt(x / 1e12, 1) + " Billionen";
+  }
+  function drawTunnel(id) {
+    var S = ST[id], d = val(id, "kwtd"), kap = 5.123e9 * Math.sqrt(S.v), T = Math.exp(-2 * kap * d * 1e-9), A = 34, y0 = 78, x0 = 90, px = 130, x1 = x0 + d * px, lam = 30;
+    el(id + "-kwtdv").textContent = fmt(d, 2) + " nm";
+    [].forEach.call(el(id).querySelectorAll(".kwrow button"), function (x, i) { x.classList.toggle("primary", (i === 1) === (S.v > 1)); });
+    var h = '<rect x="' + x0 + '" y="8" width="' + (x1 - x0).toFixed(1) + '" height="114" class="kwarea"/><text x="' + (x0 + 2) + '" y="128" class="kwt">Barriere</text><line x1="0" x2="300" y1="' + y0 + '" y2="' + y0 + '" class="kwref"/>';
+    var p1 = [], p2 = [], p3 = [], x;
+    for (x = 0; x <= x0; x += 1) p1.push(x + "," + (y0 - A * Math.cos(2 * Math.PI * (x - x0) / lam)).toFixed(1));
+    for (x = x0; x <= x1; x += 1) p2.push(x.toFixed(1) + "," + (y0 - A * Math.exp(-kap * (x - x0) / px * 1e-9)).toFixed(1));
+    var a2 = A * Math.sqrt(T);
+    for (x = x1; x <= 300; x += 1) p3.push(x.toFixed(1) + "," + (y0 - a2 * Math.cos(2 * Math.PI * (x - x1) / lam)).toFixed(1));
+    h += '<polyline points="' + p1.join(" ") + '" class="kwline"/><polyline points="' + p2.join(" ") + '" class="kwline"/><polyline points="' + p3.join(" ") + '" class="kwline"/>';
+    el(id + "-g").innerHTML = h;
+    var t = "Durchlasswahrscheinlichkeit ≈ <b>" + (T >= 0.001 ? pct(T, T >= 0.1 ? 0 : 1) : "unter 0,1 %") + "</b> · etwa <b>1 von " + grossZahl(1 / T) + "</b> Elektronen kommt durch";
+    t += '<br><span class="small mute">Elektron ' + (S.v > 1 ? "4,5" : "1") + " eV unter der Barrierenhöhe; Näherung T ≈ e^(−2κd).</span>";
+    el(id + "-s").innerHTML = t;
+  }
+  H.kwtd = function (i) { drawTunnel(i.dataset.id); };
+  H.kwtu1 = function (d) { ST[d.id].v = 1; drawTunnel(d.id); }; H.kwtu4 = function (d) { ST[d.id].v = 4.5; drawTunnel(d.id); };
 })();

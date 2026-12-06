@@ -39,6 +39,12 @@
    "ico": "🌌"
   },
   {
+   "id": "quanten",
+   "file": "quanten.json",
+   "fac": "physik",
+   "ico": "🔬"
+  },
+  {
    "id": "wkeit",
    "file": "wkeit.json",
    "fac": "mathe",

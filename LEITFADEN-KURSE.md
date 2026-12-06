@@ -40,7 +40,7 @@ Module ohne Lektionen erscheinen als „In Vorbereitung“. So ist der ganze Leh
 
 `figs` in einer Lektion: `{ "after": <Absatz-Index>, "src": "img/…", "cap": "…" }` für ein Bild oder
 `{ "after": …, "w": "<name>", "cap": "…" }` für eine interaktive Animation aus `js/kurswidgets.js`
-(vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, wurf, pendel, welle, ohm, brechung, lichtuhr, zwilling, gps u. a.; Liste oben in der Datei).
+(vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, wurf, pendel, welle, ohm, brechung, lichtuhr, zwilling, gps, photo, spalt, tunnel u. a.; Liste oben in der Datei).
 
 ## Didaktischer Aufbau (Pflicht)
 
