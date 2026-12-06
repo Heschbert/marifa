@@ -1,6 +1,6 @@
 /* Interaktive Elemente für Kurslektionen (Animationen und Simulationen).
    In einer Lektion: "figs": [{ "after": <Absatz>, "w": "<name>", "cap": "<Bildunterschrift>" }].
-   Vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, ecublock, ecustate, crank, dtc, uds, iumpr, sae, lambda, pipe, slo, wurf, pendel, welle, ohm, brechung, lichtuhr, zwilling, gps, photo, spalt, tunnel, canary, mind, serie, zgs, ki95, phack.
+   Vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, ecublock, ecustate, crank, dtc, uds, iumpr, sae, lambda, pipe, slo, wurf, pendel, welle, ohm, brechung, lichtuhr, zwilling, gps, photo, spalt, tunnel, canary, mind, serie, zgs, ki95, phack, overfit, embed, gd, neuron, attn, temp, thresh, compute.
    Alles läuft lokal im Browser, ohne externe Bibliotheken. Bedienung über data-act / data-input (CSP-tauglich). */
 (function () {
   "use strict";
@@ -941,4 +941,204 @@
     el(id + "-s").innerHTML = (n !== null ? (n ? "<b>" + n + " Scheintreffer</b> mit p < 0,05, obwohl kein Mittel wirkt.<br>" : "Diesmal kein Scheintreffer.<br>") : "") +
       "Studien mit mindestens einem Scheintreffer: <b>" + fmt(S.hit) + " von " + fmt(S.tot) + "</b> (" + pct(S.hit / S.tot, 0) + "; Theorie 64 %)";
   }
+  /* ======================= KI-Kurs ======================= */
+  function seeded(n) { var x = n; return function () { x = (x * 16807) % 2147483647; return (x - 1) / 2147483646; }; }
+  function gauss(r) { var u = 0, v = 0; while (!u) u = r(); v = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+  function sup(e) { return String(e).split("").map(function (c) { return "⁰¹²³⁴⁵⁶⁷⁸⁹⁻"["0123456789-".indexOf(c)]; }).join(""); }
+  function sci(x) { var e = Math.floor(Math.log10(x)), m = x / Math.pow(10, e); return fmt(m, 1) + " · 10" + sup(e); }
+
+  /* ---------- KI: Overfitting mit Polynomen ---------- */
+  function polyFit(xs, ys, deg) {
+    var n = deg + 1, A = [], i, j, k;
+    for (i = 0; i < n; i++) { A.push([]); for (j = 0; j <= n; j++) A[i].push(0); }
+    xs.forEach(function (x, t) { var p = []; for (i = 0; i < n; i++) p.push(Math.pow(x, i)); for (i = 0; i < n; i++) { for (j = 0; j < n; j++) A[i][j] += p[i] * p[j]; A[i][n] += p[i] * ys[t]; } });
+    for (i = 0; i < n; i++) A[i][i] += 1e-9;
+    for (i = 0; i < n; i++) { var m = i; for (k = i + 1; k < n; k++) if (Math.abs(A[k][i]) > Math.abs(A[m][i])) m = k; var tmp = A[i]; A[i] = A[m]; A[m] = tmp;
+      for (k = i + 1; k < n; k++) { var f = A[k][i] / A[i][i]; for (j = i; j <= n; j++) A[k][j] -= f * A[i][j]; } }
+    var c = []; for (i = n - 1; i >= 0; i--) { var sm = A[i][n]; for (j = i + 1; j < n; j++) sm -= A[i][j] * c[j]; c[i] = sm / A[i][i]; }
+    return function (x) { var y = 0; for (var q = 0; q < n; q++) y += c[q] * Math.pow(x, q); return y; };
+  }
+  W.overfit = function (id) {
+    var r = seeded(7), f = function (x) { return Math.sin(x * 2.6); }, tr = [], te = [], i;
+    for (i = 0; i < 12; i++) { var x = -1 + 2 * (i + 0.5) / 12 + (r() - 0.5) * 0.08; tr.push([x, f(x) + gauss(r) * 0.22]); }
+    for (i = 0; i < 12; i++) { var z = -0.95 + 1.9 * r(); te.push([z, f(z) + gauss(r) * 0.22]); }
+    ST[id] = { tr: tr, te: te };
+    el(id).innerHTML = '<div class="kwrow">' + [[1, "Zu einfach"], [3, "Passend"], [11, "Zu genau"]].map(function (x) { return '<button class="btn kwb" data-act="kwofp" data-id="' + id + '" data-v="' + x[0] + '">' + x[1] + "</button>"; }).join("") + "</div>" +
+      range(id, "kwofd", 1, 11, 1, 1, "Komplexität (Grad des Polynoms)") + '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 170"></svg>' +
+      '<div class="kwleg"><span class="fp">Trainingsdaten</span><span class="tp">Testdaten (nie gesehen)</span></div><div class="kwstat" id="' + id + '-s"></div>';
+    drawOverfit(id);
+  };
+  function drawOverfit(id) {
+    var S = ST[id], d = val(id, "kwofd"), g = polyFit(S.tr.map(function (p) { return p[0]; }), S.tr.map(function (p) { return p[1]; }), d);
+    var X = function (x) { return 150 + x * 140; }, Y = function (y) { return 85 - y * 52; }, pts = [], x;
+    el(id + "-kwofdv").textContent = d;
+    [].forEach.call(el(id).querySelectorAll(".kwrow button"), function (b) { b.classList.toggle("primary", +b.dataset.v === d); });
+    for (x = -1; x <= 1.0001; x += 0.01) pts.push(X(x).toFixed(1) + "," + Math.max(-20, Math.min(190, Y(g(x)))).toFixed(1));
+    var mse = function (a) { return a.reduce(function (s, p) { return s + Math.pow(g(p[0]) - p[1], 2); }, 0) / a.length; };
+    var h = '<line x1="10" x2="290" y1="85" y2="85" class="kwref"/><polyline points="' + pts.join(" ") + '" class="kwline"/>';
+    S.tr.forEach(function (p) { h += '<circle cx="' + X(p[0]).toFixed(1) + '" cy="' + Y(p[1]).toFixed(1) + '" r="4" fill="#4dabf7"/>'; });
+    S.te.forEach(function (p) { h += '<rect x="' + (X(p[0]) - 3.5).toFixed(1) + '" y="' + (Y(p[1]) - 3.5).toFixed(1) + '" width="7" height="7" fill="#e03131"/>'; });
+    el(id + "-g").innerHTML = h;
+    var a = mse(S.tr), b2 = mse(S.te);
+    el(id + "-s").innerHTML = "Fehler Training: <b>" + fmt(a, 3) + "</b> · Fehler Test: <b>" + (b2 > 99 ? "über 99" : fmt(b2, 3)) + "</b><br>" +
+      '<span class="small mute">' + (d <= 1 ? "Underfitting: Selbst die Trainingsdaten werden schlecht getroffen." : d >= 8 ? "Overfitting: Training fast perfekt, bei neuen Daten liegt die Kurve daneben." : "Gute Generalisierung: Beide Fehler sind klein.") + "</span>";
+  }
+  H.kwofd = function (i) { drawOverfit(i.dataset.id); };
+  H.kwofp = function (d) { el(d.id).querySelector('[data-input="kwofd"]').value = d.v; drawOverfit(d.id); };
+
+  /* ---------- KI: Embeddings als Orte (vereinfachte 2D-Karte) ---------- */
+  var EMB = { "Mann": [-0.9, -0.5], "Frau": [-0.9, 0.35], "König": [0.55, -0.45], "Königin": [0.55, 0.4], "Junge": [-1.95, -0.55], "Mädchen": [-1.95, 0.3],
+    "Paris": [1.2, -1.15], "Frankreich": [0.25, -1.2], "Rom": [1.25, -1.6], "Italien": [0.3, -1.65], "Hund": [-0.6, 1.3], "Katze": [-0.15, 1.45], "Welpe": [-1.4, 1.2] };
+  var ANA = [["König", "Mann", "Frau"], ["Paris", "Frankreich", "Italien"], ["Welpe", "Hund", "Katze"]];
+  W.embed = function (id) {
+    ST[id] = { k: 0 };
+    el(id).innerHTML = '<div class="kwrow">' + ANA.map(function (a, i) { return '<button class="btn kwb" data-act="kwemb" data-id="' + id + '" data-k="' + i + '">' + a[0] + " − " + a[1] + " + " + a[2] + "</button>"; }).join("") + "</div>" +
+      '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 200"></svg><div class="kwstat" id="' + id + '-s"></div>';
+    H.kwemb({ id: id, k: 0 });
+  };
+  H.kwemb = function (d) {
+    var a = ANA[+d.k], P = function (w) { return [150 + EMB[w][0] * 70, 100 - EMB[w][1] * 50]; };
+    var v = [EMB[a[0]][0] - EMB[a[1]][0] + EMB[a[2]][0], EMB[a[0]][1] - EMB[a[1]][1] + EMB[a[2]][1]];
+    var best = null, bd = 1e9; Object.keys(EMB).forEach(function (w) { if (a.indexOf(w) >= 0) return; var dd = Math.hypot(EMB[w][0] - v[0], EMB[w][1] - v[1]); if (dd < bd) { bd = dd; best = w; } });
+    [].forEach.call(el(d.id).querySelectorAll(".kwrow button"), function (b) { b.classList.toggle("primary", b.dataset.k === String(d.k)); });
+    var h = '<defs><marker id="' + d.id + '-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" class="kwah"/></marker></defs>';
+    Object.keys(EMB).forEach(function (w) { var p = P(w), on = a.indexOf(w) >= 0 || w === best;
+      h += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + (on ? 4.5 : 3) + '" class="' + (on ? "kwdot" : "kwah") + '"/><text x="' + (p[0] + 6) + '" y="' + (p[1] + 3) + '" class="' + (on ? "kwn" : "kwt") + '">' + w + "</text>"; });
+    var p1 = P(a[1]), p2 = P(a[2]), p0 = P(a[0]), pr = [150 + v[0] * 70, 100 - v[1] * 50];
+    h += '<line x1="' + p1[0] + '" y1="' + p1[1] + '" x2="' + p2[0] + '" y2="' + p2[1] + '" stroke="#e07c00" stroke-width="2" marker-end="url(#' + d.id + '-ah)"/>';
+    h += '<line x1="' + p0[0] + '" y1="' + p0[1] + '" x2="' + pr[0] + '" y2="' + pr[1] + '" stroke="#e07c00" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#' + d.id + '-ah)"/>';
+    el(d.id + "-g").innerHTML = h;
+    el(d.id + "-s").innerHTML = "Gleiche Richtung wie von <b>" + a[1] + "</b> zu <b>" + a[2] + "</b>, angesetzt bei <b>" + a[0] + "</b>: Nächstes Wort ist <b>" + best + "</b>." +
+      '<br><span class="small mute">Vereinfachte Karte mit ausgedachten Orten. Echte Embeddings haben Hunderte Dimensionen, das Prinzip ist dasselbe.</span>';
+  };
+
+  /* ---------- KI: Gradientenabstieg und Lernrate ---------- */
+  W.gd = function (id) {
+    el(id).innerHTML = '<div class="kwrow">' + [[0.05, "Zu klein"], [0.3, "Gut"], [0.95, "Zu groß"], [1.05, "Viel zu groß"]].map(function (x) { return '<button class="btn kwb" data-act="kwgdp" data-id="' + id + '" data-v="' + x[0] + '">' + x[1] + "</button>"; }).join("") + "</div>" +
+      range(id, "kwgdl", 0.01, 1.1, 0.01, 0.3, "Lernrate") + '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 160"></svg><div class="kwstat" id="' + id + '-s"></div>';
+    drawGd(id);
+  };
+  function drawGd(id) {
+    var lr = val(id, "kwgdl"), L = function (w) { return Math.pow(w - 2, 2); }, w = -3, path = [w], i;
+    for (i = 0; i < 12; i++) { w = w - lr * 2 * (w - 2); path.push(w); }
+    el(id + "-kwgdlv").textContent = fmt(lr, 2);
+    [].forEach.call(el(id).querySelectorAll(".kwrow button"), function (b) { b.classList.toggle("primary", Math.abs(+b.dataset.v - lr) < 0.005); });
+    var X = function (w) { return 150 + (w - 2) * 26; }, Y = function (l) { return 145 - l * 4.6; }, pts = [];
+    for (var q = -3.4; q <= 7.4; q += 0.1) pts.push(X(q).toFixed(1) + "," + Y(L(q)).toFixed(1));
+    var h = '<polyline points="' + pts.join(" ") + '" class="kwline"/><text x="146" y="157" class="kwt">Minimum</text>', prev = null;
+    path.forEach(function (p, k) { if (Math.abs(p - 2) > 5.5) return; var c = [X(p), Y(L(p))];
+      if (prev) h += '<line x1="' + prev[0].toFixed(1) + '" y1="' + prev[1].toFixed(1) + '" x2="' + c[0].toFixed(1) + '" y2="' + c[1].toFixed(1) + '" stroke="#e07c00" stroke-width="1.5"/>';
+      h += '<circle cx="' + c[0].toFixed(1) + '" cy="' + c[1].toFixed(1) + '" r="' + (k ? 3.5 : 5) + '" fill="#e07c00"/>'; prev = c; });
+    el(id + "-g").innerHTML = h;
+    var end = L(path[path.length - 1]);
+    el(id + "-s").innerHTML = "Verlust nach 12 Schritten: <b>" + (end > 999 ? "über 999" : fmt(end, 3)) + "</b> (Start: 25)<br>" +
+      '<span class="small mute">' + (lr < 0.1 ? "Kleine Schritte: kommt kaum voran." : lr < 0.6 ? "Zügig ins Tal." : lr < 1 ? "Springt hin und her über das Tal, kommt aber langsam an." : lr === 1 ? "Springt ewig zwischen zwei Punkten hin und her." : "Jeder Schritt landet höher: Das Training divergiert.") + "</span>";
+  }
+  H.kwgdl = function (i) { drawGd(i.dataset.id); };
+  H.kwgdp = function (d) { el(d.id).querySelector('[data-input="kwgdl"]').value = d.v; drawGd(d.id); };
+
+  /* ---------- KI: ein künstliches Neuron (Joggen-Beispiel) ---------- */
+  W.neuron = function (id) {
+    ST[id] = { x: [1, 1, 0] };
+    el(id).innerHTML = '<div class="kwtog" style="grid-template-columns:repeat(3,1fr)">' + ["☀️ Sonne", "⏰ Zeit", "🌧️ Regen"].map(function (t, i) { return '<button class="btn kwb" data-act="kwnx" data-id="' + id + '" data-i="' + i + '">' + t + "</button>"; }).join("") + "</div>" +
+      range(id, "kwnw0", -5, 5, 1, 2, "Gewicht Sonne") + range(id, "kwnw1", -5, 5, 1, 3, "Gewicht Zeit") + range(id, "kwnw2", -5, 5, 1, -4, "Gewicht Regen") + range(id, "kwnb", -5, 5, 1, -2, "Bias") +
+      '<div class="kwbig" id="' + id + '-p"></div>';
+    drawNeuron(id);
+  };
+  function drawNeuron(id) {
+    var S = ST[id], w = [val(id, "kwnw0"), val(id, "kwnw1"), val(id, "kwnw2")], bi = val(id, "kwnb"), sum = bi, parts = [];
+    [0, 1, 2].forEach(function (i) { el(id + "-kwnw" + i + "v").textContent = (w[i] > 0 ? "+" : "") + w[i]; sum += w[i] * S.x[i]; parts.push(S.x[i] + " · " + (w[i] < 0 ? "(" + w[i] + ")" : w[i])); });
+    el(id + "-kwnbv").textContent = (bi > 0 ? "+" : "") + bi;
+    [].forEach.call(el(id).querySelectorAll(".kwtog button"), function (b) { b.classList.toggle("primary", !!S.x[+b.dataset.i]); });
+    el(id + "-p").innerHTML = (sum > 0 ? "Joggen 🏃" : "Lieber nicht 🛋️") + '<span class="small mute">' + parts.join(" + ") + " + Bias " + (bi < 0 ? "(" + bi + ")" : bi) + " = <b>" + sum + "</b>. ReLU gibt " + Math.max(0, sum) + " weiter; positiv heißt joggen.</span>";
+  }
+  H.kwnx = function (d) { var S = ST[d.id]; S.x[+d.i] = S.x[+d.i] ? 0 : 1; drawNeuron(d.id); };
+  H.kwnw0 = H.kwnw1 = H.kwnw2 = H.kwnb = function (i) { drawNeuron(i.dataset.id); };
+
+  /* ---------- KI: Attention (Beispielwerte) ---------- */
+  var ATT = { h: { s: ["Die", "Katze", "jagte", "die", "Maus", ",", "weil", "sie", "hungrig", "war"], w: [0.03, 0.55, 0.08, 0.02, 0.18, 0.01, 0.03, 0.02, 0.06, 0.02] },
+              a: { s: ["Die", "Katze", "jagte", "die", "Maus", ",", "weil", "sie", "verängstigt", "war"], w: [0.02, 0.17, 0.07, 0.03, 0.57, 0.01, 0.03, 0.02, 0.06, 0.02] } };
+  W.attn = function (id) {
+    el(id).innerHTML = '<div class="kwtog">' + b("kwath", "… hungrig war", id) + b("kwata", "… verängstigt war", id) + '</div><svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 172"></svg><div class="kwstat" id="' + id + '-s"></div>';
+    drawAttn(id, "h");
+  };
+  function drawAttn(id, k) {
+    var A = ATT[k], h = "", n = A.s.length, bw = 300 / n, mx = 0, mi = 0;
+    [].forEach.call(el(id).querySelectorAll(".kwtog button"), function (x) { x.classList.toggle("primary", x.dataset.act === (k === "h" ? "kwath" : "kwata")); });
+    A.w.forEach(function (w, i) { if (w > mx) { mx = w; mi = i; } var x = i * bw, hh = w * 150;
+      h += '<rect x="' + (x + 3).toFixed(1) + '" y="' + (110 - hh).toFixed(1) + '" width="' + (bw - 6).toFixed(1) + '" height="' + hh.toFixed(1) + '" rx="3" class="kwbar"' + (i === 7 ? ' style="opacity:.25"' : "") + "/>" +
+        '<text x="' + (x + bw / 2).toFixed(1) + '" y="' + (106 - hh).toFixed(1) + '" text-anchor="middle" class="kwt">' + Math.round(w * 100) + "</text>" +
+        '<text transform="translate(' + (x + bw / 2 + 3).toFixed(1) + ',120) rotate(-40)" text-anchor="end" class="' + (i === 7 ? "kwn" : "kwt") + '">' + esc(A.s[i]) + "</text>"; });
+    el(id + "-g").innerHTML = h;
+    el(id + "-s").innerHTML = "Worauf achtet <b>„sie“</b>? Am stärksten auf <b>„" + A.s[mi] + "“</b> (" + Math.round(mx * 100) + " %)." +
+      '<br><span class="small mute">Werte zur Veranschaulichung ausgedacht. Echte Modelle haben viele Köpfe, die jeweils auf anderes achten.</span>';
+  }
+  H.kwath = function (d) { drawAttn(d.id, "h"); }; H.kwata = function (d) { drawAttn(d.id, "a"); };
+
+  /* ---------- KI: Temperatur beim nächsten Token ---------- */
+  var TMP = [["Brot", 3.0], ["Müsli", 2.6], ["Eier", 2.1], ["Obst", 1.7], ["Pizza", 0.3], ["Schrauben", -2.5]];
+  W.temp = function (id) {
+    ST[id] = { out: [] };
+    el(id).innerHTML = '<p class="kwstat">„Zum Frühstück esse ich gern …“</p>' + range(id, "kwtt", 0, 2, 0.05, 1, "Temperatur") +
+      '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 150"></svg><div class="kwrow">' + b("kwtd", "10-mal ziehen", id, true) + '</div><div class="kwstat" id="' + id + '-s"></div>';
+    drawTemp(id);
+  };
+  function tprobs(T) {
+    if (T < 0.01) return TMP.map(function (x, i) { return i ? 0 : 1; });
+    var e = TMP.map(function (x) { return Math.exp(x[1] / T); }), s = e.reduce(function (a, b2) { return a + b2; }, 0);
+    return e.map(function (x) { return x / s; });
+  }
+  function drawTemp(id) {
+    var T = val(id, "kwtt"), p = tprobs(T), h = "";
+    el(id + "-kwttv").textContent = T < 0.01 ? "0 (immer das Wahrscheinlichste)" : fmt(T, 2);
+    p.forEach(function (q, i) { var y = 8 + i * 23, w = q * 190;
+      h += '<text x="0" y="' + (y + 12) + '" class="kwn">' + TMP[i][0] + '</text><rect x="70" y="' + y + '" width="' + Math.max(1, w).toFixed(1) + '" height="16" rx="3" class="kwbar"/><text x="' + (74 + w).toFixed(1) + '" y="' + (y + 12) + '" class="kwt">' + (q < 0.001 && q > 0 ? "< 0,1" : fmt(q * 100, 1)) + " %</text>"; });
+    el(id + "-g").innerHTML = h;
+    var S = ST[id]; el(id + "-s").innerHTML = S.out.length ? "Gezogen: " + S.out.join(", ") : '<span class="small mute">Ziehe ein paar Mal und vergleiche niedrige mit hoher Temperatur.</span>';
+  }
+  H.kwtt = function (i) { ST[i.dataset.id].out = []; drawTemp(i.dataset.id); };
+  H.kwtd = function (d) { var p = tprobs(val(d.id, "kwtt")), o = [];
+    for (var k = 0; k < 10; k++) { var r = Math.random(), i = 0; while (i < p.length - 1 && r >= p[i]) { r -= p[i]; i++; } o.push(TMP[i][0]); }
+    ST[d.id].out = o; drawTemp(d.id); };
+
+  /* ---------- KI: Schwelle, Precision und Recall ---------- */
+  W.thresh = function (id) {
+    var r = seeded(11), sc = [], i;
+    for (i = 0; i < 990; i++) sc.push([Math.max(0, Math.min(99, 22 + gauss(r) * 13)), 0]);
+    for (i = 0; i < 10; i++) sc.push([Math.max(0, Math.min(99, 70 + gauss(r) * 14)), 1]);
+    ST[id] = { sc: sc };
+    el(id).innerHTML = '<p class="kwstat">1.000 Zahlungen, davon 10 Betrug. Das Modell gibt jeder Zahlung einen Verdachtswert von 0 bis 100.</p>' +
+      '<div class="kwrow">' + b("kwthn", "Nie Alarm", id) + "</div>" + range(id, "kwtht", 0, 100, 1, 50, "Alarm ab Verdachtswert") +
+      '<div class="kwdtc" id="' + id + '-c"></div><div class="kwstat" id="' + id + '-s"></div>';
+    drawThresh(id);
+  };
+  function drawThresh(id) {
+    var t = val(id, "kwtht"), tp = 0, fp = 0, fn = 0, tn = 0;
+    ST[id].sc.forEach(function (x) { var al = x[0] >= t; if (x[1]) { if (al) tp++; else fn++; } else { if (al) fp++; else tn++; } });
+    el(id + "-kwthtv").textContent = t >= 100 ? "nie" : t;
+    var acc = (tp + tn) / 1000, pr = tp + fp ? tp / (tp + fp) : null, rc = tp / 10;
+    el(id + "-c").innerHTML = [["Treffer", tp], ["Fehlalarm", fp], ["Übersehen", fn], ["Richtig still", tn]].map(function (x) { return '<div class="kwdc"><b>' + x[1] + "</b><span>" + x[0] + "</span></div>"; }).join("");
+    el(id + "-s").innerHTML = "Genauigkeit <b>" + pct(acc, 1) + "</b> · Precision <b>" + (pr === null ? "–" : pct(pr, 0)) + "</b> · Recall <b>" + pct(rc, 0) + "</b><br>" +
+      '<span class="small mute">' + (tp === 0 ? "Hohe Genauigkeit, aber kein einziger Betrug gefunden." : rc === 1 && pr < 0.2 ? "Alles gefunden, aber die meisten Alarme sind falsch." : "Höhere Schwelle: weniger Fehlalarme, mehr Übersehenes. Niedrigere: umgekehrt.") + "</span>";
+  }
+  H.kwtht = function (i) { drawThresh(i.dataset.id); };
+  H.kwthn = function (d) { el(d.id).querySelector('[data-input="kwtht"]').value = 100; drawThresh(d.id); };
+
+  /* ---------- KI: Trainingsaufwand ≈ 6 · Parameter · Tokens ---------- */
+  W.compute = function (id) {
+    el(id).innerHTML = '<div class="kwrow">' + b("kwcpc", "Chinchilla", id) + b("kwcpg", "Gopher", id) + "</div>" +
+      range(id, "kwcpn", 8, 12.5, 0.005, 10.845, "Parameter") + range(id, "kwcpd", 10, 14, 0.005, 12.145, "Trainings-Tokens") +
+      '<div class="kwbig" id="' + id + '-p"></div>';
+    drawCompute(id);
+  };
+  function drawCompute(id) {
+    var N = Math.pow(10, val(id, "kwcpn")), D2 = Math.pow(10, val(id, "kwcpd")), C = 6 * N * D2, r = D2 / N;
+    var big = function (x) { return x >= 1e12 ? fmt(x / 1e12, 1) + " Billionen" : x >= 1e9 ? fmt(x / 1e9, 1) + " Milliarden" : fmt(x / 1e6, 0) + " Millionen"; };
+    el(id + "-kwcpnv").textContent = big(N); el(id + "-kwcpdv").textContent = big(D2);
+    el(id + "-p").innerHTML = sci(C) + '<span class="small mute">Rechenoperationen fürs Training. ' + fmt(r, 0) + " Tokens pro Parameter" + (r < 10 ? ": eher zu wenig Daten für die Größe (Faustregel etwa 20)." : r > 40 ? ": viele Daten für die Größe." : ": nahe der Chinchilla-Faustregel von etwa 20.") +
+      "<br>" + (C >= 1e25 ? "Über 10²⁵: In der EU gilt das Modell als KI mit allgemeinem Verwendungszweck mit systemischem Risiko (Vermutung)." : "Unter der EU-Schwelle von 10²⁵ für systemisches Risiko.") + "</span>";
+  }
+  H.kwcpn = H.kwcpd = function (i) { drawCompute(i.dataset.id); };
+  H.kwcpc = function (d) { el(d.id).querySelector('[data-input="kwcpn"]').value = Math.log10(70e9); el(d.id).querySelector('[data-input="kwcpd"]').value = Math.log10(1.4e12); drawCompute(d.id); };
+  H.kwcpg = function (d) { el(d.id).querySelector('[data-input="kwcpn"]').value = Math.log10(280e9); el(d.id).querySelector('[data-input="kwcpd"]').value = Math.log10(300e9); drawCompute(d.id); };
 })();

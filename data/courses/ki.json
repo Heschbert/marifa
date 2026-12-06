@@ -4,7 +4,7 @@
  "sub": "Wie Maschinen aus Daten lernen, wie Sprachmodelle wirklich funktionieren und wie man KI klug, sicher und rechtskonform einsetzt",
  "audience": "Alle, die KI wirklich verstehen wollen: vom Einstieg bis zum fortgeschrittenen Niveau",
  "stand": "12/2026",
- "version": 2,
+ "version": 3,
  "review": "Grundlagen beruhen auf Original-Fachartikeln und Standardlehrbüchern; Regulierung mit Recherche-Stand 11/2026 (teils Kanzlei- und Fachbeiträge). Eine fachliche Prüfung durch eine externe Fachperson steht noch aus.",
  "levels": [
   {
@@ -579,6 +579,11 @@
        "src": "img/kurs/ki-overfitting.svg",
        "cap": "Zu einfach, passend, zu genau: Nur das mittlere Modell verallgemeinert gut.",
        "after": 8
+      },
+      {
+       "after": 8,
+       "w": "overfit",
+       "cap": "Schiebe die Komplexität hoch: Der Trainingsfehler sinkt immer weiter, der Fehler auf neuen Daten steigt irgendwann wieder."
       }
      ]
     }
@@ -714,6 +719,13 @@
        "e": "Die Kosinus-Ähnlichkeit vergleicht die Richtung zweier Vektoren.",
        "s": 3,
        "id": "ki.m2.l1.q10"
+      }
+     ],
+     "figs": [
+      {
+       "after": 9,
+       "w": "embed",
+       "cap": "Rechnen mit Wörtern: Dieselbe Richtung führt von Mann zu Frau und von König zu Königin."
       }
      ]
     },
@@ -970,6 +982,11 @@
        "src": "img/kurs/ki-gradient.svg",
        "cap": "Schritt für Schritt bergab: Der Gradient zeigt die Richtung, die Lernrate die Schrittgröße.",
        "after": 6
+      },
+      {
+       "after": 8,
+       "w": "gd",
+       "cap": "Zwölf Schritte bergab. Probiere verschiedene Lernraten aus."
       }
      ]
     },
@@ -1227,6 +1244,11 @@
        "src": "img/kurs/ki-neuron.svg",
        "cap": "Eingaben mal Gewichte, plus Bias, durch die Aktivierungsfunktion.",
        "after": 3
+      },
+      {
+       "after": 3,
+       "w": "neuron",
+       "cap": "Das Joggen-Neuron zum Ausprobieren: Schalte Eingaben um und verändere Gewichte und Bias."
       }
      ]
     },
@@ -1855,6 +1877,11 @@
      ],
      "figs": [
       {
+       "after": 2,
+       "w": "attn",
+       "cap": "Wechsle das letzte Wort und sieh, wie sich die Aufmerksamkeit von „sie“ verschiebt."
+      },
+      {
        "src": "img/kurs/ki-attention.svg",
        "cap": "Attention: Das Wort „sie“ achtet besonders stark auf „Katze“.",
        "after": 5
@@ -2136,6 +2163,13 @@
        "e": "Ein Aktenzeichen sieht plausibel aus. Das Modell erzeugt passende Muster, ohne sie zu prüfen.",
        "s": 3,
        "id": "ki.m4.l4.q10"
+      }
+     ],
+     "figs": [
+      {
+       "after": 6,
+       "w": "temp",
+       "cap": "Dieselben Wahrscheinlichkeiten, verschiedene Temperaturen. Bei 0 kommt immer dasselbe Wort."
       }
      ]
     }
@@ -2653,6 +2687,13 @@
        "e": "Er findet keinen einzigen Betrugsfall. Der Recall ist 0 %, trotz hoher Genauigkeit.",
        "s": 3,
        "id": "ki.m5.l4.q10"
+      }
+     ],
+     "figs": [
+      {
+       "after": 9,
+       "w": "thresh",
+       "cap": "Verschiebe die Alarmschwelle und beobachte Genauigkeit, Precision und Recall."
       }
      ]
     }
@@ -3836,6 +3877,13 @@
        "e": "Bei festem Budget sollten Modellgröße und Datenmenge etwa gleich stark wachsen.",
        "s": 2,
        "id": "ki.m8.l1.q10"
+      }
+     ],
+     "figs": [
+      {
+       "after": 8,
+       "w": "compute",
+       "cap": "Faustformel zum Ausprobieren: Trainingsaufwand ≈ 6 · Parameter · Tokens."
       }
      ]
     },
