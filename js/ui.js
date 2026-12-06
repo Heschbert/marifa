@@ -9,7 +9,7 @@
   function stopTick() { if (tick) { clearInterval(tick); tick = null; } }
   var view = null;
   var keepScroll = false, keepTop = 0;
-  var KEEP = { diff: 1, pref: 1, kset: 1, fgset: 1, suopt: 1, sutog: 1, suall: 1, sutop: 1, susub: 1, suexp: 1, dnum: 1, drounds: 1, dmode: 1, dest: 1, djoker: 1, c4fac: 1, calnav: 1, topicpick: 1, repdel: 1 };
+  var KEEP = { diff: 1, pref: 1, kset: 1, fgset: 1, suopt: 1, sutog: 1, suall: 1, sutop: 1, susub: 1, suexp: 1, dnum: 1, drounds: 1, dmode: 1, dest: 1, djoker: 1, c4fac: 1, c4tog: 1, calnav: 1, topicpick: 1, repdel: 1 };
   function show(html, tab, learn) {
     stopTick();
     if (ui.glow && !(E.s && !E.s.over && html.indexOf('id="opts"') >= 0)) ui.glow(0);

@@ -988,6 +988,7 @@ button.shic svg { margin-left: 2px; }
 .ck:active { transform: scale(.96); }
 .ck.wide2 { grid-column: span 2; }
 .ck.wide3 { grid-column: span 3; }
+.ck.del { color: var(--mute); }
 .cplan { display: block; margin: 0 0 4px 4px; }
 .cplan summary { cursor: pointer; padding: 2px 0; }
 .cplan > div { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
@@ -1782,7 +1783,8 @@ body.course .b3:not(.bad) { color: var(--accent-fg); }
 .c4modt .c4pb { height: 4px; margin-top: 7px; } .c4modt .c4pb i { background: var(--course); }
 .c4chev { color: var(--mute); font-size: 18px; transition: transform .2s; }
 .c4mod.open .c4chev { transform: rotate(180deg); }
-.c4modb { padding: 0 14px 12px; }
+.c4modb { padding: 10px 14px 12px; margin: 0 14px; border-top: 1px solid color-mix(in srgb, var(--course) 45%, var(--line)); padding-left: 0; padding-right: 0; }
+.c4lockhint { margin: 2px 0 8px; font-size: 14px; color: var(--mute); }
 .c4tl { position: relative; margin: 0; padding: 0; list-style: none; }
 .c4tl::before { content: ""; position: absolute; left: 19px; top: 18px; bottom: 18px; width: 2px; background: var(--line); }
 .c4row2 { position: relative; display: flex; align-items: center; gap: 12px; width: 100%; padding: 9px 0; border: 0; background: none; font: inherit; color: var(--fg); text-align: left; cursor: pointer; }
