@@ -10,7 +10,7 @@
   "use strict";
   var WF = window.WF, E = WF.engine, U = WF.util, esc = U.esc, ui = WF.ui, H = ui.H, btn = ui.btn;
   function S() { return WF.store.data; }
-  var PASS = 80, TEST_N = 15, FINAL_N = 20, SKIP_N = 10, CHEST_XP = 50;
+  var PASS = 80, TEST_N = 15, FINAL_N = 20, CHEST_XP = 50;
   var C = WF.courses = { list: [], byId: {}, loaded: false };
 
   function getJSON(u) { return fetch(u, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }); }
@@ -53,7 +53,7 @@
     var c = m.course, prev = null;
     if (freeAll(c)) return ready(m);
     for (var i = 0; i < c.modules.length && c.modules[i] !== m; i++) if (ready(c.modules[i])) prev = c.modules[i];
-    return ready(m) && (!prev || modPassed(prev));
+    return ready(m) && (!prev || modPassed(prev) || modPassed(m));
   }
   function allPassed(c) { return freeAll(c) || c.modules.filter(ready).every(modPassed); }
   function nLessons(c) { var n = 0; c.modules.forEach(function (m) { n += (m.lessons || []).length; }); return n; }
@@ -116,7 +116,7 @@
         out.push({ k: "les", m: m, mi: mi, l: l, i: i, done: done, av: av || done, t: l.title });
       });
       out.push({ k: "chest", m: m, mi: mi, done: !!ch[m.id], av: open && all, t: "Karteikarten" });
-      out.push({ k: "boss", m: m, mi: mi, done: modPassed(m), av: (open && all) || modPassed(m), t: "Modultest" });
+      out.push({ k: "boss", m: m, mi: mi, done: modPassed(m), av: true, early: !all, t: "Modultest" });
     });
     var f = p.final;
     out.push({ k: "final", done: !!(f && f.pass), av: allPassed(c), t: "Abschlussprüfung" });
@@ -178,7 +178,7 @@
     withCourses(function () {
       var c = C.byId[d.c]; if (!c) return;
       var s = stations(c).list[+d.i]; if (!s) return course(c.id);
-      if (!s.av) return ui.toast({ title: "Noch gesperrt", sub: s.k === "les" ? (modOpen(s.m) ? "Erst die Lektion davor abschließen." : "Erst das Modul davor abschließen oder per Kurztest überspringen.") : s.k === "final" ? "Erst alle Modultests bestehen." : "Erst alle Lektionen des Moduls abschließen." });
+      if (!s.av) return ui.toast({ title: "Noch gesperrt", sub: s.k === "les" ? (modOpen(s.m) ? "Erst die Lektion davor abschließen." : "Erst den Modultest des Moduls davor bestehen.") : s.k === "final" ? "Erst alle Modultests bestehen." : "Erst alle Lektionen des Moduls abschließen." });
       var sc = document.getElementById("scroller"); if (document.querySelector(".c4mods")) C.back = { c: c.id, top: sc ? sc.scrollTop : 0 };
       if ((s.k === "boss" || s.k === "final") && s.done && d.re !== "1") return doneInfo(c, s);
       runStation(c, s);
@@ -187,10 +187,10 @@
 
   /* Bereits bestandener Test: altes Ergebnis zeigen, Wiederholen nur auf Wunsch */
   function doneInfo(c, s) {
-    var p = P(c.id), r = s.k === "boss" ? p.mods[s.m.id] || {} : p.final || {}, skip = s.k === "boss" && r.skip;
+    var p = P(c.id), r = s.k === "boss" ? p.mods[s.m.id] || {} : p.final || {};
     var t = s.k === "boss" ? "Modultest · " + s.m.title : "Abschlussprüfung";
-    var h = ui.endHero({ k: t, big: (r.best || 0) + " %", tone: "good", sub: skip ? "Per Kurztest übersprungen. Den eigentlichen Modultest hast du noch nicht gemacht." : "Bestanden" + (r.at ? " am " + esc(r.at.split("-").reverse().join(".")) : "") + ". Dein bestes Ergebnis bleibt gespeichert, auch wenn du wiederholst." });
-    h += ui.endBar({ act: "c4run", label: skip ? "Modultest jetzt machen" : "Test wiederholen", icon: "↻", data: { c: c.id, i: s.idx, re: 1 } }, [pathBtn(c)]);
+    var h = ui.endHero({ k: t, big: (r.best || 0) + " %", tone: "good", sub: "Bestanden" + (r.at ? " am " + esc(r.at.split("-").reverse().join(".")) : "") + ". Dein bestes Ergebnis bleibt gespeichert, auch wenn du wiederholst." });
+    h += ui.endBar({ act: "c4run", label: "Test wiederholen", icon: "↻", data: { c: c.id, i: s.idx, re: 1 } }, [pathBtn(c)]);
     ui.show('<div class="c4res">' + h + "</div>", null, "course");
   }
 
@@ -216,24 +216,26 @@
     mods.forEach(function (m) {
       var mi = c.modules.indexOf(m), ss = st.list.filter(function (s) { return s.m === m; }), unl = modOpen(m), passed = modPassed(m), ld = lessonsDone(m), nl = m.lessons.length, r = p.mods[m.id];
       var isOpen = openSet[m.id] !== undefined ? !!openSet[m.id] : !!(now && now.m === m);
-      var sub = passed ? (r && r.skip ? "⏩ Per Kurztest übersprungen · " + r.best + " %" : "✓ Bestanden" + (r && r.best ? " · Test " + r.best + " %" : "")) : unl ? ld + " von " + nl + " Lektionen" + (ld === nl ? " · Test offen" : "") : "🔒 Gesperrt";
+      var sub = passed ? "✓ Bestanden" + (r && r.best ? " · Test " + r.best + " %" : "") : unl ? ld + " von " + nl + " Lektionen" + (ld === nl ? " · Test offen" : "") : "🔒 Gesperrt";
       h += '<section class="c4mod' + (passed ? " done" : unl ? "" : " lock") + (isOpen ? " open" : "") + (now && now.m === m ? " cur" : "") + '"><button class="c4modh" data-act="c4tog" data-c="' + esc(cid) + '" data-m="' + esc(m.id) + '" aria-expanded="' + isOpen + '"><span class="c4modn" aria-hidden="true">' + (passed ? "✓" : mi + 1) + '</span><span class="c4modt"><b>' + esc(m.title) + "</b><span>" + sub + "</span>" +
         (unl ? '<span class="c4pb"><i style="width:' + Math.round((ld + (passed ? 1 : 0)) / (nl + 1) * 100) + '%"></i></span>' : "") + '</span><span class="c4chev" aria-hidden="true">⌄</span></button>';
       if (isOpen) {
         h += '<div class="c4modb">';
         var prevM = null; for (var pi = 0; pi < mi; pi++) if (ready(c.modules[pi])) prevM = c.modules[pi];
-        if (!unl && prevM) h += '<p class="c4lockhint">🔒 Frei, sobald du den Modultest von Modul ' + (c.modules.indexOf(prevM) + 1) + " mit mindestens " + PASS + " % bestehst.</p>";
+        if (!unl && prevM) {
+          var pb = st.list.filter(function (x) { return x.k === "boss" && x.m === prevM; })[0];
+          h += '<div class="c4lockhint">🔒 Frei nach dem Modultest von Modul ' + (c.modules.indexOf(prevM) + 1) + '. <button class="link" data-act="c4run" data-c="' + esc(cid) + '" data-i="' + pb.idx + '">Jetzt machen ›</button></div>';
+        }
         h += '<ul class="c4tl">';
         ss.forEach(function (s) {
           var cls = s.done ? "done" : s.now ? "now" : s.av ? "" : "lock", ico, t, sb;
           if (s.k === "les") { var sc = stars(p.lessons[s.l.id]); ico = s.done ? "✓" : String(s.i + 1); t = s.l.title; sb = (s.l.min || 5) + " Min." + (s.done ? " · " + WF.starsHtml(sc, "xs") : ""); }
           else if (s.k === "chest") { ico = "🃏"; t = "Karteikarten"; sb = m.cards.length + " Begriffe wiederholen" + (s.done ? " · erledigt" : " · +" + CHEST_XP + " XP"); }
-          else { ico = "🏁"; t = "Modultest"; sb = s.done ? (r && r.skip ? "Übersprungen per Kurztest (" + r.best + " %)" : "Bestanden" + (r && r.best ? " mit " + r.best + " %" : "")) : Math.min(TEST_N, m.qs.length) + " Fragen · ab " + PASS + " % ist das nächste Modul frei"; }
+          else { ico = "🏁"; t = "Modultest"; sb = s.done ? "Bestanden" + (r && r.best ? " mit " + r.best + " %" : "") : s.early ? "Vorwissen? Jederzeit machbar · ab " + PASS + " % bist du durch" : Math.min(TEST_N, m.qs.length) + " Fragen · ab " + PASS + " % ist das nächste Modul frei"; }
           h += '<li><button class="c4row2 ' + cls + '" data-act="c4run" data-c="' + esc(cid) + '" data-i="' + s.idx + '"' + (s.av ? "" : ' aria-disabled="true"') + '><span class="c4dot" aria-hidden="true"><i>' + ico + '</i></span><span class="c4tt"><b>' + esc(t) + "</b><span>" + sb + "</span></span>" +
             (s.now ? '<span class="c4go">Start</span>' : s.av ? '<span class="c4ar" aria-hidden="true">›</span>' : "") + "</button></li>";
         });
         h += "</ul>";
-        if (!unl) h += '<button class="c4skip" data-act="c4skipgo" data-c="' + esc(cid) + '" data-m="' + esc(m.id) + '">⏩ Schon Vorwissen? Kurztest über ' + (mi === 1 ? "Modul 1" : "Modul 1–" + mi) + " machen und direkt hier einsteigen</button>";
         h += "</div>";
       }
       h += "</section>";
@@ -257,8 +259,6 @@
     var p = P(c.id), u = p.ui || (p.ui = {}), now = stations(c).now, cur = u[m.id] !== undefined ? !!u[m.id] : !!(now && now.m === m);
     u[m.id] = !cur; WF.store.save(); ui.refresh();
   };
-  function skipPool(c, m) { var out = []; for (var i = 0; i < c.modules.length && c.modules[i] !== m; i++) if (!modPassed(c.modules[i])) out = out.concat(c.modules[i].qs); return out; }
-  H.c4skipgo = function (d) { var c = C.byId[d.c], m = c && c.mById[d.m]; if (!m) return; run({ c: c, kind: "skip", mod: m, title: "Kurztest zum Einstieg in Modul " + (c.modules.indexOf(m) + 1), cards: qCards(U.shuffle(skipPool(c, m)).slice(0, SKIP_N)) }); };
   /* Zurücksetzen in zwei Schritten: erster Tipp fragt nach, zweiter löscht */
   H.c4reset = function (d, t) {
     if (!t.classList.contains("sure")) { t.classList.add("sure"); t.textContent = "Wirklich? Nochmal tippen zum Zurücksetzen"; return; }
@@ -563,13 +563,10 @@
       var msg = "";
       if (k.kind === "test") {
         var r = p.mods[k.mod.id] || (p.mods[k.mod.id] = { best: 0, pass: false }), firstPass = pass && !r.pass;
-        if (!aborted && !(r.skip && !pass)) r.best = Math.max(r.skip ? 0 : r.best, pct);
-        if (pass) { r.pass = true; r.skip = false; if (!r.at) r.at = U.today(); }
+        if (!aborted) r.best = Math.max(r.best, pct);
+        if (pass) { r.pass = true; if (!r.at) r.at = U.today(); }
         if (firstPass) { E.addXP(50); R.xp += 50; WF.emit("celebrate", { icon: "👑", kind: "course", title: "Modul bestanden", sub: k.mod.title + " · +50 XP" }); }
         msg = pass ? "Das nächste Modul ist frei." : "Ab " + PASS + " % geht es weiter.";
-      } else if (k.kind === "skip") {
-        if (pass) { for (var i = 0; i < c.modules.length && c.modules[i] !== k.mod; i++) { var mm = c.modules[i]; if (ready(mm) && !modPassed(mm)) p.mods[mm.id] = { best: pct, pass: true, skip: true }; } }
-        msg = pass ? "Modul " + (c.modules.indexOf(k.mod) + 1) + " ist frei. Die Module davor gelten als übersprungen; ihre Lektionen und Modultests kannst du jederzeit nachholen." : "Ab " + PASS + " % darfst du springen. Oder lern dich der Reihe nach hin.";
       } else if (k.kind === "final") {
         var f = p.final, firstF = pass && !(f && f.pass);
         if (pass) p.final = { pass: true, best: Math.max(pct, (f && f.best) || 0), at: (f && f.pass && f.at) || U.today() };
@@ -584,7 +581,7 @@
         R.wrong.forEach(function (q) { h += '<div class="wrong"><b>' + esc(q.q) + "</b><br>Richtig: " + esc(rightText(q)) + (q.e ? '<br><span class="mute">' + esc(q.e) + "</span>" : "") + "<br><span class=\"small mute\">Aus: " + esc(q.lesson.title) + "</span></div>"; });
         h += "</div>";
       }
-      var again = k.kind === "test" ? { act: "c4test", label: "Nochmal", icon: "↻", data: { c: c.id, m: k.mod.id } } : k.kind === "final" ? { act: "c4final", label: "Nochmal", icon: "↻", data: { c: c.id } } : k.kind === "skip" ? { act: "c4skipgo", label: "Nochmal", icon: "↻", data: { c: c.id, m: k.mod.id } } : null;
+      var again = k.kind === "test" ? { act: "c4test", label: "Nochmal", icon: "↻", data: { c: c.id, m: k.mod.id } } : k.kind === "final" ? { act: "c4final", label: "Nochmal", icon: "↻", data: { c: c.id } } : null;
       bar = ui.endBar(pass || review || !again ? nextMain(c) : again, [pathBtn(c)]);
     }
     ui.show('<div class="c4res">' + h + bar + "</div>", null, "course");

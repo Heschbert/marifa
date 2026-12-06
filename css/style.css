@@ -1785,6 +1785,7 @@ body.course .b3:not(.bad) { color: var(--accent-fg); }
 .c4mod.open .c4chev { transform: rotate(180deg); }
 .c4modb { padding: 10px 14px 12px; margin: 0 14px; border-top: 1px solid color-mix(in srgb, var(--course) 45%, var(--line)); padding-left: 0; padding-right: 0; }
 .c4lockhint { margin: 2px 0 8px; font-size: 14px; color: var(--mute); }
+.c4lockhint .link { font-weight: 800; color: var(--course); }
 .c4tl { position: relative; margin: 0; padding: 0; list-style: none; }
 .c4tl::before { content: ""; position: absolute; left: 19px; top: 18px; bottom: 18px; width: 2px; background: var(--line); }
 .c4row2 { position: relative; display: flex; align-items: center; gap: 12px; width: 100%; padding: 9px 0; border: 0; background: none; font: inherit; color: var(--fg); text-align: left; cursor: pointer; }
