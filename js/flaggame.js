@@ -136,6 +136,21 @@
     if (q.done) h += (msg || "") + '<div class="nextbar">' + btn("fgnext", "Weiter", { primary: true }) + "</div>";
     showPage(h);
   }
+  /* Auflösung ohne Neuaufbau: nur Klassen setzen, damit Bilder nicht neu laden und nichts springt */
+  function paint(msg, pi, ok) {
+    var q = G.q, it = q.it, box = document.getElementById("opts");
+    if (!box) return render(msg);
+    [].forEach.call(box.children, function (b, i) {
+      var o = q.opts[i]; b.disabled = true;
+      b.classList.add(o === it ? "ok" : i === pi ? "bad" : "dim");
+      if (q.k !== "which") b.insertAdjacentHTML("beforeend", "<span>" + esc(o.n) + "</span>");
+      if (i === pi && !ui.reduced()) b.classList.add(ok ? "pop" : "shake");
+    });
+    box.insertAdjacentHTML("afterend", msg + '<div class="nextbar">' + btn("fgnext", "Weiter", { primary: true }) + "</div>");
+    var p = document.querySelector(".bar i"); if (p) p.style.width = (G.done / G.total * 100) + "%";
+    if (G.queue[0]) { var im = new Image(); im.src = "img/flags/" + G.queue[0].a.toLowerCase() + ".svg"; }
+    var ch = document.querySelectorAll(".topbar .chip"); if (ch.length) ch[ch.length - 1].textContent = Math.min(G.done + 1, G.total) + " / " + G.total;
+  }
   H.fgpick = function (d) {
     var q = G && G.q; if (!q || q.done) return;
     var it = q.it, o = q.opts[+d.i], ok = o === it;
@@ -155,7 +170,7 @@
     var msg = ok ? '<div class="fb ok"><b class="h">Richtig' + (gain ? " · +" + gain + " XP" : "") + "</b><p>" + img(it.a, "fgsm") + " " + esc(it.n) + " (" + esc(it.r) + ")</p></div>"
       : '<div class="fb bad"><b class="h">Nicht ganz</b><p>' + (q.k === "which" ? "Das ist die Flagge von <b>" + esc(it.n) + "</b>." : "Die Flagge von <b>" + esc(it.n) + "</b> ist grün markiert.") +
         " Du hast " + img(o.a, "fgsm") + " <b>" + esc(o.n) + "</b> gewählt." + (G.mode === "learn" ? " Kommt gleich noch einmal." : "") + "</p></div>";
-    render(msg);
+    paint(msg, +d.i, ok);
   };
   H.fgnext = function () { if (G.queue.length) ask(); else end(); };
   H.fgquit = function () { setup(); };
