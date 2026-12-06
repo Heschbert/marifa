@@ -1874,7 +1874,7 @@ body.course .b3:not(.bad) { color: var(--accent-fg); }
 .ans.pop { animation: pop .32s cubic-bezier(.3, 1.6, .5, 1); }
 @keyframes pop { 0% { transform: scale(.97); } 50% { transform: scale(1.03); } 100% { transform: scale(1); } }
 .ans:active:not(:disabled) { transform: scale(.98); }
-.q, #opts .ans { animation: ansin .24s ease both; }
+.q, #opts .ans { animation: ansin .24s ease backwards; }
 #opts .ans:nth-child(2) { animation-delay: .03s; } #opts .ans:nth-child(3) { animation-delay: .06s; } #opts .ans:nth-child(4) { animation-delay: .09s; }
 #opts .ans.pop, #opts .ans.shake { animation-delay: 0s; }
 @keyframes ansin { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
@@ -1886,8 +1886,11 @@ body.course .b3:not(.bad) { color: var(--accent-fg); }
 .fgf { transition: background-color .2s ease, border-color .2s ease, opacity .25s ease, transform .15s ease; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 .fgf.ok:not(.pop) { transition-delay: .12s; }
 .fgf.pop { animation: pop .32s cubic-bezier(.3, 1.6, .5, 1); } .fgf.shake { animation: shake .4s ease; }
-.fgf span { animation: ansin .2s ease both; }
-.fgflags .fgf, .fgq { animation: ansin .24s ease both; }
+.fgf span { animation: ansin .2s ease backwards; }
+.fgflags .fgf, .fgq { animation: ansin .24s ease backwards; }
 .fgflags .fgf.pop, .fgflags .fgf.shake { animation-delay: 0s; }
 .fgflags .fgf:nth-child(2) { animation-delay: .03s; } .fgflags .fgf:nth-child(3) { animation-delay: .06s; } .fgflags .fgf:nth-child(4) { animation-delay: .09s; }
 @media (prefers-reduced-motion: reduce) { .fgf, .fgf span, .fgq { animation: none; transition: none; } }
+
+/* iOS: Knöpfe ohne Doppeltipp-Zoom-Verzögerung, damit „Weiter“ beim ersten Tipp reagiert */
+.btn, .nextbar button, .ans, .fgf { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }

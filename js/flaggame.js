@@ -111,7 +111,7 @@
   function ask() {
     var it = G.queue[0]; if (!it) return end();
     var k = G.k === "mix" ? (Math.random() < 0.5 ? "which" : "pick") : G.k;
-    G.q = { it: it, k: k, opts: U.shuffle([it].concat(distractors(it))), done: false };
+    G.q = { it: it, k: k, opts: U.shuffle([it].concat(distractors(it))), done: false, t0: Date.now() };
     render();
   }
   function head() {
@@ -153,6 +153,8 @@
   }
   H.fgpick = function (d) {
     var q = G && G.q; if (!q || q.done) return;
+    /* Schutz vor Doppeltipp: Ein zweiter Tipp auf „Weiter“ landet sonst auf der neuen Antwort darunter */
+    if (Date.now() - (q.t0 || 0) < 450) return;
     var it = q.it, o = q.opts[+d.i], ok = o === it;
     q.done = true; q.chosen = o;
     var firstTry = !G.first[key(it)]; G.first[key(it)] = 1;
@@ -172,7 +174,7 @@
         " Du hast " + img(o.a, "fgsm") + " <b>" + esc(o.n) + "</b> gewählt." + (G.mode === "learn" ? " Kommt gleich noch einmal." : "") + "</p></div>";
     paint(msg, +d.i, ok);
   };
-  H.fgnext = function () { if (G.queue.length) ask(); else end(); };
+  H.fgnext = function () { if (!G || !G.q || !G.q.done) return; if (G.queue.length) ask(); else end(); };
   H.fgquit = function () { setup(); };
   function end() {
     var c = cfg(), st = S();
