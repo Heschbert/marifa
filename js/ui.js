@@ -404,7 +404,7 @@
   H.fifty = function () { if (E.useFifty()) quiz(); };
   H.hint = function () { if (E.useHint()) quiz(); };
   /* Schutz vor Doppeltipp auf „Weiter“: kurz nach dem Anzeigen zählt ein Tipp noch nicht als Antwort */
-  H.pick = function (d) { if (E.s && Date.now() - E.s.shownAt < 450) return; var r = E.answer(+d.i); if (r) paint(r); };
+  H.pick = function (d) { if (E.s && !E.s.m.auto && Date.now() - E.s.shownAt < 450) return; var r = E.answer(+d.i); if (r) paint(r); };
 
   ui.paint = function (r) { paint(r); };
   ui.refreshQuiz = function () { quiz(); };
