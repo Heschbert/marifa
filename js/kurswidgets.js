@@ -1,6 +1,6 @@
 /* Interaktive Elemente für Kurslektionen (Animationen und Simulationen).
    In einer Lektion: "figs": [{ "after": <Absatz>, "w": "<name>", "cap": "<Bildunterschrift>" }].
-   Vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, ecublock, ecustate, crank, dtc, uds, iumpr, sae, lambda, pipe, slo, wurf, pendel, welle, ohm, brechung, lichtuhr, zwilling, gps, photo, spalt, tunnel.
+   Vorhanden: coin, birthday, tree2, dice, bayes, monty, galton, normal, pi, ecublock, ecustate, crank, dtc, uds, iumpr, sae, lambda, pipe, slo, wurf, pendel, welle, ohm, brechung, lichtuhr, zwilling, gps, photo, spalt, tunnel, canary.
    Alles läuft lokal im Browser, ohne externe Bibliotheken. Bedienung über data-act / data-input (CSP-tauglich). */
 (function () {
   "use strict";
@@ -811,4 +811,22 @@
   }
   H.kwtd = function (i) { drawTunnel(i.dataset.id); };
   H.kwtu1 = function (d) { ST[d.id].v = 1; drawTunnel(d.id); }; H.kwtu4 = function (d) { ST[d.id].v = 4.5; drawTunnel(d.id); };
+  /* ---------- DevOps: Canary-Release begrenzt den Schaden ---------- */
+  W.canary = function (id) {
+    el(id).innerHTML = range(id, "kwcy", 1, 100, 1, 5, "Erste Stufe") + '<div class="kwrow">' +
+      [["1 %", 1], ["5 %", 5], ["25 %", 25], ["Alle auf einmal", 100]].map(function (p) { return '<button class="btn kwb" data-act="kwcyp" data-id="' + id + '" data-p="' + p[1] + '">' + p[0] + "</button>"; }).join("") + "</div>" +
+      '<svg class="kwsvg" id="' + id + '-g" viewBox="0 0 300 124"></svg><div class="kwbig" id="' + id + '-p"></div>';
+    drawCanary(id);
+  };
+  function drawCanary(id) {
+    var p = val(id, "kwcy"), h = "";
+    el(id + "-kwcyv").textContent = p + " %";
+    [].forEach.call(el(id).querySelectorAll(".kwrow button"), function (x) { x.classList.toggle("primary", +x.dataset.p === p); });
+    for (var i = 0; i < 100; i++) { var x = 30 + (i % 20) * 12.5, y = 12 + Math.floor(i / 20) * 22; h += '<circle cx="' + x + '" cy="' + y + '" r="4.6" ' + (i < p ? 'style="fill:#e03131"' : 'class="kwarea"') + "/>"; }
+    h += '<text x="30" y="120" class="kwt">1 Punkt = 1 % der Nutzer · rot = fehlerhaftes Update</text>';
+    el(id + "-g").innerHTML = h;
+    el(id + "-p").innerHTML = fmt(p * 10000) + ' betroffen<span class="small mute">von 1.000.000 Nutzern. ' + (p >= 100 ? "Ohne Staffelung trifft der Fehler sofort alle." : "Die Überwachung stoppt das Ausrollen nach der ersten Stufe; " + fmt(1e6 - p * 10000) + " Nutzer bleiben verschont.") + "</span>";
+  }
+  H.kwcy = function (i) { drawCanary(i.dataset.id); };
+  H.kwcyp = function (d) { el(d.id).querySelector('[data-input="kwcy"]').value = d.p; drawCanary(d.id); };
 })();
